@@ -55,7 +55,7 @@ Let a CTFL candidate study in **a single place, right up to exam day**, beyond t
 
 ### Later levels (architecture ready, content later)
 CT-AI v2.0 (AI Testing) → CT-PT (Performance) → CTAL-TA / CTAL-TM. CTFL-AT was dropped from this list on 02.10.2026: ISTQB is sunsetting it (`03-istqb-reference.md` §8).
-The data model is designed multi-certification from day one. Adding CT-AI v2.0 still took three code changes — the LO-code pattern, multi-point questions and a certification picker ([`04-data-model.md`](04-data-model.md) §7); with those in place, the next certification is added as content.
+The data model is designed multi-certification from day one. Adding CT-AI v2.0 still took three code changes — the LO-code pattern, multi-point questions and a certification picker ([`04-data-model.md`](04-data-model.md) §7); with those in place, the next certification is added as content. CT-AI v1.0 (11.12.2026), added beside v2.0 because TTB examines it until 21.10.2027, needed only K4 questions and a second form of the TTB version notice.
 
 ## 5. Target users
 

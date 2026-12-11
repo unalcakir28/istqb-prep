@@ -43,7 +43,7 @@ import { writeCertificationChoice } from "@/lib/certification";
 import { contentClient } from "@/lib/content/contentClient";
 import { db, discardAttempt, findResumableAttempt, getResponses, type Attempt } from "@/lib/db/db";
 import { loadRevisedDeck } from "@/lib/db/srsCards";
-import { ttbPaperValues } from "@/lib/ttbPaper";
+import { ttbPaperKeys, ttbPaperValues } from "@/lib/ttbPaper";
 import { useAsyncData } from "@/lib/useAsyncData";
 import type {
   CertMeta,
@@ -322,7 +322,7 @@ export default function Home() {
           t("home.certificationChanged", {
             name: `${shown.acronym} v${shown.syllabusVersion} — ${shown.name[lang]}`,
           }),
-          paper ? t("ttbPaper.title", paper) : null,
+          paper ? t(ttbPaperKeys(paper.kind).title, paper) : null,
         ]
           .filter(Boolean)
           .join(" ")

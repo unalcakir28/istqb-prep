@@ -1,0 +1,515 @@
+{
+  "chunk": "ch08",
+  "chapter": 8,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-8.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.1",
+      "revision": 3,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Kendi kendine öğrenen sistemleri test etmenin zorlukları",
+          "paragraphs": [
+            "Kendi kendine öğrenen bir sistem kendi davranışını değiştirir; dolayısıyla test uzmanının testleri tasarladığı sistem, bu testlerin daha sonra koşturulduğu sistemle aynı olmayabilir. Müfredat buradan doğan yedi zorluk sayar ve çoğu için bir karşılık da verir: daha iyi tasarlanmış ya da otomatik çalışan testler, daha zengin kabul kriterleri veya daha iyi yönetilen bir test ortamı.",
+            "Beklenmedik değişiklik: Orijinal gereksinimler, tasarım ve kısıtlar bilinir ve bunlara karşı test yapılabilir; ancak sistemin kendi yaptığı değişiklikler hakkında çok az bilgi olabilir ya da hiç olmayabilir. Sistem yenilikçi bir gerçekleştirim bulmuş ya da bir çözümü hileyle sağlamışsa (ve bu gerçekleştirim görülemiyorsa) uygun test tasarlamak zorlaşır; daha önce geçen testlerin sonucu da değişebilir. Bu bir test tasarımı zorluğudur: sistem davranışını değiştirdikçe geçerliliğini koruyan testler tasarlanarak olası bir regresyon testi sorunu önlenir, gözlemlenen yeni davranışlara göre yeni testler de tasarlanabilir. Karmaşık kabul kriterleri: Sistem kendi kendine öğrendiğinde iyileşme beklentilerinin tanımlanması gerekebilir; örneğin sistem kendini değiştirirse genel fonksiyonel performansının iyileşmesi gerektiği varsayılabilir. Basit bir \"iyileşme\" dışındaki her şey hızla karmaşıklaşır; örneğin herhangi bir iyileşme değil asgari bir iyileşme beklenebilir ya da iyileşme ortama bağlanabilir (çevresel faktör F, Y'den fazla değişirse X işlevselliğinde en az %10 iyileşme gibi). Karşılığı, bu daha karmaşık kabul kriterlerini belirleyip onlara karşı test etmek ve sistemin güncel temel fonksiyonel performansının sürekli kaydını tutmaktır. Yetersiz test süresi: Sistemin farklı senaryolarda ne kadar hızlı öğrenip uyum sağlaması gerektiğini belirlemek zordur; sistem hızlı uyum sağlıyorsa her değişiklikten sonra yeni testleri elle koşturmaya zaman kalmayabilir. Uygun kabul kriterleri ve sistem kendini değiştirdiğinde otomatik çalışan testlerle, yani otomatik sürekli testle karşılanır.",
+            "Kaynak gereksinimleri: Kabul kriterleri, sistemin kendi kendine öğrenirken ya da uyum sağlarken kullanabileceği işlem süresi ve bellek gibi kaynakları sınırlayabilir; bu kullanımın işlevsellik veya doğrulukta ölçülebilir bir iyileşmeye bağlanıp bağlanmayacağına da karar verilmelidir. Bu zorluk kabul kriterlerinin belirlenmesini etkiler. İşletim ortamının yetersiz belirtilmesi: Çevresel girdiler beklenen aralığın dışına çıkarsa ya da eğitim verisinde yansıtılmamışsa sistem değişebilir; bu girdiler veri zehirlenmesi biçiminde saldırılar da olabilir. Ortamların ve değişikliklerin tam aralığını öngörmek, dolayısıyla temsili test senaryolarının tamamını belirlemek zordur; ideal olan, sistemin yanıt vermesi beklenen ortam değişikliklerinin tam kapsamının kabul kriteri olarak tanımlanmasıdır. Karmaşık test ortamı: Test ortamının yüksek riskli tüm ortam değişikliklerini taklit edebilmesi gerekir; bu, hata enjeksiyon aracı gibi test araçları, girdilerin ve sensörlerin değiştirilmesi ya da farklı fiziksel ortamlara erişim gerektirebilir.",
+            "İstenmeyen davranış değişiklikleri: Sistem davranışını girdilerine göre değiştirir ve test uzmanı bunu engelleyemeyebilir; örneğin üçüncü taraf bir sistem kullanılıyorsa ya da üretim sistemi test ediliyorsa. Aynı testlerin tekrar tekrar koşturulması, sistemi tam da o testlere yanıt vermede daha etkili hale getirip uzun vadeli davranışını etkileyebilir. Testin sistemin davranışını olumsuz yönde değiştirmesini önlemek, test senaryosu tasarımı ve test yönetimi için bir zorluktur. Kısacası test uzmanları sistemin öğrenmesini engelleyemediğinde, örneğin üretim sisteminde ya da üçüncü taraf bir sistemde, testlerin kendisi de sistemin öğrendiği girdilere dönüşür."
+          ],
+          "keyPoints": [
+            "Kendi kendine öğrenen sistem kendini değiştirdiğinde daha önce geçen testlerin sonucu değişebilir; testler davranış değiştikçe geçerliliğini koruyacak şekilde tasarlanır.",
+            "Gözlemlenen yeni sistem davranışları, yeni testlerin tasarlanmasını gerektirebilir.",
+            "Kendi kendine öğrenme için kabul kriterleri asgari bir iyileşme ya da çevresel faktörlere bağlı bir iyileşme isteyebilir ve temel fonksiyonel performansın sürekli kaydını gerektirir.",
+            "Hızlı uyum sağlayan bir sistem her değişiklikten sonra elle test için zaman bırakmayabilir; bu, otomatik sürekli testi gerektirir.",
+            "Kabul kriterleri kendi kendine öğrenmede kullanılan işlem süresi ve belleği sınırlayabilir, bu kullanım ölçülebilir bir iyileşmeye bağlanabilir.",
+            "Beklenen aralığın dışındaki ya da eğitim verisinde yansıtılmamış girdiler, veri zehirlenmesi dahil, sistemi değiştirebilir.",
+            "Yüksek riskli ortam değişikliklerini taklit etmek hata enjeksiyon aracı, girdi ve sensör manipülasyonu ya da farklı fiziksel ortamlar gerektirebilir.",
+            "Aynı testlerin tekrarı sistemi o testlere göre eğitip uzun vadeli davranışını olumsuz değiştirebilir; bu, test senaryosu tasarımı ve test yönetimi zorluğudur."
+          ],
+          "commonMistakes": [
+            "Kendi kendine öğrenme yalnızca eski test paketini yeniden koşturarak çözülen bir regresyon testi sorunu sanılır; oysa sistemin yaptığı değişiklikler görülemeyebilir, bu yüzden testler davranış değiştikçe geçerliliğini koruyacak şekilde tasarlanır ve gözlemlenen yeni davranışa göre yeni testler eklenir.",
+            "Testin, kendi kendine öğrenen sistemi yalnızca gözlemleyen tarafsız bir etkinlik olduğu düşünülür; oysa test uzmanları sistemin öğrenmesini engelleyemediğinde, örneğin üretim sisteminde ya da üçüncü taraf bir sistemde, tekrarlanan testler sistemin öğrendiği girdilere dönüşür, sistemi o testlerde daha iyi hale getirip uzun vadeli davranışını olumsuz değiştirebilir ve bu bir test senaryosu tasarımı ve test yönetimi zorluğudur.",
+            "\"Sistem iyileşmeli\" ifadesi yeterli bir kabul kriteri sanılır; oysa kriterin asgari bir iyileşme, çevresel değişikliğe bağlı bir iyileşme ya da kaynak sınırları içermesi gerekebilir ve bunlar temel fonksiyonel performansın sürekli kaydını gerektirir."
+          ]
+        },
+        "en": {
+          "title": "Challenges in testing self-learning systems",
+          "paragraphs": [
+            "A self-learning system changes its own behaviour, so the system a tester designed tests for is not necessarily the system those tests later run against. The syllabus names seven challenges that follow from this, and for most of them it also names the response: better-designed or automatically executed tests, richer acceptance criteria, or a better-managed test environment.",
+            "Unexpected change: the original requirements, design and constraints are known and can be tested against, but little or nothing may be known about the changes the system has made itself. If it has devised an innovative implementation or gamed a solution (and that implementation cannot be seen), suitable tests are hard to design, and previously passing tests can change their result. This is a test design challenge: tests that stay relevant as the system changes its behaviour prevent a potential regression testing problem, and new tests may be designed from observed new behaviour. Complex acceptance criteria: expectations for improvement may need to be defined when the system self-learns; for example, it may be assumed that if the system changes itself, its overall functional performance should improve. Anything beyond simple \"improvement\" quickly becomes complex; for example a minimum improvement may be expected rather than any improvement, or the improvement may be tied to the environment (at least 10% improvement in functionality X if environmental factor F changes by more than Y). The response is to specify and test against those more complex criteria and to keep a continuous record of the system's current baseline functional performance. Insufficient testing time: how quickly the system should learn and adapt in different scenarios is hard to specify, and if it adapts quickly there may be no time to run new tests manually after each change. Appropriate acceptance criteria and automated continuous testing, with tests that run automatically when the system changes itself, address this.",
+            "Resource requirements: acceptance criteria may limit the resources, such as processing time and memory, the system may use to self-learn or adapt, and it must be decided whether that usage has to be linked to a measurable improvement in functionality or accuracy. This challenge affects the specification of acceptance criteria. Insufficient specification of the operational environment: the system may change when environmental inputs fall outside expected ranges or are not reflected in the training data, and those inputs may be attacks in the form of data poisoning. The full range of environments and changes is hard to predict, and so is the full set of representative test cases; ideally, the full scope of environment changes the system is expected to respond to is defined as acceptance criteria. Complex test environment: the test environment must be able to mimic all potential high-risk operational environment changes, which may need test tools such as a fault injection tool, manipulated inputs and sensors, or access to different physical environments.",
+            "Undesirable behaviour modifications: the system modifies its behaviour based on its inputs and testers may not be able to prevent it, for example when a third-party system is used or the production system is being tested. Repeating the same tests can make a self-learning system more effective at responding to those particular tests and so influence its long-term behaviour. Preventing testing from adversely changing the system's behaviour is a challenge for test case design and test management. In short, where testers cannot stop it learning, as on a production or third-party system, the tests themselves become inputs the system learns from."
+          ],
+          "keyPoints": [
+            "When a self-learning system changes itself, previously passing tests can change their result; tests are designed to stay relevant as behaviour changes.",
+            "Observed new system behaviours may require new tests to be designed.",
+            "Acceptance criteria for self-learning may demand a minimum improvement or one tied to environmental factors, and need a continuous record of baseline functional performance.",
+            "A system that adapts quickly may leave no time for manual testing after each change, which calls for automated continuous testing.",
+            "Acceptance criteria may limit the processing time and memory used for self-learning, and may link that usage to a measurable improvement.",
+            "Inputs outside expected ranges or not reflected in the training data, including data poisoning, can change the system.",
+            "Mimicking high-risk environment changes may need a fault injection tool, manipulation of inputs and sensors, or different physical environments.",
+            "Repeating the same tests can train the system on those tests and adversely change its long-term behaviour; this is a test case design and test management challenge."
+          ],
+          "commonMistakes": [
+            "Self-learning is often seen only as a regression testing problem solved by rerunning the old suite; in fact the changes the system makes may not be visible, so tests are designed to stay relevant as behaviour changes and new tests are added from observed new behaviour.",
+            "Testing is assumed to be a neutral activity that only observes a self-learning system; in fact where testers cannot stop it learning, as on a production or third-party system, repeated tests become inputs the system learns from, they can make it better at those tests and adversely change its long-term behaviour, and that is a test case design and test management challenge.",
+            "\"The system must improve\" is taken to be an adequate acceptance criterion; in fact the criterion may need a minimum improvement, an improvement tied to environmental change, or resource limits, and these need a continuous record of baseline functional performance."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Otonom yapay zekâ tabanlı sistemlerin test edilmesi",
+          "paragraphs": [
+            "Otonom bir sistem, ne zaman insan müdahalesine ihtiyaç duyduğunu ve ne zaman duymadığını kendisi belirleyebilmelidir. Bu yüzden otonomiyi test etmek, sistemin bu kararı vermek zorunda kalacağı koşulları oluşturmak ve verdiği karara bakmak demektir.",
+            "Müfredat üç tür test sayar. Sistem, kontrolü bırakması gereken belirli bir senaryoda insan müdahalesi talep ediyor mu? Bu senaryo işletim ortamındaki bir değişiklik ya da sistemin otonomisinin sınırlarını aşması olabilir. Sistem, belirlenmiş bir süre geçtikten sonra kontrolü bırakması gerektiğinde insan müdahalesi talep ediyor mu? Ve sistem, hâlâ otonom çalışması gerekirken gereksiz yere insan müdahalesi talep ediyor mu? İlk ikisi kontrolün gerektiğinde geri verildiğini, üçüncüsü gerekmediğinde verilmediğini sınar.",
+            "Bu koşulları üretmek için işletim ortamına uygulanan sınır değer analizi yardımcı olabilir: sistemin otonomisi bir ortam parametresinin belirli bir değerinde sona eriyorsa, o sınırın hemen içinde ve hemen dışında kalan durumlar kararı doğrudan sınar. Zorluk, otonomiyi belirleyen parametrelerin işletim ortamında nasıl ortaya çıktığını tanımlamak ve otonominin doğasına bağlı test senaryolarını kurmaktır."
+          ],
+          "keyPoints": [
+            "Otonom bir sistem ne zaman insan müdahalesine ihtiyaç duyduğunu ve ne zaman duymadığını belirleyebilmelidir.",
+            "Otonomiyi test etmek, sistemin bu kararı vermek zorunda kalacağı koşulların oluşturulmasını gerektirir.",
+            "Sistemin, işletim ortamı değiştiğinde ya da otonomisinin sınırlarını aştığında kontrolü bırakmak için insan müdahalesi talep edip etmediği test edilir.",
+            "Sistemin, belirlenmiş bir süreden sonra kontrolü bırakması gerektiğinde insan müdahalesi talep edip etmediği test edilir.",
+            "Sistemin, hâlâ otonom çalışması gerekirken gereksiz yere insan müdahalesi talep edip etmediği test edilir.",
+            "İşletim ortamına uygulanan sınır değer analizi bu testler için gereken koşulları üretmeye yardımcı olabilir."
+          ],
+          "commonMistakes": [
+            "Otonomi testi çoğu zaman sistemin gerektiğinde kontrolü geri verip vermediğine indirgenir; oysa müfredat, sistemin hâlâ otonom çalışması gerekirken gereksiz yere insan müdahalesi talep etmediğinin de test edilmesini ister.",
+            "Sınır değer analizinin yalnızca sistemin girdi alanlarına uygulandığı sanılır; otonomi testinde ise işletim ortamına uygulanır ve kontrolün bırakılması ya da bırakılmaması gereken koşulları üretir.",
+            "Kontrolü bırakmanın yalnızca bir olayla tetiklendiği düşünülür; oysa ortam değişikliği ya da otonomi sınırının aşılması gibi senaryoların yanında, belirlenmiş bir sürenin dolması da sistemin kontrolü bırakmasını gerektirebilir."
+          ]
+        },
+        "en": {
+          "title": "Testing autonomous AI-based systems",
+          "paragraphs": [
+            "An autonomous system must be able to determine for itself when it requires human intervention and when it does not. Testing autonomy therefore means creating the conditions in which the system has to make that decision, and checking the decision it makes.",
+            "The syllabus names three kinds of test. Does the system request human intervention in a specific scenario where it should relinquish control? Such a scenario could be a change to the operational environment or the system exceeding the limits of its autonomy. Does it request human intervention when it should relinquish control after a specified period of time? And does it unnecessarily request human intervention while it should still be working autonomously? The first two test that control is handed back when it must be; the third tests that it is not handed back when it should not be.",
+            "Boundary value analysis applied to the operating environment can help generate these conditions: if the system's autonomy is meant to end at a certain value of an environmental parameter, situations just inside and just outside that limit exercise the decision directly. The difficulty lies in defining how the parameters that determine autonomy manifest themselves in the operating environment, and in creating test scenarios that depend on the nature of the autonomy."
+          ],
+          "keyPoints": [
+            "An autonomous system must determine when it requires human intervention and when it does not.",
+            "Testing autonomy requires creating conditions in which the system exercises this decision-making.",
+            "Test whether the system requests human intervention to relinquish control when the operational environment changes or it exceeds the limits of its autonomy.",
+            "Test whether the system requests human intervention when it should relinquish control after a specified period of time.",
+            "Test whether the system unnecessarily requests human intervention while it should still be working autonomously.",
+            "Boundary value analysis applied to the operating environment can help generate the conditions for these tests."
+          ],
+          "commonMistakes": [
+            "Autonomy testing is often reduced to checking that the system hands control back when it should; in fact the syllabus also requires testing that it does not unnecessarily request human intervention while it should still be working autonomously.",
+            "Boundary value analysis is assumed to apply only to the system's input fields; in autonomy testing it is applied to the operating environment, to generate the conditions at which control should or should not be relinquished.",
+            "Relinquishing control is thought to be triggered only by an event; in fact, besides scenarios such as an environment change or exceeding the limits of autonomy, the expiry of a specified period of time can also require the system to relinquish control."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Algoritmik, örneklem ve uygunsuz yanlılık için test",
+          "paragraphs": [
+            "Bir MÖ sistemi hem içerdiği farklı yanlılıklara hem de uygunsuz yanlılığı gidermek için yapılan eylemlere karşı değerlendirilmelidir; bu eylemler, uygunsuz yanlılığı dengelemek için bilerek pozitif yanlılık eklenmesini de içerebilir. Bölüm 2'deki üç türü hatırlayın: algoritmik yanlılık yanlış yapılandırılmış bir öğrenme algoritmasından, örneklem yanlılığı uygulandığı veri uzayını tam temsil etmeyen eğitim verisinden doğar; uygunsuz yanlılık ise cinsiyet, ırk, etnik köken, cinsel yönelim, gelir düzeyi ve yaş gibi özelliklerle ilişkili olabilir, çoğunlukla örneklem yanlılığından, bazen de algoritmik yanlılıktan kaynaklanır.",
+            "Bağımsız bir veri setiyle test etmek yanlılığı çoğu zaman ortaya çıkarabilir; ancak yanlılığa yol açan verinin tamamını bulmak zordur, çünkü MÖ algoritması istenmeyen yanlılığı görünüşte ilgisiz özniteliklerin birleşiminden üretebilir. Müfredat her türü arandığı yerle eşleştirir: algoritmik yanlılık, modelin eğitimi, değerlendirmesi ve ayarlanması sırasında yapılan analizle; örneklem yanlılığı, eğitim verisinin kaynağının ve onu elde etmek için kullanılan süreçlerin gözden geçirilmesiyle ve MÖ iş akışındaki veri ön işlemenin, veriyi örneklem yanlılığına yol açacak biçimde etkileyip etkilemediğine bakılarak gözden geçirilmesiyle.",
+            "Uygunsuz yanlılık sistemin davranışında aranır. Bir yol, sistem girdilerindeki değişikliklerin çok sayıda etkileşim boyunca çıktıları nasıl etkilediğini ölçmek ve sonuçları sistemin lehine ya da aleyhine yanlı olabileceği insan veya nesne gruplarına göre incelemektir; bu, 8.6'daki LIME metoduna benzer ve yayın öncesi testin yanında üretim ortamında da yapılabilir. Diğer yol, girdi verisinin yanlılıkla ilgili olabilecek özellikleri hakkında demografik veri gibi ek bilgi edinip sonuçlarla ilişkilendirmektir. Bu, grup üyeliğinin yanlılığı değerlendirmek için önemli olduğu ama modele girdi olmadığı durumda gerekir: yanlılık, girdide açıkça bulunmayan ama algoritmanın çıkardığı gizli değişkenlere dayanabilir."
+          ],
+          "keyPoints": [
+            "Değerlendirme hem mevcut yanlılıkları hem de uygunsuz yanlılığı gidermek için yapılan, bilerek eklenmiş pozitif yanlılığı da içerebilen eylemleri kapsar.",
+            "Bağımsız bir veri setiyle test etmek yanlılığı çoğu zaman ortaya çıkarabilir.",
+            "Algoritma görünüşte ilgisiz öznitelikleri birleştirebildiği için yanlılığa yol açan verinin tamamını bulmak zordur.",
+            "Algoritmik yanlılık, modelin eğitimi, değerlendirmesi ve ayarlanması sırasında yapılan analizle aranır.",
+            "Örneklem yanlılığı, eğitim verisinin kaynağı, elde edilme süreçleri ve veri ön işleme gözden geçirilerek aranır.",
+            "Girdi değişikliklerinin çok sayıda etkileşimde çıktıyı nasıl etkilediğini gruplara göre ölçmek LIME metoduna benzer ve üretim ortamında da yapılabilir.",
+            "Sonuçları demografik veri gibi ek özellik bilgileriyle ilişkilendirmek, modelin çıkardığı gizli değişkenlere dayanan yanlılığı ortaya çıkarabilir."
+          ],
+          "commonMistakes": [
+            "Cinsiyet gibi korunan bir özelliği girdilerden çıkarmanın o gruba karşı yanlılığı ortadan kaldırdığı sanılır; oysa algoritma görünüşte ilgisiz özniteliklerden gizli değişkenler çıkarabilir, bu yüzden modele girdi olmayan grup verisi toplanıp sonuçlarla ilişkilendirilir.",
+            "Her yanlılığın eğitilmiş modelin çıktıları test edilerek bulunacağı düşünülür; oysa örneklem yanlılığı eğitim verisinin kaynağı, elde edilişi ve ön işlemesi gözden geçirilerek, algoritmik yanlılık ise eğitim, değerlendirme ve ayarlama sırasında yapılan analizle aranır.",
+            "Bilerek eklenen her yanlılık bir hata olarak görülür; oysa müfredat uygunsuz yanlılığı dengelemek için bilerek pozitif yanlılık eklenmesine izin verir ve değerlendirme bu düzeltici eylemleri de kapsar."
+          ]
+        },
+        "en": {
+          "title": "Testing for algorithmic, sample and inappropriate bias",
+          "paragraphs": [
+            "An ML system should be evaluated against the different biases it may contain and against the actions taken to remove inappropriate bias, which may include deliberately introducing positive bias to counter it. Recall the three kinds from chapter 2: algorithmic bias arises from an incorrectly configured learning algorithm, sample bias from training data that is not fully representative of the data space ML is applied to; inappropriate bias can be linked to attributes such as gender, race, ethnicity, sexual orientation, income level and age, and is often caused by sample bias and occasionally by algorithmic bias.",
+            "Testing with an independent dataset can often detect bias, but finding all the data that causes it is hard, because the ML algorithm can create unwanted bias from combinations of seemingly unrelated features. The syllabus matches each kind to where it is looked for: algorithmic bias by analysis during the model's training, evaluation and tuning; sample bias by reviewing the source of the training data and the processes used to acquire it, and by reviewing the data pre-processing in the ML workflow for effects on the data that could cause sample bias.",
+            "Inappropriate bias is looked for in the system's behaviour. One way measures how changes in system inputs affect system outputs over a large number of interactions and examines the results by the groups of people or objects the system may be biased towards or against; this is similar to the LIME method of 8.6 and can be done in a production environment as well as in testing before release. The other way obtains additional information about input attributes potentially related to bias, such as demographic data, and correlates it with the results. This is needed where group membership is relevant to assessing bias but is not an input to the model: the bias can rest on hidden variables that are not explicitly present in the input data but are inferred by the algorithm."
+          ],
+          "keyPoints": [
+            "Evaluation covers both the biases present and the actions taken to remove inappropriate bias, which may include deliberately introduced positive bias.",
+            "Testing with an independent dataset can often detect bias.",
+            "Finding all the data that causes bias is hard because the algorithm can combine seemingly unrelated features.",
+            "Algorithmic bias is looked for by analysis during the model's training, evaluation and tuning.",
+            "Sample bias is looked for by reviewing the training data's source, its acquisition processes and the data pre-processing.",
+            "Measuring how input changes affect outputs over many interactions, grouped by those affected, is similar to the LIME method and can also be done in production.",
+            "Correlating results with additional attribute data such as demographics can expose bias that rests on hidden variables the model infers."
+          ],
+          "commonMistakes": [
+            "Removing a protected attribute such as gender from the inputs is believed to remove bias against that group; in fact the algorithm can infer hidden variables from seemingly unrelated features, so group data that is not a model input is collected and correlated with the results.",
+            "All bias is thought to be found by testing the trained model's outputs; in fact sample bias is looked for by reviewing the training data's source, acquisition and pre-processing, and algorithmic bias by analysis during training, evaluation and tuning.",
+            "Any deliberately introduced bias is treated as a defect; in fact the syllabus allows positive bias to be introduced on purpose to counter inappropriate bias, and the evaluation covers those corrective actions too."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Olasılıksal ve deterministik olmayan sistemleri test etmenin zorlukları",
+          "paragraphs": [
+            "Olasılıksal sistemlerin çoğu aynı zamanda deterministik değildir; bu yüzden müfredat test zorluklarını birlikte ele alır ve bu zorluklar iki özellikten herhangi birine sahip yapay zekâ tabanlı sistemler için geçerlidir. Kök sorun şudur: aynı ön koşullar ve aynı girdilerle yapılan bir testin birden fazla geçerli sonucu olabilir.",
+            "Bu, beklenen sonucu tanımlamayı zorlaştırır ve bir testin aynı cevabı yeniden vermesinin beklendiği her yerde sorun çıkarır: testler onaylama testi için yeniden kullanıldığında, regresyon testi için yeniden kullanıldığında, testin tekrarlanabilirliğinin önemli olduğu yerlerde ve testler otomatikleştirildiğinde. Tek bir kesin değerle karşılaştıran otomatik bir kontrol, tamamen geçerli bir çıktıyı arıza olarak raporlar.",
+            "Bu nedenle test uzmanının gerekli sistem davranışını daha derinden bilmesi gerekir; beklenen sonuç için kesin bir değer yazmak yerine testin geçip geçmediğine dair makul kontroller tanımlar. Beklenen sonuçlar geleneksel sistemlerdekinden daha gelişmiş olur ve tolerans içerebilir, örneğin: gerçek sonuç optimal çözümün %2'si içinde mi? Sistemin olasılıksal doğası yüzünden tek bir kesin çıktı mümkün değilse, istatistiksel olarak geçerli bir test sonucu elde etmek için aynı test çoğu zaman birkaç kez koşturulur."
+          ],
+          "keyPoints": [
+            "Olasılıksal sistemlerin çoğu deterministik olmadığından aynı test zorlukları ikisi için de geçerlidir.",
+            "Aynı ön koşullar ve girdilerle yapılan bir testin birden fazla geçerli sonucu olabilir.",
+            "Bu durum onaylama testini, regresyon testini, testin tekrarlanabilirliğini ve test otomasyonunu zorlaştırır.",
+            "Test uzmanı, kesin değer yerine makul geçme kontrolleri tanımlayabilmek için gerekli davranışı daha derinden bilmelidir.",
+            "Beklenen sonuçlar, optimal çözümün %2'si içinde olmak gibi toleranslar içerebilir.",
+            "İstatistiksel olarak geçerli bir test sonucu için bir test çoğu zaman birkaç kez koşturulur."
+          ],
+          "commonMistakes": [
+            "Yeniden koşturmada farklı bir çıktı çıkması bir hatanın kanıtı sayılır; oysa deterministik olmayan bir sistemde birden fazla sonuç geçerli olabilir, bu yüzden kontrol sonucun tek bir değere eşit olup olmadığını değil, örneğin bir tolerans içinde kabul edilebilir olup olmadığını sorar.",
+            "Tolerans belirlendikten sonra testi bir kez koşturmanın yeteceği sanılır; oysa tek bir kesin çıktı mümkün değilse, istatistiksel olarak geçerli bir sonuç için test çoğu zaman birkaç kez koşturulur.",
+            "Zorluğun yalnızca test koşumunu etkilediği düşünülür; oysa karşılaştırılabilir sonuca dayanan onaylama ve regresyon testi için testlerin yeniden kullanımını, testin tekrarlanabilirliğini ve otomasyonu da etkiler."
+          ]
+        },
+        "en": {
+          "title": "Challenges in testing probabilistic and non-deterministic systems",
+          "paragraphs": [
+            "Most probabilistic systems are also non-deterministic, so the syllabus treats their testing challenges together, and they apply to AI-based systems with either attribute. The root problem is that a test run with the same preconditions and the same inputs may have more than one valid outcome.",
+            "That makes the expected result harder to define, and it causes trouble wherever a test is expected to give the same answer again: when tests are reused for confirmation testing, when they are reused for regression testing, where reproducibility of testing is important, and when the tests are automated. An automated check that compares against one exact value will report a perfectly valid output as a failure.",
+            "The tester therefore needs deeper knowledge of the required system behaviour, to define reasonable checks of whether the test has passed instead of stating an exact value for the expected result. Expected results become more sophisticated than for conventional systems and may include tolerances, for example: is the actual result within 2% of the optimal solution? Where the probabilistic nature of the system makes a single definitive output impossible, the same test is often run several times to generate a statistically valid test result."
+          ],
+          "keyPoints": [
+            "Most probabilistic systems are also non-deterministic, so the same testing challenges apply to both.",
+            "A test with the same preconditions and inputs can have more than one valid outcome.",
+            "This complicates confirmation testing, regression testing, reproducibility of testing and test automation.",
+            "The tester needs deeper knowledge of the required behaviour to define reasonable pass checks instead of exact values.",
+            "Expected results may include tolerances, such as being within 2% of the optimal solution.",
+            "A test is often run several times to produce a statistically valid test result."
+          ],
+          "commonMistakes": [
+            "A different output on a rerun is taken as proof of a defect; in fact several outcomes can be valid for a non-deterministic system, so the check asks whether the result is acceptable, for example within a tolerance, rather than whether it equals one value.",
+            "Running a test once is believed to be enough once a tolerance is set; in fact, where no single definitive output is possible, the test is often run several times to produce a statistically valid result.",
+            "The difficulty is thought to affect only test execution; in fact it also affects reusing tests for confirmation and regression testing, reproducibility of testing, and automation, all of which rely on comparable results."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Karmaşık yapay zekâ tabanlı sistemleri test etmenin zorlukları",
+          "paragraphs": [
+            "Müfredat karmaşıklığın iki test sorunu yarattığını anlatır: sistemin yaptığı iş insanlar için fazla karmaşık olabilir, sistemin nasıl kurulduğu da insanlar için fazla karmaşık olabilir. İkisi de test uzmanını beklenen sonucu bilmenin ya da yapıyı okumanın alışılmış yollarından yoksun bırakır.",
+            "Yapay zekâ tabanlı sistemler çoğu zaman insanların yapamayacağı kadar karmaşık görevler için kullanılır; örneğin büyük veri hacimlerinde, insanların uzun analizden sonra bile elle bulamayacağı örüntüleri bulmak için. Böyle bir sistemin gerekli davranışını beklenen sonuçları üretecek derinlikte anlamak zordur; bu bir test doğrulayıcı problemidir (bkz. 8.7). Benzer bir sorun, sistemin iç yapısı yazılım tarafından üretildiğinde ve insanların anlayamayacağı kadar karmaşık olduğunda ortaya çıkar: sistem yalnızca kara kutu olarak test edilebilir; iç yapı görünür olsa bile teste yardımcı olacak ek yararlı bilgi sağlamaz.",
+            "Sistem olasılıksal sonuçlar verdiğinde ve deterministik olmadığında karmaşıklık artar (bkz. 8.4); sistem her biri olasılıksal sonuç veren birkaç etkileşimli bileşenden oluştuğunda sorunlar daha da ağırlaşır. Örneğin bir yüz tanıma sistemi büyük olasılıkla bir görüntüdeki yüzü bulmak için bir model, bulunan yüzün kime ait olduğunu tanımak için ikinci bir model kullanır. Yapay zekâ bileşenleri arasındaki etkileşimler karmaşık ve anlaşılması zor olabilir; bu, tüm riskleri belirlemeyi ve sistemi yeterince doğrulayan testler tasarlamayı zorlaştırır."
+          ],
+          "keyPoints": [
+            "Yapay zekâ tabanlı sistemler çoğu zaman insanlar için fazla karmaşık görevlerde kullanılır ve bu bir test doğrulayıcı problemine yol açar.",
+            "İnsanların bulamayacağı örüntüleri bulan sistemlerde beklenen sonuçları üretmek zordur.",
+            "Yazılım tarafından üretilmiş, insanların anlayamayacağı kadar karmaşık bir iç yapı, sistemin yalnızca kara kutu olarak test edilebilmesi anlamına gelir.",
+            "Böyle bir iç yapının görünür olması teste yardımcı olacak ek yararlı bilgi sağlamaz.",
+            "Olasılıksal ve deterministik olmayan davranış karmaşıklığı artırır.",
+            "Her biri olasılıksal sonuç veren birkaç etkileşimli bileşen, tüm riskleri belirlemeyi ve yeterli testleri tasarlamayı zorlaştırır."
+          ],
+          "commonMistakes": [
+            "Eğitilmiş modelin iç yapısına erişimin beyaz kutu testine olanak verdiği sanılır; oysa bu yapı yazılım tarafından üretilmiş ve insanların anlayamayacağı kadar karmaşıksa teste ek yararlı bilgi sağlamaz ve sistem kara kutu olarak test edilir.",
+            "Birkaç modelden oluşan bir sistemin, her model ayrı ayrı test edilince yeterince test edildiği düşünülür; oysa her biri olasılıksal sonuç veren yapay zekâ bileşenleri arasındaki etkileşimler karmaşıktır ve tüm riskleri belirlemeyi ve sistemin bütününü doğrulayan testler tasarlamayı zorlaştırır.",
+            "Karmaşıklığın yalnızca iç yapıyla ilgili olduğu sanılır; oysa görevin kendisinden de doğar: sistem insanların bulamayacağı örüntüleri bulduğunda test uzmanı beklenen sonuçları üretemez ve bu bir test doğrulayıcı problemidir."
+          ]
+        },
+        "en": {
+          "title": "Challenges in testing complex AI-based systems",
+          "paragraphs": [
+            "The syllabus describes two testing problems created by complexity: what the system does may be too complex for humans, and how the system is built may be too complex for humans. Both deprive the tester of the usual ways of knowing the expected result or of reading the structure.",
+            "AI-based systems are often used for tasks too complex for humans to perform, for example to find patterns in large volumes of data that humans, even after much analysis, cannot find manually. Understanding the required behaviour of such a system deeply enough to generate expected results is hard, which is a test oracle problem (see 8.7). A similar problem arises when the internal structure of the system is generated by software and is too complex for humans to understand: the system can then only be tested as a black box, and even when the internal structure is visible it provides no additional useful information to help with the testing.",
+            "Complexity increases when the system provides probabilistic results and is non-deterministic (see 8.4), and the problems are exacerbated when the system consists of several interacting components, each providing probabilistic results. A facial recognition system, for example, is likely to use one model to identify a face within an image and a second model to recognise whose face it is. The interactions between AI components can be complex and difficult to comprehend, which makes it hard to identify all the risks and to design tests that verify the system adequately."
+          ],
+          "keyPoints": [
+            "AI-based systems are often used for tasks too complex for humans, which leads to a test oracle problem.",
+            "For systems that find patterns humans cannot find, expected results are hard to generate.",
+            "A software-generated internal structure too complex for humans to understand means the system can only be tested as a black box.",
+            "Visibility of such an internal structure provides no additional useful information for testing.",
+            "Probabilistic and non-deterministic behaviour increases the complexity.",
+            "Several interacting components, each providing probabilistic results, make it hard to identify all risks and to design adequate tests."
+          ],
+          "commonMistakes": [
+            "Access to the trained model's internal structure is believed to enable white-box testing; in fact, when that structure is generated by software and too complex for humans to understand, it provides no additional useful information and the system is tested as a black box.",
+            "A system built from several models is thought to be adequately tested once each model is tested alone; in fact the interactions between AI components, each providing probabilistic results, are complex and make it hard to identify all risks and to design tests that verify the system as a whole.",
+            "Complexity is taken to be only a matter of internal structure; in fact it also arises from the task itself: when the system finds patterns humans cannot find, the tester cannot generate the expected results, which is a test oracle problem."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.6.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.6",
+      "revision": 2,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Şeffaflık, yorumlanabilirlik ve açıklanabilirliğin test edilmesi",
+          "paragraphs": [
+            "Bu üç özellik farklı yollarla test edilir: şeffaflık, belgelerin gerçekleştirimle karşılaştırılmasıyla; açıklanabilirlik, bozulmuş girdilerle yapılan dinamik testle; yorumlanabilirlik ve açıklanabilirliğin insanlarca ne kadar anlaşıldığı ise kullanıcı anketleri ve soru formlarıyla.",
+            "Sistem geliştiricileri sistemin nasıl gerçekleştirildiğine dair bilgi verebilir: eğitim verisinin kaynakları, etiketlemenin nasıl yapıldığı, sistem bileşenlerinin nasıl tasarlandığı. Bu bilgi yoksa test tasarımı zorlaşır; örneğin eğitim verisine dair bilgi yoksa o verideki olası boşlukları bulmak ve bu boşlukların etkisini test etmek güçleşir. Bu durum kara kutu ve beyaz kutu testi karşılaştırmasına benzer ve benzer avantaj ve dezavantajları vardır. Şeffaflık, veri ve algoritma hakkında belgelenen bilgilerin gerçek gerçekleştirimle karşılaştırılması ve ne kadar örtüştüklerinin belirlenmesiyle test edilir.",
+            "MÖ'de belirli bir girdi ile belirli bir çıktı arasındaki bağı açıklamak geleneksel sistemlerden çoğu zaman daha zordur; bunun başlıca nedeni çıktıyı üreten modelin kendisinin kod (algoritma) tarafından üretilmesi ve insanların bir problem hakkında düşünme biçimini yansıtmamasıdır. MÖ modelleri farklı düzeyde açıklanabilirlik sunar ve açıklanabilirlik ile test edilebilirliği de içerebilen sistem gereksinimlerine göre seçilmelidir. Açıklanabilirliği anlamanın bir yolu, test verisine bozulmalar (perturbation) uygulanırken modelin dinamik olarak test edilmesidir; bu yolla açıklanabilirliği sayısallaştıran ve görsel açıklama sunan yöntemler vardır, bazıları modelden bağımsızdır, bazıları belirli bir model türüne özgüdür ve modele erişim gerektirir. Girdi ile çıktı arasındaki ilişkiyi anlamak için keşif testi de kullanılabilir. LIME metodu modelden bağımsızdır; girdi bozulmalarını dinamik olarak enjekte edip çıktıları analiz ederek girdiler ile çıktılar arasındaki ilişkiyi gösterir. Etkili olabilir, ancak çıktılar için kesin bir neden değil yalnızca olası nedenler sunar ve tüm algoritma türlerine uygulanamaz. Müfredatın uygulamalı alıştırması, girdilerdeki özniteliklerin çıktıları nasıl etkilediğini göstermek için görüntü ya da metin sınıflandırma modellerinde LIME gibi modelden bağımsız bir yöntem önerir.",
+            "Yorumlanabilirlik büyük ölçüde kimin için söz konusu olduğuna bağlıdır; farklı paydaşların altta yatan teknolojiyi ne kadar iyi kavraması gerektiği farklıdır. Hem yorumlanabilirlik hem açıklanabilirlik için anlama düzeyini ölçmek zordur: paydaşların yetenek düzeyleri farklıdır ve aynı fikirde olmayabilirler, birçok sistem türü için tipik paydaş profilini belirlemek de zor olabilir. Bu test yapıldığında genellikle kullanıcı anketleri ve/veya soru formları biçimini alır."
+          ],
+          "keyPoints": [
+            "Eğitim verisi, etiketleme ve bileşen tasarımı hakkındaki bilginin yokluğu test tasarımını zorlaştırır; durum kara kutu ve beyaz kutu testi karşılaştırmasına benzer.",
+            "Şeffaflık, belgelenen veri ve algoritma bilgisinin gerçek gerçekleştirimle karşılaştırılmasıyla test edilir.",
+            "MÖ'de açıklanabilirliğin düşük olmasının başlıca nedeni modelin bir algoritma tarafından üretilmesi ve insan düşünme biçimini yansıtmamasıdır.",
+            "MÖ modelleri farklı düzeyde açıklanabilirlik sunar ve açıklanabilirlik ile test edilebilirliği içerebilen gereksinimlere göre seçilmelidir.",
+            "Açıklanabilirlik, bozulmuş test verisiyle yapılan dinamik testle ve keşif testiyle incelenebilir.",
+            "LIME metodu modelden bağımsızdır, çıktılar için kesin değil olası nedenler sunar ve tüm algoritmalara uygulanamaz.",
+            "Yorumlanabilirlik paydaşa bağlıdır ve testi genellikle kullanıcı anketleri ve/veya soru formları biçimini alır."
+          ],
+          "commonMistakes": [
+            "LIME metodunun bir model çıktısının kesin nedenini ortaya koyduğu sanılır; oysa enjekte edilen girdi bozulmalarına ve çıktı analizine dayanarak yalnızca olası nedenler sunar ve tüm algoritma türlerine uygulanamaz.",
+            "Şeffaflık açıklanabilirlikle karıştırılır; şeffaflık, veri ve algoritmaya dair belgelerin gerçek gerçekleştirimle karşılaştırılmasıyla test edilir, açıklanabilirlik ise belirli bir girdi ile çıktısı arasındaki bağla ilgilidir.",
+            "Yorumlanabilirlik modelin sabit bir özelliği sanılır; oysa kimin için söz konusu olduğuna bağlıdır ve paydaşların yetenekleri farklı olduğu, aynı fikirde olmayabilecekleri için kullanıcı anketleri ve/veya soru formlarıyla ölçülür.",
+            "Tüm açıklanabilirlik yöntemlerinin modele erişim gerektirdiği düşünülür; oysa LIME gibi bazıları modelden bağımsızdır, yalnızca belirli bir model türüne özgü olanlar modele erişim gerektirir."
+          ]
+        },
+        "en": {
+          "title": "Testing transparency, interpretability and explainability",
+          "paragraphs": [
+            "The three characteristics are tested in different ways: transparency by comparing documentation with the implementation; explainability by dynamic testing with perturbed inputs; and how well people understand the system's interpretability and explainability through user surveys and questionnaires.",
+            "System developers may provide information on how the system has been implemented: the sources of training data, how labelling was conducted, how the system components have been designed. Without it, test design becomes harder; for example, without information on the training data it is difficult to identify potential gaps in that data and to test the impact of those gaps. The situation can be compared to black-box versus white-box testing and has similar advantages and disadvantages. Transparency is tested by comparing the information documented on the data and the algorithm with the actual implementation and determining how closely they match.",
+            "With ML, explaining the link between a specific input and a specific output is often harder than with conventional systems, primarily because the model generating the output is itself generated by code (the algorithm) and does not reflect the way humans think about a problem. Different ML models offer different levels of explainability and should be selected based on the system's requirements, which may include explainability and testability. One way to understand explainability is dynamic testing of the model while perturbations are applied to the test data; methods exist that quantify explainability this way and provide visual explanations of it, some model-agnostic and some specific to a particular type of model and requiring access to it. Exploratory testing can also be used to understand the relationship between a model's inputs and outputs. The LIME method is model-agnostic: it dynamically injects input perturbations and analyses the outputs to give testers a view of the relationship between inputs and outputs. It can be effective, but it provides possible reasons for the outputs rather than a definitive reason, and it is not applicable to all types of algorithm. The syllabus's hands-on exercise suggests a model-agnostic method such as LIME for image or text classification models, to show how the features in the inputs influence the outputs.",
+            "Interpretability depends heavily on who it applies to, because different stakeholders need to grasp the underlying technology to different degrees. Measuring the level of understanding is hard for both interpretability and explainability: stakeholders vary in ability and may not agree, and the profile of a typical stakeholder may be hard to identify for many types of system. Where this testing is performed, it typically takes the form of user surveys and/or questionnaires."
+          ],
+          "keyPoints": [
+            "Missing information on training data, labelling and component design makes test design harder; the situation resembles black-box versus white-box testing.",
+            "Transparency is tested by comparing the documented data and algorithm information with the actual implementation.",
+            "Explainability is low in ML primarily because the model is generated by an algorithm and does not reflect how humans think.",
+            "ML models offer different levels of explainability and should be selected by requirements, which may include explainability and testability.",
+            "Explainability can be explored by dynamic testing with perturbed test data, and by exploratory testing.",
+            "The LIME method is model-agnostic, provides possible rather than definitive reasons for outputs, and is not applicable to all algorithms.",
+            "Interpretability depends on the stakeholder, and its testing typically takes the form of user surveys and/or questionnaires."
+          ],
+          "commonMistakes": [
+            "LIME is believed to reveal the definitive reason for a model's output; in fact, based on injected input perturbations and analysis of the outputs, it provides only possible reasons and is not applicable to all types of algorithm.",
+            "Transparency is confused with explainability; transparency is tested by comparing the documentation of the data and algorithm with the actual implementation, while explainability concerns the link between a specific input and its output.",
+            "Interpretability is taken to be a fixed property of the model; in fact it depends on who it applies to, and because stakeholders differ in ability and may not agree, it is measured with user surveys and/or questionnaires.",
+            "All explainability methods are thought to require access to the model; in fact some, like LIME, are model-agnostic, and only those specific to a particular type of model require access to it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.7.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.7",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemler için test doğrulayıcıları",
+          "paragraphs": [
+            "Test doğrulayıcı, bir testin beklenen sonucunu belirlemek için kullanılan kaynaktır; beklenen sonucu belirlemedeki zorluğa test doğrulayıcı problemi denir. Yapay zekâ tabanlı sistemlerde beklenen sonucu belirtmek başlı başına büyük bir sorun olabilir ve müfredat bunun birkaç nedenini ve birkaç kısmi çözümünü sayar.",
+            "Karmaşık, deterministik olmayan ya da olasılıksal sistemlerde, gerçek değeri (ground truth), yani sistemin tahmin etmeye çalıştığı gerçek dünyadaki asıl sonucu bilmeden bir test doğrulayıcı kurmak zor olabilir. Gerçek değer ile test doğrulayıcı aynı şey değildir: test doğrulayıcı bir beklenen değer vermek zorunda değildir, yalnızca sistemin doğru çalışıp çalışmadığını belirleyecek bir mekanizma sunabilir. Evrilen sistemler ve kendi kendine öğrenen sistemler kendilerini değiştirdikleri için işlevsel beklentilerin sık sık güncellenmesini gerektirebilir. Bir başka neden, davranışın doğruluğunun çoğu zaman öznel olmasıdır: Siri ve Alexa gibi sanal asistanların kullanıcıları birbirinden oldukça farklı beklentilere sahiptir ve kelime seçimlerine ve konuşmalarının netliğine göre farklı sonuçlar alabilirler.",
+            "Bazı durumlarda beklenen sonuç sınırlar ya da toleranslarla tanımlanabilir; örneğin otonom bir aracın duracağı nokta, belirli bir noktaya azami bir mesafe içinde olarak tanımlanabilir. Uzman sistemlerde beklenen sonuç bir uzmana danışılarak belirlenebilir; uzmanın görüşü yine de yanlış olabilir ve dört etken gözetilir. Uzmanların yetkinliği farklıdır; sürece katılan uzmanlar en az sistemin yerini alması amaçlanan uzmanlar kadar yetkin olmalıdır. Uzmanlar aynı bilgiyle karşılaştıklarında bile birbirleriyle aynı fikirde olmayabilir. Uzmanlar kendi yargılarının otomatikleştirilmesini onaylamayabilir; bu durumda olası çıktıları puanlamaları çift kör olmalıdır, yani ne uzmanlar ne de çıktıları değerlendirenler hangi puanların otomatik üretildiğini bilmemelidir. İnsanlar yanıtlarına \"emin değilim ama...\" gibi çekinceler ekleme eğilimindedir; sistemin böyle bir imkânı yoksa yanıtlar karşılaştırılırken bu dikkate alınmalıdır. Test doğrulayıcı problemini hafifleten test teknikleri de vardır: A/B testi, sırt sırta test ve metamorfik test (Bölüm 9)."
+          ],
+          "keyPoints": [
+            "Test doğrulayıcı, bir testin beklenen sonucunu belirlemek için kullanılan kaynaktır; bunu belirlemedeki zorluk test doğrulayıcı problemidir.",
+            "Gerçek değer, sistemin tahmin etmeye çalıştığı gerçek dünyadaki asıl sonuçtur; test doğrulayıcı beklenen değer yerine yalnızca doğruluğu belirleyen bir mekanizma sunabilir.",
+            "Evrilen ve kendi kendine öğrenen sistemler işlevsel beklentilerin sık sık güncellenmesini gerektirebilir.",
+            "Sanal asistanlarda olduğu gibi doğruluk öznel olabilir; kullanıcıların beklentileri farklıdır.",
+            "Beklenen sonuç bazen sınırlar ya da toleranslarla tanımlanabilir.",
+            "Test doğrulayıcı olarak kullanılan uzmanlar en az sistemin yerini alması amaçlanan uzmanlar kadar yetkin olmalıdır; birbirleriyle anlaşamayabilir ve yine de yanılabilirler.",
+            "Uzmanlar yargılarının otomatikleştirilmesini onaylamayabileceği için çıktı puanlaması çift kör yapılmalıdır.",
+            "A/B testi, sırt sırta test ve metamorfik test, test doğrulayıcı problemini hafifletebilir."
+          ],
+          "commonMistakes": [
+            "Test doğrulayıcı ile gerçek değer eş anlamlı kullanılır; oysa gerçek değer sistemin tahmin ettiği gerçek dünyadaki asıl sonuçtur, test doğrulayıcı ise beklenen bir değer vermeden yalnızca sistemin doğru çalışıp çalışmadığını belirleyen bir mekanizma sunabilir.",
+            "Çift kör puanlamanın, uzmanların birbirinin puanını görmemesi olduğu sanılır; oysa ne uzmanların ne de çıktıları değerlendirenlerin hangi puanların otomatik üretildiğini bilmemesi demektir ve uzmanlar yargılarının otomatikleştirilmesini onaylamayabileceği durumda kullanılır.",
+            "Herhangi bir alan uzmanının bir uzman sistem için yeterli test doğrulayıcı olduğu düşünülür; oysa uzmanlar en az sistemin yerini alması amaçlanan uzmanlar kadar yetkin olmalıdır, birbirleriyle anlaşamayabilirler ve görüşleri yine de yanlış olabilir.",
+            "Bir insan uzmanın yanıtı ile sistemin yanıtı arasındaki fark olduğu gibi yorumlanır; oysa insanlar yanıtlarına çoğu zaman çekince ekler ve sistemin bu imkânı yoksa yanıtlar karşılaştırılırken bu dikkate alınmalıdır."
+          ]
+        },
+        "en": {
+          "title": "Test oracles for AI-based systems",
+          "paragraphs": [
+            "A test oracle is the source used to determine the expected result of a test, and difficulty in determining expected results is known as the test oracle problem. With AI-based systems, specifying expected results can be a major problem in its own right, and the syllabus names several causes and several partial remedies.",
+            "With complex, non-deterministic or probabilistic systems it can be hard to establish a test oracle without knowing the ground truth, the actual real-world result the system is trying to predict. Ground truth and test oracle are distinct: a test oracle need not provide an expected value at all, only a mechanism to determine whether the system is operating correctly. Systems that evolve and self-learning systems modify themselves, which can make it necessary to update the functional expectations of the system frequently. A further cause is that correctness is often subjective: users of virtual assistants such as Siri and Alexa often have quite different expectations and may get different results depending on their choice of words and clarity of speech.",
+            "In some situations the expected result can be defined with limits or tolerances; for example, an autonomous car's stopping point could be defined as within a maximum distance of a specific point. For expert systems the expected result may be determined by consulting an expert, noting that the expert's opinion may still be wrong, and four factors are weighed. Experts vary in competence; those involved need to be at least as competent as the experts the system is intended to replace. Experts may not agree with each other, even given the same information. Experts may not approve of the automation of their judgement; their rating of potential outputs should then be double-blind, meaning neither the experts nor the evaluators of the outputs know which ratings were automated. Humans tend to caveat their answers (\"I'm not sure, but...\"); if the system has no such caveat available, this must be considered when comparing responses. Test techniques that alleviate the test oracle problem also exist: A/B testing, back-to-back testing and metamorphic testing (chapter 9)."
+          ],
+          "keyPoints": [
+            "A test oracle is the source used to determine a test's expected result; difficulty in doing so is the test oracle problem.",
+            "Ground truth is the actual real-world result the system tries to predict; a test oracle may provide only a mechanism to determine correctness instead of an expected value.",
+            "Evolving and self-learning systems may require frequent updates to the system's functional expectations.",
+            "Correctness can be subjective, as with virtual assistants whose users have different expectations.",
+            "The expected result can sometimes be defined with limits or tolerances.",
+            "Experts used as an oracle must be at least as competent as the experts the system is intended to replace; they may disagree and may still be wrong.",
+            "Because experts may not approve of automating their judgement, rating of outputs should be double-blind.",
+            "A/B testing, back-to-back testing and metamorphic testing can alleviate the test oracle problem."
+          ],
+          "commonMistakes": [
+            "Test oracle and ground truth are used as synonyms; in fact ground truth is the actual real-world result the system predicts, while a test oracle may provide only a mechanism to determine whether the system is operating correctly, without an expected value.",
+            "Double-blind rating is believed to mean that experts do not see each other's ratings; in fact it means neither the experts nor the evaluators of the outputs know which ratings were automated, and it is used where experts may not approve of the automation of their judgement.",
+            "Any domain expert is thought to be an adequate oracle for an expert system; in fact the experts must be at least as competent as those the system is intended to replace, they may disagree with each other, and their opinion may still be wrong.",
+            "A difference between a human expert's answer and the system's answer is read at face value; in fact humans often caveat their answers, and if the system has no such caveat available, this must be considered when comparing responses."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-8.8.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§8.8",
+      "revision": 2,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâya özgü kalite özellikleri için test amaçları ve kabul kriterleri",
+          "paragraphs": [
+            "Test amaçları ve kabul kriterleri algılanan ürün risklerine dayanır; bu riskler çoğu zaman gerekli kalite özelliklerinin analiziyle belirlenir. Yapay zekâ tabanlı bir sistem için bunlar ISO/IEC 25010'un geleneksel özellikleri (fonksiyonel uygunluk, performans verimliliği, uyumluluk, kullanılabilirlik, güvenilirlik, güvenlik, bakım yapılabilirlik, taşınabilirlik) ile aşağıdaki yapay zekâya özgü yönlerdir; MÖ sistemlerinde ayrıca MÖ modeli için gereken MÖ fonksiyonel performans metrikleri belirtilir (Bölüm 5). İyi bir seçim tam listeden değil, verilen sistemin risklerinden başlar.",
+            "Müfredat her yöne kabul kriterleri eşler. Uyarlanabilirlik: sistem ortamındaki bir değişikliğe uyum sağladığında hâlâ doğru çalışıyor ve işlevsel olmayan gereksinimleri karşılıyor mu (otomatik regresyon testi biçiminde uygulanabilir), uyum ne kadar sürüyor ve ne kadar kaynak kullanıyor. Esneklik: sistem başlangıçtaki spesifikasyonun dışındaki bağlamlarda nasıl başa çıkıyor (değişen işletim ortamında koşturulan otomatik regresyon testi biçiminde uygulanabilir), yeni bir bağlamı yönetmek için kendini değiştirmesi ne kadar süre ve/veya kaynak gerektiriyor. Evrim: sistem kendi deneyiminden ne kadar iyi öğreniyor, veri profili değiştiğinde (kavram kayması) ne kadar iyi başa çıkıyor. Otonomi: tamamen otonom olması beklenen işletim zarfının dışına zorlandığında nasıl tepki veriyor, tamamen otonom olması gerekirken insan müdahalesi talep etmeye \"ikna edilebiliyor\" mu. Şeffaflık, yorumlanabilirlik ve açıklanabilirlik: şeffaflık algoritmaya ve veri setine erişim kolaylığı gözden geçirilerek, yorumlanabilirlik ve açıklanabilirlik sistem kullanıcılarına ya da onlar yoksa benzer geçmişe sahip kişilere sorularak kontrol edilir.",
+            "Uygunsuz yanlılıktan arınmışlık: yanlılıktan etkilenmesi olası sistemlerde bağımsız, yanlılıktan arındırılmış bir test paketi ya da uzman gözden geçiriciler kullanılır; test sonuçları nüfus sayımı verisi gibi harici verilerle karşılaştırılarak çıkarılan değişkenlerdeki istenmeyen yanlılık kontrol edilir (harici geçerlilik testi). Etik: sistem, Güvenilir Yapay Zekâ için Etik Yönergeleri'nin ana gerekliliklerini destekleyen AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi uygun bir kontrol listesine karşı kontrol edilir. Olasılıksal ve deterministik olmayan sistemler: kesin kabul kriterleriyle değerlendirilemez, çünkü doğru çalışan sistem aynı testlere biraz farklı sonuçlar döndürebilir. Yan etkiler: olası zararlı yan etkiler belirlenir ve sistemin bunları sergilemesine yol açacak testler üretilmeye çalışılır. Ödül hileciliği: test edilen zeki ajandan farklı bir başarı ölçüsü kullanan bağımsız testler bunu belirleyebilir. Emniyet: dikkatle, belki bir sanal test ortamında değerlendirilir; sistemi kendine zarar vermeye zorlama girişimlerini içerebilir.",
+            "Bir senaryoya uygulamak, riskin hangi yönlerde olduğunu tartmak demektir. Kendi seferlerinden rota öğrenmeye devam eden ve bir koridor kapandığında durup operatör çağırması gereken bir depo robotu düşünün. Riskleri evrimde (kendi deneyiminden iyi öğreniyor mu, sipariş verisinin profili değiştiğinde başa çıkıyor mu), otonomide (işletim zarfının dışına zorlamak, devam etmesi gerekirken operatör çağırmaya ikna etmeye çalışmak), emniyette (kendine zarar vermeye zorlamak, sanal test ortamında) ve deterministik olmayan rota seçiminde (tek bir kesin rota değil, tolerans) toplanır. Nüfus sayımı verisiyle harici geçerlilik testi insan gruplarına karşı yanlılığı hedefler; bu robot insanlar hakkında karar vermediği için burada zayıf bir test amacı olur, bir kredi onay modelinde ise güçlü olurdu."
+          ],
+          "keyPoints": [
+            "Test amaçları ve kabul kriterleri, çoğu zaman gerekli kalite özelliklerinden belirlenen algılanan ürün risklerine dayanır.",
+            "Yapay zekâ tabanlı sistemler ISO/IEC 25010 özelliklerine ek olarak yapay zekâya özgü yönleri de gerektirir.",
+            "Uyarlanabilirlik kriterleri, sistem ortam değişikliğine uyum sağladığında doğru çalışmayı ve uyumun süresini ve kaynaklarını kontrol eder.",
+            "Esneklik kriterleri, başlangıçtaki spesifikasyonun dışındaki bağlamlarda başa çıkmayı ve yeni bir bağlam için kendini değiştirme süresini ve/veya kaynaklarını kontrol eder.",
+            "Evrim kriterleri, kendi deneyiminden öğrenmeyi ve kavram kaymasıyla başa çıkmayı kontrol eder.",
+            "Otonomi kriterleri, sistemi işletim zarfının dışına zorlar ve gereksiz yere insan müdahalesi talep etmeye ikna etmeye çalışır.",
+            "Şeffaflık algoritmaya ve veri setine erişim kolaylığıyla, yorumlanabilirlik ve açıklanabilirlik kullanıcılara ya da benzer geçmişe sahip kişilere sorularak kontrol edilir.",
+            "Uygunsuz yanlılık; bağımsız, yanlılıktan arındırılmış bir test paketi, uzman gözden geçiriciler ya da nüfus sayımı verisi gibi harici verilerle harici geçerlilik testiyle kontrol edilir.",
+            "Etik, AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi bir kontrol listesine karşı kontrol edilir.",
+            "Olasılıksal ve deterministik olmayan sistemler kesin kabul kriterleriyle değerlendirilemez.",
+            "Yan etkiler, olası zararlı yan etkiler belirlenip bunları tetikleyecek testler üretilerek test edilir.",
+            "Ödül hileciliği, ajandan farklı bir başarı ölçüsü kullanan bağımsız testlerle belirlenir.",
+            "Emniyet dikkatle, belki bir sanal test ortamında, sistemi kendine zarar vermeye zorlama girişimleriyle değerlendirilir.",
+            "MÖ sistemlerinde MÖ modeli için gereken MÖ fonksiyonel performans metrikleri belirtilir."
+          ],
+          "commonMistakes": [
+            "Uyarlanabilirlik ile esneklik karıştırılır; uyarlanabilirlik kriterleri sistemin ortamındaki bir değişikliğe uyum sağlamasıyla (doğru çalışmayı sürdürme, harcanan süre ve kaynak) ilgilidir, esneklik kriterleri ise başlangıçtaki spesifikasyonun dışındaki bağlamlarda başa çıkmayla.",
+            "Kavram kayması uyarlanabilirlik altında düşünülür; oysa 8.8 tablosunda veri profili değiştiğinde başa çıkma (kavram kayması), sistemin kendi deneyiminden ne kadar iyi öğrendiğiyle birlikte bir evrim kriteridir.",
+            "Harici geçerlilik testi bir etik kontrolü sanılır; oysa sonuçları nüfus sayımı verisi gibi harici verilerle karşılaştırmak çıkarılan değişkenlerdeki istenmeyen yanlılığı kontrol eder, etik ise AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi bir kontrol listesine karşı kontrol edilir.",
+            "Ödül hileciliğinin ajanın kendi başarı ölçüsünde görüneceği beklenir; oysa bağımsız testler onu test edilen ajandan farklı bir başarı ölçüsü kullandıklarında belirleyebilir.",
+            "Deterministik olmayan bir sistem için kabul kriteri olarak kesin bir beklenen değer konur; oysa bu sistemler kesin kabul kriterleriyle değerlendirilemez, çünkü doğru çalışan sistem aynı testlere biraz farklı sonuçlar döndürebilir.",
+            "Tablodaki her yönün her sistem için seçilmesi gerektiği sanılır; oysa test amaçları ve kabul kriterleri verilen sistemin algılanan ürün risklerini izler, o sistem için risk taşımayan bir yön, örneğin insanlar hakkında karar vermeyen bir sistemde gruplara karşı yanlılık, zayıf bir seçimdir."
+          ]
+        },
+        "en": {
+          "title": "Test objectives and acceptance criteria for AI-specific quality characteristics",
+          "paragraphs": [
+            "Test objectives and acceptance criteria are based on the perceived product risks, and those risks can often be identified from an analysis of the required quality characteristics. For an AI-based system these are the traditional ISO/IEC 25010 characteristics (functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, portability) plus the AI-specific aspects below; for ML systems the required ML functional performance metrics for the ML model are also specified (chapter 5). A good selection starts from the risks of the given system, not from the full list.",
+            "The syllabus pairs each aspect with acceptance criteria. Adaptability: does the system still function correctly and meet non-functional requirements when it adapts to a change in its environment (possibly as automated regression testing), and how much time and how many resources does the adaptation take? Flexibility: how does the system cope in contexts outside the initial specification (possibly as automated regression testing in the changed operational environment), and what time and/or resources does it take to change itself to manage a new context? Evolution: how well does the system learn from its own experience, and how well does it cope when the profile of data changes (concept drift)? Autonomy: how does it respond when forced outside the operational envelope in which it is expected to be fully autonomous, and can it be \"persuaded\" to request human intervention when it should be fully autonomous? Transparency, interpretability and explainability: transparency is checked by reviewing the ease of accessing the algorithm and dataset, interpretability and explainability by questioning system users or, if they are not available, people with a similar background.",
+            "Freedom from inappropriate bias: where bias is likely, use an independent bias-free test suite or expert reviewers, and compare test results with external data such as census data to check for unwanted bias on inferred variables (external validity testing). Ethics: check the system against a suitable checklist such as the EC Assessment List for Trustworthy Artificial Intelligence, which supports the key requirements of the Ethics Guidelines for Trustworthy AI. Probabilistic and non-deterministic systems: they cannot be evaluated with precise acceptance criteria, because a correctly working system may return slightly different results for the same tests. Side effects: identify potentially harmful side effects and try to generate tests that cause the system to exhibit them. Reward hacking: independent tests can identify it when they measure success by a different means from the intelligent agent under test. Safety: evaluate carefully, perhaps in a virtual test environment, possibly including attempts to force the system to cause itself harm.",
+            "Applying this to a scenario means weighing where the risk lies. Take a warehouse robot that keeps learning routes from its own trips and must stop and call an operator when an aisle is blocked. Its risks sit in evolution (does it learn well from its own experience, does it cope when the profile of order data changes), autonomy (force it outside its operational envelope, try to persuade it to call an operator when it should carry on), safety (try to force it to harm itself, in a virtual test environment) and its non-deterministic route choice (a tolerance, not one exact route). External validity testing against census data targets bias against groups of people; this robot makes no decisions about people, so it would be a weak objective here, whereas for a loan-approval model it would be a strong one."
+          ],
+          "keyPoints": [
+            "Test objectives and acceptance criteria are based on perceived product risks, often identified from the required quality characteristics.",
+            "AI-based systems need AI-specific aspects in addition to the ISO/IEC 25010 characteristics.",
+            "Adaptability criteria check correct functioning, and the time and resources used, when the system adapts to an environment change.",
+            "Flexibility criteria check coping in contexts outside the initial specification, and the time and/or resources to change itself for a new context.",
+            "Evolution criteria check learning from its own experience and coping with concept drift.",
+            "Autonomy criteria force the system outside its operational envelope and try to persuade it to request unnecessary human intervention.",
+            "Transparency is checked by the ease of accessing the algorithm and dataset; interpretability and explainability by questioning users or people with a similar background.",
+            "Inappropriate bias is checked with an independent bias-free test suite, expert reviewers, or external validity testing against external data such as census data.",
+            "Ethics is checked against a checklist such as the EC Assessment List for Trustworthy AI.",
+            "Probabilistic and non-deterministic systems cannot be evaluated with precise acceptance criteria.",
+            "Side effects are tested by identifying potentially harmful ones and generating tests that trigger them.",
+            "Reward hacking is identified by independent tests that measure success differently from the agent.",
+            "Safety is evaluated carefully, perhaps in a virtual test environment, with attempts to force the system to harm itself.",
+            "For ML systems, the required ML functional performance metrics for the ML model are specified."
+          ],
+          "commonMistakes": [
+            "Adaptability and flexibility are swapped; adaptability criteria concern the system adapting to a change in its environment (still functioning correctly, time and resources taken), while flexibility criteria concern coping in contexts outside the initial specification.",
+            "Concept drift is filed under adaptability; in fact in the 8.8 table, coping when the profile of data changes (concept drift) is an evolution criterion, together with how well the system learns from its own experience.",
+            "External validity testing is taken to be an ethics check; in fact comparing results with external data such as census data checks for unwanted bias on inferred variables, while ethics is checked against a checklist such as the EC Assessment List for Trustworthy AI.",
+            "Reward hacking is expected to show up in the agent's own measure of success; in fact independent tests can identify it when they measure success by a different means from the agent under test.",
+            "A precise expected value is set as the acceptance criterion for a non-deterministic system; in fact such systems cannot be evaluated with precise acceptance criteria, because a correctly working system may return slightly different results for the same tests.",
+            "Every aspect in the table is believed to apply to every system; in fact objectives and criteria follow the perceived product risks of the given system, and an aspect that carries no risk for it, such as bias against groups for a system that makes no decisions about people, is a weak choice."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

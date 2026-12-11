@@ -24,6 +24,7 @@ data/
 ├── certifications.json              # Exam parameters for all ISTQB certifications (seed)
 │
 ├── ct-ai-v2.0/                      # Second certification (F4-01) — the same layout as ctfl-v4.0.1/
+├── ct-ai-v1.0/                      # CT-AI v1.0, TTB's paper until 21.10.2027 (F4-11) — the same layout
 └── ctfl-v4.0.1/
     ├── meta.json                    # This certification's exam mechanics + source links
     ├── syllabus.json                # Chapters and sub-sections (TR/EN titles)
@@ -134,7 +135,7 @@ Source: [`03-istqb-reference.md §3`](03-istqb-reference.md)
 >
 > `sources` holds URLs only, because `/kaynaklar` renders every entry as a link; the schema rejects anything else. `glossaryUsedIn` is the ISTQB Glossary's own `used_in` value for this syllabus, the filter `yarn fetch:glossary` applies (§3.10).
 >
-> `ttbPaper` is optional and set only while TTB still examines an earlier syllabus version than this one: CT-AI v2.0 carries `{ "syllabusVersion": "1.0", "replacedOn": "2027-10-21", "source": … }`, from TTB's exam page (`03-istqb-reference.md` §8). `replacedOn` is the first TTB exam day on this version. The home and setup screens show a notice until that day and drop it on their own (F4-09); remove the field when the content is next touched after it.
+> `ttbPaper` is optional and set only while the version TTB examines changes on a known day. CT-AI v2.0 carries `{ "syllabusVersion": "1.0", "replacedOn": "2027-10-21", "source": … }`: TTB still examines the earlier v1.0, and `replacedOn` is the first TTB exam day on v2.0. CT-AI v1.0 carries the same with `"replacedBy": "2.0"`: TTB examines this version until `replacedOn`, then `replacedBy` (`03-istqb-reference.md` §8). The home and setup screens show a notice until that day and drop it on their own (F4-09); remove the field when the content is next touched after it.
 
 ### 3.3 `syllabus.json` — chapters
 
@@ -180,7 +181,7 @@ Source: [`03-istqb-reference.md §3`](03-istqb-reference.md)
 }
 ```
 
-> `code` **is the primary key.** It is confirmed that it stays in English as `FL-x.y.z` in the Turkish syllabus too. Each certification has its own prefix — CT-AI v2.0's codes are `AI-x.y.z`, and the last part can have two digits (`AI-6.1.10`) — so a code also names its certification. The schemas accept `FL-` and `AI-`; a new certification adds its prefix there.
+> `code` **is the primary key.** It is confirmed that it stays in English as `FL-x.y.z` in the Turkish syllabus too. Each certification has its own prefix — CT-AI v2.0's codes are `AI-x.y.z`, and the last part can have two digits (`AI-6.1.10`) — with one exception: CT-AI v1.0 uses `AI-` too (TTB's Turkish text writes `YZ-`), and some codes exist in both versions with different meanings. A code is therefore unique within its certification directory, which is the only place anything looks it up (ADR-0006 amendment). The schemas accept `FL-` and `AI-`; a new certification adds its prefix there.
 
 ### 3.5 `exam-blueprint.json` — official question distribution
 
@@ -208,7 +209,7 @@ This file enables realistic exam generation that **no competitor on the market d
 }
 ```
 
-> A group may carry `pointsPerQuestion`, the tables' *"Suggested Points per Question"*; absent means 1, which is every CTFL group. CT-AI v2.0's four K3 groups carry `2`. Every group of one K-level must agree, and the groups must add up to `meta.exam.totalPoints` and to each chapter's `examPoints` — check #24.
+> A group may carry `pointsPerQuestion`, the tables' *"Suggested Points per Question"*; absent means 1, which is every CTFL group. CT-AI v2.0's four K3 groups carry `2`, and CT-AI v1.0's K3 and K4 groups carry `2`. `kLevel` accepts `K1`-`K4`; a K-level distribution carries `K4` only where the exam has it (absent = 0). Every group of one K-level must agree, and the groups must add up to `meta.exam.totalPoints` and to each chapter's `examPoints` — check #24.
 >
 > ⚠️ The groups above are **an example**; the full list will be extracted verbatim from the official table (TODO F0-05). The total question count must be 40, the chapter distribution 8/6/4/11/9/2, and the K distribution 8/24/8 — CI verifies this.
 
@@ -473,7 +474,7 @@ Schemas: [`../schemas/lessons-index.schema.json`](../schemas/lessons-index.schem
 
 ### 3.10 Glossary — `glossary/`
 
-Written by `yarn fetch:glossary` (`scripts/fetch-glossary.ts`, F0-09), never by hand; a hook blocks hand edits. The script calls `meta.sources.glossaryApi` once and keeps the terms whose `used_in` matches the certification's `meta.glossaryUsedIn` — `Foundation v4.0` for CTFL (215 terms), `Specialist - AI Testing v2.0` for CT-AI (280). It rewrites every chunk and the index each run.
+Written by `yarn fetch:glossary` (`scripts/fetch-glossary.ts`, F0-09), never by hand; a hook blocks hand edits. The script calls `meta.sources.glossaryApi` once and keeps the terms whose `used_in` matches the certification's `meta.glossaryUsedIn` — `Foundation v4.0` for CTFL (215 terms), `Specialist - AI Testing v2.0` for CT-AI v2.0 (280) and `v1.0` for CT-AI v1.0 (111). It rewrites every chunk and the index each run.
 
 ```json
 // glossary/index.json
@@ -509,7 +510,7 @@ Written by `yarn fetch:glossary` (`scripts/fetch-glossary.ts`, F0-09), never by 
 ```
 
 - **English** is the glossary's own term and definition, verbatim. `revision` is the term's version in the glossary, not the glossary release; the API does not report the release, so the index records `fetchedAt` instead (docs/08 §5).
-- **Turkish** is the term only, taken from the certification's `terms.json` by an exact, case-insensitive match on the English term, with that entry's `trSource`. A glossary term with no match carries no `tr` and no `trSource` (the schema requires both or neither): 89 of 215 CTFL terms and 104 of 280 CT-AI terms have one. **No Turkish definition is written.** None has a verified source yet, and a translation of ours would not be the glossary's text.
+- **Turkish** is the term only, taken from the certification's `terms.json` by an exact, case-insensitive match on the English term, with that entry's `trSource`. A glossary term with no match carries no `tr` and no `trSource` (the schema requires both or neither): 89 of 215 CTFL terms, 104 of 280 CT-AI v2.0 terms and 20 of 111 CT-AI v1.0 terms have one. **No Turkish definition is written.** None has a verified source yet, and a translation of ours would not be the glossary's text.
 
 > **Turkish definition rule (when one is added):** the primary source is **TTB's v4.0.1 Turkish syllabus**. TTB's separate glossary (v3.7-based, 564 terms) is used only as a secondary source, and only **after verification**. Every Turkish entry carries `trSource`, stating which document it came from.
 
@@ -699,6 +700,6 @@ CT-AI v2.0 (F4-01) was the first one added, and it took three code changes the o
 2. Fill in `meta.json` with `"status": "draft"`, `syllabus.json`, `objectives.json`, `exam-blueprint.json`, `terms.json`, and an empty `questions/` directory. If the LO codes use a new prefix, add it to the schemas' pattern.
 3. Run `yarn build:index` — it adds the manifest entry and writes `questions/index.json`, `lessons/index.json` and the counts. A certification with no `lessons/` directory is fine; the lesson checks are skipped.
 4. Write and publish the content. Question ids get a prefix of their own (`ctai-`); `yarn publish:questions` needs `--cert <id>` once there is more than one certification, because chunk names repeat.
-5. When the pool can generate a full exam, set `meta.json` `status` to `"active"` and run `yarn build:index`. The certification picker on the home screen appears once two are active.
+5. When the pool can generate a full exam, set `meta.json` `status` to `"active"` and run `yarn build:index`. The certification picker on the home screen appears once more than one is active.
 
-Target order: `CTFL v4.0.1` → `CT-AI v2.0` → `CT-PT` → `CTAL-TA v4.0`. `CTFL-AT` was dropped on 02.10.2026 — it is in its sunset ([`03-istqb-reference.md`](03-istqb-reference.md) §8).
+Target order: `CTFL v4.0.1` → `CT-AI v2.0` → `CT-AI v1.0` (added 11.12.2026 beside v2.0, F4-11) → `CT-PT` → `CTAL-TA v4.0`. `CTFL-AT` was dropped on 02.10.2026 — it is in its sunset ([`03-istqb-reference.md`](03-istqb-reference.md) §8).

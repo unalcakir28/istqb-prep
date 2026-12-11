@@ -48,6 +48,31 @@ describe("TtbPaperNotice (F4-09)", () => {
     expect(container).toBeEmptyDOMElement();
   });
 
+  it("says until when TTB examines a version it is about to replace", () => {
+    renderAt(
+      {
+        acronym: "CT-AI",
+        syllabusVersion: "1.0",
+        ttbPaper: { ...META.ttbPaper!, replacedBy: "2.0" },
+      } as CertMeta,
+      new Date(2026, 9, 5),
+    );
+
+    expect(
+      screen.getByRole("heading", { name: "TTB examines CT-AI v1.0 until October 21, 2027" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/follows v2\.0/)).toBeInTheDocument();
+  });
+
+  it("shows nothing for a retiring version with no successor named", () => {
+    const { container } = renderAt(
+      { acronym: "CT-AI", syllabusVersion: "1.0", ttbPaper: META.ttbPaper } as CertMeta,
+      new Date(2026, 9, 5),
+    );
+
+    expect(container).toBeEmptyDOMElement();
+  });
+
   it("shows nothing for a certification TTB examines on the taught version", () => {
     const { container } = renderAt(
       { acronym: "CTFL", syllabusVersion: "4.0.1" } as CertMeta,

@@ -1,0 +1,2772 @@
+{
+  "chunk": "ch01-a",
+  "chapter": 1,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0001",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.1",
+      "syllabusRef": "§1.1",
+      "objectives": [
+        "AI-1.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-effect",
+        "expert-system"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir bankanın 1980'lerden kalma kredi onay sistemi, deneyimli kredi uzmanlarının bilgisini, uzmanlar orada olmadan çalıştırılabilen kurallar olarak içeriyor. Sistem o dönemde yapay zekâ olarak tanıtılmıştı; bugün ise bir değerlendirici bunun yapay zekâ olmadığını söylüyor. Bu değişikliği EN İYİ açıklayan ifade hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sistemin kuralları yıllar içinde eskidi; çıktıları bozuldukça sistem yapay zekâ tanımını karşılamaz hâle geldi."
+            },
+            {
+              "id": "b",
+              "text": "Bugün yalnızca genel yapay zekâya ulaşmış sistemler yapay zekâ sayılır; bu uzman sistem ise dardır."
+            },
+            {
+              "id": "c",
+              "text": "Neyin yapay zekâ sayıldığına dair algı zamanla değişti ve yapay zekânın tanımı da onunla birlikte değişti."
+            },
+            {
+              "id": "d",
+              "text": "Yapay zekânın güncel tanımı, sistemin makine öğrenimiyle gerçekleştirilmesini şart koşar; bu sistem öyle değildir."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ etkisi, neyin yapay zekâ sayıldığına dair algının değişmesidir; algı değiştikçe tanım da değişir. İnsan uzmanlığını kurallar olarak saklayan 1970'ler ve 1980'lerin uzman sistemleri o dönemde yapay zekâ sayılıyordu, bugün sayılmıyor. Değişen sistem değil, ona dair yargıdır.",
+            "byOption": {
+              "a": "Yanlış. Bu, örneğin kuralları eskidiği için zamanla kötüleşen bir sistemi anlatır. Senaryoda sistemin değiştiğine dair bir şey yok; değişen, insanların onu nasıl değerlendirdiğidir. Müfredat, 1970'ler ve 1980'lerin uzman sistemlerini o dönemde yapay zekâ sayılıp bugün sayılmayan sistemlere örnek verir.",
+              "b": "Yanlış. Bu, yapay zekânın tanımını yapay zekâ kategorileriyle karıştırır. Sınırlı bağlamda belirli bir görevi yerine getiren dar yapay zekâ da yapay zekâdır ve bugün yaygın olarak bulunan biçim odur; 2021 itibarıyla hiçbir genel yapay zekâ sistemi gerçekleştirilmediğinden, genel yapay zekâ bir şeye yapay zekâ demenin ölçütü olamaz.",
+              "c": "Doğru. Bu, yapay zekâ etkisidir (AI effect): toplumun neyin yapay zekâ sayıldığına dair algısı değiştikçe tanım da değişir. Müfredat, kural tabanlı uzman sistemleri kendi döneminde yapay zekâ sayılan, bugün ise sayılmayan sistemlere örnek gösterir.",
+              "d": "Yanlış. Müfredatın güncel tanımı, mühendislikle oluşturulmuş bir sistemin bilgi ve becerileri edinme, işleme ve uygulama yeteneğidir; makine öğrenimini şart koşmaz. Müfredat ayrıca kural motorları gibi akıl yürütme tekniklerini de yapay zekâyı gerçekleştirmekte kullanılan teknolojiler arasında sayar."
+            }
+          },
+          "hints": [
+            "1980'lerden bugüne değişen sistemin kendisi mi, yoksa başka bir şey mi?"
+          ]
+        },
+        "en": {
+          "stem": "A bank's loan-approval system from the 1980s captured the knowledge of experienced underwriters as rules that run without the experts present. It was marketed as artificial intelligence at the time, but a reviewer today says it is not AI. Which statement BEST explains this change?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The system's rules became outdated over the years, so its outputs degraded until it no longer met the definition of AI."
+            },
+            {
+              "id": "b",
+              "text": "Today only systems that have reached general AI are classified as AI, and this expert system is narrow."
+            },
+            {
+              "id": "c",
+              "text": "The perception of what constitutes AI has changed over time, and the definition of AI has changed with it."
+            },
+            {
+              "id": "d",
+              "text": "The current definition of AI requires a system to be implemented with machine learning, which this one is not."
+            }
+          ],
+          "rationale": {
+            "summary": "The AI effect is the changing perception of what constitutes AI; as perception changes, so does the definition. The expert systems of the 1970s and 1980s, which stored human expertise as rules, were considered AI then and are not considered AI now. The system did not change; the judgement did.",
+            "byOption": {
+              "a": "Incorrect. This describes a system degrading over time, for example as its rules go out of date. Nothing in the scenario says the system changed; what changed is how people judge it. The syllabus gives the expert systems of the 1970s and 1980s as an example of systems that were considered AI then and are not now.",
+              "b": "Incorrect. This confuses the definition of AI with the categories of AI. Narrow AI, which carries out a specific task with limited context, is AI and is the form widely available today; no general AI system had been realized as of 2021, so general AI cannot be the bar for calling something AI.",
+              "c": "Correct. This is the AI effect: as society's perception of what constitutes AI changes, so does its definition. The syllabus names rule-based expert systems as considered AI in their day and not considered AI now.",
+              "d": "Incorrect. The syllabus's current definition is the capability of an engineered system to acquire, process and apply knowledge and skills; it does not require machine learning. The syllabus also lists reasoning techniques such as rule engines among the technologies used to implement AI."
+            }
+          },
+          "hints": [
+            "Did the system itself change between the 1980s and today, or did something else change?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0002",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.1",
+      "syllabusRef": "§1.1",
+      "objectives": [
+        "AI-1.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-effect",
+        "deep-blue"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "1970'lerde çoğu kişi, bir insanı satrançta yenebilen bir bilgisayarı yapay zekâ sayıyordu. Bugün ise birçok kişi, dünya şampiyonu Garry Kasparov'u yenen Deep Blue'da kullanılan yaklaşımı gerçek yapay zekâ saymıyor. Bunun nedenini EN İYİ açıklayan ifade hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Satranç oynamak genel yapay zekâ gerektirir ve Deep Blue geliştirildiğinde hiçbir genel yapay zekâ sistemi gerçekleştirilmemişti."
+            },
+            {
+              "id": "b",
+              "text": "Kaba kuvvet yaklaşımı veriden öğrenmiyordu ve kendi kendine öğrenme yeteneğine sahip değildi."
+            },
+            {
+              "id": "c",
+              "text": "Satranç uzmanlarının bilgisini kurallar olarak içeriyordu; bu da onu yapay zekâ değil uzman sistem yapıyordu."
+            },
+            {
+              "id": "d",
+              "text": "Hamleleri, akıl yürütmesini insanların açıklayamadığı, öğrenilmiş bir modelden geliyordu."
+            }
+          ],
+          "rationale": {
+            "summary": "Neyin yapay zekâ sayıldığına dair algı zamanla değişir ve tanım da onunla birlikte değişir. İnsanı satrançta yenmek henüz gelecekteyken yapay zekâ sayılıyordu; ancak Deep Blue'nun kaba kuvvet yaklaşımı veriden öğrenmediği ve kendi kendine öğrenemediği için bugün birçok kişi tarafından gerçek yapay zekâ sayılmıyor.",
+            "byOption": {
+              "a": "Yanlış. Oyun oynayan sistemler, müfredatın sınırlı bağlamda belirli bir görevi yerine getiren dar yapay zekâ için verdiği örnektir. Genel yapay zekâ insana benzer geniş kapsamlı bilişsel yetenekleri ifade eder ve satranç oynamak bunu gerektirmez.",
+              "b": "Doğru. Müfredata göre Deep Blue'nun kaba kuvvet yaklaşımı, sistem veriden öğrenmediği ve kendi kendine öğrenme yeteneğine sahip olmadığı için bugün birçok kişi tarafından gerçek yapay zekâ sayılmaz. Bu, yapay zekâ etkisinin bir örneğidir: aynı başarı henüz gelecekteyken yapay zekâ sayılıyordu.",
+              "c": "Yanlış. Bu, insan uzmanlığını kurallar olarak içeren 1970'ler ve 1980'lerin uzman sistemlerini anlatır. Müfredat onları yapay zekâ etkisinin ayrı bir örneği olarak verir; Deep Blue'nun yaklaşımı ise saklanmış uzman kuralları olarak değil, kaba kuvvet olarak tanımlanır.",
+              "d": "Yanlış. Bu, müfredatın Deep Blue hakkında söylediğinin tersidir. Veriden öğrenilmiş ve tahmin üretme süreci insanlarca zor anlaşılan bir model, birçok makine öğrenimi tabanlı sisteme özgüdür; Deep Blue'ya yöneltilen itiraz ise tam olarak veriden öğrenmemesidir."
+            }
+          },
+          "hints": [
+            "Müfredata göre Deep Blue'da, bugün birçok kişinin yapay zekâdan beklediği hangi yetenek yoktu?"
+          ]
+        },
+        "en": {
+          "stem": "In the 1970s, most people considered a computer that could beat a human at chess to be AI. Today, many people do not consider the approach used in Deep Blue, which beat world champion Garry Kasparov, to be true AI. Which statement BEST explains why?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Chess playing requires general AI, and no general AI system had been realized when Deep Blue was built."
+            },
+            {
+              "id": "b",
+              "text": "Its brute-force approach did not learn from data and was not capable of self-learning."
+            },
+            {
+              "id": "c",
+              "text": "It captured the knowledge of chess experts as rules, which made it an expert system rather than AI."
+            },
+            {
+              "id": "d",
+              "text": "Its moves came from a learned model whose reasoning humans could not explain."
+            }
+          ],
+          "rationale": {
+            "summary": "The perception of what constitutes AI changes over time, and the definition changes with it. Beating a human at chess was considered AI while it lay in the future, but Deep Blue's brute-force approach is not considered true AI by many today, because it did not learn from data and could not learn by itself.",
+            "byOption": {
+              "a": "Incorrect. A game-playing system is the syllabus's own example of narrow AI, which carries out a specific task with limited context. General AI refers to wide-ranging, human-like cognitive abilities, which chess playing does not require.",
+              "b": "Correct. The syllabus states that Deep Blue's brute-force approach is not considered true AI by many today because the system did not learn from data and was not capable of self-learning. It is an example of the AI effect: the same achievement was counted as AI while it lay in the future.",
+              "c": "Incorrect. This describes the expert systems of the 1970s and 1980s, which incorporated human expertise as rules. The syllabus gives them as a separate example of the AI effect; Deep Blue's approach is described as brute force, not as stored expert rules.",
+              "d": "Incorrect. This describes the opposite of what the syllabus says about Deep Blue. A model learned from data, whose prediction-making procedure is hard for humans to understand, is typical of many ML-based systems; the objection to Deep Blue is precisely that it did not learn from data."
+            }
+          },
+          "hints": [
+            "Which capability does the syllabus say Deep Blue lacked, compared with what many people now expect of AI?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0003",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.1",
+      "syllabusRef": "§1.1",
+      "objectives": [
+        "AI-1.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-definition",
+        "ai-effect"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Aşağıdaki ifadelerden HANGİ İKİSİ, yapay zekâ teriminin nasıl tanımlandığını ve tanımının nasıl geliştiğini doğru biçimde anlatır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Terim 1950'lere dayanır; o dönemde insanları taklit edebilen makineler inşa etmeyi ifade ediyordu."
+            },
+            {
+              "id": "b",
+              "text": "Yapay zekâ etkisi, yapay zekâ tabanlı sistemlerin günlük yaşama yayıldıkça istihdam ve toplum üzerinde yarattığı etkidir."
+            },
+            {
+              "id": "c",
+              "text": "Yapay zekâ etkisi nedeniyle, bir kez yapay zekâ sayılmış bir sistem sonraki on yıllarda da bu sınıflandırmayı korur."
+            },
+            {
+              "id": "d",
+              "text": "Bugün, mühendislikle oluşturulmuş bir sistemin bilgi ve becerileri edinme, işleme ve uygulama yeteneği olarak tanımlanır."
+            },
+            {
+              "id": "e",
+              "text": "Güncel tanım, bir sistemi ancak insanları taklit edebiliyorsa yapay zekâ sayar."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ terimi başlangıçta insanları taklit edebilen makineler inşa etmeyi ifade ediyordu; bugün mühendislikle oluşturulmuş bir sistemin bilgi ve becerileri edinme, işleme ve uygulama yeteneği olarak tanımlanır. Algı değiştiği için (yapay zekâ etkisi), bugün yapılan her tanım büyük olasılıkla gelecekte değişecek ve geçmiştekilerle örtüşmeyebilir.",
+            "byOption": {
+              "a": "Doğru. Müfredat terimi 1950'lere dayandırır; terim o dönemde insanları taklit edebilen 'akıllı' makineler inşa etme ve programlama hedefini ifade ediyordu.",
+              "b": "Yanlış. İfadenin yaygın bir okuması budur; ancak müfredat 'yapay zekâ etkisi' terimini yapay zekânın toplum ya da iş üzerindeki etkisi için değil, neyin yapay zekâ sayıldığına dair algının değişmesi ve buna bağlı olarak tanımın değişmesi için kullanır.",
+              "c": "Yanlış. Bu, yapay zekâ etkisinin tersidir. Deep Blue ve 1970'ler ile 1980'lerin uzman sistemleri kendi dönemlerinde yapay zekâ sayılıyordu; bugün birçok kişi onları yapay zekâ saymıyor.",
+              "d": "Doğru. Müfredatın kavramı bugün yakalamak için benimsediği tanım budur. Tanım insanları taklit etmekten değil, bilgi ve becerileri edinme, işleme ve uygulama yeteneğinden söz eder.",
+              "e": "Yanlış. İnsanları taklit etmek, 1950'lerdeki ilk terimin arkasındaki hedefti. Müfredat tanımın o zamandan bu yana önemli ölçüde evrildiğini söyler; güncel tanım bilgi ve becerileri edinme, işleme ve uygulamayla ilgilidir."
+            }
+          },
+          "hints": [
+            "Terimin ilk ortaya çıktığında ne anlama geldiğini güncel tanımdan ayırın ve yapay zekâ etkisinin gerçekte neyi ifade ettiğini kontrol edin."
+          ]
+        },
+        "en": {
+          "stem": "Which TWO statements correctly describe how the term artificial intelligence is defined and how its definition develops?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The term dates from the 1950s, when it referred to building machines able to imitate human beings."
+            },
+            {
+              "id": "b",
+              "text": "The AI effect is the impact that AI-based systems have on jobs and on society as a whole as they spread into daily use."
+            },
+            {
+              "id": "c",
+              "text": "Because of the AI effect, a system that has once been considered AI keeps that classification in later decades."
+            },
+            {
+              "id": "d",
+              "text": "Today it is defined as an engineered system's capability to acquire, process and apply knowledge and skills."
+            },
+            {
+              "id": "e",
+              "text": "The current definition counts a system as AI only if it can imitate human beings."
+            }
+          ],
+          "rationale": {
+            "summary": "The term AI originally referred to building machines capable of imitating human beings; today it is defined as the capability of an engineered system to acquire, process and apply knowledge and skills. Because perception changes (the AI effect), any definition made today is likely to change in the future and may not match past ones.",
+            "byOption": {
+              "a": "Correct. The syllabus traces the term to the 1950s, when it referred to the objective of building and programming 'intelligent' machines capable of imitating human beings.",
+              "b": "Incorrect. This is a common reading of the phrase, but the syllabus uses 'AI effect' for the changing perception of what constitutes AI, and the resulting change in its definition, not for AI's impact on society or work.",
+              "c": "Incorrect. This is the reverse of the AI effect. Deep Blue and the expert systems of the 1970s and 1980s were considered AI in their day and are not considered AI by many now.",
+              "d": "Correct. This is the definition the syllabus adopts to capture the concept today. It speaks of the capability to acquire, process and apply knowledge and skills, not of imitating humans.",
+              "e": "Incorrect. Imitating human beings was the objective behind the original term in the 1950s. The syllabus says the definition has since evolved significantly; the current one is about acquiring, processing and applying knowledge and skills."
+            }
+          },
+          "hints": [
+            "Separate what the term meant when it was coined from what the current definition says, and check what the AI effect actually refers to."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0004",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.2",
+      "syllabusRef": "§1.2",
+      "objectives": [
+        "AI-1.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "narrow-ai",
+        "general-ai"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir satıcı, sesli asistanını gündelik birçok konuda akıcı sohbet edebildiği için 'güçlü yapay zekâ' olarak tanımlıyor. Müfredata göre bu sesli asistan nasıl sınıflandırılmalıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Genel yapay zekâ olarak; çünkü birçok konuda sohbet etmek, insana benzer geniş kapsamlı bilişsel yetenekler gösterir."
+            },
+            {
+              "id": "b",
+              "text": "Süper yapay zekâ olarak; çünkü internete erişebilir ve böylece çok büyük bir insan bilgisi birikiminden yararlanır."
+            },
+            {
+              "id": "c",
+              "text": "Dar yapay zekâ olarak; çünkü spam filtreleri gibi, sınırlı bir bağlamda tek bir belirli görev için programlanmıştır."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca yanıtları sık sık yanlışsa zayıf yapay zekâ olarak; çünkü zayıf, kötü performans gösteren sistem demektir."
+            }
+          ],
+          "rationale": {
+            "summary": "Üç kategori bilişsel kapsamlarıyla ayrılır. Ne kadar akıcı olursa olsun bir sesli asistan, sınırlı bağlamda belirli bir görev için programlanmıştır ve müfredat onu dar yapay zekâ olarak sayar. İnsana benzer geniş kapsamlı bilişe sahip genel yapay zekâ 2021 itibarıyla gerçekleştirilmemişti; süper yapay zekâ ise daha da ötesidir.",
+            "byOption": {
+              "a": "Yanlış. Genel (güçlü) yapay zekâ, çok çeşitli görevlerde çevresini insanlar gibi anlayıp akıl yürütebilen bir sistem olurdu. Müfredat 2021 itibarıyla hiçbir genel yapay zekâ sisteminin gerçekleştirilmediğini belirtir ve sesli asistanları dar yapay zekâ örnekleri arasında sayar.",
+              "b": "Yanlış. Süper yapay zekâ, insan bilişini genel yapay zekâ düzeyinde zaten kopyalayan ve buna ek olarak muazzam işlem gücü, pratikte sınırsız bellek ve tüm insan bilgisine erişim kullanan bir sistemdir. Yalnızca internet erişimi, belirli bir görev için yapılmış bir sistemi bu kategoriye taşımaz.",
+              "c": "Doğru. Dar (zayıf) yapay zekâ, sınırlı bağlamda belirli bir görevi yerine getirmek üzere programlanır ve bugün yaygın olarak bulunan biçimdir. Müfredat sesli asistanları spam filtreleri, oyun oynayan sistemler ve test senaryosu üreteçleriyle birlikte örnek olarak verir.",
+              "d": "Yanlış. 'Zayıf', dar yapay zekânın diğer adıdır ve kötü performansı değil, görevin dar kapsamını anlatır. Dar bir sistem kendi görevini çok iyi yerine getirebilir."
+            }
+          },
+          "hints": [
+            "Asistanın yeteneği, o görevi ne kadar iyi yaparsa yapsın, tek bir tür görevle mi sınırlı?"
+          ]
+        },
+        "en": {
+          "stem": "A vendor describes its voice assistant as 'strong AI' because it holds fluent conversations on many everyday topics. Based on the syllabus, how should the voice assistant be classified?",
+          "options": [
+            {
+              "id": "a",
+              "text": "As general AI, because conversing on many topics shows wide-ranging cognitive abilities similar to humans."
+            },
+            {
+              "id": "b",
+              "text": "As super AI, because it can access the web and so draws on a very large body of human knowledge."
+            },
+            {
+              "id": "c",
+              "text": "As narrow AI, because it is programmed for one specific task with limited context, like spam filters."
+            },
+            {
+              "id": "d",
+              "text": "As weak AI only if its answers are often wrong, because weak describes a system that performs poorly."
+            }
+          ],
+          "rationale": {
+            "summary": "The three categories differ in cognitive scope. A voice assistant, however fluent, is programmed for a specific task with limited context, and the syllabus lists it as narrow AI. General AI, with human-like wide-ranging cognition, had not been realized as of 2021, and super AI goes further still.",
+            "byOption": {
+              "a": "Incorrect. General (strong) AI would reason about and understand its environment as humans do across a wide range of tasks. The syllabus states that no general AI system had been realized as of 2021, and it lists voice assistants as an example of narrow AI.",
+              "b": "Incorrect. Super AI is a system that already replicates human cognition at the level of general AI and in addition uses massive processing power, practically unlimited memory and access to all human knowledge. Web access alone does not lift a task-specific system into that category.",
+              "c": "Correct. Narrow (weak) AI is programmed to carry out a specific task with limited context, and it is the form widely available today. The syllabus names voice assistants, alongside spam filters, game-playing systems and test case generators, as examples.",
+              "d": "Incorrect. 'Weak' is another name for narrow AI and describes the narrow scope of the task, not poor performance. A narrow system can perform its task very well."
+            }
+          },
+          "hints": [
+            "Is the assistant's ability limited to one kind of task, however well it performs that task?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0005",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.2",
+      "syllabusRef": "§1.2",
+      "objectives": [
+        "AI-1.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "technological-singularity",
+        "super-ai"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekânın geleceğine dair bir tartışmada bir meslektaş 'teknolojik tekillik' (technological singularity) kavramından söz ediyor. Müfredattaki üç yapay zekâ kategorisi açısından bu terim neyi ifade eder?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yapay zekâ tabanlı sistemlerin dar yapay zekâdan genel yapay zekâya ilerlediği noktayı."
+            },
+            {
+              "id": "b",
+              "text": "Yapay zekâ tabanlı sistemlerin genel yapay zekâdan süper yapay zekâya geçtiği noktayı."
+            },
+            {
+              "id": "c",
+              "text": "Dar bir sistemin kendi görevinde en iyi insanı ilk kez yendiği noktayı."
+            },
+            {
+              "id": "d",
+              "text": "Toplumun yaygınlaşmış bir teknolojiyi artık hiç yapay zekâ olarak algılamadığı noktayı."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat kategorileri dar, genel ve süper olarak sıralar. Teknolojik tekillik, genel yapay zekâdan (insana benzer biliş) süper yapay zekâya (insan bilişine ek olarak muazzam işlem gücü, pratikte sınırsız bellek ve tüm insan bilgisine erişim) geçiştir.",
+            "byOption": {
+              "a": "Yanlış. Bu, tekilliği belirli görevlere yönelik sistemlerden insana benzer bilişe geçişle karıştırır. Müfredat tekilliği bir adım sonraya yerleştirir ve 2021 itibarıyla hiçbir genel yapay zekâ sisteminin gerçekleştirilmediğini belirtir.",
+              "b": "Doğru. Müfredata göre yapay zekâ tabanlı sistemlerin genel yapay zekâdan süper yapay zekâya geçtiği nokta genellikle teknolojik tekillik olarak bilinir; süper yapay zekâ sistemlerinin hızla insanlardan daha bilge hâle geleceği düşünülmektedir.",
+              "c": "Yanlış. Bu, örneğin oyun oynayan bir sistemin bir şampiyonu yenmesi gibi dar yapay zekâya ait bir dönüm noktasını anlatır. Böyle bir sistem hâlâ sınırlı bağlamda belirli bir görevi yerine getirir; genel ya da süper yapay zekâyla ilgisi yoktur.",
+              "d": "Yanlış. Bu, neyin yapay zekâ sayıldığına dair algının değişmesi olan yapay zekâ etkisini anlatır. Toplumun teknolojileri nasıl adlandırdığıyla ilgilidir, yapay zekâ yetenek kategorileri arasındaki bir geçişle değil."
+            }
+          },
+          "hints": [
+            "Üç kategoriyi yeteneklerine göre sıralayın, sonra terimin aralarındaki hangi adımı adlandırdığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "In a discussion about the future of AI, a colleague mentions the 'technological singularity'. In terms of the syllabus's three categories of AI, what does this term refer to?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The point at which AI-based systems move on from narrow AI to general AI."
+            },
+            {
+              "id": "b",
+              "text": "The point at which AI-based systems move from general AI to super AI."
+            },
+            {
+              "id": "c",
+              "text": "The point at which a narrow system beats the best human at its task."
+            },
+            {
+              "id": "d",
+              "text": "The point at which society no longer perceives a familiar technology as AI."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus orders the categories narrow, general and super. The technological singularity is the transition from general AI (human-like cognition) to super AI (human cognition plus massive processing power, practically unlimited memory and access to all human knowledge).",
+            "byOption": {
+              "a": "Incorrect. This confuses the singularity with the step from task-specific systems to human-like cognition. The syllabus places the singularity one step later, and notes that no general AI system had been realized as of 2021.",
+              "b": "Correct. The syllabus states that the point at which AI-based systems transition from general AI to super AI is commonly known as the technological singularity; super AI systems are thought to quickly become wiser than humans.",
+              "c": "Incorrect. This describes a milestone for narrow AI, such as a game-playing system beating a champion. Such a system still carries out a specific task with limited context and involves neither general nor super AI.",
+              "d": "Incorrect. This describes the AI effect, the changing perception of what constitutes AI. It concerns how society labels technologies, not a transition between categories of AI capability."
+            }
+          },
+          "hints": [
+            "Order the three categories by capability, then ask which step between them the term names."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0006",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.2",
+      "syllabusRef": "§1.2",
+      "objectives": [
+        "AI-1.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "general-ai",
+        "narrow-ai"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "2021 yılında bir ürün yöneticisi, ayrı ayrı çalışan üç aracın, yani bir spam filtresi, bir test senaryosu üreteci ve oyun oynayan bir sistemin yerine hazır bir genel yapay zekâ sistemi satın almayı öneriyor. Müfredata göre bir test uzmanı neye dikkat çekmelidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Genel yapay zekâ zaten satılıyor, ancak yalnızca bulut hizmeti olarak; bu yüzden hazır satın alınamaz."
+            },
+            {
+              "id": "b",
+              "text": "Genel yapay zekâ zayıf yapay zekânın diğer adıdır; bu yüzden araçlardan daha kötü çalışır."
+            },
+            {
+              "id": "c",
+              "text": "Genel bir yapay zekâ sistemi araçların yerini alabilir, ancak her görev ona ayrı ayrı programlanmalıdır."
+            },
+            {
+              "id": "d",
+              "text": "2021 itibarıyla genel yapay zekâ sistemi gerçekleştirilmemişti; mevcut araçlar dar yapay zekâdır."
+            }
+          ],
+          "rationale": {
+            "summary": "2021 itibarıyla hiçbir genel yapay zekâ sistemi gerçekleştirilmemişti; yaygın olarak bulunan biçim, sınırlı bağlamda belirli bir görevi yerine getiren dar yapay zekâdır. Göreve özgü araçların yerini alacak hazır bir genel yapay zekâ sistemi yoktu.",
+            "byOption": {
+              "a": "Yanlış. Bu, bir yapay zekâ kategorisini bir sunum modeliyle karıştırır. Hizmet olarak yapay zekâ (AIaaS), yapay zekâ bileşenlerini web üzerinden sunmanın bir yoludur; genel yapay zekâyı erişilebilir kılmaz. Müfredat 2021 itibarıyla hiçbir genel yapay zekâ sisteminin gerçekleştirilmediğini belirtir.",
+              "b": "Yanlış. Zayıf yapay zekâ, genel yapay zekânın değil dar yapay zekânın diğer adıdır; genel yapay zekâ güçlü yapay zekâ olarak da bilinir. 'Zayıf' sonuçların kalitesini değil, görevin dar kapsamını anlatır.",
+              "c": "Yanlış. Her görevin ayrı ayrı programlanması gerekmesi, sınırlı bağlamda belirli bir görevi yerine getiren dar yapay zekâyı anlatır. Genel yapay zekâ insana benzer geniş kapsamlı bilişsel yeteneklere sahip olurdu; kaldı ki 2021 itibarıyla hiçbiri mevcut değildi.",
+              "d": "Doğru. Müfredat 2021 itibarıyla hiçbir genel yapay zekâ sisteminin gerçekleştirilmediğini, dar yapay zekânın ise yaygın olarak bulunduğunu belirtir. Spam filtreleri, test senaryosu üreteçleri ve oyun oynayan sistemler müfredatın kendi dar yapay zekâ örnekleridir."
+            }
+          },
+          "hints": [
+            "Müfredata göre 2021'de üç kategoriden hangisi gerçekten mevcuttu?"
+          ]
+        },
+        "en": {
+          "stem": "In 2021, a product manager proposes buying an off-the-shelf general AI system to replace three separate tools: a spam filter, a test case generator and a game-playing system. What should a tester point out, based on the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "General AI is already sold, but only as a cloud service, so it cannot be bought off the shelf."
+            },
+            {
+              "id": "b",
+              "text": "General AI is another name for weak AI, so it would do worse than the tools."
+            },
+            {
+              "id": "c",
+              "text": "A general AI system can replace the tools, but each task must be programmed into it separately."
+            },
+            {
+              "id": "d",
+              "text": "As of 2021 no general AI system had been realized; the three existing tools are all narrow AI."
+            }
+          ],
+          "rationale": {
+            "summary": "As of 2021 no general AI system had been realized; narrow AI, which carries out a specific task with limited context, is the form widely available. An off-the-shelf general AI system to replace task-specific tools did not exist.",
+            "byOption": {
+              "a": "Incorrect. This confuses a category of AI with a delivery model. AI as a Service is a way of providing AI components over the web; it does not make general AI available. The syllabus states that no general AI system had been realized as of 2021.",
+              "b": "Incorrect. Weak AI is another name for narrow AI, not general AI; general AI is also known as strong AI. 'Weak' refers to the narrow scope of the task, not to the quality of results.",
+              "c": "Incorrect. Needing each task to be programmed separately describes narrow AI, which carries out a specific task with limited context. General AI would have wide-ranging, human-like cognitive abilities; in any case, none existed as of 2021.",
+              "d": "Correct. The syllabus states that, as of 2021, no general AI systems have been realized, while narrow AI is widely available. Spam filters, test case generators and game-playing systems are the syllabus's own examples of narrow AI."
+            }
+          },
+          "hints": [
+            "Which of the three categories does the syllabus say was actually available in 2021?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0007",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.3",
+      "syllabusRef": "§1.3",
+      "objectives": [
+        "AI-1.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "ai-based-systems",
+        "conventional-systems"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir sigorta şirketi iki hasar tarama sistemi kullanıyor. X sisteminde geliştiriciler, şüpheli hasar taleplerini işaretleyen sabit eşikli if-then-else kuralları yazdı. Y sistemi ise sahte ya da gerçek olarak etiketlenmiş binlerce geçmiş hasar talebiyle eğitildi. Her sistemin hangi talepleri işaretleyeceğine nasıl karar verdiğini EN İYİ anlatan ifade hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "X, insanların programladığı mantığı uygular; Y ise yeni taleplere nasıl tepki vereceğini geçmiş verilerde bulduğu örüntülerle belirler."
+            },
+            {
+              "id": "b",
+              "text": "Y, insanların programladığı mantığı uygular; X ise yeni taleplere nasıl tepki vereceğini geçmiş verilerde bulduğu örüntülerle belirler."
+            },
+            {
+              "id": "c",
+              "text": "İkisi de insanların programladığı mantığı uygular; Y yalnızca, geliştiricilerinin geçmiş taleplerden türettiği çok daha fazla sayıda kural içerir."
+            },
+            {
+              "id": "d",
+              "text": "İkisi de verilerdeki örüntüleri kullanır; X'e eşikleri program kodu olarak değil eğitim verisi olarak verilmiştir."
+            }
+          ],
+          "rationale": {
+            "summary": "Geleneksel bir sistemde mantığı insanlar, genellikle if-then-else ve döngüler gibi yapılar içeren imperatif bir dille programlar. Makine öğrenimi kullanan yapay zekâ tabanlı bir sistemde ise sistem, yeni verilere nasıl tepki vereceğini verilerdeki örüntülerden belirler. X birincisi, Y ikincisidir.",
+            "byOption": {
+              "a": "Doğru. X geleneksel bir sistemdir: mantığını insanlar if-then-else gibi yapılar içeren imperatif bir dille programlamıştır; bu yüzden girdileri çıktılara nasıl dönüştürdüğünü izlemek nispeten kolaydır. Y makine öğrenimi tabanlı bir sistemdir: yeni taleplere nasıl tepki vereceğini etiketlenmiş taleplerdeki örüntülerden kendisi belirlemiştir.",
+              "b": "Yanlış. Roller yer değiştirmiş. X'teki sabit eşikleri geliştiriciler yazmıştır; davranışını verilerdeki örüntülerden türeten, etiketlenmiş geçmiş taleplerle eğitilen Y'dir.",
+              "c": "Yanlış. Bu, Y'yi daha büyük bir kural tabanına sahip geleneksel bir sistem gibi ele alır. Makine öğrenimi tabanlı bir sistemde geliştiriciler eğitim verisini sağlar; sahteciliği hangi örüntülerin ya da özniteliklerin gösterdiğini sistemin kendisi belirler.",
+              "d": "Yanlış. X hiç eğitilmemiştir: eşikleri, geliştiricilerin yazdığı programın parçasıdır. Veriden öğrenen yalnızca Y'dir."
+            }
+          },
+          "hints": [
+            "Her sistem için, bir talebi işarete dönüştüren mantığa kimin karar verdiğini sorun: bir geliştirici mi, eğitim süreci mi?"
+          ]
+        },
+        "en": {
+          "stem": "An insurer runs two claim-screening systems. In system X, developers wrote if-then-else rules with fixed thresholds that flag suspicious claims. System Y was trained on thousands of past claims labelled as fraudulent or genuine. Which statement BEST describes how each system decides which claims to flag?",
+          "options": [
+            {
+              "id": "a",
+              "text": "X applies logic that humans programmed; Y uses patterns it found in past data to decide how to react to new claims."
+            },
+            {
+              "id": "b",
+              "text": "Y applies logic that humans programmed; X uses patterns it found in past data to decide how to react to new claims."
+            },
+            {
+              "id": "c",
+              "text": "Both apply logic that humans programmed; Y simply holds many more rules, which its developers derived from past claims."
+            },
+            {
+              "id": "d",
+              "text": "Both use patterns found in data; X was given its thresholds as training data instead of as program code."
+            }
+          ],
+          "rationale": {
+            "summary": "In a conventional system humans program the logic, typically in an imperative language with constructs such as if-then-else and loops. In an AI-based system using ML, the system uses patterns in data to determine how to react to new data. X is the former, Y the latter.",
+            "byOption": {
+              "a": "Correct. X is a conventional system: humans programmed its logic in an imperative language with constructs such as if-then-else, so how it turns inputs into outputs is relatively easy to follow. Y is an ML-based system: it determined from patterns in the labelled claims how to react to new ones.",
+              "b": "Incorrect. The roles are swapped. The fixed thresholds in X were written by developers; it is Y, trained on labelled past claims, that derives its behaviour from patterns in data.",
+              "c": "Incorrect. This treats Y as a conventional system with a larger rule base. In an ML-based system the developers supply the training data; the system itself determines which patterns or features indicate fraud.",
+              "d": "Incorrect. X was not trained at all: its thresholds are part of the program that developers wrote. Only Y learned from data."
+            }
+          },
+          "hints": [
+            "For each system, ask who decided the logic that turns a claim into a flag: a developer or the training process?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0008",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.3",
+      "syllabusRef": "§1.3",
+      "objectives": [
+        "AI-1.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-based-systems",
+        "conventional-systems",
+        "explainability"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir denetçi, test ekibinden belirli bir kredi başvurusunun neden reddedildiğini tam olarak açıklamasını istiyor. Kurum iki sistem kullanıyor: biri geliştiricilerin imperatif bir dille programladığı, diğeri geçmiş başvuru verilerinden öğrenen bir sistem. Bu açıklamayı yapmak genellikle hangi sistem için daha zordur ve neden?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Geleneksel olan için; çünkü if-then-else yapıları ve döngüler girdilerin çıktılara nasıl dönüştüğünü gizler."
+            },
+            {
+              "id": "b",
+              "text": "Hiçbiri için; çünkü iki sistem de karar kurallarını geliştiricilerin okuyabileceği kaynak kod olarak saklar."
+            },
+            {
+              "id": "c",
+              "text": "Makine öğrenimi tabanlı olan için; çünkü tahmin üretme süreci insanlar için daha zor anlaşılır."
+            },
+            {
+              "id": "d",
+              "text": "Makine öğrenimi tabanlı olan için; çünkü hiçbir örüntü ya da kural kullanmadan karar verir."
+            }
+          ],
+          "rationale": {
+            "summary": "Geleneksel bir sistemin mantığını insanlar yazar; bu yüzden girdileri çıktılara nasıl dönüştürdüğünü anlamak nispeten kolaydır. Makine öğrenimi tabanlı bir sistem örüntülerini veriden türetir ve bu tür sistemlerin çoğunda tahmin üretme süreci insanlar için daha zor anlaşılır.",
+            "byOption": {
+              "a": "Yanlış. Bu, müfredatın söylediğini tersine çevirir. İmperatif bir dille programlanmış geleneksel bir sistemde, sistemin girdileri çıktılara nasıl dönüştürdüğünü insanların anlaması nispeten kolaydır.",
+              "b": "Yanlış. Mantığı geliştiricilerin yazdığı yalnızca geleneksel sistemdir. Makine öğrenimi tabanlı sistem örüntülerini veriden kendisi belirlemiştir; bu yüzden karar mantığı bir geliştiricinin yazıp kolayca okuyabileceği bir şey değildir.",
+              "c": "Doğru. Müfredat, birçok yapay zekâ tabanlı sistemde örüntüler programlanmak yerine veriden türetildiği için tahmin üretme sürecinin insanlar tarafından daha zor anlaşıldığını belirtir; açıklanabilirlik Bölüm 2.7'de yeniden ele alınır.",
+              "d": "Yanlış. Makine öğrenimi tabanlı bir sistem örüntü ve kural kullanır: bunları veriden belirler ve sonra yeni girdilere uygular. Zorluk bu öğrenilmiş örüntülerin yokluğunda değil, anlaşılmasındadır."
+            }
+          },
+          "hints": [
+            "Denetçinin açıklanmasını istediği mantığı hangi sistemde bir insan yazdı?"
+          ]
+        },
+        "en": {
+          "stem": "An auditor asks a test team to explain exactly why a particular loan application was rejected. The organization runs two systems: one programmed by developers in an imperative language, and one that learned from historical application data. For which system is this explanation typically harder to give, and why?",
+          "options": [
+            {
+              "id": "a",
+              "text": "For the conventional one, because if-then-else constructs and loops hide how inputs become outputs."
+            },
+            {
+              "id": "b",
+              "text": "For neither, because both systems keep their decision rules as source code that developers can read."
+            },
+            {
+              "id": "c",
+              "text": "For the ML-based one, because its prediction-making procedure is harder for humans to understand."
+            },
+            {
+              "id": "d",
+              "text": "For the ML-based one, because it decides without using any patterns or rules."
+            }
+          ],
+          "rationale": {
+            "summary": "A conventional system's logic is written by humans, so how it transforms inputs into outputs is relatively easy to understand. An ML-based system derives its patterns from data, and in many such systems the prediction-making procedure is less easy for humans to understand.",
+            "byOption": {
+              "a": "Incorrect. This reverses the syllabus. For a conventional system programmed in an imperative language, it is relatively easy for humans to understand how the system transforms inputs into outputs.",
+              "b": "Incorrect. Only the conventional system's logic is written by developers. The ML-based system determined its own patterns from data, so its decision logic is not something a developer wrote and can simply read.",
+              "c": "Correct. The syllabus notes that in many AI-based systems the prediction-making procedure is less easy for humans to understand, because the patterns were derived from data rather than programmed; explainability is taken up again in Section 2.7.",
+              "d": "Incorrect. An ML-based system does use patterns and rules: it determines them from the data and then applies them to new inputs. The difficulty lies in understanding those learned patterns, not in their absence."
+            }
+          },
+          "hints": [
+            "In which system did a human write down the logic that the auditor wants explained?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0009",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.3",
+      "syllabusRef": "§1.3",
+      "objectives": [
+        "AI-1.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "ai-based-systems",
+        "conventional-systems",
+        "ai-effect"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir teslimat şirketinin rota planlayıcısı bir arama algoritması kullanıyor ve hiç makine öğrenimi içermiyor. İki test uzmanı, bunu yapay zekâ tabanlı bir sistem olarak mı yoksa geleneksel bir sistem olarak mı ele alacakları konusunda anlaşamıyor. Müfredatın EN İYİ desteklediği ifade hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gelenekseldir; çünkü yalnızca verilerdeki örüntülerden öğrenen sistemler yapay zekâ tabanlı sistem sayılır."
+            },
+            {
+              "id": "b",
+              "text": "Arama algoritmaları yapay zekâyı gerçekleştirebilir; sınıflanmasını yapay zekâ etkisi belirleyebilir."
+            },
+            {
+              "id": "c",
+              "text": "Yapay zekâ tabanlıdır; çünkü otomatik olarak karar veren her yazılım, yapay zekâ tabanlı bir sistemdir."
+            },
+            {
+              "id": "d",
+              "text": "Gelenekseldir; çünkü bir sistem ancak genel yapay zekâya ulaştığında yapay zekâ tabanlı sayılır."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ tabanlı ve geleneksel sistemler arasındaki çizgiyi tek başına makine öğrenimi çizmez. Yapay zekâ tabanlı sistemler arama algoritmaları dahil çeşitli teknolojilerle gerçekleştirilebilir ve neyin şu anda yapay zekâ tabanlı, neyin geleneksel sayılacağını yapay zekâ etkisi belirleyebilir.",
+            "byOption": {
+              "a": "Yanlış. Bu, yapay zekâyı makine öğrenimiyle bir tutar. Müfredat, yapay zekâ tabanlı sistemlerin çeşitli teknolojilerle gerçekleştirilebileceğini belirtir ve makine öğrenimi tekniklerinin yanında arama algoritmalarını, bulanık mantığı ve akıl yürütme tekniklerini de sayar.",
+              "b": "Doğru. Müfredat, yapay zekâ tabanlı sistemlerin aralarında arama algoritmalarının da bulunduğu çeşitli teknolojilerle gerçekleştirilebileceğini ve neyin şu anda yapay zekâ tabanlı, neyin geleneksel sistem sayılacağını yapay zekâ etkisinin belirleyebileceğini belirtir. Sınıflandırmayı yalnızca teknoloji belirlemez.",
+              "c": "Yanlış. Ayrım çizgisi otomatik karar verme değildir: if-then-else kuralları olan geleneksel bir program da otomatik karar verir. Müfredat ayrımı otomasyona değil, davranışın nasıl üretildiğine ve güncel algıya bağlar.",
+              "d": "Yanlış. Bu, yapay zekâ kategorilerini yapay zekâ tabanlı ve geleneksel sistem ayrımıyla karıştırır. Bugün yaygın olarak bulunan dar yapay zekâ da yapay zekâdır; 2021 itibarıyla hiçbir genel yapay zekâ sistemi gerçekleştirilmemişti."
+            }
+          },
+          "hints": [
+            "Müfredat 'yapay zekâ tabanlı' kavramını yalnızca makine öğrenimine mi bağlar ve yapay zekâ tabanlı ile geleneksel arasındaki çizgi zaman içinde sabit midir?"
+          ]
+        },
+        "en": {
+          "stem": "A delivery company's route planner uses a search algorithm and contains no machine learning. Two testers disagree on whether to treat it as an AI-based system or a conventional one. Which statement is BEST supported by the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is conventional, because only systems that learn from patterns in data count as AI-based."
+            },
+            {
+              "id": "b",
+              "text": "Search algorithms can implement AI, but the AI effect may decide how such a system is seen."
+            },
+            {
+              "id": "c",
+              "text": "It is AI-based, because any software that makes decisions automatically is an AI-based system."
+            },
+            {
+              "id": "d",
+              "text": "It is conventional, because a system counts as AI-based only once it reaches general AI."
+            }
+          ],
+          "rationale": {
+            "summary": "The line between AI-based and conventional systems is not drawn by machine learning alone. AI-based systems can be implemented with several technologies, search algorithms among them, and the AI effect may determine what is currently considered AI-based and what conventional.",
+            "byOption": {
+              "a": "Incorrect. This treats AI as identical to machine learning. The syllabus states that AI-based systems can be implemented by a variety of technologies, and it lists search algorithms, fuzzy logic and reasoning techniques alongside ML techniques.",
+              "b": "Correct. The syllabus notes that AI-based systems can be implemented by a variety of technologies, search algorithms among them, and that the AI effect may determine what is currently considered an AI-based system and what a conventional one. The technology alone does not settle the classification.",
+              "c": "Incorrect. Automated decision-making is not the dividing line: a conventional program with if-then-else rules also decides automatically. The syllabus ties the distinction to how the behaviour is produced and to current perception, not to automation.",
+              "d": "Incorrect. This confuses the categories of AI with the distinction between AI-based and conventional systems. Narrow AI, the form widely available today, is AI; no general AI system had been realized as of 2021."
+            }
+          },
+          "hints": [
+            "Does the syllabus tie 'AI-based' to machine learning only, and is the line between AI-based and conventional fixed over time?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0010",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.4",
+      "syllabusRef": "§1.4",
+      "objectives": [
+        "AI-1.4.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "ai-technologies",
+        "reasoning-techniques"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredat, aşağıdakilerden hangisini yapay zekâyı gerçekleştirmek için kullanılan AKIL YÜRÜTME teknikleri arasında sayar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Genetik algoritmalar"
+            },
+            {
+              "id": "b",
+              "text": "Destek vektör makinesi (SVM)"
+            },
+            {
+              "id": "c",
+              "text": "Kural motorları"
+            },
+            {
+              "id": "d",
+              "text": "Bulanık mantık"
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat yapay zekâ teknolojilerini bulanık mantık, arama algoritmaları, akıl yürütme teknikleri (kural motorları, tümdengelimli sınıflandırıcılar, vakaya dayalı akıl yürütme, prosedürel akıl yürütme) ve makine öğrenimi teknikleri olarak gruplar. Seçenekler arasında akıl yürütme grubuna ait olan yalnızca kural motorlarıdır.",
+            "byOption": {
+              "a": "Yanlış. Genetik algoritmalar, müfredatın listesinde akıl yürütme teknikleri arasında değil, makine öğrenimi teknikleri arasında yer alır.",
+              "b": "Yanlış. Destek vektör makinesi (SVM), sinir ağları, karar ağaçları ve regresyonla birlikte makine öğrenimi teknikleri arasında sayılır.",
+              "c": "Doğru. Kural motorları, müfredatın saydığı dört akıl yürütme tekniğinden biridir; diğerleri tümdengelimli sınıflandırıcılar, vakaya dayalı akıl yürütme ve prosedürel akıl yürütmedir.",
+              "d": "Yanlış. Bulanık mantık, hem akıl yürütme tekniklerinden hem de makine öğrenimi tekniklerinden ayrı, kendi başına bir teknoloji olarak sayılır."
+            }
+          },
+          "hints": [
+            "Müfredatın yapay zekâ teknolojileri için kullandığı grupları ve akıl yürütme başlığı altındaki öğeleri hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "Which of the following does the syllabus list among the REASONING techniques used to implement AI?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Genetic algorithms"
+            },
+            {
+              "id": "b",
+              "text": "Support vector machine (SVM)"
+            },
+            {
+              "id": "c",
+              "text": "Rule engines"
+            },
+            {
+              "id": "d",
+              "text": "Fuzzy logic"
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus groups AI technologies into fuzzy logic, search algorithms, reasoning techniques (rule engines, deductive classifiers, case-based reasoning, procedural reasoning) and machine learning techniques. Of the options, only rule engines belong to the reasoning group.",
+            "byOption": {
+              "a": "Incorrect. Genetic algorithms appear in the syllabus's list of machine learning techniques, not among the reasoning techniques.",
+              "b": "Incorrect. Support vector machine (SVM) is listed among the machine learning techniques, together with neural networks, decision trees and regression.",
+              "c": "Correct. Rule engines are one of the four reasoning techniques the syllabus lists; the others are deductive classifiers, case-based reasoning and procedural reasoning.",
+              "d": "Incorrect. Fuzzy logic is listed as a technology in its own right, separately from both the reasoning techniques and the machine learning techniques."
+            }
+          },
+          "hints": [
+            "Recall the groups the syllabus uses for AI technologies, and which items sit under the reasoning heading."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0011",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.4",
+      "syllabusRef": "§1.4",
+      "objectives": [
+        "AI-1.4.1"
+      ],
+      "kLevel": "K1",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-technologies",
+        "machine-learning-techniques"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b",
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Aşağıdakilerden HANGİ İKİSİ müfredatta MAKİNE ÖĞRENİMİ teknikleri arasında sayılır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kural motorları"
+            },
+            {
+              "id": "b",
+              "text": "Bayes modelleri"
+            },
+            {
+              "id": "c",
+              "text": "Tümdengelimli sınıflandırıcılar"
+            },
+            {
+              "id": "d",
+              "text": "Kümeleme algoritmaları"
+            },
+            {
+              "id": "e",
+              "text": "Prosedürel akıl yürütme"
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredatın makine öğrenimi teknikleri sinir ağları, Bayes modelleri, karar ağaçları, rastgele orman, doğrusal regresyon, lojistik regresyon, kümeleme algoritmaları, genetik algoritmalar ve destek vektör makinesidir. Kural motorları, tümdengelimli sınıflandırıcılar ve prosedürel akıl yürütme akıl yürütme tekniklerine aittir.",
+            "byOption": {
+              "a": "Yanlış. Kural motorları makine öğrenimi teknikleri arasında değil, akıl yürütme teknikleri arasında sayılır.",
+              "b": "Doğru. Bayes modelleri makine öğrenimi teknikleri arasında sayılır.",
+              "c": "Yanlış. Adında 'sınıflandırıcı' geçmesine rağmen tümdengelimli sınıflandırıcılar makine öğrenimi teknikleri arasında değil, akıl yürütme teknikleri arasında sayılır.",
+              "d": "Doğru. Kümeleme algoritmaları, genetik algoritmalar ve destek vektör makinesiyle birlikte makine öğrenimi teknikleri arasında sayılır.",
+              "e": "Yanlış. Prosedürel akıl yürütme, kural motorları ve tümdengelimli sınıflandırıcıların da bulunduğu akıl yürütme teknikleri grubunda sayılır."
+            }
+          },
+          "hints": [
+            "Her seçeneği müfredatın akıl yürütme grubuna ya da makine öğrenimi grubuna yerleştirin; addaki bir sözcük yanıltabilir."
+          ]
+        },
+        "en": {
+          "stem": "Which TWO of the following are listed in the syllabus as MACHINE LEARNING techniques?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rule engines"
+            },
+            {
+              "id": "b",
+              "text": "Bayesian models"
+            },
+            {
+              "id": "c",
+              "text": "Deductive classifiers"
+            },
+            {
+              "id": "d",
+              "text": "Clustering algorithms"
+            },
+            {
+              "id": "e",
+              "text": "Procedural reasoning"
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus's machine learning techniques are neural networks, Bayesian models, decision trees, random forest, linear regression, logistic regression, clustering algorithms, genetic algorithms and support vector machine. Rule engines, deductive classifiers and procedural reasoning belong to the reasoning techniques.",
+            "byOption": {
+              "a": "Incorrect. Rule engines are listed among the reasoning techniques, not among the machine learning techniques.",
+              "b": "Correct. Bayesian models are listed among the machine learning techniques.",
+              "c": "Incorrect. Despite the word 'classifier', deductive classifiers are listed among the reasoning techniques, not the machine learning techniques.",
+              "d": "Correct. Clustering algorithms are listed among the machine learning techniques, alongside genetic algorithms and support vector machine.",
+              "e": "Incorrect. Procedural reasoning is listed among the reasoning techniques, the group that also holds rule engines and deductive classifiers."
+            }
+          },
+          "hints": [
+            "Sort each option into the syllabus's reasoning group or its machine learning group; a word in a name can mislead."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0012",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.4",
+      "syllabusRef": "§1.4",
+      "objectives": [
+        "AI-1.4.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "ai-technologies"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test uzmanı, akıllı bir bina denetleyicisinin 'yapay zekâ kullandığını' okuyor. Yapay zekâyı gerçekleştirmek için kullanılan teknolojilerle ilgili hangi ifade müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yapay zekâ tabanlı sistemler genellikle listelenen teknolojilerden birini veya birkaçını uygular."
+            },
+            {
+              "id": "b",
+              "text": "Yapay zekâ yalnızca makine öğrenimiyle gerçekleştirilir; bu yüzden içinde eğitilmiş bir model olmalıdır."
+            },
+            {
+              "id": "c",
+              "text": "Arama algoritmaları, makine öğrenimi tekniklerinin bir alt grubudur."
+            },
+            {
+              "id": "d",
+              "text": "Bulanık mantık ancak bir sinir ağıyla birleştirildiğinde yapay zekâ sayılır."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat bulanık mantığı, arama algoritmalarını, akıl yürütme tekniklerini ve makine öğrenimi tekniklerini yapay zekâyı gerçekleştirmekte kullanılan teknolojiler olarak sayar ve yapay zekâ tabanlı sistemlerin genellikle bunlardan birini veya birkaçını uyguladığını belirtir.",
+            "byOption": {
+              "a": "Doğru. Müfredat listesini, yapay zekâ tabanlı sistemlerin genellikle bu teknolojilerden birini veya birkaçını uyguladığını belirterek kapatır; bu yüzden denetleyici bunlardan herhangi birine, tek başına ya da birlikte, dayanabilir.",
+              "b": "Yanlış. Bu, yapay zekâyı makine öğrenimiyle bir tutar. Müfredat bulanık mantığı, arama algoritmalarını ve akıl yürütme tekniklerini de yapay zekâyı gerçekleştirmekte kullanılan teknolojiler arasında sayar.",
+              "c": "Yanlış. Arama algoritmaları makine öğrenimi teknikleri altında değil, kendi başına bir grup olarak sayılır.",
+              "d": "Yanlış. Bulanık mantık, yapay zekâyı gerçekleştirmekte kullanılan bir teknoloji olarak kendi başına sayılır; müfredat onu sinir ağlarıyla birleştirme koşulu koymaz."
+            }
+          },
+          "hints": [
+            "Müfredat listesinin nasıl gruplandığını ve makine öğreniminin listedeki tek grup olup olmadığını kontrol edin."
+          ]
+        },
+        "en": {
+          "stem": "A tester reads that a smart building controller 'uses AI'. Which statement about the technologies used to implement AI is consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "AI-based systems typically implement one or more of the listed AI technologies."
+            },
+            {
+              "id": "b",
+              "text": "AI is implemented only through machine learning, so it must contain a trained model."
+            },
+            {
+              "id": "c",
+              "text": "Search algorithms are a sub-group of the machine learning techniques."
+            },
+            {
+              "id": "d",
+              "text": "Fuzzy logic counts as AI only when it is combined with a neural network."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus lists fuzzy logic, search algorithms, reasoning techniques and machine learning techniques as technologies used to implement AI, and notes that AI-based systems typically implement one or more of them.",
+            "byOption": {
+              "a": "Correct. The syllabus closes its list by stating that AI-based systems typically implement one or more of these technologies, so the controller could rely on any of them, alone or combined.",
+              "b": "Incorrect. This equates AI with machine learning. The syllabus also lists fuzzy logic, search algorithms and reasoning techniques as technologies used to implement AI.",
+              "c": "Incorrect. Search algorithms are listed as a group of their own, not under the machine learning techniques.",
+              "d": "Incorrect. Fuzzy logic is listed in its own right as a technology used to implement AI; the syllabus attaches no condition about combining it with neural networks."
+            }
+          },
+          "hints": [
+            "Check how the syllabus list is grouped, and whether machine learning is the only group in it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0013",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.5",
+      "syllabusRef": "§1.5",
+      "objectives": [
+        "AI-1.5.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "ai-development-frameworks",
+        "keras"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Python ile çalışan bir ekip, müfredatta adı geçen çerçeveler arasında seçim yapıyor. Keras hakkındaki hangi ifade müfredatla örtüşür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "TensorFlow ve CNTK üzerinde çalışabilen, yüksek seviyeli ve açık kaynak kodlu bir API'dir."
+            },
+            {
+              "id": "b",
+              "text": "Facebook'un işlettiği, Python ve C++ arayüzleri olan açık kaynaklı bir makine öğrenimi kütüphanesidir."
+            },
+            {
+              "id": "c",
+              "text": "Amazon'un Amazon Web Hizmetleri (AWS) için kullandığı bir derin öğrenme çerçevesidir."
+            },
+            {
+              "id": "d",
+              "text": "Google'ın ölçeklenebilir makine öğrenimi için veri akışı grafiklerine dayalı MÖ çerçevesidir."
+            }
+          ],
+          "rationale": {
+            "summary": "Keras, Python ile yazılmış, TensorFlow ve CNTK üzerinde çalışabilen yüksek seviyeli, açık kaynaklı bir API'dir. Diğer tanımlar PyTorch'a (Facebook), Apache MxNet'e (Amazon, AWS) ve TensorFlow'a (Google) aittir.",
+            "byOption": {
+              "a": "Doğru. Müfredat Keras'ı Python dilinde yazılmış, TensorFlow ve CNTK üzerinde çalışabilen yüksek seviyeli, açık kaynaklı bir API olarak tanımlar.",
+              "b": "Yanlış. Bu, müfredatın PyTorch tanımıdır; müfredat PyTorch'u görüntü işleme ve doğal dil işleme uygulayan uygulamalarla da ilişkilendirir.",
+              "c": "Yanlış. Bu, müfredatın Amazon ile ilişkilendirdiği açık kaynaklı derin öğrenme çerçevesi Apache MxNet'i anlatır.",
+              "d": "Yanlış. Bu, Google'ın sağladığı TensorFlow'u anlatır. Keras TensorFlow üzerinde çalışabilir, ancak TensorFlow'un kendisi değildir."
+            }
+          },
+          "hints": [
+            "Müfredatın her çerçeveyi, varsa, hangi sağlayıcıyla ilişkilendirdiğini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A team that works in Python is choosing between frameworks named in the syllabus. Which statement about Keras matches the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is a high-level open-source API that can run on top of TensorFlow and CNTK."
+            },
+            {
+              "id": "b",
+              "text": "It is an open-source ML library operated by Facebook, with Python and C++ interfaces."
+            },
+            {
+              "id": "c",
+              "text": "It is a deep learning framework used by Amazon for Amazon Web Services (AWS)."
+            },
+            {
+              "id": "d",
+              "text": "It is Google's ML framework based on data flow graphs for scalable machine learning."
+            }
+          ],
+          "rationale": {
+            "summary": "Keras is a high-level open-source API written in Python that can run on top of TensorFlow and CNTK. The other descriptions belong to PyTorch (Facebook), Apache MxNet (Amazon, AWS) and TensorFlow (Google).",
+            "byOption": {
+              "a": "Correct. The syllabus describes Keras as a high-level open-source API written in Python, capable of running on top of TensorFlow and CNTK.",
+              "b": "Incorrect. This is the syllabus's description of PyTorch, which it also associates with apps applying image processing and natural language processing.",
+              "c": "Incorrect. This describes Apache MxNet, the open-source deep learning framework the syllabus associates with Amazon.",
+              "d": "Incorrect. This describes TensorFlow, provided by Google. Keras can run on top of TensorFlow, but it is not TensorFlow itself."
+            }
+          },
+          "hints": [
+            "Recall which provider, if any, the syllabus links to each framework."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0014",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.5",
+      "syllabusRef": "§1.5",
+      "objectives": [
+        "AI-1.5.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "ai-development-frameworks"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredata göre aşağıdakilerden hangisi, yapay zekâ geliştirme çerçevelerinin (AI development framework) desteklediği bir faaliyettir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hizmet düzeyi sözleşmesi kapsamında %99,99 gibi bir hizmet çalışma süresini garanti etmek"
+            },
+            {
+              "id": "b",
+              "text": "Modelleri CPU, GPU veya Cloud TPU gibi işlemcilerde çalışacak şekilde derlemek"
+            },
+            {
+              "id": "c",
+              "text": "Bir modelin ISO 26262 gibi düzenleyici bir standarda uyduğunu sertifikalandırmak"
+            },
+            {
+              "id": "d",
+              "text": "Uç cihazlarda yapay zekâ için entegre devreler üretmek"
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ geliştirme çerçeveleri veri hazırlığı, algoritma seçimi ve modellerin CPU, GPU veya Cloud TPU gibi işlemcilerde çalışacak şekilde derlenmesi gibi faaliyetleri destekler. Çerçeve seçimi, kullanılan programlama diline ve kullanım kolaylığına da bağlı olabilir.",
+            "byOption": {
+              "a": "Yanlış. Çalışma süresi taahhütleri, bir geliştirme çerçevesinin desteklediği faaliyetlere değil, hizmet olarak yapay zekâ sözleşmesinin hizmet düzeyi sözleşmesine (SLA) aittir.",
+              "b": "Doğru. Müfredata göre çerçeveler veri hazırlığı, algoritma seçimi ve modellerin CPU, GPU veya Cloud TPU gibi çeşitli işlemcilerde çalışacak şekilde derlenmesi gibi faaliyetleri destekler.",
+              "c": "Yanlış. ISO 26262 gibi düzenleyici standartlara uyum, emniyetle ilgili sistemleri ilgilendirir ve mevzuat ya da sözleşmeyle zorunlu kılınır; bir geliştirme çerçevesinin sağladığı bir şey değildir.",
+              "d": "Yanlış. ASIC gibi özel olarak yapılmış entegre devreler, donanım sağlayıcılarının ürettiği yapay zekâya özgü donanımlardır. Çerçeveler modelleri işlemcilerde çalışacak şekilde derleyebilir; işlemci üretmez."
+            }
+          },
+          "hints": [
+            "Bir hizmet için sözleşme yapmaktan ya da donanım üretmekten farklı olarak, bir model oluşturmanın içerdiği işi düşünün."
+          ]
+        },
+        "en": {
+          "stem": "According to the syllabus, which of the following is an activity that AI development frameworks support?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Guaranteeing a service uptime such as 99.99% under a service-level agreement"
+            },
+            {
+              "id": "b",
+              "text": "Compiling models to run on processors such as CPUs, GPUs or Cloud TPUs"
+            },
+            {
+              "id": "c",
+              "text": "Certifying that a model complies with a regulatory standard such as ISO 26262"
+            },
+            {
+              "id": "d",
+              "text": "Manufacturing integrated circuits for AI on edge devices"
+            }
+          ],
+          "rationale": {
+            "summary": "AI development frameworks support activities such as data preparation, algorithm selection and compiling models to run on processors such as CPUs, GPUs or Cloud TPUs. The choice of framework may also depend on the programming language used and its ease of use.",
+            "byOption": {
+              "a": "Incorrect. Uptime commitments belong to the service-level agreement of an AI as a Service contract, not to the activities a development framework supports.",
+              "b": "Correct. The syllabus states that frameworks support activities such as data preparation, algorithm selection and compilation of models to run on various processors, such as CPUs, GPUs or Cloud TPUs.",
+              "c": "Incorrect. Compliance with regulatory standards such as ISO 26262 concerns safety-related systems and is made mandatory by legislation or contract; it is not something a development framework provides.",
+              "d": "Incorrect. Purpose-built integrated circuits such as ASICs are AI-specific hardware, produced by hardware providers. Frameworks can compile models to run on processors; they do not manufacture them."
+            }
+          },
+          "hints": [
+            "Think of the work involved in building a model, as opposed to contracting for a service or producing hardware."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0015",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.5",
+      "syllabusRef": "§1.5",
+      "objectives": [
+        "AI-1.5.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-development-frameworks",
+        "aiaas",
+        "ai-hardware"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredat aşağıdakilerden hangisini, hizmet olarak yapay zekâ (AIaaS) ürünü ya da yapay zekâ donanımı olarak değil, bir yapay zekâ geliştirme ÇERÇEVESİ olarak anar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "IBM Watson Assistant"
+            },
+            {
+              "id": "b",
+              "text": "IBM Watson Studio"
+            },
+            {
+              "id": "c",
+              "text": "Google Edge TPU"
+            },
+            {
+              "id": "d",
+              "text": "Amazon CodeGuru"
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat IBM Watson Studio'yu bir geliştirme çerçevesi, yani yapay zekâ çözümlerinin geliştirilmesini destekleyen bir araç takımı olarak sayar. Adı benzeyen IBM Watson Assistant bir AIaaS sohbet robotu, Amazon CodeGuru başka bir AIaaS örneği, Edge TPU ise Google'ın bir ASIC'idir.",
+            "byOption": {
+              "a": "Yanlış. IBM Watson Assistant, müfredatın AIaaS örneklerinden biridir: aylık aktif kullanıcı sayısına göre fiyatlandırılan bir yapay zekâ sohbet robotu.",
+              "b": "Doğru. Müfredat IBM Watson Studio'yu popüler geliştirme çerçeveleri arasında, yapay zekâ çözümlerinin geliştirilmesini destekleyen bir araç takımı olarak sayar.",
+              "c": "Yanlış. Edge TPU bir yapay zekâ donanımıdır: Google'ın bireysel cihazlarda yapay zekâ çalıştırmak için tasarladığı, özel olarak yapılmış bir ASIC.",
+              "d": "Yanlış. Amazon CodeGuru, müfredatın AIaaS örneklerinden biridir: makine öğrenimi Java kodunu gözden geçirerek geliştiricilere kod kalitesini iyileştirme önerileri sunar ve analiz edilen kaynak kodu satır sayısına göre fiyatlandırılır."
+            }
+          },
+          "hints": [
+            "Her adı müfredatta geçtiği bölüme yerleştirin: çerçeveler, donanım ya da AIaaS örnekleri."
+          ]
+        },
+        "en": {
+          "stem": "Which of the following does the syllabus name as an AI development FRAMEWORK, rather than as an AI as a Service offering or as AI hardware?",
+          "options": [
+            {
+              "id": "a",
+              "text": "IBM Watson Assistant"
+            },
+            {
+              "id": "b",
+              "text": "IBM Watson Studio"
+            },
+            {
+              "id": "c",
+              "text": "Google Edge TPU"
+            },
+            {
+              "id": "d",
+              "text": "Amazon CodeGuru"
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus lists IBM Watson Studio as a development framework: a suite of tools that support the development of AI solutions. The similarly named IBM Watson Assistant is an AIaaS chatbot, Amazon CodeGuru is another AIaaS example, and the Edge TPU is a Google ASIC.",
+            "byOption": {
+              "a": "Incorrect. IBM Watson Assistant is one of the syllabus's AIaaS examples: an AI chatbot priced according to the number of monthly active users.",
+              "b": "Correct. The syllabus lists IBM Watson Studio among the popular development frameworks, as a suite of tools that support the development of AI solutions.",
+              "c": "Incorrect. The Edge TPU is AI hardware: a purpose-built ASIC that Google designed to run AI on individual devices.",
+              "d": "Incorrect. Amazon CodeGuru is one of the syllabus's AIaaS examples: it reviews ML Java code and gives developers recommendations for improving code quality, priced by the number of lines of source code analysed."
+            }
+          },
+          "hints": [
+            "Sort each name into the part of the syllabus it comes from: frameworks, hardware, or AIaaS examples."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0016",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.6",
+      "syllabusRef": "§1.6",
+      "objectives": [
+        "AI-1.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-hardware",
+        "gpu",
+        "cpu"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, makine öğrenimi modelini GPU üzerinde eğitmenin, saat hızı daha yüksek bir sunucu CPU'su üzerinde eğitmekten çok daha hızlı olduğunu fark ediyor. Müfredatın EN İYİ desteklediği açıklama hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "GPU'lar makine öğreniminin ihtiyaç duyduğu yüksek hassasiyetli 32 bit aritmetiği sağlar; CPU'lar 8 bitle sınırlıdır."
+            },
+            {
+              "id": "b",
+              "text": "GPU'lar, makine öğrenimine uygun olan yoğun paralel ve basit işleme için yapılmış binlerce çekirdeğe sahiptir."
+            },
+            {
+              "id": "c",
+              "text": "GPU'lar çekirdek başına CPU'lardan daha karmaşık işlemleri destekler ve makine öğrenimi eğitimi buna ihtiyaç duyar."
+            },
+            {
+              "id": "d",
+              "text": "CPU'lar matris çarpımı yapamaz; bu yüzden makine öğrenimi için bunu yazılımla taklit etmek zorundadır."
+            }
+          ],
+          "rationale": {
+            "summary": "Makine öğrenimi düşük hassasiyetli aritmetikten, büyük veri yapılarıyla çalışabilmekten ve yoğun paralel işlemeden yararlanır. CPU'lar karmaşık işlemler için yapılmış birkaç çekirdek, GPU'lar ise yoğun paralel ve nispeten basit işleme için binlerce çekirdek sunar. Bu yüzden CPU'ların saat hızı genellikle daha yüksek olsa da GPU'lar makine öğreniminde genellikle daha iyi performans gösterir.",
+            "byOption": {
+              "a": "Yanlış. Bu, hassasiyet konusunu tersine çevirir. Makine öğrenimi genellikle düşük hassasiyetli aritmetikten yararlanır: 32 bit yerine 8 bit, makine öğrenimi için genellikle yeterlidir.",
+              "b": "Doğru. Müfredata göre genel amaçlı CPU'lar makine öğreniminin genellikle ihtiyaç duymadığı karmaşık işlemleri destekler ve yalnızca birkaç çekirdek sunar; GPU'lar ise yoğun paralel ama nispeten basit işleme için tasarlanmış binlerce çekirdeğe sahiptir. Bu yüzden CPU'ların saat hızı genellikle daha yüksek olsa da GPU'lar makine öğreniminde genellikle CPU'lardan daha iyi performans gösterir.",
+              "c": "Yanlış. Bu, müfredatın CPU ve GPU karşılaştırmasını tersine çevirir. Karmaşık işlemleri destekleyen genel amaçlı CPU'lardır ve müfredata göre makine öğrenimi bu işlemlere genellikle ihtiyaç duymaz; GPU'ların binlerce çekirdeği ise yoğun paralel ama nispeten basit işleme için tasarlanmıştır.",
+              "d": "Yanlış. Müfredat, örneğin matris çarpımını desteklemek için büyük veri yapılarıyla çalışabilmeyi makine öğreniminin yararlandığı bir özellik olarak sayar; CPU'ların matris çarpımı yapamadığını söylemez. GPU'ların üstünlüğünü çekirdek sayısı ve yoğun paralel işlemeyle açıklar."
+            }
+          },
+          "hints": [
+            "Makine öğreniminin yararlandığı donanım özelliklerinden hangisini GPU, CPU'dan daha iyi sağlar?"
+          ]
+        },
+        "en": {
+          "stem": "A team notices that training its ML model on a GPU is much faster than on a server CPU with a higher clock speed. Which explanation is BEST supported by the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "GPUs provide the high-precision 32-bit arithmetic that ML needs, while CPUs are limited to 8 bits."
+            },
+            {
+              "id": "b",
+              "text": "GPUs have thousands of cores built for massively parallel simple processing, which suits ML."
+            },
+            {
+              "id": "c",
+              "text": "GPUs support more complex operations per core than CPUs, which ML training needs."
+            },
+            {
+              "id": "d",
+              "text": "CPUs cannot perform matrix multiplication, so they must emulate it in software for ML work."
+            }
+          ],
+          "rationale": {
+            "summary": "ML benefits from low-precision arithmetic, the ability to work with large data structures and massively parallel processing. CPUs offer a few cores built for complex operations; GPUs offer thousands of cores for massively parallel, relatively simple processing. That is why GPUs typically outperform CPUs for ML even though CPUs typically have faster clock speeds.",
+            "byOption": {
+              "a": "Incorrect. This reverses the precision point. ML typically benefits from low-precision arithmetic: 8 bits instead of 32 is usually all that ML needs.",
+              "b": "Correct. The syllabus explains that general-purpose CPUs support complex operations that ML does not typically need and provide only a few cores, whereas GPUs have thousands of cores designed for massively parallel but relatively simple processing. So GPUs typically outperform CPUs for ML, even though CPUs typically have faster clock speeds.",
+              "c": "Incorrect. This reverses the syllabus's CPU and GPU comparison. It is general-purpose CPUs that support complex operations, and the syllabus says ML does not typically need them; the thousands of GPU cores are designed for massively parallel but relatively simple processing.",
+              "d": "Incorrect. The syllabus lists the ability to work with large data structures, for example to support matrix multiplication, as an attribute ML benefits from; it does not say CPUs cannot multiply matrices. It explains the GPU advantage by core count and massively parallel processing."
+            }
+          },
+          "hints": [
+            "Which of the hardware attributes that ML benefits from does a GPU provide better than a CPU?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0017",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.6",
+      "syllabusRef": "§1.6",
+      "objectives": [
+        "AI-1.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-hardware",
+        "training",
+        "deployment"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir konuşma tanıma modeli, internet bağlantısı olmayan yeraltı madenlerinde kullanılan el cihazlarında çalışmak zorunda. Modeli eğitmek, cihazların sahip olduğundan çok daha fazla hesaplama gücü gerektiriyor. Müfredat bu durumda hangi yaklaşımı yaygın olarak tanımlar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modeli bulutta eğitmek, sonra eğitilmiş modeli el cihazlarında çalışacak şekilde dağıtmak."
+            },
+            {
+              "id": "b",
+              "text": "Modeli el cihazlarında eğitmek; çünkü bir model eğitildiği donanımda çalışmak zorundadır."
+            },
+            {
+              "id": "c",
+              "text": "Modeli bulutta tutmak ve her ses kaydını ona hizmet olarak yapay zekâ isteği olarak göndermek."
+            },
+            {
+              "id": "d",
+              "text": "Küçük cihazlarda eğitim için yerleşik standart olan nöromorfik işlemcileri beklemek."
+            }
+          ],
+          "rationale": {
+            "summary": "Bir modeli eğitmek ve çalıştırmak farklı donanımlarda yapılabilir. Eğitim bulut bilişim gücü gerektirebilir; eğitilmiş model ise mütevazı bir cihazda çalışabilir. İnternete bağlı olmayan bir cihaz için yaygın yaklaşım, modeli bulutta eğitip sonra cihaza dağıtmaktır.",
+            "byOption": {
+              "a": "Doğru. Müfredat, konuşma tanıma yapan bir modelin, eğitilmesi için bulut bilişimin gücü gerekse de düşük seviyeli bir akıllı telefonda çalışabileceğini; cihaz internete bağlı değilse yaygın yaklaşımın modeli bulutta eğitip sonra cihaza dağıtmak olduğunu belirtir.",
+              "b": "Yanlış. Eğitim ve çalıştırma farklı donanımlarda yapılabilir. Müfredatın kendi örneği, bulut bilişim gücüyle eğitilip düşük seviyeli bir akıllı telefonda çalışan bir modeldir.",
+              "c": "Yanlış. AIaaS bir makine öğrenimi modeline web üzerinden erişim sağlar; bu da cihazlarda bulunmayan bir bağlantı gerektirir. Bağlantısız değil, bağlı sistemlere uygundur.",
+              "d": "Yanlış. von Neumann mimarisi yerine beyin nöronlarını kabaca taklit eden nöromorfik işlemciler Nisan 2021 itibarıyla hâlâ geliştirilme aşamasındaydı; yerleşik bir standart değildir."
+            }
+          },
+          "hints": [
+            "Modeli eğitmek için gereken donanımı onu çalıştırmak için gerekenden ayırın ve bağlantı olmamasını hesaba katın."
+          ]
+        },
+        "en": {
+          "stem": "A speech recognition model must run on handheld devices used in underground mines, where there is no internet connection. Training the model needs far more computing power than the devices have. Which approach does the syllabus describe as common in this situation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Train the model in the cloud, then deploy the trained model to run on the handheld devices."
+            },
+            {
+              "id": "b",
+              "text": "Train the model on the handheld devices, because a model must run on the hardware it was trained on."
+            },
+            {
+              "id": "c",
+              "text": "Keep the model in the cloud and send each recording to it as an AI as a Service request."
+            },
+            {
+              "id": "d",
+              "text": "Wait for neuromorphic processors, the established standard for training on small devices."
+            }
+          ],
+          "rationale": {
+            "summary": "Training and running a model can happen on different hardware. Training may need cloud computing power, while the trained model can run on a modest device. For a device that is not connected to the internet, a common approach is to train in the cloud and then deploy the model to the device.",
+            "byOption": {
+              "a": "Correct. The syllabus notes that a speech recognition model may run on a low-end smartphone although cloud computing power may be needed to train it, and that when the host device is not connected to the internet a common approach is to train the model in the cloud and then deploy it to the device.",
+              "b": "Incorrect. Training and running can use different hardware. The syllabus's own example is a model trained with cloud computing power and run on a low-end smartphone.",
+              "c": "Incorrect. AIaaS provides access to an ML model over the web, which needs a connection the devices do not have. It suits connected systems, not offline ones.",
+              "d": "Incorrect. Neuromorphic processors, which loosely mimic brain neurons instead of using the von Neumann architecture, were still under development as of April 2021; they are not an established standard."
+            }
+          },
+          "hints": [
+            "Separate the hardware needed to train the model from the hardware needed to run it, and take the missing connection into account."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0018",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.6",
+      "syllabusRef": "§1.6",
+      "objectives": [
+        "AI-1.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "ai-hardware",
+        "edge-computing",
+        "soc"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir araç üreticisi, karmaşık kamera tabanlı görüntü işlemeyi düşük güç tüketimiyle araç içinde yapacak yerleşik bir işlem birimine ihtiyaç duyuyor. Modeller başka bir yerde eğitilecek. Müfredat bunun için hangi donanım seçimini EN UYGUN olarak sunar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Saat hızı yüksek olan ve her çekirdekte karmaşık işlemleri destekleyen genel amaçlı bir CPU"
+            },
+            {
+              "id": "b",
+              "text": "Araç içinde, Mobileye EyeQ ailesi gibi yapay zekâya özgü bir tümleşik sistem çipi (SoC)"
+            },
+            {
+              "id": "c",
+              "text": "Araç içi yapay zekâ için şimdiden yerleşik seçim olan bir nöromorfik işlemci"
+            },
+            {
+              "id": "d",
+              "text": "Her görüntü için araçtan erişilen, Google Cloud üzerindeki Cloud TPU'lar"
+            }
+          ],
+          "rationale": {
+            "summary": "Çoklu çekirdek, özel veri yönetimi ve bellek içi işleme gibi özelliklere sahip ASIC ve SoC gibi yapay zekâya özgü donanımlar, model bulutta eğitilirken uç bilişim için en uygun olanlardır. Mobileye'ın EyeQ SoC ailesi, müfredatın araçlar için düşük güçlü görüntü işleme örneğidir.",
+            "byOption": {
+              "a": "Yanlış. Genel amaçlı CPU'lar makine öğreniminin genellikle ihtiyaç duymadığı karmaşık işlemleri destekler ve yalnızca birkaç çekirdek sunar; bu yüzden mimarileri makine öğrenimi modellerini çalıştırmak için daha az verimlidir. Yüksek saat hızı bunu telafi etmez.",
+              "b": "Doğru. Müfredat ASIC ve SoC gibi yapay zekâya özgü donanımları, eğitim bulutta yapılırken uç bilişim (edge computing) için en uygun seçenek olarak tanımlar ve Mobileye'ın EyeQ SoC ailesini, araçlarda kullanım için düşük güç tüketimiyle karmaşık ve hesaplama yoğun görüntü işlemeyi destekleyen bir örnek olarak verir.",
+              "c": "Yanlış. von Neumann mimarisi yerine beyin nöronlarını kabaca taklit eden nöromorfik işlemciler Nisan 2021 itibarıyla hâlâ geliştirilme aşamasındaydı; yerleşik bir seçim değildi.",
+              "d": "Yanlış. Cloud TPU'lara Google Cloud üzerinden erişilir; bu, işlemeyi aracın dışına taşır ve bir bağlantıya bağımlı kılar. Müfredat bireysel cihazlarda yapay zekâ çalıştırmak için bunun yerine Google'ın Edge TPU'su gibi özel olarak yapılmış donanımları anar."
+            }
+          },
+          "hints": [
+            "İşlemenin nerede yapılması gerekiyor ve bu, donanıma hangi kısıtları getiriyor?"
+          ]
+        },
+        "en": {
+          "stem": "A vehicle manufacturer needs on-board processing for complex camera-based vision, running in the car with low power consumption. Its models will be trained elsewhere. Which hardware choice does the syllabus present as MOST suitable for this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A general-purpose CPU with a high clock speed and support for complex operations on each core"
+            },
+            {
+              "id": "b",
+              "text": "An AI-specific System on a Chip, such as the Mobileye EyeQ family, in the vehicle"
+            },
+            {
+              "id": "c",
+              "text": "A neuromorphic processor, already the established choice for in-vehicle AI"
+            },
+            {
+              "id": "d",
+              "text": "Cloud TPUs on Google Cloud, accessed from the vehicle for each image"
+            }
+          ],
+          "rationale": {
+            "summary": "AI-specific hardware such as ASICs and SoCs, with features such as multiple cores, special data management and in-memory processing, is most suitable for edge computing, while the model is trained in the cloud. Mobileye's EyeQ SoC family is the syllabus's example of low-power vision processing for vehicles.",
+            "byOption": {
+              "a": "Incorrect. General-purpose CPUs support complex operations that ML does not typically need and provide only a few cores, so their architecture is less efficient for running ML models; a high clock speed does not make up for this.",
+              "b": "Correct. The syllabus describes AI-specific hardware such as ASICs and SoCs as most suitable for edge computing, with training done in the cloud, and names Mobileye's EyeQ family of SoC devices as supporting complex, computationally intense vision processing with low power consumption for use in vehicles.",
+              "c": "Incorrect. Neuromorphic processors, which loosely mimic brain neurons instead of using the von Neumann architecture, were still under development as of April 2021, not an established choice.",
+              "d": "Incorrect. Cloud TPUs are accessed on Google Cloud, which moves the processing off the vehicle and makes it depend on a connection. For running AI on individual devices, the syllabus names purpose-built hardware such as Google's Edge TPU instead."
+            }
+          },
+          "hints": [
+            "Where does the processing have to happen, and what constraints does that place on the hardware?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0019",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.7",
+      "syllabusRef": "§1.7.1",
+      "objectives": [
+        "AI-1.7.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "aiaas",
+        "sla"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir şirket, kullanmayı planladığı bulut tabanlı bir görüntü tanıma hizmetinin sözleşmesini gözden geçiriyor. Böyle bir AIaaS sözleşmesindeki hizmet düzeyi sözleşmesinin (SLA) aşağıdakilerden hangisini tanımlaması EN OLASIDIR?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modelin tahminlerinin ulaşması gereken asgari doğruluğu"
+            },
+            {
+              "id": "b",
+              "text": "Hizmetin çalışma süresini ve hataları düzeltme yanıt süresini"
+            },
+            {
+              "id": "c",
+              "text": "Modelin yanlış tahminlerinden doğan kayıplar için tam sorumluluğu"
+            },
+            {
+              "id": "d",
+              "text": "Model için kullanılan eğitim veri setini ve veri hazırlığı adımlarını"
+            }
+          ],
+          "rationale": {
+            "summary": "AIaaS sözleşmeleri SaaS sözleşmelerine benzer. SLA'ları genellikle çalışma süresi ve hataları düzeltme yanıt süresi gibi erişilebilirlik ve güvenlik konularını kapsar; ancak doğruluk gibi makine öğrenimi fonksiyonel performans metriklerini nadiren tanımlar ve sorumluluk genellikle ödenen ücretlerle sınırlıdır.",
+            "byOption": {
+              "a": "Yanlış. Müfredat, AIaaS SLA'larının doğruluk gibi makine öğrenimi fonksiyonel performans metriklerini erişilebilirliği tanımladıkları biçimde nadiren tanımladığını belirtir. Doğruluğu kontrol etmek, genellikle ücretsiz deneme süresinde, tüketiciye kalır.",
+              "b": "Doğru. AIaaS genellikle yapay zekâ içermeyen bulut tabanlı SaaS'a benzer sözleşmelerle sunulur; bunların SLA'sı erişilebilirlik ve güvenlik taahhütlerini tanımlar: genellikle hizmetin çalışma süresi (örneğin %99,99) ve hataları düzeltme yanıt süresi.",
+              "c": "Yanlış. Çoğu AIaaS sözleşmesi sınırlı sorumluluk sağlar: tutturulamayan erişilebilirlik ya da yanıt süreleri için verilen krediler dışında sorumluluk ödenen ücretleri aşmaz. Bu yüzden AIaaS'a bağımlı sistemler genellikle nispeten düşük riskli uygulamalarla sınırlıdır.",
+              "d": "Yanlış. Eğitim verisi ve veri hazırlığı hakkındaki bilgi, müfredatın hizmette eksik olabileceğini belirttiği belgelendirme ve şeffaflık konusudur; bir SLA'nın tipik olarak tanımladığı şey değildir. Ücretsiz deneme süresi bu şeffaflık eksikliğini kapatmaya yardımcı olur."
+            }
+          },
+          "hints": [
+            "AIaaS sözleşmeleri sıradan bulut yazılım hizmeti sözleşmelerini örnek alır; bunlar genellikle neyi garanti eder?"
+          ]
+        },
+        "en": {
+          "stem": "A company is going through the contract for a cloud-based image recognition service it plans to use. Which of the following is the service-level agreement (SLA) of such an AIaaS contract MOST likely to define?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A minimum accuracy that the model's predictions must reach"
+            },
+            {
+              "id": "b",
+              "text": "An uptime for the service and a response time for fixing defects"
+            },
+            {
+              "id": "c",
+              "text": "Full liability for losses caused by incorrect predictions of the model"
+            },
+            {
+              "id": "d",
+              "text": "The training dataset and the data preparation steps used for the model"
+            }
+          ],
+          "rationale": {
+            "summary": "AIaaS contracts resemble SaaS contracts. Their SLAs typically cover availability and security, such as uptime and the response time to fix defects, but rarely define ML functional performance metrics such as accuracy, and liability is usually limited to the fees paid.",
+            "byOption": {
+              "a": "Incorrect. The syllabus notes that AIaaS SLAs rarely define ML functional performance metrics such as accuracy in the way they define availability. Checking accuracy is left to the consumer, typically during the free trial period.",
+              "b": "Correct. AIaaS is typically provided under contracts similar to those for non-AI cloud-based SaaS, whose SLA defines availability and security commitments: typically an uptime for the service (e.g. 99.99%) and a response time to fix defects.",
+              "c": "Incorrect. Most AIaaS contracts provide limited liability: apart from credits for missed availability or response times, liability does not go beyond the fees paid. That is why AIaaS-dependent systems are typically limited to relatively low-risk applications.",
+              "d": "Incorrect. Information about the training data and data preparation is a matter of documentation and transparency, which the syllabus says the service may lack; it is not what an SLA typically defines. The free trial helps cover that lack of transparency."
+            }
+          },
+          "hints": [
+            "AIaaS contracts are modelled on contracts for ordinary cloud software services; what do those typically guarantee?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0020",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.7",
+      "syllabusRef": "§1.7.1",
+      "objectives": [
+        "AI-1.7.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "aiaas",
+        "liability",
+        "risk"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir hastane, acil triyaj sistemini üçüncü taraf bir AIaaS modeli üzerine kurmayı düşünüyor; hizmet erişilemez hâle gelirse triyaj duracak. Tipik AIaaS sözleşmelerine göre EN İLGİLİ endişe hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sorumluluk genellikle ödenen ücretlerle sınırlıdır; bu da AIaaS'ı nispeten düşük riskli uygulamalarla sınırlar."
+            },
+            {
+              "id": "b",
+              "text": "Hastane modeli kullanmadan önce test edemez; çünkü AIaaS hizmeti deneme imkânı sunmaz."
+            },
+            {
+              "id": "c",
+              "text": "AIaaS kurum içi yapay zekâyla birleştirilemez; bu yüzden triyaj sisteminin tamamı hizmet olarak çalışmak zorundadır."
+            },
+            {
+              "id": "d",
+              "text": "AIaaS aktif kullanıcı başına ücretlendirilir; bu yüzden hasta sayısı her arttığında maliyetler keskin biçimde yükselir."
+            }
+          ],
+          "rationale": {
+            "summary": "Çoğu AIaaS sözleşmesi tutturulamayan taahhütler için hizmet kredisi verir, bunun dışında sorumluluğu ödenen ücretlerle sınırlar. Sonuç olarak AIaaS'a bağımlı sistemler genellikle nispeten düşük riskli uygulamalarla sınırlıdır; hizmet erişilemez olduğunda duran bir triyaj sistemi böyle bir uygulama değildir.",
+            "byOption": {
+              "a": "Doğru. Hizmet kredileri dışında çoğu AIaaS sözleşmesi sorumluluğu ödenen ücretlerle sınırlar; bu yüzden AIaaS'a bağımlı yapay zekâ tabanlı sistemler genellikle hizmet kaybının çok zararlı olmayacağı nispeten düşük riskli uygulamalarla sınırlıdır. Acil triyaj bunun tam tersidir.",
+              "b": "Yanlış. AIaaS hizmetleri çoğunlukla bir kabul dönemi yerine başlangıçta ücretsiz bir deneme süresiyle gelir; bu sürede tüketicinin işlevselliği ve doğruluk gibi performansı test etmesi beklenir. Test mümkündür; sözleşmeden doğan risk ise yerinde kalır.",
+              "c": "Yanlış. Müfredat, yapay zekâ işlevselliğinin bir kısmının sistem içinden, bir kısmının hizmet olarak sağlandığı hibrit (hybrid) bir yaklaşıma açıkça izin verir.",
+              "d": "Yanlış. Fiyatlandırma hizmete göre değişir: müfredat örnekleri aylık aktif kullanıcıya, işlenen sayfaya, analiz edilen kod satırına ya da arama birimine göre fiyatlandırılır ve AIaaS çoğunlukla abonelikle ödenir. Hizmet kaybının tehlikeli olduğu bir sistemde fiyatlandırma ana risk değildir."
+            }
+          },
+          "hints": [
+            "Acil bir durumda hizmet çökerse, tipik bir sözleşmeye göre hastanenin durumu ne olur?"
+          ]
+        },
+        "en": {
+          "stem": "A hospital considers building its emergency triage system on a third-party AIaaS model, so that triage would stop if the service became unavailable. Based on typical AIaaS contracts, which concern is MOST relevant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Liability is typically capped at the fees paid, which limits AIaaS to relatively low-risk applications."
+            },
+            {
+              "id": "b",
+              "text": "The hospital cannot test the model before use, because AIaaS offers no period for trying out the service."
+            },
+            {
+              "id": "c",
+              "text": "AIaaS cannot be combined with in-house AI, so the whole triage system would have to run as a service."
+            },
+            {
+              "id": "d",
+              "text": "AIaaS is paid per active user, so costs would rise sharply whenever the number of patients increases."
+            }
+          ],
+          "rationale": {
+            "summary": "Most AIaaS contracts offer service credits for missed commitments and otherwise limit liability to the fees paid. As a result, systems that depend on AIaaS are typically limited to relatively low-risk applications, and a triage system that stops when the service is unavailable is not one of them.",
+            "byOption": {
+              "a": "Correct. Apart from service credits, most AIaaS contracts limit liability to the fees paid, so AI-based systems that depend on AIaaS are typically limited to relatively low-risk applications, where loss of service would not be too damaging. Emergency triage is the opposite case.",
+              "b": "Incorrect. AIaaS services often come with an initial free trial period in lieu of an acceptance period, during which the consumer is expected to test functionality and performance such as accuracy. Testing is possible; the contractual risk remains.",
+              "c": "Incorrect. The syllabus explicitly allows a hybrid approach, in which some AI functionality is provided from within the system and some as a service.",
+              "d": "Incorrect. Pricing varies by service: the syllabus examples are priced by monthly active users, pages processed, lines of code analysed or search units, and AIaaS is often paid on a subscription basis. Pricing is not the main risk for a system where loss of service is dangerous."
+            }
+          },
+          "hints": [
+            "What position does the hospital have under a typical contract if the service goes down during an emergency?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0021",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.7",
+      "syllabusRef": "§1.7",
+      "objectives": [
+        "AI-1.7.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "aiaas",
+        "benefits",
+        "free-trial"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Makine öğrenimi uzmanlığı az olan ve büyük bir veri seti bulunmayan bir girişim, üçüncü taraf bir AIaaS hizmeti kullanarak konuşma tanıma eklemeyi planlıyor. Aşağıdaki ifadelerden HANGİ İKİSİ müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kendi yapay zekâ hizmetlerini oluşturacak kaynak ve uzmanlığı olmasa da yapay zekâ uygulayabilir."
+            },
+            {
+              "id": "b",
+              "text": "Sağlayıcının modeli büyük olasılıkla girişimin sahip olduğundan daha büyük ve çeşitli veriyle eğitilmiştir."
+            },
+            {
+              "id": "c",
+              "text": "Ücretsiz deneme süresi, girişimin hizmetin doğruluğunu kendisinin test etmesi gereğini ortadan kaldırır."
+            },
+            {
+              "id": "d",
+              "text": "Hizmet, modelinin nasıl eğitildiği ve nasıl tahmin ürettiği konusunda tamamen şeffaf olacaktır."
+            },
+            {
+              "id": "e",
+              "text": "Yapay zekânın tamamını ya hizmetten almak ya da tamamen kurum içinde geliştirmek zorundadır."
+            }
+          ],
+          "rationale": {
+            "summary": "AIaaS, kurumların kendi hizmetlerini oluşturacak kaynak ve uzmanlık olmadan da yapay zekâ uygulamasını sağlar ve modellerinin yeni girenlerin sahip olduğundan daha büyük ve çeşitli veriyle eğitilmiş olması daha olasıdır. Hizmette şeffaflık eksik olabileceği için tüketicinin hizmeti, genellikle ücretsiz deneme süresinde, yine de test etmesi gerekir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre üçüncü taraf yapay zekâ hizmetleri, kendi yapay zekâ hizmetlerini oluşturacak yeterli kaynak ve uzmanlığa sahip olmayan bireylerin ve kurumların da bulut tabanlı hizmetlerle yapay zekâ uygulamasına olanak tanır.",
+              "b": "Doğru. Üçüncü taraf bir hizmetin parçası olarak sunulan makine öğrenimi modellerinin, yapay zekâ pazarına yeni girenler gibi birçok paydaşın kolayca erişebileceğinden daha büyük ve daha çeşitli bir eğitim veri setiyle eğitilmiş olması daha olasıdır.",
+              "c": "Yanlış. Ücretsiz deneme süresi bir kabul döneminin yerini tutar: bu sürede tüketicinin, hizmetin işlevsellik ve doğruluk gibi performans açısından ihtiyaçlarını karşılayıp karşılamadığını test etmesi beklenir. Deneme süresi testin yerine geçmez; testin yapıldığı zamandır.",
+              "d": "Yanlış. Müfredat, sunulan hizmette şeffaflık eksikliği olabileceğine dikkat çeker; deneme süresindeki test genellikle bu eksikliği kapatmak için gereklidir.",
+              "e": "Yanlış. Yapay zekâ işlevselliğinin bir kısmının sistem içinden, bir kısmının hizmet olarak sağlandığı hibrit bir yaklaşım da mümkündür."
+            }
+          },
+          "hints": [
+            "Girişimin başkasının modelinden kazandıklarını, hâlâ kendisinin yapması gerekenlerle karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "A start-up with little ML expertise and no large dataset plans to add speech recognition by using a third-party AIaaS offering. Which TWO statements are consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It can implement AI even without the resources and expertise to build its own AI services."
+            },
+            {
+              "id": "b",
+              "text": "The provider's model is likely trained on a larger, more diverse dataset than the start-up has."
+            },
+            {
+              "id": "c",
+              "text": "The free trial period removes the need for the start-up to test the service's accuracy itself."
+            },
+            {
+              "id": "d",
+              "text": "The service will be fully transparent about how its model was trained and how it predicts."
+            },
+            {
+              "id": "e",
+              "text": "It must choose between using the service for all of its AI and building all of it in-house."
+            }
+          ],
+          "rationale": {
+            "summary": "AIaaS lets organizations implement AI without the resources and expertise to build their own services, and its models are likely trained on larger, more diverse data than newcomers have. The consumer still has to test the service, typically during a free trial, because the service may lack transparency.",
+            "byOption": {
+              "a": "Correct. The syllabus states that third-party AI services allow individuals and organizations to implement AI using cloud-based services even when they have insufficient resources and expertise to build their own AI services.",
+              "b": "Correct. ML models provided as part of a third-party service are likely to have been trained on a larger, more diverse training dataset than is readily available to many stakeholders, such as those who have recently moved into the AI market.",
+              "c": "Incorrect. The free trial period replaces an acceptance period: during it the consumer is expected to test whether the service meets their needs in functionality and performance, such as accuracy. It is when the testing happens, not a substitute for it.",
+              "d": "Incorrect. The syllabus points to a possible lack of transparency in the provided service, and testing during the trial is generally needed to cover it.",
+              "e": "Incorrect. A hybrid approach is possible, in which some AI functionality is provided from within the system and some is provided as a service."
+            }
+          },
+          "hints": [
+            "Weigh what the start-up gains from someone else's model against what it still has to do itself."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0022",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.8",
+      "syllabusRef": "§1.8.2",
+      "objectives": [
+        "AI-1.8.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "pre-trained-model",
+        "transfer-learning"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekibin, çiçek fotoğraflarını türlerine göre sınıflandıran önceden eğitilmiş bir derin sinir ağı var. Ekip, ağaç yaprağı fotoğraflarını türlerine göre sınıflandıracak yeni bir sınıflandırıcı istiyor ve elinde mütevazı sayıda etiketlenmiş yaprak görüntüsü var. Müfredatın açıkladığı biçimiyle transfer öğrenmeyi (transfer learning) hangi yaklaşım anlatır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Temel öznitelikleri algılayan erken katmanları yeniden kullanıp son katmanları yaprak görüntüleriyle yeniden eğitmek"
+            },
+            {
+              "id": "b",
+              "text": "Uzmanlaşmış bilgiyi taşıyan son katmanları yeniden kullanmak ve erken katmanları yaprak görüntüleriyle yeniden eğitmek"
+            },
+            {
+              "id": "c",
+              "text": "Önceden eğitilmiş model bitkileri zaten tanıdığı için çiçek sınıflandırıcısını sisteme değiştirmeden gömmek"
+            },
+            {
+              "id": "d",
+              "text": "Önceden eğitilmiş ağı bırakıp 1000'den fazla kategori içeren ImageNet üzerinde yeni bir ağ eğitmek"
+            }
+          ],
+          "rationale": {
+            "summary": "Transfer öğrenme, önceden eğitilmiş bir modeli alıp ikinci, farklı bir gereksinimi yerine getirecek şekilde değiştirir. Derin bir sinir ağında erken katmanlar temel görevleri yerine getirir ve yeniden kullanılır; uzmanlaşmış son katmanlar ise yeni problemin verisiyle yeniden eğitilir.",
+            "byOption": {
+              "a": "Doğru. Derin sinir ağlarında transfer öğrenmede erken katmanlar genellikle temel görevleri (örneğin düz ve eğri çizgileri ayırt etmek) yerine getirir ve yeniden kullanılabilir; uzmanlaşmış görevleri yerine getiren son katmanlar ise yeni gereksinim için yeniden eğitilir. Model ayrıca probleme özgü ek verilerle ince ayardan geçirilebilir.",
+              "b": "Yanlış. Katmanlar ters çevrilmiş. Temel ve yeniden kullanılabilir görevleri yerine getiren erken katmanlardır; yeni sınıflandırıcı için yeniden eğitilen, uzmanlaşmış son katmanlardır.",
+              "c": "Yanlış. Bu, önceden eğitilmiş bir modelin değiştirilmeden, sisteme gömülerek ya da hizmet olarak kullanılmasıdır. Transfer öğrenme modeli ikinci, farklı bir gereksinimi yerine getirecek şekilde değiştirir; ağaç yapraklarını tanımak da çiçekleri tanımaktan farklı bir gereksinimdir.",
+              "d": "Yanlış. ImageNet gibi kamuya açık bir veri setinde sıfırdan yeni bir model eğitmek transfer öğrenme değil, bir modeli yeniden kullanmaya alternatiftir ve önceden eğitilmiş bir modelin sağladığı eğitim maliyeti tasarrufundan vazgeçer."
+            }
+          },
+          "hints": [
+            "Derin bir sinir ağının hangi katmanları, yeni bir görüntü problemine taşınabilecek kadar genel görevler yerine getirir?"
+          ]
+        },
+        "en": {
+          "stem": "A team has a pre-trained deep neural network that classifies photographs of flowers by species. It wants a new classifier for photographs of tree leaves by species and has a modest set of labelled leaf images. Which approach describes transfer learning as the syllabus explains it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reuse the early layers, which detect basic features, and retrain the later layers on the leaf images."
+            },
+            {
+              "id": "b",
+              "text": "Reuse the later layers, which hold the specialised knowledge, and retrain the early layers on the leaf images."
+            },
+            {
+              "id": "c",
+              "text": "Embed the flower classifier in the system unchanged, since the pre-trained model already recognises plants."
+            },
+            {
+              "id": "d",
+              "text": "Discard the pre-trained network and train a new one on ImageNet, which covers over 1000 categories."
+            }
+          ],
+          "rationale": {
+            "summary": "Transfer learning takes a pre-trained model and modifies it to perform a second, different requirement. In a deep neural network the early layers perform basic tasks and are reused; the later, specialised layers are retrained on data for the new problem.",
+            "byOption": {
+              "a": "Correct. In transfer learning on deep neural networks, the early layers typically perform basic tasks (such as telling straight lines from curved ones) and can be reused, while the later layers, which perform specialised tasks, are retrained for the new requirement. The model may also be fine-tuned with additional problem-specific data.",
+              "b": "Incorrect. The layers are reversed. It is the early layers that perform basic, reusable tasks; the specialised later layers are the ones retrained for the new classifier.",
+              "c": "Incorrect. This is using a pre-trained model without modification, embedded in the system or used as a service. Transfer learning modifies the model to perform a second, different requirement, and identifying tree leaves is a different requirement from identifying flowers.",
+              "d": "Incorrect. Training a new model from scratch on a public dataset such as ImageNet is an alternative to reusing a model, not transfer learning, and it gives up the training cost savings that a pre-trained model offers."
+            }
+          },
+          "hints": [
+            "Which layers of a deep neural network perform tasks general enough to carry over to a new image problem?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0023",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.8",
+      "syllabusRef": "§1.8.2",
+      "objectives": [
+        "AI-1.8.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "transfer-learning",
+        "similarity"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekibin, fotoğraflardan kuş türlerini tanımlayan önceden eğitilmiş bir sınıflandırıcısı var. Bu modelden transfer öğrenme, aşağıdaki yeni gereksinimlerden hangisi için büyük olasılıkla EN ETKİLİ olur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Doğada çekilmiş fotoğraflardan kelebek türlerini tanımlamak"
+            },
+            {
+              "id": "b",
+              "text": "Ses kayıtlarından bir konuşmacının yöresel ağzını tanımlamak"
+            },
+            {
+              "id": "c",
+              "text": "Tablo biçimindeki emlak verilerinden konut fiyatlarını tahmin etmek"
+            },
+            {
+              "id": "d",
+              "text": "Taranmış teslimat formlarındaki el yazısı rakamları okumak"
+            }
+          ],
+          "rationale": {
+            "summary": "Transfer öğrenmenin ne kadar iyi çalıştığı büyük ölçüde orijinal modelin yerine getirdiği işlev ile yeni modelin gerektirdiği işlev arasındaki benzerliğe bağlıdır. Kuş türü görüntü sınıflandırıcısı en iyi, benzer türde başka bir görüntü sınıflandırma görevine aktarılır.",
+            "byOption": {
+              "a": "Doğru. Transfer öğrenmenin etkililiği büyük ölçüde orijinal işlev ile yeni işlev arasındaki benzerliğe bağlıdır. Fotoğraflardan kelebek türlerini sınıflandırmak yine hayvan türlerinin görüntü sınıflandırmasıdır; bu yüzden erken katmanlarda öğrenilen temel görsel öznitelikler yeni göreve taşınabilir.",
+              "b": "Yanlış. Sesten ağız tanımak, görüntü sınıflandırmaktan çok farklı bir işlevdir. Müfredatın kendi karşılaştırmasına göre bir görüntü sınıflandırıcısını insanların aksanlarını tanımaya uyarlamak, onu yakından ilişkili bir görüntü görevine uyarlamaktan çok daha az etkilidir.",
+              "c": "Yanlış. Tablo verilerinden fiyat tahmini, farklı türde bir girdi üzerinde farklı türde bir problemdir. Kuş görüntüsü sınıflandırıcısının öğrendiği düz ve eğri çizgiler gibi özniteliklerin bununla pek ilgisi yoktur; bu yüzden benzerlik, dolayısıyla etkililik düşük olur.",
+              "d": "Yanlış. Girdi yine bir görüntü olsa da işlev farklıdır: el yazısı rakamları okumak, hayvan türlerini ayırt etmek değil karakter tanımadır. Etkililiği belirleyen girdinin türü değil, orijinal modelin yerine getirdiği işlev ile yeni işlev arasındaki benzerliktir; kelebek türlerini sınıflandırmak kuş türü sınıflandırıcısının işlevine çok daha yakındır."
+            }
+          },
+          "hints": [
+            "Her yeni görevi orijinal modelin zaten yaptığıyla karşılaştırın: yalnızca girdi türü değil, modelin yerine getirdiği işlev de benzer mi?"
+          ]
+        },
+        "en": {
+          "stem": "A team owns a pre-trained classifier that identifies bird species from photographs. For which new requirement is transfer learning from this model likely to be MOST effective?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Identifying butterfly species from field photographs"
+            },
+            {
+              "id": "b",
+              "text": "Identifying a speaker's regional dialect from audio clips"
+            },
+            {
+              "id": "c",
+              "text": "Predicting house prices from tabular property data"
+            },
+            {
+              "id": "d",
+              "text": "Reading handwritten digits on scanned delivery forms"
+            }
+          ],
+          "rationale": {
+            "summary": "How well transfer learning works largely depends on the similarity between the function the original model performs and the function the new model requires. A bird-species image classifier transfers best to another image classification task of a similar kind.",
+            "byOption": {
+              "a": "Correct. The effectiveness of transfer learning largely depends on how similar the original function is to the new one. Classifying butterfly species from photographs is still image classification of animal species, so the basic visual features learned in the early layers carry over.",
+              "b": "Incorrect. Identifying dialects from audio is a very different function from classifying images. The syllabus's own contrast is that adapting an image classifier to identify people's accents would be far less effective than adapting it to a closely related image task.",
+              "c": "Incorrect. Predicting prices from tabular data is a different kind of problem on a different kind of input. Features a bird-image classifier learned, such as straight and curved lines, have little to do with it, so the similarity, and with it the effectiveness, would be low.",
+              "d": "Incorrect. The input is still an image, but the function differs: reading handwritten digits is character recognition, not telling animal species apart. What drives effectiveness is the similarity between the function the original model performs and the function required, not the input type alone; classifying butterfly species is much closer to what the bird-species classifier does."
+            }
+          },
+          "hints": [
+            "Compare each new task with what the original model already does: not only the type of input, but is the function it performs similar?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0024",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.8",
+      "syllabusRef": "§1.8.3",
+      "objectives": [
+        "AI-1.8.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "pre-trained-model",
+        "transfer-learning",
+        "risks"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, akademik bir depodan indirdiği önceden eğitilmiş bir modele transfer öğrenme uygulayarak bir ürün geliştirmeyi planlıyor. Müfredatın bu yaklaşım için belirttiği riskler arasında HANGİ İKİSİ bulunur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modeli eğitmek için ilk başta kullanılan verilerdeki yanlılıklar fark edilmeden miras alınabilir."
+            },
+            {
+              "id": "b",
+              "text": "Her makine öğrenimi tekniği için önceden eğitilmiş model bulunduğundan asıl zorluk doğru olanı seçmektir."
+            },
+            {
+              "id": "c",
+              "text": "Önceden eğitilmiş modeli yeniden kullanmak, eğitim maliyetini sıfırdan eğitmenin üzerine çıkarır."
+            },
+            {
+              "id": "d",
+              "text": "Yeni model büyük olasılıkla temel modelin, saldırganların zaten bilebileceği güvenlik açıklarını paylaşır."
+            },
+            {
+              "id": "e",
+              "text": "Yaygın kullanılan bir önceden eğitilmiş model, az kullanılan birinden daha titiz test gerektirir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat önceden eğitilmiş modellerin ve transfer öğrenmenin risklerini sayar: şeffaflık eksikliği, yetersiz benzerlik, veri hazırlığındaki farklar, yanlılıklar gibi miras alınan ve belgelenmemiş olabilecek eksiklikler ve saldırganların zaten bilebileceği miras alınan güvenlik açıkları. Kapsamlı belgelendirme bunların birçoğunu azaltmayı kolaylaştırır.",
+            "byOption": {
+              "a": "Doğru. Önceden eğitilmiş bir modelin eksikliklerinin onu yeniden kullananlarca miras alınması olasıdır ve bu eksiklikler belgelenmemiş olabilir; modeli eğitmek için kullanılan veriler hakkında belgelendirme eksikse miras alınan yanlılıklar fark edilmeyebilir.",
+              "b": "Yanlış. Önceden eğitilmiş modeller yalnızca sinir ağları ve rastgele ormanlar gibi sınırlı sayıda teknoloji için mevcuttur.",
+              "c": "Yanlış. Bu, ana yararı tersine çevirir: önceden eğitilmiş model, veri hazırlığının insan kaynağından ve eğitimin hesaplama kaynağından tasarruf sağlayan, daha ucuz ve çoğu zaman daha etkili bir alternatiftir.",
+              "d": "Doğru. Transfer öğrenmeyle oluşturulan modellerin, karşıt saldırılar (adversarial attack) gibi, temel aldıkları önceden eğitilmiş modelle aynı güvenlik açıklarına duyarlı olma olasılığı yüksektir; bir sistemin hangi önceden eğitilmiş modeli kullandığı biliniyorsa, bu açıklar potansiyel saldırganlarca zaten biliniyor olabilir.",
+              "e": "Yanlış. Müfredat tersini söyler: önceden eğitilmiş model yaygın kullanılmıyorsa daha fazla bilinmeyen ya da belgelenmemiş hata içermesi olasıdır ve bu riski azaltmak için daha titiz test gerekebilir."
+            }
+          },
+          "hints": [
+            "Yeni modelin, üzerine kurulduğu modelden iyisiyle kötüsüyle neyi devraldığını düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A team plans to build a product by applying transfer learning to a pre-trained model it downloaded from an academic repository. Which TWO are risks of this approach that the syllabus identifies?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Biases in the data originally used to train the model may be inherited without being apparent."
+            },
+            {
+              "id": "b",
+              "text": "Pre-trained models exist for every ML technique, so choosing the right one is the main difficulty."
+            },
+            {
+              "id": "c",
+              "text": "Reusing the pre-trained model will raise training costs above those of training from scratch."
+            },
+            {
+              "id": "d",
+              "text": "The new model is likely to share the base model's vulnerabilities, which attackers may already know."
+            },
+            {
+              "id": "e",
+              "text": "A widely used pre-trained model needs more rigorous testing than one that few others use."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus lists risks of pre-trained models and transfer learning: lack of transparency, insufficient similarity, differences in data preparation, inherited and possibly undocumented shortcomings such as biases, and inherited vulnerabilities that attackers may already know. Thorough documentation makes several of these easier to mitigate.",
+            "byOption": {
+              "a": "Correct. Shortcomings of a pre-trained model are likely to be inherited by those who reuse it and may not be documented; inherited biases may not be apparent if there is a lack of documentation about the data used to train the model.",
+              "b": "Incorrect. Pre-trained models are only available for a limited number of technologies, such as neural networks and random forests.",
+              "c": "Incorrect. This reverses the main benefit: a pre-trained model is a cheaper and often more effective alternative, saving the human resources of data preparation and the computing resources of training.",
+              "d": "Correct. Models created through transfer learning are highly likely to be sensitive to the same vulnerabilities as the pre-trained model, such as adversarial attacks, and if it is known which pre-trained model a system uses, its vulnerabilities may already be known to potential attackers.",
+              "e": "Incorrect. The syllabus says the reverse: if a pre-trained model is not widely used, it is likely to have more unknown or undocumented defects, and more rigorous testing may be needed to mitigate this risk."
+            }
+          },
+          "hints": [
+            "Think about what the new model takes over from the model it was built on, the bad along with the good."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0025",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.9",
+      "syllabusRef": "§1.9",
+      "objectives": [
+        "AI-1.9.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "gdpr",
+        "regulation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "AB'de bir kredi kuruluşu, başvuranların kredi riskini tahmin etmek için bir makine öğrenimi modeli kullanıyor ve tahminler her başvuranın kişisel verileriyle birlikte saklanıyor. Test açısından Genel Veri Koruma Yönetmeliği'nin (GDPR) en önemli yönü bu sistemden ne ister?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bir başvuran hakkında yapılan her bir tahminin doğru olmasını"
+            },
+            {
+              "id": "b",
+              "text": "Sistemin, kullanıldığı amaçlar için yeterince doğru olmasını"
+            },
+            {
+              "id": "c",
+              "text": "Tahminler kişisel veri olmadığından yalnızca girdi verilerinin doğru olmasını"
+            },
+            {
+              "id": "d",
+              "text": "Modelin kişisel veri işlemeden önce ISO 26262'ye uymasını"
+            }
+          ],
+          "rationale": {
+            "summary": "GDPR, kişisel veriler ve otomatik karar verme konusunda veri sorumlularına yükümlülükler getirir. Test açısından ana noktası, tahminler dahil kişisel verilerin doğru olmasıdır: her bir tahminin değil, sistemin kullanıldığı amaçlar için yeterince doğru olması.",
+            "byOption": {
+              "a": "Yanlış. Müfredat bu okumayı açıkça reddeder: doğruluk gerekliliği, sistemin yaptığı her bir tahminin doğru olması gerektiği anlamına gelmez.",
+              "b": "Doğru. Müfredata göre test açısından GDPR'ın en önemli yönü, kişisel verilerin (tahminler dahil) doğru olmasıdır; bu da sistemin kullanıldığı amaçlar için yeterince doğru olması gerektiği anlamına gelir.",
+              "c": "Yanlış. Müfredat tahminleri, doğru olması gereken kişisel veriler arasında açıkça sayar.",
+              "d": "Yanlış. ISO 26262, emniyetle ilgili otomotiv sistemleri için düzenleyici bir standarttır; kişisel veri işleyen bir kredi puanlama sistemiyle ilgisi yoktur."
+            }
+          },
+          "hints": [
+            "Tahminlerin kişisel veri sayılıp sayılmadığını ve yönetmeliğin gerçekçi olarak ne düzeyde doğruluk isteyebileceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A lender in the EU uses an ML model to predict applicants' credit risk, and the predictions are stored with each applicant's personal data. From a testing perspective, what does the most important aspect of the GDPR require of this system?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Every single prediction made about an applicant must be accurate."
+            },
+            {
+              "id": "b",
+              "text": "The system must be accurate enough for the purposes it is used for."
+            },
+            {
+              "id": "c",
+              "text": "Only input data must be accurate, since predictions are not personal data."
+            },
+            {
+              "id": "d",
+              "text": "The model must comply with ISO 26262 before it may process personal data."
+            }
+          ],
+          "rationale": {
+            "summary": "The GDPR sets obligations for data controllers on personal data and automated decision-making. From a testing perspective its key point is that personal data, including predictions, should be accurate: not every single prediction, but accurate enough for the purposes for which the system is used.",
+            "byOption": {
+              "a": "Incorrect. The syllabus explicitly rejects this reading: the accuracy requirement does not mean that every single prediction made by the system must be accurate.",
+              "b": "Correct. The syllabus states that the most important aspect of the GDPR from a testing perspective is that personal data, including predictions, should be accurate, meaning the system should be accurate enough for the purposes for which it is used.",
+              "c": "Incorrect. The syllabus explicitly counts predictions as personal data that should be accurate.",
+              "d": "Incorrect. ISO 26262 is a regulatory standard for safety-related automotive systems. It has nothing to do with a credit-scoring system processing personal data."
+            }
+          },
+          "hints": [
+            "Consider whether predictions count as personal data, and what level of accuracy the regulation can realistically demand."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0026",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.9",
+      "syllabusRef": "§1.9",
+      "objectives": [
+        "AI-1.9.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "standards",
+        "iso-26262",
+        "regulation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekâ tabanlı bir sürücü destek işlevi geliştiren bir tedarikçi, ISO 26262'ye uymanın yasal bir yükümlülük olup olmadığını soruyor. Müfredatı EN İYİ yansıtan yanıt hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Evet, her yerde: yayımlanan her ISO standardı yasal olarak bağlayıcıdır."
+            },
+            {
+              "id": "b",
+              "text": "Kendi başına gönüllüdür; mevzuat ya da bir sözleşme onu zorunlu kılabilir."
+            },
+            {
+              "id": "c",
+              "text": "Hayır, hiçbir zaman: otomotiv emniyet standartları yapay zekâ tabanlı işlevlere uygulanmaz."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca tedarikçi IEEE'nin etik ve yapay zekâ standartlarını da benimserse."
+            }
+          ],
+          "rationale": {
+            "summary": "Bir standart kendi başına gönüllüdür; onu zorunlu kılan mevzuat ya da sözleşmedir. Emniyetle ilgili otomotiv sistemlerinde ISO 26262 gibi düzenleyici standartlar tipik olarak devlet organlarınca zorunlu tutulur; birçok kurum da yazarların uzmanlığından yararlanmak ve daha kaliteli ürünler oluşturmak için standartları gönüllü olarak benimser.",
+            "byOption": {
+              "a": "Yanlış. Müfredata göre standartlar kendi başına gönüllü belgelerdir; kullanımları normalde yalnızca mevzuat ya da sözleşmeyle zorunlu hâle gelir.",
+              "b": "Doğru. Standartlar kendi başına gönüllüdür ve kullanımları normalde yalnızca mevzuat ya da sözleşmeyle zorunlu kılınır. ISO 26262 gibi düzenleyici standartlar tipik olarak devlet organlarınca zorunlu tutulur; bazı ülkelerde yazılımı ISO 26262'ye uymayan bir aracı satmak yasa dışı olur.",
+              "c": "Yanlış. Müfredat, yapay zekâ emniyetle ilgili sistemlerde kullanıldığında ilgili düzenleyici standartların geçerli olduğunu belirtir ve otomotiv sistemleri için ISO 26262 ile ISO/PAS 21448'i (SOTIF) anar.",
+              "d": "Yanlış. IEEE'nin etik ve yapay zekâ üzerine çalışması, birçoğu müfredat yazıldığında hâlâ geliştirilme aşamasında olan endüstri kuruluşu standartlarına bir örnektir. ISO 26262'nin zorunlu olup olmamasıyla ilgisi yoktur."
+            }
+          },
+          "hints": [
+            "Bir standarda uyma yükümlülüğü nereden gelir: standardın kendisinden mi, dışındaki bir şeyden mi?"
+          ]
+        },
+        "en": {
+          "stem": "A supplier developing an AI-based driver assistance function asks whether following ISO 26262 is a legal obligation. Which answer BEST reflects the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yes, everywhere: every ISO standard is legally binding once it has been published."
+            },
+            {
+              "id": "b",
+              "text": "In isolation it is voluntary; legislation or a contract can make it mandatory."
+            },
+            {
+              "id": "c",
+              "text": "No, never: automotive safety standards do not apply to AI-based functions."
+            },
+            {
+              "id": "d",
+              "text": "Only if the supplier also adopts the IEEE's standards on ethics and AI."
+            }
+          ],
+          "rationale": {
+            "summary": "A standard on its own is voluntary; legislation or a contract makes it mandatory. For safety-related automotive systems, regulatory standards such as ISO 26262 are typically mandated by government bodies, and many organizations also adopt standards voluntarily to benefit from the authors' expertise and create higher-quality products.",
+            "byOption": {
+              "a": "Incorrect. The syllabus states that standards in isolation are voluntary documents; their use is normally made mandatory only by legislation or contract.",
+              "b": "Correct. Standards in isolation are voluntary, and their use is normally made mandatory only by legislation or contract. Regulatory standards such as ISO 26262 are typically mandated by government bodies, and in some countries it would be illegal to sell a car whose software did not comply with it.",
+              "c": "Incorrect. The syllabus states that where AI is used in safety-related systems the relevant regulatory standards apply, naming ISO 26262 and ISO/PAS 21448 (SOTIF) for automotive systems.",
+              "d": "Incorrect. The IEEE's work on ethics and AI is an example of standards from an industry body, many of them still in development when the syllabus was written. It has no bearing on whether ISO 26262 is mandatory."
+            }
+          },
+          "hints": [
+            "Where does the obligation to follow a standard come from: the standard itself, or something outside it?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0027",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 1,
+      "section": "1.9",
+      "syllabusRef": "§1.9",
+      "objectives": [
+        "AI-1.9.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "standards",
+        "iso-iec",
+        "din",
+        "ieee"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi, yapay zekâ tabanlı sistemlerle ilgili standartları hangi kuruluşların yayımladığını çıkarıyor. Müfredata göre aşağıdaki ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ISO/IEC JTC1/SC7, yapay zekâ tabanlı sistemlerin test edilmesi üzerine bir teknik rapor yayımlamıştır."
+            },
+            {
+              "id": "b",
+              "text": "ISO/IEC JTC 1/SC42, 2017'de kurulan yazılım ve sistem mühendisliği alt komitesidir."
+            },
+            {
+              "id": "c",
+              "text": "Alman ulusal standartlar kurumu DIN, Yapay Zekâ Kalite Metamodeli'ni geliştirmiştir."
+            },
+            {
+              "id": "d",
+              "text": "IEEE, müfredat yazıldığında etik ve yapay zekâ üzerine tüm standartlarını tamamlamıştı."
+            },
+            {
+              "id": "e",
+              "text": "Yapay zekâ standartları yalnızca uluslararası düzeyde, ISO ve IEC tarafından yayımlanır."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâyla ilgili standartlar birkaç düzeyden gelir: uluslararası (yapay zekâ için SC42'yi ve yapay zekâ tabanlı sistemlerin test edilmesi üzerine teknik rapor yayımlayan yazılım ve sistem mühendisliği alt komitesi SC7'yi barındıran ISO/IEC JTC1), bölgesel, ulusal (örneğin DIN'in Yapay Zekâ Kalite Metamodeli) ve endüstri kuruluşları (örneğin IEEE'nin etik ve yapay zekâ çalışması).",
+            "byOption": {
+              "a": "Doğru. Yazılım ve sistem mühendisliğini kapsayan ISO/IEC JTC1/SC7, 'Yapay Zekâ Tabanlı Sistemlerin Test Edilmesi' üzerine bir teknik rapor yayımlamıştır.",
+              "b": "Yanlış. 2017'de kurulan SC42, yapay zekâ alt komitesidir. Yazılım ve sistem mühendisliğini SC7 kapsar.",
+              "c": "Doğru. Müfredat ulusal düzeyde Alman ulusal standartlar kurumu DIN'i, Yapay Zekâ Kalite Metamodeli'ni geliştiren kuruluş olarak anar.",
+              "d": "Yanlış. Müfredat, IEEE'nin etik ve yapay zekâ üzerine bir dizi standart üzerinde çalıştığını ve bunların birçoğunun yazıldığı sırada hâlâ geliştirilme aşamasında olduğunu belirtir.",
+              "e": "Yanlış. Yapay zekâ standartları ayrıca bölgesel düzeyde (örneğin Avrupa standartları), ulusal düzeyde (örneğin DIN) ve IEEE gibi endüstri kuruluşlarınca da yayımlanır."
+            }
+          },
+          "hints": [
+            "İki ISO/IEC alt komitesini birbirinden ayırın ve uluslararası düzey dışında yapay zekâ standartlarının hangi düzeylerde yayımlandığını hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A test manager is mapping which bodies publish standards relevant to AI-based systems. Which TWO statements are correct according to the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ISO/IEC JTC1/SC7 has published a technical report on the testing of AI-based systems."
+            },
+            {
+              "id": "b",
+              "text": "ISO/IEC JTC 1/SC42 is the subcommittee for software and systems engineering, set up in 2017."
+            },
+            {
+              "id": "c",
+              "text": "The German national standards body, DIN, has developed the AI Quality Metamodel."
+            },
+            {
+              "id": "d",
+              "text": "The IEEE had already finalized all of its standards on ethics and AI when the syllabus was written."
+            },
+            {
+              "id": "e",
+              "text": "Standards on AI are published only at the international level, by ISO and IEC."
+            }
+          ],
+          "rationale": {
+            "summary": "Standards relevant to AI come from several levels: international (ISO/IEC JTC1, with SC42 for AI and SC7 for software and systems engineering, which published a technical report on testing AI-based systems), regional, national (such as DIN's AI Quality Metamodel) and industry bodies (such as the IEEE's work on ethics and AI).",
+            "byOption": {
+              "a": "Correct. ISO/IEC JTC1/SC7, which covers software and systems engineering, has published a technical report on the 'Testing of AI-based systems'.",
+              "b": "Incorrect. SC42, set up in 2017, is the subcommittee on AI. Software and systems engineering is covered by SC7.",
+              "c": "Correct. At the national level, the syllabus names the German national standards body, DIN, as having developed the AI Quality Metamodel.",
+              "d": "Incorrect. The syllabus says the IEEE is working on a range of standards on ethics and AI and that many of them were still in development at the time of writing.",
+              "e": "Incorrect. AI standards are also published at the regional level, such as European standards, at the national level, such as DIN, and by industry bodies such as the IEEE."
+            }
+          },
+          "hints": [
+            "Keep the two ISO/IEC subcommittees apart, and recall at which levels besides the international one AI standards are published."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

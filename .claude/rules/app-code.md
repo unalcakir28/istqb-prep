@@ -79,7 +79,7 @@ user-facing surface:
 /listelerim                    My lists — wrong · flagged · never right twice in a row
 /tekrar                        Repetition — the SRS deck's due cards, one at a time
 /ilerleme                      Progress — readiness estimate, streak, mock exams, per chapter
-/sozluk                        Glossary — the active certification's terms (97 CTFL · 156 CT-AI), no definitions (those open in lesson cards, F2-11)
+/sozluk                        Glossary — the active certification's terms (97 CTFL · 156 CT-AI v2.0 · 119 CT-AI v1.0), no definitions (those open in lesson cards, F2-11)
 /verilerim                     Your data — does this browser keep it (F3-12); download / load a progress file (F3-08)
 /sinav-sureci                  Taking the exam in Turkey — TTB registration, proctoring, result, retake (F4-07)
 /kaynaklar                     Sources
@@ -88,15 +88,17 @@ user-facing surface:
 
 ## Behaviour that surprises
 
-- **Two certifications, and the routes do not say which.** Screens not tied to
+- **Three certifications, and the routes do not say which.** Screens not tied to
   an attempt read `contentClient.getActiveCertification()` — the home screen's
   pick. Screens tied to an attempt (session, result, review, study result)
   read the attempt's own `certId`, which doubles as the content path (check
   #25 holds them equal), and `resumeAttempt` sets the pick to the attempt's
   certification so links onward stay in it. A new screen that loads content
   must pick one of the two on purpose. `/calisma/lo/:loCode` switches to the objective's
-  certification when the code belongs to the other one.
-- **A question is worth its own `points`.** CT-AI K3 questions are worth 2;
+  certification when the code belongs to another one — except that CT-AI v1.0
+  and v2.0 share the `AI-` prefix and some codes, and a shared code opens in
+  the picked certification (ADR-0006 amendment).
+- **A question is worth its own `points`.** CT-AI K3 questions are worth 2, and in CT-AI v1.0 K4 ones too;
   never count questions where points are meant (pass mark, totals).
 
 - **IndexedDB has no boolean key type.** `objectiveProgress.mastered` is in the

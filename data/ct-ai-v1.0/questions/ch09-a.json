@@ -1,0 +1,2166 @@
+{
+  "chunk": "ch09-a",
+  "chapter": 9,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0241",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.1",
+      "syllabusRef": "§9.1",
+      "objectives": [
+        "AI-9.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "adversarial-attack",
+        "adversarial-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir trafik işareti sınıflandırıcısının karşıt testi sırasında test uzmanları, insan gözünün göremeyeceği birkaç pikselin değiştirilmesiyle modelin bir dur işaretini yüksek güvenle hız sınırı işareti olarak sınıflandırdığı birkaç fotoğraf buluyor. Müfredata göre testin gelecekteki arızaları önlemeye yardımcı olması için bu fotoğraflarla ne yapılır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test verisinden çıkarılırlar, çünkü bir insanın geçerli bir girdiden ayırt edemediği bir girdi geçerli bir test girdisi sayılmaz."
+            },
+            {
+              "id": "b",
+              "text": "Eğitim verisine eklenirler; böylece model yeniden eğitildiğinde bu fotoğrafları doğru sınıflandırmayı öğrenir."
+            },
+            {
+              "id": "c",
+              "text": "Veri edinimi politikalarının gözden geçirilmesini başlatırlar, çünkü böyle bir yanlış sınıflandırma eğitim verisinin zehirlendiğini gösterir."
+            },
+            {
+              "id": "d",
+              "text": "Metamorfik ilişkilerle takip test senaryolarının türetileceği kaynak test senaryoları olarak kullanılırlar."
+            }
+          ],
+          "rationale": {
+            "summary": "Karşıt test, güvenlik açıklarını bulmak için karşıt saldırıların bilerek gerçekleştirilmesidir; amaç gelecekteki arızalara karşı önleyici tedbir alabilmektir. Müfredat bu tedbiri açıkça adlandırır: bulunan karşıt örnekler eğitim verisine eklenir, böylece model onları doğru tanıyacak şekilde eğitilir.",
+            "byOption": {
+              "a": "Yanlış. Bu seçenek karşıt örnekleri geçersiz girdi sayar. Karşıt örnekler belli belirsiz bozulmuş geçerli girdilerdir ve onları tehlikeli kılan da tam olarak budur; testten çıkarılmaları güvenlik açığını olduğu yerde bırakır.",
+              "b": "Doğru. Müfredata göre karşıt testte belirlenen karşıt örnekler eğitim verisine eklenir, böylece model onları doğru tanıyacak şekilde eğitilir. Testin gelecekteki arızaları önlemeye katkısı budur.",
+              "c": "Yanlış. Eğitim verisinin kaynağından emin olmak için veri edinimi politikalarını gözden geçirmek, eğitim verisini manipüle eden veri zehirlenmesini tespit etmenin bir yoludur. Buradaki saldırı ise eğitilmiş modele verilen girdileri bozar: bu bir karşıt saldırıdır, zehirlenmenin kanıtı değildir.",
+              "d": "Yanlış. Bu, beklenen sonuçları elde etmenin zor olduğu durumlarda test senaryosu üretmeye yarayan metamorfik testi anlatır. Bulunan karşıt örneklere karşı modeli korumak için hiçbir şey yapmaz."
+            }
+          },
+          "hints": [
+            "Modelin bir dahaki sefere bu fotoğraflarla kandırılmaması için modelin kendisinde neyin değişmesi gerektiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "During adversarial testing of a traffic-sign classifier, testers find several photos in which changing a few pixels, invisible to the human eye, makes the model classify a stop sign as a speed-limit sign with high confidence. According to the syllabus, what is done with these photos so that the testing helps prevent future failures?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They are excluded from the test data, because an input that a human cannot tell apart from a valid one is not a valid test input."
+            },
+            {
+              "id": "b",
+              "text": "They are added to the training data, so that the model, once retrained, learns to classify these photos correctly."
+            },
+            {
+              "id": "c",
+              "text": "They trigger a review of the data acquisition policies, because a misclassification like this shows that the training data were poisoned."
+            },
+            {
+              "id": "d",
+              "text": "They are used as source test cases from which follow-up test cases are derived with metamorphic relations."
+            }
+          ],
+          "rationale": {
+            "summary": "Adversarial testing performs adversarial attacks on purpose to identify vulnerabilities, so that preventive measures can be taken against future failures. The syllabus names the measure: the adversarial examples that are found are added to the training data so that the model is trained to recognise them correctly.",
+            "byOption": {
+              "a": "Incorrect. This treats adversarial examples as invalid inputs. They are valid inputs that have been subtly perturbed, which is exactly what makes them dangerous; dropping them from testing would leave the vulnerability in place.",
+              "b": "Correct. The syllabus says that the adversarial examples identified by adversarial testing are added to the training data so that the model is trained to recognise them correctly. That is how the testing contributes to preventing future failures.",
+              "c": "Incorrect. Reviewing data acquisition policies to ensure the provenance of the training data is a way of detecting data poisoning, which manipulates the training data. The attack here perturbs the inputs passed to the already trained model: it is an adversarial attack, not evidence of poisoning.",
+              "d": "Incorrect. This describes metamorphic testing, a technique for generating test cases when expected results are hard to obtain. It does nothing to protect the model against the adversarial examples that were found."
+            }
+          },
+          "hints": [
+            "Ask what would have to change in the model itself for it not to be fooled by these photos the next time."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0242",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.1",
+      "syllabusRef": "§9.1",
+      "objectives": [
+        "AI-9.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "data-poisoning",
+        "exploratory-data-analysis",
+        "regression-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir web posta sağlayıcısı, MÖ tabanlı spam filtresini kullanıcıların 'spam değil' olarak işaretlediği iletilerle düzenli aralıklarla yeniden eğitiyor. Ekip, örgütlü bir grubun çok sayıda spam e-postayı spam değilmiş gibi yanlış raporladığından şüpheleniyor. Müfredatta anlatılan hangi İKİ test etkinliği filtrenin zehirlendiğini ortaya çıkarabilir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yeniden eğitim verisi üzerinde, veride aykırı değer olarak görünen bildirim gruplarını arayan keşifsel veri analizi."
+            },
+            {
+              "id": "b",
+              "text": "Gelen e-postalarda küçük değişiklikler yapıp hangilerinin filtrenin çıktısında büyük değişikliklere yol açtığını izlemek."
+            },
+            {
+              "id": "c",
+              "text": "Yeniden eğitilen filtrenin güvenilir bir test paketiyle regresyon testi."
+            },
+            {
+              "id": "d",
+              "text": "Filtrenin öğrenme algoritmasının kaynak kodunu programlama hatalarına karşı gözden geçirmek."
+            },
+            {
+              "id": "e",
+              "text": "Filtrenin yapılandırma ayarlarının, her ayar değeri çifti en az bir kez çalıştırılacak şekilde ikili testi."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryo bir veri zehirlenmesi saldırısıdır: sahte 'spam değil' bildirimleri eğitim verisini bozar. Müfredat zehirlenmeyi test etmenin yollarını sayar: zehirli veri aykırı değer olarak görünebileceği için EDA, veri edinimi politikalarının gözden geçirilmesi, önceki sürüme karşı A/B testi ve güncellenen sistemin güvenilir bir test paketiyle regresyon testi. Çeldiriciler bir karşıt saldırı yöntemini, bir kod gözden geçirmesini ve bir kombinasyonlu test tekniğini anlatır.",
+            "byOption": {
+              "a": "Doğru. EDA veriyi örüntüler, ilişkiler, eğilimler ve aykırı değerler açısından inceler; müfredat da zehirli verinin aykırı değer olarak görünebileceğini belirtir. Toplu sahte bildirimler, EDA'nın ortaya çıkarabileceği türden bir anormalliktir.",
+              "b": "Yanlış. Bu, beyaz kutu karşıt saldırısının karşıt örnek üretme yoludur: girdilerde küçük değişiklikler yapılır ve çıktılardaki büyük değişiklikler izlenir. Eğitilmiş modelin girdilerini yoklar; eğitim verisinin zehirlenip zehirlenmediği hakkında bir şey söylemez.",
+              "c": "Doğru. Müfredata göre güncellenen bir sistemin güvenilir bir test paketiyle regresyon testi, sistemin zehirlenip zehirlenmediğini belirleyebilir: yeniden eğitilen filtre eskiden yakaladığı spamleri artık geçiriyorsa güvenilir testlerden bazıları geçmez.",
+              "d": "Yanlış. Bu, öğrenme algoritmasının kodunun gözden geçirilmesidir (statik test). Zehirlenme kodu değiştirmez; eğitim verisini bozar, dolayısıyla sorun veride ve modelin o veriden öğrendiğindedir. Müfredatın zehirlenmeye karşı saydığı gözden geçirme, eğitim verisinin kaynağından emin olmak için veri edinimi politikalarının gözden geçirilmesidir.",
+              "e": "Yanlış. İkili test, çok sayıda parametre olduğunda test sayısını azaltan bir kombinasyonlu test tekniğidir. Yeniden eğitim verisinin manipüle edilip edilmediğini ortaya çıkarmaz."
+            }
+          },
+          "hints": [
+            "Önce senaryodaki saldırının MÖ sisteminin hangi parçasını bozduğuna karar verin, sonra o parçayı ya da onun güncellenen sistem üzerindeki etkisini inceleyen etkinlikleri arayın."
+          ]
+        },
+        "en": {
+          "stem": "A webmail provider periodically retrains its ML-based spam filter on the messages that users mark as 'not spam'. The team suspects that an organised group has been falsely reporting large numbers of spam emails as not spam. Which TWO test activities described in the syllabus could reveal that the filter has been poisoned?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Exploratory data analysis of the retraining data, looking for groups of reports that show up as outliers in the data."
+            },
+            {
+              "id": "b",
+              "text": "Making small perturbations to incoming emails and monitoring which of them cause large changes in the filter's output."
+            },
+            {
+              "id": "c",
+              "text": "Regression testing of the retrained filter with a trusted test suite."
+            },
+            {
+              "id": "d",
+              "text": "Reviewing the source code of the filter's learning algorithm for programming defects."
+            },
+            {
+              "id": "e",
+              "text": "Pairwise testing of the filter's configuration settings, so that every pair of setting values is exercised at least once."
+            }
+          ],
+          "rationale": {
+            "summary": "The scenario is a data poisoning attack: false 'not spam' reports corrupt the training data. The syllabus names ways of testing for poisoning: EDA, because poisoned data may show up as outliers; reviewing data acquisition policies; A/B testing against the previous version; and regression testing of the updated system with a trusted test suite. The distractors describe an adversarial attack method, a code review and a combinatorial test technique.",
+            "byOption": {
+              "a": "Correct. EDA examines data for patterns, relationships, trends and outliers, and the syllabus notes that poisoned data may show up as outliers. A mass of false reports is the kind of anomaly it can reveal.",
+              "b": "Incorrect. This is how a white-box adversarial attack generates adversarial examples: small perturbations to inputs while watching for large changes in the outputs. It probes the inputs of the trained model and says nothing about whether the training data were poisoned.",
+              "c": "Correct. The syllabus states that regression testing of an updated system with a trusted test suite may determine whether the system has been poisoned: if the retrained filter now lets through spam that it used to catch, the trusted tests fail.",
+              "d": "Incorrect. This is a review of the learning algorithm's code (static testing). Poisoning leaves the code unchanged: it corrupts the training data, so the problem lies in the data and in what the model learns from them. The review the syllabus names against poisoning is of the data acquisition policies, which ensure the provenance of the training data.",
+              "e": "Incorrect. Pairwise testing is a combinatorial technique that reduces the number of tests when there are many parameters. It reveals nothing about whether the retraining data have been manipulated."
+            }
+          },
+          "hints": [
+            "First decide which part of the ML system the attack in the scenario corrupts, then look for activities that examine that part or its effect on the updated system."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0243",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.1",
+      "syllabusRef": "§9.1",
+      "objectives": [
+        "AI-9.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "adversarial-attack",
+        "black-box-attack",
+        "transferability"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir tedarikçi, eğitim algoritmasını, model ayarlarını ve parametreleri hiçbir zaman açıklamadığı için dolandırıcılık tespit modelinin karşıt saldırılara hedef olamayacağını iddia ediyor. Modelin karşıt testinin yine de neden yapılmaya değer olduğunu EN İYİ hangi ifade açıklar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gizlilik yalnızca kara kutu saldırılarını engeller; beyaz kutu saldırısı için modele hafifçe değiştirilmiş işlemler gönderebilmek dışında bir şey gerekmez."
+            },
+            {
+              "id": "b",
+              "text": "Saldırgan modeli keşfedip bir kopyasını kurabilir, karşıt örnekleri bu kopyada bulabilir ve bu örneklerin asıl modele de aktarılacağına güvenebilir."
+            },
+            {
+              "id": "c",
+              "text": "Gizlilik arka kapıları veya sinir ağı truva atlarını engellemez; karşıt test bunları modele hafifçe değiştirilmiş girdiler vererek ortaya çıkarır."
+            },
+            {
+              "id": "d",
+              "text": "Gizli iç yapı hatalı biçimlendirilmiş işlemlere karşı koruma sağlamaz; bu yüzden karşıt test geçersiz girdilerin reddedildiğini kontrol etmeye odaklanır."
+            }
+          ],
+          "rationale": {
+            "summary": "Tedarikçinin iddiası gizliliği koruma sanıyor. Kara kutu karşıt saldırısında saldırgan işlevselliğini belirlemek için modeli keşfeder, benzer işlevselliğe sahip kopya bir model kurar, kopyada beyaz kutu yaklaşımını kullanır ve karşıt örneklerin genellikle aktarılabilir olmasına güvenir. Kopya kurulamazsa yüksek hacimli otomatik testle yine de karşıt örnekler keşfedilebilir. Aynı şeyi önce test ekibinin yapması önleyici tedbir alınmasını sağlar.",
+            "byOption": {
+              "a": "Yanlış. Bu seçenek iki saldırı türünü ters çevirir. Saldırganın eğitim algoritmasını, ayarları ve parametreleri bildiği saldırı beyaz kutu saldırısıdır, yani gizlilik ona karşı işe yarar; bu bilgi olmadan işleyen saldırı ise kara kutu saldırısıdır.",
+              "b": "Doğru. Bu, kara kutu karşıt saldırısıdır: model keşfedilir, benzer işlevselliğe sahip bir kopya kurulur ve karşıt örnekler kopyada beyaz kutu yaklaşımıyla bulunur. Karşıt örnekler genellikle aktarılabilir olduğundan normalde asıl modelde de işe yarar; dolayısıyla iç yapıyı gizlemek güvenlik açığını ortadan kaldırmaz.",
+              "c": "Yanlış. Arka kapılar ve sinir ağı truva atları eğitim verisi manipüle edilerek yerleştirilir; bu veri zehirlenmesidir. Karşıt saldırılar ve karşıt test eğitilmiş bir modele verilen girdileri bozar; müfredat onları yerleştirilmiş arka kapıları bulmanın bir yolu olarak sunmaz.",
+              "d": "Yanlış. Karşıt örnekler hatalı biçimlendirilmiş girdiler değildir: normal görünmeye devam edecek kadar belli belirsiz bozulmuş geçerli girdilerdir. Karşıt test reddedilmesi gereken geçersiz girdileri değil, bu tür örnekleri arar."
+            }
+          },
+          "hints": [
+            "Modelin içini göremeyen bir saldırganın modelle yine de neler yapabileceğini ve karşıt örneklerin hangi özelliğinin böyle bir saldırgana yardım ettiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A vendor claims that its fraud detection model cannot be targeted by adversarial attacks, because it never discloses the training algorithm, the model settings or the parameters. Which statement BEST explains why adversarial testing of the model is still worthwhile?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Secrecy only rules out black-box attacks; a white-box attack needs nothing more than the ability to submit slightly perturbed transactions to the model."
+            },
+            {
+              "id": "b",
+              "text": "An attacker can explore the model, build a duplicate of it, find adversarial examples on that duplicate and rely on them transferring to the original."
+            },
+            {
+              "id": "c",
+              "text": "Secrecy does not prevent backdoors or neural network Trojans, and adversarial testing reveals them by feeding slightly perturbed inputs to the model."
+            },
+            {
+              "id": "d",
+              "text": "Hidden internals do not protect against malformed transactions, so adversarial testing concentrates on checking that invalid inputs are rejected."
+            }
+          ],
+          "rationale": {
+            "summary": "The vendor's claim mistakes secrecy for protection. In a black-box adversarial attack the attacker explores the model to determine its functionality, builds a duplicate model with similar functionality, uses a white-box approach on the duplicate, and relies on adversarial examples being generally transferable. If no duplicate can be built, high-volume automated testing may still discover adversarial examples. Testing that does the same first lets preventive measures be taken.",
+            "byOption": {
+              "a": "Incorrect. This reverses the two attack types. A white-box attack is the one in which the attacker knows the training algorithm, the settings and the parameters, so secrecy is aimed at it; a black-box attack is the one that works without that knowledge.",
+              "b": "Correct. This is the black-box adversarial attack: explore the model, build a duplicate with similar functionality and find adversarial examples on it with a white-box approach. Because adversarial examples are generally transferable, they normally work on the original model too, so hiding its internals does not remove the vulnerability.",
+              "c": "Incorrect. Backdoors and neural network Trojans are inserted by manipulating the training data, which is data poisoning. Adversarial attacks, and adversarial testing, perturb the inputs passed to a trained model; the syllabus does not present them as a way of finding planted backdoors.",
+              "d": "Incorrect. Adversarial examples are not malformed inputs: they are valid inputs perturbed so subtly that they still look normal. Adversarial testing searches for such examples, not for invalid inputs that should be rejected."
+            }
+          },
+          "hints": [
+            "Consider what an attacker who cannot see inside the model is still able to do with it, and which property of adversarial examples helps such an attacker."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0244",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.2",
+      "syllabusRef": "§9.2",
+      "objectives": [
+        "AI-9.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "pairwise-testing",
+        "combinatorial-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi, davranışı her biri birkaç ayrık değer alan çok sayıda parametreye bağlı olan yapay zekâ tabanlı bir depo robotu için ikili test öneriyor. Bir paydaş neden başka bir kombinasyonlu test tekniği değil de ikili test seçildiğini soruyor. Hangi yanıt müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "İkili testin, emniyet açısından kritik yapay zekâ tabanlı sistemlerin ihtiyaç duyduğu, diğer kombinasyonlu tekniklerde olmayan titizliği sağladığı gösterilmiştir."
+            },
+            {
+              "id": "b",
+              "text": "Anlaşılması kolaydır ve geniş araç desteği vardır; araştırmalar da çoğu hatanın az sayıda parametrenin etkileşiminden kaynaklandığını gösterir."
+            },
+            {
+              "id": "c",
+              "text": "Her parametre değerinin her kombinasyonunu test etmekle aynı hata tespit yeteneğini, maliyetin çok küçük bir kısmıyla garanti eder."
+            },
+            {
+              "id": "d",
+              "text": "Robot hızları ve raf yükseklikleri gibi çok sayıda ayrık değere sahip parametrelerle başa çıkabilen tek kombinasyonlu tekniktir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat ikili testin pratikte en yaygın kullanılan kombinasyonlu teknik olmasının nedenlerini verir: anlaşılması kolaydır ve geniş araç desteği vardır; ayrıca araştırmalar çoğu hatanın az sayıda parametre içeren etkileşimlerden kaynaklandığını göstermiştir. Diğer seçenekler ikili testin başardığını abartır ya da ona ait olmayan bir benzersizlik yükler.",
+            "byOption": {
+              "a": "Yanlış. Müfredat tersini söyler: emniyet açısından kritik yapay zekâ tabanlı sistemlerde kombinasyonlu test için gereken titizlik seviyesi araştırma açısından henüz net değildir ve ikili test orada yeterli olmayabilir; yine de hataları bulmada etkili olduğu bilinmektedir.",
+              "b": "Doğru. Müfredatın gerekçeleri bunlardır: ikili testin anlaşılması kolaydır ve geniş araç desteği vardır; araştırmalar da çoğu hatanın az sayıda parametre içeren etkileşimlerden kaynaklandığını göstermiştir, bu yüzden değer çiftlerini kapsamak işe yarar.",
+              "c": "Yanlış. Kombinasyonlu test, test senaryosu sayısını ideal olarak test paketinin hata tespit yeteneğinden ödün vermeden önemli ölçüde azaltmayı amaçlar. Bu bir amaçtır; eksiksiz testle eşdeğerlik garantisi değildir.",
+              "d": "Yanlış. Kombinasyonlu test genel olarak, her biri çok sayıda ayrık değere sahip çok sayıda parametrenin birleştirilebildiği durumlarda uygulanır ve müfredat bu türden birkaç teknikten söz eder. İkili test tek seçenek olduğu için değil, sadeliği, araç desteği ve hatalara ilişkin araştırma bulgusu yüzünden tercih edilir."
+            }
+          },
+          "hints": [
+            "Müfredat ikili testin yaygınlığı için pratik gerekçeler ve bir araştırma bulgusu verir; bundan fazlasını iddia etmeyen seçeneği arayın."
+          ]
+        },
+        "en": {
+          "stem": "A test manager proposes pairwise testing for an AI-based warehouse robot whose behaviour depends on many parameters, each with several discrete values. A stakeholder asks why pairwise testing rather than another combinatorial technique. Which answer is consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pairwise testing has been shown to give the level of rigour that safety-critical AI-based systems need, which other combinatorial techniques lack."
+            },
+            {
+              "id": "b",
+              "text": "It is easy to understand and has ample tool support, and research shows that most defects come from interactions of few parameters."
+            },
+            {
+              "id": "c",
+              "text": "It guarantees the same defect detection capability as testing every combination of every parameter value, at a fraction of the cost."
+            },
+            {
+              "id": "d",
+              "text": "It is the only combinatorial technique able to handle parameters with many discrete values, such as robot speeds and shelf heights."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus gives the reasons why pairwise testing is the most widely used combinatorial technique in practice: it is easy to understand and has ample tool support, and research has shown that most defects are caused by interactions involving few parameters. The other options overstate what pairwise testing achieves or claim something unique to it that is not.",
+            "byOption": {
+              "a": "Incorrect. The syllabus says the opposite: research is currently unclear on the level of rigour that combinatorial testing needs for safety-critical AI-based systems, and pairwise testing may not be sufficient there, although it is known to be effective at finding defects.",
+              "b": "Correct. These are the syllabus's reasons: pairwise testing is easy to understand and has ample tool support, and research has shown that most defects are caused by interactions involving few parameters, which is why covering pairs of values pays off.",
+              "c": "Incorrect. Combinatorial testing aims to reduce the number of test cases significantly, ideally without compromising the defect detection capability of the test suite. That is an aim, not a guarantee of equivalence with exhaustive testing.",
+              "d": "Incorrect. Combinatorial testing in general applies where numerous parameters, each with many discrete values, can be combined, and the syllabus mentions several such techniques. Pairwise testing is preferred for its simplicity, tool support and the research on defects, not because it is the only option."
+            }
+          },
+          "hints": [
+            "The syllabus gives practical reasons and a research finding for the popularity of pairwise testing; look for an option that claims no more than that."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0245",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.2",
+      "syllabusRef": "§9.2",
+      "objectives": [
+        "AI-9.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "pairwise-testing",
+        "self-driving-car",
+        "system-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, otonom bir servis aracı için üst düzey sistem testi senaryolarını bir ikili test aracıyla türetecek. Müfredatın bu tür senaryoların çalıştırması gerektiğini söylediği şeyi EN İYİ hangi parametre kümesi yansıtır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yol türü ve yüzeyi, hava durumu, trafik, görüş mesafesi, kullanılan sürüş işlevi ve mercek kirlendikçe kalitesi düşen kamera girdisi."
+            },
+            {
+              "id": "b",
+              "text": "Yalnızca uyarlanabilir hız sabitleyici ve şeritte tutma gibi sürüş işlevleri, çünkü ortam koşulları sistemin girdisi değildir."
+            },
+            {
+              "id": "c",
+              "text": "Her sensör okumasının her olası değeri, diğerlerinin her biriyle birleştirilerek; böylece parametreler arasındaki hiçbir etkileşim test dışında kalmaz."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca hava, trafik ve yol koşulları, çünkü sürüş işlevleri her işlevin bileşen testinde zaten çalıştırılmaktadır."
+            }
+          ],
+          "rationale": {
+            "summary": "Otonom araçlar için müfredat, üst düzey sistem testi senaryolarının hem aracın çalışması beklenen farklı ortamları hem de çeşitli araç işlevlerini çalıştırması gerektiğini söyler. Bu yüzden parametreler ortam kısıtlamalarını (yol türleri ve yüzeyleri, hava ve trafik koşulları, görüş mesafesi) ve otonom sürüş işlevlerini içerir; ayrıca sensör girdileri değişen etkinlik seviyelerinde ele alınabilir, örneğin kirlendikçe girdisi bozulan bir kamera.",
+            "byOption": {
+              "a": "Doğru. Bu küme müfredatın adlandırdığı iki tarafı da kapsar: ortam kısıtlamaları ve otonom sürüş işlevleri. Buna değişen etkinlik seviyelerindeki sensör girdisi de eklenmiştir; müfredatın örneğinde video kameranın girdisi yolculuk ilerledikçe ve kamera kirlendikçe bozulur.",
+              "b": "Yanlış. Bu küme ortam tarafını dışarıda bırakır. Müfredat senaryoların aracın çalışması beklenen farklı ortamları da çalıştırması gerektiğini söyler; dolayısıyla yol, hava, trafik ve görüş mesafesi de parametredir.",
+              "c": "Yanlış. Bu, her değerin her kombinasyonunu gerektiren ve pratikte sonsuz sayıda teste yol açacak eksiksiz testi anlatır. İkili test tam da çok daha küçük bir alt küme seçmek için vardır.",
+              "d": "Yanlış. Bu küme araç işlevlerini dışarıda bırakır. Müfredat üst düzey sistem testi senaryolarının hem ortamları hem de uyarlanabilir hız sabitleyici, şeritte tutma yardımı ve şerit değiştirme yardımı gibi çeşitli araç işlevlerini çalıştırması gerektiğini söyler."
+            }
+          },
+          "hints": [
+            "Otonom bir aracın sistem testi senaryoları iki farklı türde parametreyi kapsamalıdır; ayrıca her sensörün yolculuk boyunca aynı kalitede girdi verip vermediğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A team will use a pairwise testing tool to derive high-level system test scenarios for an autonomous shuttle bus. Which set of parameters BEST reflects what the syllabus says such scenarios need to exercise?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Road type and surface, weather, traffic, visibility, the driving function in use, and camera input that degrades as the lens gets dirtier."
+            },
+            {
+              "id": "b",
+              "text": "The shuttle's driving functions only, such as adaptive cruise control and lane keeping, because environment conditions are not system inputs."
+            },
+            {
+              "id": "c",
+              "text": "Every possible value of every sensor reading, combined with every other, so that no interaction between parameters is left untested."
+            },
+            {
+              "id": "d",
+              "text": "Weather, traffic and road conditions only, because the driving functions are already exercised by component testing of each function."
+            }
+          ],
+          "rationale": {
+            "summary": "For self-driving vehicles the syllabus says high-level system test scenarios need to exercise both the different environments the vehicle is expected to operate in and its various functions. The parameters therefore include environment constraints (road types and surfaces, weather and traffic conditions, visibility) and self-driving functions, and sensor inputs can be considered at varying levels of effectiveness, such as a camera whose input degrades as it gets dirtier.",
+            "byOption": {
+              "a": "Correct. This set covers both sides the syllabus names: environment constraints and the self-driving functions, plus sensor input at varying levels of effectiveness, as in its example of a camera whose input degrades as the journey progresses and it gets dirtier.",
+              "b": "Incorrect. This leaves out the environment side. The syllabus says the scenarios must exercise the different environments in which the vehicle is expected to operate, so road, weather, traffic and visibility are parameters too.",
+              "c": "Incorrect. This describes exhaustive testing, which would need every combination of every value and would lead to a practically infinite number of tests. Pairwise testing exists precisely to select a much smaller subset.",
+              "d": "Incorrect. This leaves out the vehicle functions. The syllabus says high-level system test scenarios need to exercise both the environments and the various vehicle functions, such as adaptive cruise control, lane keeping and lane change assistance."
+            }
+          },
+          "hints": [
+            "System test scenarios for a self-driving vehicle have to cover two different kinds of parameter; also ask whether every sensor delivers the same quality of input throughout a journey."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0246",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.2",
+      "syllabusRef": "§9.2",
+      "objectives": [
+        "AI-9.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "pairwise-testing",
+        "test-automation",
+        "virtual-test-environment"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip otonom bir aracın parametrelerine ikili test aracı uyguladıktan sonra hâlâ birkaç bin üst düzey test senaryosuna sahip; bu, eldeki sürede fiziksel test pistinde çalıştırabileceğinden çok daha fazla. Müfredat bu durum için neyi belirtir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Teorik olarak mümkün olan tüm kombinasyonları test etmeye geçilmelidir, çünkü hâlâ bu kadar büyük olan bir ikili test paketi avantajını yitirmiştir."
+            },
+            {
+              "id": "b",
+              "text": "Gereken sayıda testin çalıştırılabilmesi için otomasyon ve sanal test ortamları çoğu zaman gerekli hâle gelir."
+            },
+            {
+              "id": "c",
+              "text": "Yalnızca tek bir parametreyi değiştiren testler tutulmalıdır, çünkü araştırmalar çoğu hatanın tek başına etkili olan bir parametreden kaynaklandığını gösterir."
+            },
+            {
+              "id": "d",
+              "text": "Senaryolar, operasyonel girdilerden test senaryoları üreten üretim ortamındaki A/B testiyle değiştirilmelidir."
+            }
+          ],
+          "rationale": {
+            "summary": "İkili test test sayısını büyük ölçüde azaltır, ancak otonom araçlar gibi sistemlerde yine de kapsamlı test paketleri üretebilir. Müfredat, gerekli sayıda testin çalıştırılabilmesi için pratikte otomasyon ve sanal test ortamlarının kullanılmasının çoğu zaman gerekli hâle geldiğini söyler.",
+            "byOption": {
+              "a": "Yanlış. Her kombinasyonu test etmek böyle bir sistem için pratikte sonsuz sayıda test demektir. Kombinasyonlu test tam da bu sorundan kaçınmak için vardır, bu yüzden büyük bir ikili test paketinin çaresi olamaz.",
+              "b": "Doğru. Müfredat, ikili testin bile bazı sistemler için kapsamlı test paketlerine yol açabileceğini ve gerekli sayıda testin çalıştırılabilmesi için otomasyon ile sanal test ortamlarının kullanılmasının çoğu zaman gerekli hâle geldiğini belirtir.",
+              "c": "Yanlış. Bu, araştırmayı yanlış okur. Araştırma çoğu hatanın az sayıda parametre içeren etkileşimlerden kaynaklandığını gösterir; değer çiftlerinin kapsanmasının nedeni budur. Tek parametreye inmek tam da bu etkileşimleri atar.",
+              "d": "Yanlış. A/B testi aynı sistemin iki varyantını karşılaştırır; test senaryosu üretmez ve testlerin nasıl tasarlanacağına dair yol göstermez. Bu yüzden bir test senaryosu kümesinin yerini alamaz."
+            }
+          },
+          "hints": [
+            "Burada çözülmesi gereken sorun testlerin sayısı değil, onları çalıştırma kapasitesidir."
+          ]
+        },
+        "en": {
+          "stem": "After applying a pairwise testing tool to the parameters of a self-driving car, a team still has several thousand high-level test scenarios, far more than it can run on its physical test track in the time available. What does the syllabus indicate for this situation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Switch to testing all theoretically possible combinations, because a pairwise suite that is still this large has lost its advantage."
+            },
+            {
+              "id": "b",
+              "text": "Automation and virtual test environments often become necessary so that the required number of tests can be run."
+            },
+            {
+              "id": "c",
+              "text": "Keep only the tests that vary a single parameter, because research shows that most defects come from one parameter acting alone."
+            },
+            {
+              "id": "d",
+              "text": "Replace the scenarios with A/B testing in production, which generates test cases from operational inputs."
+            }
+          ],
+          "rationale": {
+            "summary": "Pairwise testing greatly reduces the number of tests, but for systems such as self-driving cars it can still produce extensive test suites. The syllabus says that in practice automation and virtual test environments often become necessary to allow the necessary number of tests to be run.",
+            "byOption": {
+              "a": "Incorrect. Testing every combination would mean a practically infinite number of tests for such a system. That is the very problem combinatorial testing exists to avoid, so it cannot be the remedy for a large pairwise suite.",
+              "b": "Correct. The syllabus states that even pairwise testing can result in extensive test suites for some systems, and that the use of automation and virtual test environments often becomes necessary to allow the necessary number of tests to be run.",
+              "c": "Incorrect. This misreads the research. It shows that most defects are caused by interactions involving few parameters, which is why pairs of values are covered; dropping to single parameters would discard exactly those interactions.",
+              "d": "Incorrect. A/B testing compares two variants of the same system; it does not generate test cases and gives no guidance on how tests should be designed, so it cannot replace a set of test scenarios."
+            }
+          },
+          "hints": [
+            "The number of tests is not the problem to solve here; the problem is the capacity to run them."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0247",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.3",
+      "syllabusRef": "§9.3",
+      "objectives": [
+        "AI-9.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "back-to-back-testing",
+        "pseudo-oracle"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi puanlama modeli (SUT), yaygın kullanılan açık kaynaklı bir MÖ çerçevesinin belirli bir sürümü üzerine kurulmuş. Ekip, sırt sırta test için çerçevenin bu sürümü üzerinde ama farklı bir algoritma ve farklı model ayarlarıyla bir sözde test doğrulayıcı kuruyor. İkisi her test girdisinde aynı sonucu veriyor. Test uzmanları bu sonuca neden temkinli yaklaşmalıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sözde test doğrulayıcı SUT ile aynı fonksiyonel olmayan kabul kriterlerini karşılamalıdır ve farklı ayarlara sahip bir modelin bunu başarması pek olası değildir."
+            },
+            {
+              "id": "b",
+              "text": "İki modelin paylaştığı yazılımdaki bir hata ikisinin de aynı yanlış çıktıyı vermesine yol açabilir; dolayısıyla uyuşmaları bu hatayı gizliyor olabilir."
+            },
+            {
+              "id": "c",
+              "text": "Sırt sırta test, sözde test doğrulayıcının yeni kurulmuş bir model değil SUT'nin önceki bir sürümü olmasını gerektirir."
+            },
+            {
+              "id": "d",
+              "text": "Uyuşma yalnızca hiçbir varyantın daha iyi olmadığını gösterir; sırt sırta test bir kazanan seçilmeden önce birkaç istatistiksel çalıştırma gerektirir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre sözde test doğrulayıcının hata tespitinde etkili olması için onunla SUT arasında ortak yazılım bulunmamalıdır; aksi hâlde ikisinde de bulunan aynı hata, ikisi de hatalıyken iki sonucun eşleşmesine yol açabilir. Bunun tipik nedeni olgunlaşmamış, açık kaynaklı yapay zekâ yazılımının yeniden kullanılmasıdır ve yeniden kullanılabilir yapay zekâ çözümlerinin yetersiz dokümantasyonu bunu test uzmanlarından gizleyebilir.",
+            "byOption": {
+              "a": "Yanlış. Fonksiyonel uygunluk test edilirken sözde test doğrulayıcı SUT'nin fonksiyonel olmayan kabul kriterlerini karşılamak zorunda değildir; örneğin daha yavaş çalışabilir ve bu yüzden çok daha ucuza kurulabilir.",
+              "b": "Doğru. İki model de aynı çerçeve sürümüne dayanır, yani müfredatın uyardığı koşul vardır: ortak yazılımdaki aynı hata, ikisi de hatalıyken iki sonucun eşleşmesine yol açabilir. Bu yüzden uyuşma göründüğünden daha zayıf bir kanıttır.",
+              "c": "Yanlış. Regresyon testinde sistemin önceki bir sürümü sözde test doğrulayıcı olabilir, ama bu bir zorunluluk değildir. Sözde test doğrulayıcı mevcut bir sistem ya da farklı bir ekibin geliştirdiği bir sistem olabilir; MÖ bağlamında farklı çerçeveler, algoritmalar ve model ayarlarıyla da kurulabilir.",
+              "d": "Yanlış. Bu, aynı sistemin iki varyantını hangisinin daha iyi olduğunu belirlemek için istatistiksel olarak karşılaştıran A/B testini anlatır. Sırt sırta test sözde test doğrulayıcıyı bir kazanan seçmek için değil, hataları tespit etmek için kullanır."
+            }
+          },
+          "hints": [
+            "İki modelin ortak noktasına bakın ve o ortak parçadaki bir hatanın karşılaştırmaya ne yapacağını düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A credit-scoring model (the SUT) is built on a particular release of a popular open-source ML framework. To test it back-to-back, the team builds a pseudo-oracle on that same framework release but with a different algorithm and different model settings. The two agree on every test input. Why should the testers be cautious about this result?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The pseudo-oracle must meet the same non-functional acceptance criteria as the SUT, and a model with different settings is unlikely to do so."
+            },
+            {
+              "id": "b",
+              "text": "A defect in software the two models have in common could make both give the same wrong output, so their agreement could be hiding it."
+            },
+            {
+              "id": "c",
+              "text": "Back-to-back testing requires the pseudo-oracle to be a previous version of the SUT rather than a newly built model."
+            },
+            {
+              "id": "d",
+              "text": "Agreement only shows that neither variant is better; back-to-back testing needs several statistical runs before a winner is chosen."
+            }
+          ],
+          "rationale": {
+            "summary": "For a pseudo-oracle to be effective in detecting defects, the syllabus says there should be no common software in the pseudo-oracle and the SUT; otherwise the same defect in both could make the two results match when both are defective. Reuse of immature, open-source AI software is the typical way this happens, and poor documentation of reusable AI solutions can hide it from testers.",
+            "byOption": {
+              "a": "Incorrect. When functional suitability is tested, the pseudo-oracle is not constrained to meet the SUT's non-functional acceptance criteria; it may, for example, run more slowly and so be far cheaper to build.",
+              "b": "Correct. Both models depend on the same framework release, so the condition the syllabus warns about is present: the same defect in common software could make the two results match even though both are defective. Their agreement is therefore weaker evidence than it looks.",
+              "c": "Incorrect. A previous version of the system can act as the pseudo-oracle for regression testing, but it is not a requirement. A pseudo-oracle can be an existing system or one developed by a different team, and in ML it can be built with different frameworks, algorithms and model settings.",
+              "d": "Incorrect. This describes A/B testing, a statistical comparison of two variants of the same system to determine which is better. Back-to-back testing uses the pseudo-oracle to detect defects, not to pick a winner."
+            }
+          },
+          "hints": [
+            "Look at what the two models have in common, and think about what a defect in that common part would do to the comparison."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0248",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.3",
+      "syllabusRef": "§9.3",
+      "objectives": [
+        "AI-9.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "back-to-back-testing",
+        "pseudo-oracle",
+        "functional-suitability"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir sürücü destek sistemindeki gerçek zamanlı yaya algılayıcı her sonucu 30 ms içinde döndürmek zorunda. Test uzmanları, algılayıcının fonksiyonel uygunluğunun sırt sırta testi için bir sözde test doğrulayıcı istiyor. Hangi aday sözde test doğrulayıcı müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yalnızca yine 30 ms içinde yanıt veren bir algılayıcı, çünkü SUT ile her bakımdan eşdeğer olmalıdır."
+            },
+            {
+              "id": "b",
+              "text": "Farklı bir mimariyle bağımsız olarak geliştirilmiş, görüntü başına birkaç saniyeye ihtiyaç duyan bir algılayıcı."
+            },
+            {
+              "id": "c",
+              "text": "Gereksinimleri ikisi de aynı biçimde yorumlasın diye aynı geliştiricilerin aynı gereksinimlerden yazdığı ikinci bir algılayıcı."
+            },
+            {
+              "id": "d",
+              "text": "Hiçbiri, çünkü sırt sırta test fonksiyonel uygunluğa değil 30 ms sınırı gibi fonksiyonel olmayan gereksinimlere uygulanır."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre fonksiyonel uygunluk test edilirken sözde test doğrulayıcı olarak kullanılan sistem, SUT ile aynı fonksiyonel olmayan kabul kriterlerine ulaşmakla kısıtlı değildir; örneğin o kadar hızlı çalışması gerekmeyebilir ve bu da onu çok daha ucuza kurulabilir kılar. Müfredat ayrıca sözde test doğrulayıcının farklı bir ekip tarafından geliştirilebileceğini ve etkili hata tespiti için bağımsız olarak geliştirilmiş bir sistem gerekebileceğini söyler.",
+            "byOption": {
+              "a": "Yanlış. Bu seçenek SUT'nin fonksiyonel olmayan kabul kriterini sözde test doğrulayıcıya da dayatır. Müfredat fonksiyonel uygunluk testinde sözde test doğrulayıcıyı bundan açıkça muaf tutar; karşılaştırılan hız değil, çıktılardır.",
+              "b": "Doğru. Bağımsız olarak geliştirilmiştir, bu da etkili hata tespitini destekler; yavaşlığı ise önemli değildir: fonksiyonel uygunluk test edilirken sözde test doğrulayıcının yanıt süresi gibi fonksiyonel olmayan kabul kriterlerini karşılaması gerekmez.",
+              "c": "Yanlış. Müfredat, farklı bir ekip tarafından, belki farklı bir platformda ve farklı bir mimariyle geliştirilebilecek bir sözde test doğrulayıcıdan söz eder ve etkili hata tespiti için bağımsız olarak geliştirilmiş bir sistem gerekebileceğini belirtir. Aynı geliştiricilerin yazdığı ikinci bir algılayıcıda tam da bu bağımsızlık yoktur.",
+              "d": "Yanlış. Sırt sırta test, SUT'nin çıktılarını bir sözde test doğrulayıcının çıktılarıyla karşılaştırarak test doğrulayıcı problemini ele alır ve müfredat onun fonksiyonel uygunluk testinde kullanımını açıkça ele alır; bu durumda sözde test doğrulayıcının SUT'nin 30 ms sınırı gibi fonksiyonel olmayan kriterleri karşılaması gerekmez. Süre sınırı tekniği uygulanamaz kılmaz."
+            }
+          },
+          "hints": [
+            "Bu testte neyin karşılaştırıldığını, SUT'nin işletimde ayrıca başarması gerekenlerden ayırın."
+          ]
+        },
+        "en": {
+          "stem": "A real-time pedestrian detector in a driver-assistance system must return each result within 30 ms. The testers want a pseudo-oracle for back-to-back testing of the detector's functional suitability. Which candidate pseudo-oracle is consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Only a detector that also responds within 30 ms, since a pseudo-oracle must match the SUT in every respect."
+            },
+            {
+              "id": "b",
+              "text": "An independently developed detector, built on a different architecture, that needs several seconds per image."
+            },
+            {
+              "id": "c",
+              "text": "A second detector written by the same developers from the same requirements, so that both interpret the requirements identically."
+            },
+            {
+              "id": "d",
+              "text": "None, because back-to-back testing applies to non-functional requirements such as the 30 ms limit rather than to functional suitability."
+            }
+          ],
+          "rationale": {
+            "summary": "When functional suitability is being tested, the syllabus says the system used as a pseudo-oracle is not constrained to achieve the same non-functional acceptance criteria as the SUT; for example, it may not have to execute as quickly, which can make it far less expensive to build. It also says the pseudo-oracle could be developed by a different team, and that effective defect detection may require an independently developed system.",
+            "byOption": {
+              "a": "Incorrect. This imposes the SUT's non-functional acceptance criterion on the pseudo-oracle. For functional suitability testing the syllabus explicitly frees the pseudo-oracle from it; only the outputs are compared, not the speed.",
+              "b": "Correct. It is independently developed, which supports effective defect detection, and its slowness does not matter: when functional suitability is tested, the pseudo-oracle need not meet the SUT's non-functional acceptance criteria, such as response time.",
+              "c": "Incorrect. The syllabus describes a pseudo-oracle that could be developed by a different team, possibly on a different platform and with a different architecture, and says an independently developed system may be required for effective defect detection. A second detector by the same developers lacks exactly that independence.",
+              "d": "Incorrect. Back-to-back testing addresses the test oracle problem by comparing the SUT's outputs with a pseudo-oracle's, and the syllabus explicitly covers its use for testing functional suitability, where the pseudo-oracle need not meet non-functional criteria such as the SUT's 30 ms limit. The time limit does not make the technique inapplicable."
+            }
+          },
+          "hints": [
+            "Separate what is being compared in this test from what the SUT must additionally achieve in operation."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0249",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.3",
+      "syllabusRef": "§9.3",
+      "objectives": [
+        "AI-9.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "back-to-back-testing",
+        "pseudo-oracle",
+        "differential-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir sigorta şirketi, uzun süredir kullandığı kural tabanlı hasar değerlendirme yazılımını bir MÖ modeliyle değiştiriyor. Test sırasında ikisi aynı geçmiş hasar dosyaları kümesiyle çalıştırılıyor ve kararlarının farklı çıktığı her dosya, MÖ modelinde olası bir hata olarak araştırılıyor. Ekibin yaptığını hangi tanım karşılar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A/B testi: aynı sistemin iki varyantı, hangisinin daha iyi olduğunu belirlemek için istatistiksel olarak karşılaştırılır."
+            },
+            {
+              "id": "b",
+              "text": "Sırt sırta test: yapay zekâ kullanmayan geleneksel bir yazılım, MÖ modelinin çıktıları için sözde test doğrulayıcı görevi görür."
+            },
+            {
+              "id": "c",
+              "text": "Metamorfik test: kural tabanlı sonuçlar, MÖ modelinin takip test senaryolarının türetildiği kaynak test senaryolarıdır."
+            },
+            {
+              "id": "d",
+              "text": "MÖ modelinin eğitim verisinin zehirlenip zehirlenmediğini belirlemek amacıyla güvenilir bir test paketiyle yapılan regresyon testi."
+            }
+          ],
+          "rationale": {
+            "summary": "Alternatif bir sistemi SUT ile aynı girdilerle çalıştırıp her uyuşmazlığı olası bir hata olarak ele almak sırt sırta testtir; diferansiyel test olarak da bilinir. Müfredat, bazı durumlarda yapay zekâ kullanmayan geleneksel bir yazılımla da sözde test doğrulayıcı oluşturulabileceğini belirtir; buradaki kural tabanlı sistem de böyledir.",
+            "byOption": {
+              "a": "Yanlış. A/B testi aynı sistemin iki varyantını, çoğu zaman operasyonel girdilerle, hangisinin daha iyi olduğuna karar vermek için karşılaştırır. Burada amaç MÖ modelindeki hataları tespit etmektir ve kural tabanlı yazılım test doğrulayıcı rolündeki farklı bir sistemdir.",
+              "b": "Doğru. Kural tabanlı yazılım, çıktıları aynı girdiler için SUT'nin çıktılarıyla karşılaştırılan alternatif bir sistemdir ve uyuşmazlıklar olası hatalara işaret eder. Müfredat bazı durumlarda yapay zekâ kullanmayan geleneksel bir yazılımın sözde test doğrulayıcı olmasına izin verir.",
+              "c": "Yanlış. Metamorfik testte takip test senaryoları, bir kaynak test senaryosunun girdileri bir metamorfik ilişkiye göre değiştirilerek üretilir ve beklenen sonuçları kaynağınkine göre göreceli olarak tanımlanır. Burada hiçbir girdi değiştirilmez; aynı dosyalar iki farklı sisteme gider.",
+              "d": "Yanlış. Güncellenen bir sistemin güvenilir bir test paketiyle regresyon testi, sistemi veri zehirlenmesine karşı kontrol etmenin bir yoludur. Senaryoda manipüle edilmiş eğitim verisiyle ilgili bir şey yoktur; karşılaştırma iki farklı sistem arasındadır."
+            }
+          },
+          "hints": [
+            "Eski kural tabanlı yazılımın, MÖ modelinin bir çıktısının şüpheli olup olmadığına karar vermede hangi rolü oynadığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "An insurer is replacing its long-established rule-based claims assessment software with an ML model. During testing, both are run on the same set of historical claims, and every claim on which their decisions differ is investigated as a possible defect in the ML model. Which description fits what the team is doing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A/B testing: two variants of the same system are compared statistically to determine which of them is better."
+            },
+            {
+              "id": "b",
+              "text": "Back-to-back testing: conventional, non-AI software serves as a pseudo-oracle against which the ML model's outputs are compared."
+            },
+            {
+              "id": "c",
+              "text": "Metamorphic testing: the rule-based results are the source test cases from which the ML model's follow-up test cases are derived."
+            },
+            {
+              "id": "d",
+              "text": "Regression testing with a trusted test suite, used to determine whether the ML model's training data have been poisoned."
+            }
+          ],
+          "rationale": {
+            "summary": "Running an alternative system on the same inputs as the SUT and treating every disagreement as a possible defect is back-to-back testing, also known as differential testing. The syllabus notes that in some situations a pseudo-oracle can be created with conventional, non-AI software, as the rule-based system is here.",
+            "byOption": {
+              "a": "Incorrect. A/B testing compares two variants of the same system, often with operational inputs, to decide which is better. Here the purpose is to detect defects in the ML model, and the rule-based software is a different system acting as an oracle.",
+              "b": "Correct. The rule-based software is an alternative system whose outputs are compared with the SUT's for the same inputs, and disagreements point to possible defects. The syllabus allows conventional, non-AI software to act as the pseudo-oracle in some situations.",
+              "c": "Incorrect. In metamorphic testing, follow-up test cases are generated by changing the inputs of a source test case according to a metamorphic relation, and their expected results are relative to the source's. Here no input is changed; the same claims go to two different systems.",
+              "d": "Incorrect. Regression testing of an updated system with a trusted test suite is one way of checking it for data poisoning. Nothing in the scenario concerns manipulated training data; the comparison is between two different systems."
+            }
+          },
+          "hints": [
+            "Ask what role the old rule-based software plays in deciding whether an output of the ML model is suspicious."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0250",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.4",
+      "syllabusRef": "§9.4",
+      "objectives": [
+        "AI-9.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "a-b-testing",
+        "self-learning-system"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir müzik yayın hizmetinin öneri sistemi, dinleme davranışından öğrendikçe kendi modelini ayarlayan kendi kendine öğrenen bir sistemdir. Müfredata göre bu sistemi test etmek için A/B testi nasıl kullanılabilir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Öneri sistemi her değiştiğinde A/B testi, değişiklikten etkilenen işlevleri kapsayan yeni test senaryoları üretir."
+            },
+            {
+              "id": "b",
+              "text": "Sistem bir değişiklik yaptığında otomatik testler özelliklerini öncekilerle karşılaştırır; değişiklik yalnızca iyileşme varsa kalır."
+            },
+            {
+              "id": "c",
+              "text": "Bağımsız olarak geliştirilmiş bir öneri sistemi sözde test doğrulayıcı görevi görür ve ikisinin uyuşmadığı her öneri hata olarak kaydedilir."
+            },
+            {
+              "id": "d",
+              "text": "Her değişiklikten sonra testte bulunan karşıt örnekler eğitim verisine eklenir; böylece değişen model onları tanımayı öğrenir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat kendi kendine öğrenen sistemlerin A/B testini anlatır: sistem bir değişiklik yaptığında otomatik testler çalıştırılır ve ortaya çıkan sistem özellikleri değişiklik yapılmadan önceki özelliklerle karşılaştırılır. Sistem iyileşmişse değişiklik kabul edilir; değilse sistem önceki durumuna geri döner.",
+            "byOption": {
+              "a": "Yanlış. A/B testi test senaryosu üretmez ve testlerin nasıl tasarlanacağına dair yol göstermez; iki varyantın, yani değişiklikten önceki ve sonraki sistemin yanıtlarını karşılaştırır.",
+              "b": "Doğru. Bu, müfredatın kendi kendine öğrenen sistemler için A/B testi kullanımıdır: otomatik testler değişiklik sonrasındaki sistem özelliklerini öncekilerle karşılaştırır, sistem iyileşmişse değişiklik kabul edilir, değilse sistem önceki durumuna geri döner.",
+              "c": "Yanlış. Bu, hataları tespit etmek için alternatif bir sistemi sözde test doğrulayıcı olarak kullanan sırt sırta testtir. A/B testi aynı sistemin iki varyantını karşılaştırır; burada bunlar öneri sisteminin kendi değişikliğinden önceki ve sonraki hâlleridir.",
+              "d": "Yanlış. Bulunan karşıt örnekleri eğitim verisine eklemek, karşıt testin ardından alınan önleyici tedbirdir. Değişen sistemi önceki durumuyla karşılaştırmaz; burada A/B testinin yaptığı ise budur."
+            }
+          },
+          "hints": [
+            "Kendi kendine öğrenen bir sistem kendini her değiştirdiğinde, aynı sistemin hangi iki varyantı kendiliğinden ortaya çıkar?"
+          ]
+        },
+        "en": {
+          "stem": "A music streaming service's recommender is a self-learning system that adjusts its own model as it learns from listening behaviour. According to the syllabus, how can A/B testing be used to test it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Each time the recommender changes, A/B testing generates new test cases that cover the functions affected by the change."
+            },
+            {
+              "id": "b",
+              "text": "Whenever it changes, automated tests compare its characteristics with those before; the change is kept only if they improved."
+            },
+            {
+              "id": "c",
+              "text": "An independently developed recommender acts as a pseudo-oracle, and every recommendation on which the two disagree is logged as a defect."
+            },
+            {
+              "id": "d",
+              "text": "After each change, adversarial examples found in testing are added to the training data so that the changed model learns to recognise them."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus describes A/B testing of self-learning systems: when the system makes a change, automated tests are run and the resulting system characteristics are compared with those before the change was made. If the system has improved, the change is accepted; otherwise the system reverts to its previous state.",
+            "byOption": {
+              "a": "Incorrect. A/B testing does not generate test cases and gives no guidance on how tests should be designed; it compares the responses of two variants, the system before and after the change.",
+              "b": "Correct. This is the syllabus's use of A/B testing for self-learning systems: automated tests compare the system characteristics after a change with those before it, the change is accepted if the system has improved, and otherwise the system reverts to its previous state.",
+              "c": "Incorrect. This is back-to-back testing, which uses an alternative system as a pseudo-oracle to detect defects. A/B testing compares two variants of the same system, here the recommender before and after its own change.",
+              "d": "Incorrect. Adding the adversarial examples found to the training data is the preventive measure that follows adversarial testing. It does not compare the changed system with its previous state, which is what A/B testing does here."
+            }
+          },
+          "hints": [
+            "In a self-learning system, which two variants of the same system naturally exist each time it changes itself?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0251",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.4",
+      "syllabusRef": "§9.4",
+      "objectives": [
+        "AI-9.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "a-b-testing",
+        "acceptance-criteria",
+        "ml-functional-performance"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir hastanenin triyaj sınıflandırıcısı yeniden eğitildi ve ekip, güncellenen varyantın mevcut olanın yerini alıp alamayacağına karar vermek için A/B testi kullanmak istiyor. Müfredata göre A/B testinin bu kullanımı için ne mevcut olmalıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her varyantın çıktısının her seferinde bir girdi için karşılaştırılacağı, her girdiye ait doğrulanmış bir beklenen sonuç."
+            },
+            {
+              "id": "b",
+              "text": "Güncellemenin değerlendirileceği, MÖ fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterleri."
+            },
+            {
+              "id": "c",
+              "text": "Güncellemeyle hiçbir yazılımı paylaşmayan ve çıktıları referans olarak kullanılan, bağımsız olarak geliştirilmiş bir sınıflandırıcı."
+            },
+            {
+              "id": "d",
+              "text": "Girdiler değiştiğinde çıktının nasıl değişmesi gerektiğini belirten bir metamorfik ilişkiler kümesi."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre A/B testi, Bölüm 5'teki MÖ fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterlerinin bulunduğu durumlarda yapay zekâ tabanlı bir sistemin güncellemelerini test etmek için kullanılabilir. Sistem her güncellendiğinde A/B testi, güncellenen varyantın önceki varyant kadar ya da ondan daha iyi performans gösterdiğini kontrol eder.",
+            "byOption": {
+              "a": "Yanlış. Her girdi için doğrulanmış bir beklenen sonuç, test doğrulayıcı probleminde tam olarak eksik olan şeydir. A/B testi bu probleme mevcut sistemi kısmi bir test doğrulayıcı olarak kullanarak yaklaşır.",
+              "b": "Doğru. Müfredat A/B testinin bu kullanımını MÖ fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterlerine bağlar: bunlar sayesinde her güncellemenin önceki varyant kadar ya da ondan daha iyi performans gösterdiği kontrol edilebilir.",
+              "c": "Yanlış. SUT ile hiçbir yazılımı paylaşmayan, bağımsız olarak geliştirilmiş bir sistem, sırt sırta testin etkili hata tespiti için ihtiyaç duyduğu şeydir. A/B testi aynı sistemin iki varyantını, yani mevcut ve güncellenen sınıflandırıcıyı karşılaştırır.",
+              "d": "Yanlış. Metamorfik ilişkiler, bir kaynak test senaryosundan takip test senaryoları türeten metamorfik testin temelidir. A/B testinin bunlara ihtiyacı yoktur; iki varyantı üzerinde anlaşılmış kriterlere göre karşılaştırır."
+            }
+          },
+          "hints": [
+            "Bir varyantın diğeri 'kadar iyi ya da daha iyi' olduğunu söyleyebilmek için ekibin ortak bir ölçüte ihtiyacı vardır; müfredatın bu ölçüt olarak neyi adlandırdığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A hospital's triage classifier has been retrained, and the team wants to use A/B testing to decide whether the updated variant may replace the current one. According to the syllabus, what must be in place for this use of A/B testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A verified expected result for every input, against which the output of each variant is checked one input at a time."
+            },
+            {
+              "id": "b",
+              "text": "Agreed acceptance criteria, such as ML functional performance metrics, against which the update is judged."
+            },
+            {
+              "id": "c",
+              "text": "An independently developed classifier that shares no software with the update and whose outputs serve as the reference."
+            },
+            {
+              "id": "d",
+              "text": "A set of metamorphic relations stating how the output should change when the inputs change."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says A/B testing can be used to test updates to an AI-based system where there are agreed acceptance criteria, such as the ML functional performance metrics of Chapter 5. Whenever the system is updated, A/B testing checks that the updated variant performs as well as, or better than, the previous variant.",
+            "byOption": {
+              "a": "Incorrect. A verified expected result for every input is exactly what is missing under the test oracle problem. A/B testing addresses that problem by using the existing system as a partial oracle instead.",
+              "b": "Correct. The syllabus ties this use of A/B testing to agreed acceptance criteria, such as ML functional performance metrics: with them, each update can be checked to perform as well as, or better than, the previous variant.",
+              "c": "Incorrect. An independently developed system sharing no software with the SUT is what back-to-back testing needs for effective defect detection. A/B testing compares two variants of the same system, the current and the updated classifier.",
+              "d": "Incorrect. Metamorphic relations are the basis of metamorphic testing, which derives follow-up test cases from a source test case. A/B testing does not need them; it compares the two variants against agreed criteria."
+            }
+          },
+          "hints": [
+            "To say that one variant is 'as good as or better than' another, the team needs a shared yardstick; ask what the syllabus names as that yardstick."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0252",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.4",
+      "syllabusRef": "§9.4",
+      "objectives": [
+        "AI-9.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "a-b-testing",
+        "test-oracle-problem"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekâ tabanlı sistemlerin A/B testine ilişkin hangi İKİ ifade müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mevcut sistemi kısmi bir test doğrulayıcı olarak kullanır; bu, test doğrulayıcı problemine yaklaşmanın bir yoludur."
+            },
+            {
+              "id": "b",
+              "text": "Testlerin nasıl tasarlanacağına dair yol gösterir; böylece iki varyant sistematik olarak türetilmiş test senaryolarıyla karşılaştırılır."
+            },
+            {
+              "id": "c",
+              "text": "Varyantlar arasındaki farkı belirlemek için genellikle birkaç test çalıştırmasının sonuçlarına ihtiyaç duyan istatistiksel bir yaklaşımdır."
+            },
+            {
+              "id": "d",
+              "text": "Ana amacı, sistemi bağımsız olarak geliştirilmiş bir sözde test doğrulayıcıyla karşılaştırarak hataları tespit etmektir."
+            },
+            {
+              "id": "e",
+              "text": "Basit sınıflandırıcılara uygundur, ama sonuçları karşılaştırılamayacak kadar çeşitli olan akıllı şehir ulaşım yönlendirmesi gibi karmaşık sistemlere uygun değildir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat A/B testini, genellikle birkaç test çalıştırmasının sonuçlarının karşılaştırılmasını gerektiren istatistiksel bir test yaklaşımı ve mevcut sistemin kısmi bir test doğrulayıcı olarak kullanıldığı, test doğrulayıcı problemine yönelik bir yaklaşım olarak tanımlar. A/B testi test senaryosu üretmez, amacı iki varyanttan hangisinin daha iyi olduğunu belirlemektir ve basit sınıflandırıcıların yanında karmaşık sistemlere de uygulanır.",
+            "byOption": {
+              "a": "Doğru. Müfredat A/B testini, mevcut sistemin kısmi bir test doğrulayıcı olarak kullanıldığı, test doğrulayıcı problemini çözmeye yönelik bir yaklaşım olarak tanımlar.",
+              "b": "Yanlış. Müfredat tersini söyler: A/B testi test senaryosu üretmez ve testlerin nasıl tasarlanacağına dair yol göstermez; ancak testlerde çoğu zaman operasyonel girdiler kullanılır.",
+              "c": "Doğru. A/B testi, programlar arasındaki farkı belirlemek için genellikle birkaç test çalıştırmasından elde edilen test sonuçlarının karşılaştırılmasını gerektiren istatistiksel bir test yaklaşımıdır.",
+              "d": "Yanlış. Alternatif bir sistemi sözde test doğrulayıcı olarak kullanıp hataları tespit etmek sırt sırta testtir. Müfredat bu amacı ikisi arasındaki önemli farklardan biri olarak gösterir: A/B testi aynı sistemin iki varyantını karşılaştırır.",
+              "e": "Yanlış. Müfredat bu yaklaşımın basit bir sınıflandırıcı için kullanılabileceği gibi çok daha karmaşık sistemler için de kullanılabileceğini söyler; örneği, iki varyantın ardışık haftalardaki ortalama işe gidiş geliş sürelerinin karşılaştırılmasıyla test edilen bir akıllı şehir ulaşım yönlendirme sistemi güncellemesidir."
+            }
+          },
+          "hints": [
+            "A/B testinin iki varyant arasında nasıl karar verdiğini ve tam bir beklenen sonuçlar kümesinin yerine neyi kullandığını hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "Which TWO statements about A/B testing of AI-based systems are consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It uses the existing system as a partial oracle, which is one way of addressing the test oracle problem."
+            },
+            {
+              "id": "b",
+              "text": "It gives guidance on how the tests should be designed, so the two variants are compared on systematically derived test cases."
+            },
+            {
+              "id": "c",
+              "text": "It is a statistical approach that typically needs results from several test runs to determine the difference between variants."
+            },
+            {
+              "id": "d",
+              "text": "Its main purpose is to detect defects by comparing the system with an independently developed pseudo-oracle."
+            },
+            {
+              "id": "e",
+              "text": "It suits simple classifiers but not complex systems such as smart city transport routing, whose outcomes are too varied to compare."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus describes A/B testing as a statistical testing approach that typically requires comparing the results of several test runs, and as one approach to the test oracle problem in which the existing system is used as a partial oracle. It generates no test cases, its purpose is to determine which of two variants is better, and it applies to complex systems as well as simple classifiers.",
+            "byOption": {
+              "a": "Correct. The syllabus calls A/B testing one approach to solving the test oracle problem, in which the existing system is used as a partial oracle.",
+              "b": "Incorrect. The syllabus says the opposite: A/B testing does not generate test cases and provides no guidance on how the tests should be designed, although operational inputs are often used in the tests.",
+              "c": "Correct. A/B testing is a statistical testing approach that typically requires the comparison of test results from several test runs to determine the difference between the programs.",
+              "d": "Incorrect. Detecting defects with an alternative system as a pseudo-oracle is back-to-back testing. The syllabus names this purpose as one major difference between the two: A/B testing compares two variants of the same system.",
+              "e": "Incorrect. The syllabus says the approach can be used for a simple classifier but also for far more complex systems; its example is an update to a smart city transport routing system, tested by comparing the average commute times of the two variants in consecutive weeks."
+            }
+          },
+          "hints": [
+            "Recall how A/B testing decides between two variants and what it uses in place of a full set of expected results."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0253",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.5",
+      "syllabusRef": "§9.5",
+      "objectives": [
+        "AI-9.5.1"
+      ],
+      "kLevel": "K3",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 2,
+      "tags": [
+        "metamorphic-testing",
+        "metamorphic-relation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir MÖ modeli dairelerin satış fiyatını tahmin ediyor. Tek bir tahminin doğru olup olmadığını kimse doğrulayamıyor, ama ekip bir dairenin diğer tüm nitelikleri aynı kalırken daha büyük bir taban alanının asla daha düşük bir tahmini fiyata yol açmaması gerektiğini biliyor. Kaynak test senaryosu olan 100 m² daire için model 2.400.000 döndürdü. Dört takip test senaryosu aynı dairenin yalnızca taban alanını değiştiriyor. Hangi sonuç bir hatayı ortaya çıkarır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "120 m², tahmini fiyat 2.400.000"
+            },
+            {
+              "id": "b",
+              "text": "110 m², tahmini fiyat 2.350.000"
+            },
+            {
+              "id": "c",
+              "text": "90 m², tahmini fiyat 2.150.000"
+            },
+            {
+              "id": "d",
+              "text": "150 m², tahmini fiyat 10.200.000"
+            }
+          ],
+          "rationale": {
+            "summary": "Kaynak çıktı doğrulanmamışken metamorfik test her çıktının mutlak değerini değil, çıktılar arasındaki ilişkiyi kontrol eder. Metamorfik ilişki şunu söyler: aynı daire, daha büyük taban alanı, kaynağın 2.400.000 değerinden düşük olmayan tahmini fiyat. Bu ilişkiyi yalnızca 110 m² durumu bozar: alan 10 m² büyümüş, fiyat ise 50.000 düşerek 2.350.000 olmuştur.",
+            "byOption": {
+              "a": "Yanlış. Alan 120 m²'ye çıkmış, fiyat 2.400.000'de kalmıştır. İlişki yalnızca daha düşük bir fiyatı dışlar; değişmeyen fiyat ilişkiyi sağlar.",
+              "b": "Doğru. Alan 100 m²'den 110 m²'ye çıktığı için ilişki en az 2.400.000 fiyat gerektirir. Model daha düşük olan 2.350.000 döndürmüştür; ilişki bozulmuş ve bir hata ortaya çıkmıştır, üstelik iki çıktının da tek başına doğru olduğu bilinmemektedir.",
+              "c": "Yanlış. Burada alan 90 m²'ye küçülmüştür. İlişki büyük daireden küçük daireye doğru okunduğunda yalnızca küçük dairenin kaynaktan daha yüksek fiyat almasını dışlar; 2.150.000, 2.400.000'den düşüktür, dolayısıyla ilişki geçerlidir.",
+              "d": "Yanlış. Alan büyümüş ve fiyat artmıştır; ilişkinin gerektirdiği de budur. Artışın büyüklüğü kontrol edilmez: metamorfik testin beklenen sonuçları mutlak değerler değil kaynağa göre görecelidir, bu yüzden 10.200.000 gibi büyük bir sıçrama bile yalnızca bu ilişkiye dayanarak yanlış sayılamaz."
+            }
+          },
+          "hints": [
+            "İlişkiyi kaynak çıktıyla bir karşılaştırma olarak yazın, sonra her durum için alandaki değişimin yönünü fiyattaki değişimin yönüyle karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "An ML model predicts the sale price of flats. Nobody can confirm whether an individual prediction is correct, but the team knows that, with all other attributes of a flat unchanged, a larger floor area should never lead to a lower predicted price. The source test case, a 100 m² flat, returned 2,400,000. Four follow-up test cases change only the floor area of that same flat. Which result reveals a defect?",
+          "options": [
+            {
+              "id": "a",
+              "text": "120 m², predicted price 2,400,000"
+            },
+            {
+              "id": "b",
+              "text": "110 m², predicted price 2,350,000"
+            },
+            {
+              "id": "c",
+              "text": "90 m², predicted price 2,150,000"
+            },
+            {
+              "id": "d",
+              "text": "150 m², predicted price 10,200,000"
+            }
+          ],
+          "rationale": {
+            "summary": "With the source output unverified, metamorphic testing checks the relationship between outputs rather than the absolute value of each output. The metamorphic relation says: same flat, larger floor area, predicted price not lower than the source's 2,400,000. Only the 110 m² case breaks it: the area grew by 10 m², but the price fell by 50,000 to 2,350,000.",
+            "byOption": {
+              "a": "Incorrect. The area grew to 120 m² and the price stayed at 2,400,000. The relation only rules out a lower price, so an unchanged price satisfies it.",
+              "b": "Correct. The area grew from 100 m² to 110 m², so the relation requires a price of at least 2,400,000. The model returned 2,350,000, which is lower, so the relation is broken and a defect has been revealed, even though neither output is known to be correct on its own.",
+              "c": "Incorrect. Here the area shrank to 90 m². Read from the larger flat to the smaller one, the relation only rules out the smaller flat getting a higher price than the source; 2,150,000 is lower than 2,400,000, so the relation holds.",
+              "d": "Incorrect. The area grew and the price rose, which is what the relation requires. The size of the rise is not checked: the expected results of metamorphic testing are relative to the source, not absolute values, so even a jump to 10,200,000 cannot be called wrong on this relation alone."
+            }
+          },
+          "hints": [
+            "Write the relation as a comparison with the source output, then check, for each case, the direction of the change in area against the direction of the change in price."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0254",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.5",
+      "syllabusRef": "§9.5",
+      "objectives": [
+        "AI-9.5.1"
+      ],
+      "kLevel": "K3",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 2,
+      "tags": [
+        "metamorphic-testing",
+        "follow-up-test-case",
+        "search-engine"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekâ tabanlı bir ürün arama motoru için bir kaynak test senaryosu geçti: 'koşu ayakkabısı' sorgusu 1.250 ürün döndürdü. Test uzmanları bir metamorfik ilişki tanımlıyor: bir sorguya filtre eklemek onu yalnızca daraltabilir, dolayısıyla filtreli sonuçlar filtresiz sonuçların bir alt kümesi olmalıdır. Hangi takip test senaryosu bu ilişkiyi doğru uygular?",
+          "options": [
+            {
+              "id": "a",
+              "text": "'koşu ayakkabısı' sorgusu, 'su geçirmez' filtresiyle; beklenen: en fazla 1.250 ürün ve hepsi kaynak sonuçlar arasında."
+            },
+            {
+              "id": "b",
+              "text": "'koşu ayakkabısı' sorgusu, 'su geçirmez' filtresiyle; beklenen: yaklaşık 625 ürün, çünkü bir filtre sonuçları kabaca yarıya indirir."
+            },
+            {
+              "id": "c",
+              "text": "'koşu ayakkabısı' sorgusu, 'su geçirmez' filtresiyle; beklenen: en az 1.250 ürün, çünkü filtre ek bir eşleşme sağlar."
+            },
+            {
+              "id": "d",
+              "text": "'koşu ayakkabısı veya sandalet' sorgusu, filtresiz; beklenen: en fazla 1.250 ürün ve hepsi kaynak sonuçlar arasında."
+            }
+          ],
+          "rationale": {
+            "summary": "Takip test senaryosu, kaynak test senaryosu metamorfik ilişkinin tarif ettiği biçimde değiştirilerek üretilir ve beklenen sonucu kaynağın sonucuna göre göreceli olarak ifade edilir. Burada değişiklik 'aynı sorgu artı bir filtre'dir ve beklenen sonuç 1.250 kaynak ürünün bir alt kümesidir: en fazla 1.250 ürün ve her biri kaynak sonuçlarda da bulunur.",
+            "byOption": {
+              "a": "Doğru. Takip senaryosu kaynak girdiyi tam olarak ilişkinin tarif ettiği gibi değiştirir, yani aynı sorguya bir filtre ekler, ve beklenen sonucu kaynağa göre göreceli olarak belirtir: en fazla 1.250 ürün ve her biri kaynak sonuçlar arasında. Beklenen sonucun bağımsız olarak hesaplanmasına gerek yoktur.",
+              "b": "Yanlış. Bu seçenek ilişkiyi mutlak bir tahmine dönüştürür. İlişki yalnızca filtreli sonuçların kaynağınkilerin bir alt kümesi olduğunu söyler; sayının ne kadar azalacağı hakkında hiçbir şey söylemez ve metamorfik beklenen sonuçlar hesaplanmış değerler değil, kaynağa göre görecelidir.",
+              "c": "Yanlış. Bu seçenek ilişkiyi ters çevirir. Filtre her ürünün karşılaması gereken ek bir koşuldur, bu yüzden yalnızca ürün eleyebilir; en az 1.250 beklemek doğru davranışı arıza olarak işaretler.",
+              "d": "Yanlış. 'veya sandalet' eklemek sorguyu filtrelemek yerine genişletir, dolayısıyla bu ilişki bu değişikliğe uygulanmaz. Girdi ilişkinin tarif ettiği biçimde değiştirilmeden, beklenen sonuç ilişkiden kopyalanmıştır."
+            }
+          },
+          "hints": [
+            "Her seçenekte iki şeyi kontrol edin: girdi ilişkinin tarif ettiği biçimde mi değiştirilmiş ve beklenen sonuç kaynağa göre, ilişkinin verdiği yönde mi ifade edilmiş?"
+          ]
+        },
+        "en": {
+          "stem": "A source test case for an AI-based product search engine has passed: the query 'running shoes' returned 1,250 products. The testers define a metamorphic relation: adding a filter to a query can only narrow it, so the filtered results must be a subset of the unfiltered ones. Which follow-up test case applies this relation correctly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Query 'running shoes' with the filter 'waterproof'; expected: at most 1,250 products, all of them among the source results."
+            },
+            {
+              "id": "b",
+              "text": "Query 'running shoes' with the filter 'waterproof'; expected: about 625 products, since a filter roughly halves the results."
+            },
+            {
+              "id": "c",
+              "text": "Query 'running shoes' with the filter 'waterproof'; expected: at least 1,250 products, since the filter adds a further match."
+            },
+            {
+              "id": "d",
+              "text": "Query 'running shoes or sandals' with no filter; expected: at most 1,250 products, all of them among the source results."
+            }
+          ],
+          "rationale": {
+            "summary": "A follow-up test case is generated by changing the source test case in the way the metamorphic relation describes, and its expected result is stated relative to the source's result. Here the change is 'the same query plus a filter', and the expected result is a subset of the 1,250 source products: no more than 1,250, each of them also in the source results.",
+            "byOption": {
+              "a": "Correct. The follow-up changes the source input exactly as the relation describes, the same query plus a filter, and states the expected result relative to the source: no more than 1,250 products, each of them also among the source results. No independent calculation of the expected result is needed.",
+              "b": "Incorrect. This turns the relation into an absolute prediction. The relation only says that the filtered results are a subset of the source's; nothing in it says by how much the count shrinks, and metamorphic expected results are relative to the source, not computed values.",
+              "c": "Incorrect. This reverses the relation. A filter is an extra condition that every product must meet, so it can only remove products; expecting at least 1,250 would flag correct behaviour as a failure.",
+              "d": "Incorrect. Adding 'or sandals' broadens the query instead of filtering it, so this relation does not apply to the change. The expected result is copied from the relation without the input having been changed the way the relation describes."
+            }
+          },
+          "hints": [
+            "Check two things in each option: is the input changed in the way the relation describes, and is the expected result stated relative to the source, in the direction the relation gives?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0255",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.5",
+      "syllabusRef": "§9.5",
+      "objectives": [
+        "AI-9.5.1"
+      ],
+      "kLevel": "K3",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "metamorphic-testing",
+        "metamorphic-relation",
+        "image-recognition"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekâ tabanlı bir model kalabalık fotoğraflarındaki kişileri sayıyor. Bir kaynak fotoğraf için 37 döndürdü; bu sayıyı kimse doğrulamadı. Hangi İKİ takip test senaryosu geçerli metamorfik ilişkilerden doğru biçimde türetilmiştir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Fotoğrafı yatay olarak aynalamak; beklenen: kaynak çıktıyla aynı, 37."
+            },
+            {
+              "id": "b",
+              "text": "Fotoğrafı sol yarısına kırpmak; beklenen: kaynak çıktının yarısı, 18 veya 19."
+            },
+            {
+              "id": "c",
+              "text": "Fotoğrafın iki kopyasını yan yana koymak; beklenen: kaynak çıktının iki katı, 74."
+            },
+            {
+              "id": "d",
+              "text": "Fotoğrafı bağımsız olarak kurulmuş ikinci bir sayma modelinden geçirmek; beklenen: 37."
+            },
+            {
+              "id": "e",
+              "text": "Aynı meydanın benzer bir kalabalık gösteren başka bir fotoğrafını kullanmak; beklenen: 37."
+            }
+          ],
+          "rationale": {
+            "summary": "Metamorfik ilişki, gerekli fonksiyonun bir özelliğine dayanır ve kaynak girdideki bir değişikliğin beklenen sonuca nasıl yansıdığını belirtir. Kişileri saymak sol-sağ yönüne bağlı değildir, bu yüzden aynalanmış fotoğraf aynı sayıyı vermelidir; üst üste binmeyen iki kopya her kişiyi iki kez gösterir, bu yüzden sayı iki katına çıkmalıdır. İki ilişki de kaynak fotoğraftaki gerçek sayı ne olursa olsun geçerlidir; 37 doğrulanmamış olsa da işe yaramalarının nedeni budur.",
+            "byOption": {
+              "a": "Doğru. Aynalama girdiyi değiştirir ama gösterilen kişi sayısını değiştirmez; dolayısıyla beklenen sonuç kaynak çıktıya eşittir: 37. Bu, takip senaryosunun beklenen sonucunun kaynağınkiyle aynı olduğu bir ilişkidir.",
+              "b": "Yanlış. Görüntüyü yarıya indirmek kişi sayısını ancak kişiler eşit dağılmışsa yarıya indirir ve bunu hiçbir şey garanti etmez. Beklenen sonuç sayma fonksiyonunun bir özelliğinden çıkmaz; dolayısıyla bu geçerli bir ilişki değildir.",
+              "c": "Doğru. Yan yana iki kopya, kaynak fotoğraftaki her kişiyi iki kez gösterir; dolayısıyla beklenen sonuç kaynak çıktının iki katıdır: 37 × 2 = 74. Bu, takip senaryosunun beklenen sonucunun kaynağınkinden farklı olduğu bir ilişkidir.",
+              "d": "Yanlış. Bağımsız olarak kurulmuş bir modelle karşılaştırmak, sözde test doğrulayıcıyla yapılan sırt sırta testtir. Girdi hiç değiştirilmez; dolayısıyla kaynaktan bir metamorfik ilişkiyle türetilmiş bir takip test senaryosu yoktur.",
+              "e": "Yanlış. Farklı bir fotoğraf kaynak test senaryosunun değiştirilmesi değil, yeni bir test senaryosudur; 'benzer bir kalabalık' da beklenen sayının çıkarılabileceği bir ilişki vermez."
+            }
+          },
+          "hints": [
+            "Her seçenek için, kaynak fotoğraftaki gerçek sayı ne olursa olsun, fotoğraftaki değişikliğin sayının nasıl değişmesi gerektiğini belirleyip belirlemediğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "An AI-based model counts the people in crowd photographs. For a source photo it returned 37; nobody has verified that count. Which TWO follow-up test cases are correctly derived from valid metamorphic relations?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mirror the photo horizontally; expected: 37, the same as the source output."
+            },
+            {
+              "id": "b",
+              "text": "Crop the photo to its left half; expected: 18 or 19, half the source output."
+            },
+            {
+              "id": "c",
+              "text": "Place two copies of the photo side by side; expected: 74, twice the source output."
+            },
+            {
+              "id": "d",
+              "text": "Run the photo through a second, independently built counting model; expected: 37."
+            },
+            {
+              "id": "e",
+              "text": "Use another photo of the same square showing a similar crowd; expected: 37."
+            }
+          ],
+          "rationale": {
+            "summary": "A metamorphic relation is based on a property of the required function and states how a change to the source input is reflected in the expected result. Counting people does not depend on left-right orientation, so a mirrored photo must give the same count; two non-overlapping copies show every person twice, so the count must double. Both relations hold whatever the true count of the source photo is, which is why they work even though 37 is unverified.",
+            "byOption": {
+              "a": "Correct. Mirroring changes the input without changing how many people it shows, so the expected result equals the source output: 37. This is a relation whose follow-up expected result is the same as the source's.",
+              "b": "Incorrect. Halving the image halves the number of people only if they are spread evenly, which nothing guarantees. The expected result does not follow from a property of the counting function, so this is not a valid relation.",
+              "c": "Correct. Two copies side by side show every person in the source photo twice, so the expected result is the source output multiplied by two: 37 × 2 = 74. This is a relation whose follow-up expected result differs from the source's.",
+              "d": "Incorrect. Comparing with an independently built model is back-to-back testing with a pseudo-oracle. The input is not changed at all, so no follow-up test case is derived from the source by a metamorphic relation.",
+              "e": "Incorrect. A different photo is a new test case, not a change to the source test case, and 'a similar crowd' gives no relation from which its expected count follows."
+            }
+          },
+          "hints": [
+            "For each option, ask whether the change to the photo fixes how the count must change, whatever the true count in the source photo is."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0256",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.6",
+      "syllabusRef": "§9.6",
+      "objectives": [
+        "AI-9.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "experience-based-testing",
+        "error-guessing",
+        "bias"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip iş başvurularını sıralayan bir MÖ modelini test ediyor. Hangi etkinlik, müfredatın yapay zekâ tabanlı sistemlere uyguladığı biçimiyle hata tahminlemeye bir örnektir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Google'ın MÖ test kontrol listesini madde madde izleyip her bir iddianın sıralama modeli için geçerli olup olmadığını kaydetmek."
+            },
+            {
+              "id": "b",
+              "text": "Sistematik olarak yanlı eğitim verisinin yol açtığı geçmiş MÖ arızalarına dair bilgiyle sıralamada yanlılığı yoklayan testler tasarlamak."
+            },
+            {
+              "id": "c",
+              "text": "Aşırı uyuma odaklanan bir tur içinde testleri yinelemeli olarak tasarlayıp çalıştırmak ve her yeni testi önceki testlerin sonuçlarından türetmek."
+            },
+            {
+              "id": "d",
+              "text": "Testi geçmiş bir kaynak başvurudan, sırasını etkilememesi gereken bir niteliği değiştirerek takip başvuruları türetmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Hata tahminleme genellikle test uzmanının bilgisine, tipik geliştirici insan hatalarına ve benzer sistemlerdeki ya da önceki sürümlerdeki arızalara dayanır. Müfredatın yapay zekâ örneği, MÖ sistemlerinin geçmişte sistematik olarak yanlı eğitim verisi yüzünden nasıl arızaya uğradığına dair bilginin kullanılmasıdır.",
+            "byOption": {
+              "a": "Yanlış. Google'ın iddialar biçiminde yazılmış 28 MÖ testini izlemek kontrol listesine dayalı test etmedir. O da tecrübeye dayalıdır, ama test uzmanının geçmiş arızalara dair bilgisini değil, önceden tanımlanmış bir listeyi izler.",
+              "b": "Doğru. Bu, müfredatın yapay zekâ tabanlı sistemler için verdiği hata tahminleme örneğiyle örtüşür: MÖ sistemlerinin geçmişte sistematik olarak yanlı eğitim verisi yüzünden nasıl arızaya uğradığına dair bilgi, hataların nerede aranacağına karar vermek için kullanılır.",
+              "c": "Yanlış. Bu keşif testidir: testler yinelemeli olarak tasarlanır, üretilir ve yürütülür, sonraki testler önceki testlerin sonuçlarından türetilir ve çalışma belirli bir odak etrafında bir tur olarak düzenlenir. Tecrübeye dayalıdır, ama hata tahminleme değildir.",
+              "d": "Yanlış. Başarılı olmuş bir kaynak test senaryosundan bir ilişki yoluyla takip test senaryoları türetmek metamorfik testtir; tecrübeye dayalı değil, sistematik bir tekniktir."
+            }
+          },
+          "hints": [
+            "Her seçenek farklı bir tekniği anlatır; hata tahminleme, daha önce neyin ters gittiğinden yola çıkan tekniktir."
+          ]
+        },
+        "en": {
+          "stem": "A team is testing an ML model that ranks job applications. Which activity is an example of error guessing as the syllabus applies it to AI-based systems?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Working through Google's ML test checklist item by item and recording whether each of its assertions holds for the ranking model."
+            },
+            {
+              "id": "b",
+              "text": "Using knowledge of past ML failures caused by systemically biased training data to design tests that probe the ranking for bias."
+            },
+            {
+              "id": "c",
+              "text": "Designing and running tests iteratively, deriving each new test from earlier results within a tour focused on overfitting."
+            },
+            {
+              "id": "d",
+              "text": "Deriving follow-up applications from a passed source application by changing an attribute that should not affect its rank."
+            }
+          ],
+          "rationale": {
+            "summary": "Error guessing is typically based on the tester's knowledge, typical developer errors and failures in similar systems or previous versions. The syllabus's AI example is using knowledge about how ML systems have failed in the past because of systemically biased training data.",
+            "byOption": {
+              "a": "Incorrect. Working through Google's 28 ML tests, written as assertions, is checklist-based testing. It is experience-based too, but it follows a predefined list rather than the tester's knowledge of past failures.",
+              "b": "Correct. This matches the syllabus's example of error guessing for AI-based systems: knowledge of how ML systems have failed in the past because of systemically biased training data is used to decide where to look for defects.",
+              "c": "Incorrect. This is exploratory testing: tests are designed, generated and executed iteratively, later tests are derived from the results of earlier ones, and the work is organised as a tour around a special focus. It is experience-based, but it is not error guessing.",
+              "d": "Incorrect. Deriving follow-up test cases from a passed source test case through a relation is metamorphic testing, a systematic technique, not an experience-based one."
+            }
+          },
+          "hints": [
+            "Each option describes a different technique; error guessing is the one that starts from what has gone wrong before."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0257",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.6",
+      "syllabusRef": "§9.6",
+      "objectives": [
+        "AI-9.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "experience-based-testing",
+        "exploratory-data-analysis",
+        "data-visualization"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi onay modelinin testinden önce bir veri analisti eğitim verisinin grafiğini çiziyor, beklenmedik biçimde çok yüksek gelirlerden oluşan bir küme fark ediyor, gelirlerin nasıl dağıldığına ilişkin varsayımını düzeltiyor ve yeni varsayımını sınamak için veriyi yeniden çiziyor. Çalışmasına ilişkin hangi tanım müfredatla örtüşür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kontrol listesine dayalı test etme, çünkü Google'ın MÖ test kontrol listesindeki 'MÖ verisi' maddelerini tek tek teyit ediyor."
+            },
+            {
+              "id": "b",
+              "text": "Keşifsel veri analizi: beklentilerin veride görülenlere göre düzeltildiği, etkileşimli ve hipotez odaklı bir keşif süreci."
+            },
+            {
+              "id": "c",
+              "text": "Hata tahminleme, çünkü gelir verisi toplanırken yapılan tipik geliştirici insan hatalarına dair bilgisine dayanıyor."
+            },
+            {
+              "id": "d",
+              "text": "Verinin tek seferlik istatistiksel bir özeti; bundan sonra eğitim verisi test için sağlaması yapılmış kabul edilebilir."
+            }
+          ],
+          "rationale": {
+            "summary": "EDA, verinin örüntüler, ilişkiler, eğilimler ve aykırı değerler açısından incelendiği yerdir. Etkileşimli ve hipotez odaklı bir keşif içerir: veri belli beklentilerle keşfedilir, görülene göre beklentiler düzeltilir ve süreç yinelenir. Tipik olarak veriyle etkileşim ve veri görselleştirme için araç desteği gerektirir; analistin kullandığı da budur.",
+            "byOption": {
+              "a": "Yanlış. Kontrol listesine dayalı test etme, Google'ın 28 MÖ testi gibi önceden tanımlanmış bir listeyi izler. Analist bir listeden madde işaretlemiyor; verinin gösterdiğine göre kendi beklentilerini oluşturup düzeltiyor.",
+              "b": "Doğru. Analist veriyi bir beklentiyle keşfediyor, gördüğüne göre, burada beklenmedik bir aykırı değer kümesine göre, beklentisini düzeltiyor ve süreci veri görselleştirme desteğiyle yineliyor. Müfredatın anlattığı etkileşimli, hipotez odaklı EDA budur.",
+              "c": "Yanlış. Hata tahminleme test uzmanının bilgisine, tipik geliştirici insan hatalarına ve benzer sistemlerdeki arızalara dayanır. Senaryoda böyle bir bilgiye başvurulmuyor; analistin bir sonraki adımı az önce veride gördüğünden geliyor.",
+              "d": "Yanlış. Tek seferlik bir özet, anlatılanın tam tersidir: analist yineliyor, beklentisini düzeltip yeniden keşfediyor; müfredatın EDA dediği yinelemeli süreç de tam olarak budur."
+            }
+          },
+          "hints": [
+            "Senaryodaki döngüye dikkat edin: analist veriye baktıktan sonra varsayımına ne oluyor ve ardından ne yapıyor?"
+          ]
+        },
+        "en": {
+          "stem": "Before testing a loan approval model, a data analyst plots its training data, notices an unexpected cluster of very high incomes, revises her assumption about how incomes are distributed, and plots the data again to test the new assumption. Which description of her work matches the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Checklist-based testing, because she is confirming the 'ML data' items of Google's ML test checklist one by one."
+            },
+            {
+              "id": "b",
+              "text": "Exploratory data analysis: an interactive, hypothesis-driven exploration that revises expectations from the data."
+            },
+            {
+              "id": "c",
+              "text": "Error guessing, because she relies on her knowledge of the typical developer errors made when collecting income data."
+            },
+            {
+              "id": "d",
+              "text": "A one-off statistical summary of the data, after which the training data can be treated as validated for testing."
+            }
+          ],
+          "rationale": {
+            "summary": "EDA is where data are examined for patterns, relationships, trends and outliers. It involves interactive, hypothesis-driven exploration: data are explored with expectations, the expectations are revised based on what is seen, and the process is iterated. It typically needs tool support for interaction with the data and for data visualisation, which is what the analyst is using.",
+            "byOption": {
+              "a": "Incorrect. Checklist-based testing works through a predefined list, such as Google's 28 ML tests. The analyst is not checking items off a list; she forms and revises her own expectations from what the data show.",
+              "b": "Correct. She explores the data with an expectation, revises it based on what she sees, here an unexpected cluster of outliers, and repeats the process, supported by data visualisation. That is the interactive, hypothesis-driven EDA the syllabus describes.",
+              "c": "Incorrect. Error guessing is based on the tester's knowledge, typical developer errors and failures in similar systems. Nothing in the scenario draws on such knowledge; her next step comes from what she has just seen in the data.",
+              "d": "Incorrect. A single summary is the opposite of what is described: she iterates, revising her expectation and exploring again, which is exactly the iterative process the syllabus calls EDA."
+            }
+          },
+          "hints": [
+            "Notice the loop in the scenario: what happens to the analyst's assumption after she looks at the data, and what does she do next?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0258",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.6",
+      "syllabusRef": "§9.6",
+      "objectives": [
+        "AI-9.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "experience-based-testing",
+        "exploratory-testing",
+        "tours"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b",
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekâ tabanlı sistemlerin tecrübeye dayalı testine ilişkin hangi İKİ ifade müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yalnızca yapay zekâ olmayan bileşenler için uygundur, çünkü bir sistemin yapay zekâ bileşenleri sistematik test teknikleri gerektirir."
+            },
+            {
+              "id": "b",
+              "text": "Keşif testi özellikle spesifikasyonlar zayıfsa veya bir test doğrulayıcı problemi varsa yararlıdır ve sistematik teknikleri tamamlamalıdır."
+            },
+            {
+              "id": "c",
+              "text": "Yapay zekâ tabanlı sistemler için turlar, aşırı uyum gibi MÖ kavramlarına değil kullanıcı arayüzündeki gezinme yollarına odaklanır."
+            },
+            {
+              "id": "d",
+              "text": "Veri turu, eğitim verisinin türlerini, dağılımını, varyasyonlarını, formatlarını ve aralıklarını belirleyip bunlarla modeli test eder."
+            },
+            {
+              "id": "e",
+              "text": "Keşifsel veri analizi keşif testiyle ilgisizdir, çünkü sistemin kendi davranışını değil, yalnızca onu eğitmek için kullanılan veriyi inceler."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat hata tahminleme, keşif testi ve kontrol listesine dayalı test etmenin üçünün de yapay zekâ tabanlı sistemlere uygulanabileceğini söyler. Keşif testi zayıf spesifikasyonlarda veya test doğrulayıcı problemlerinde özellikle yararlıdır, ama metamorfik test gibi daha sistematik teknikleri tamamlamalıdır. Yapay zekâ tabanlı sistemler için turlar yanlılık, yetersiz uyum ve aşırı uyuma odaklanabilir; veri turu bunun bir örneğidir. EDA da keşif testi yaklaşımıyla yakından ilişkilidir.",
+            "byOption": {
+              "a": "Yanlış. Müfredat tecrübeye dayalı üç yaklaşımın da yapay zekâ tabanlı sistemlerin testine uygulanabileceğini ve tecrübeye dayalı testin bu sistemler için, özellikle eğitimde kullanılan veri ile operasyonel veri ele alınırken, çoğu zaman uygun olduğunu söyler.",
+              "b": "Doğru. Zayıf spesifikasyonlar ve test doğrulayıcı problemleri yapay zekâ tabanlı sistemlerde sık görülür, bu yüzden keşif testi bu bağlamda sık kullanılır; müfredat onun metamorfik test gibi tekniklere dayanan daha sistematik testi tamamlaması gerektiğini de ekler.",
+              "c": "Yanlış. Müfredata göre yapay zekâ tabanlı sistemlerin keşif testindeki tipik turlar MÖ sistemlerindeki yanlılık, yetersiz uyum ve aşırı uyum kavramlarına odaklanabilir; müfredatın örneği veri turudur.",
+              "d": "Doğru. Bu, müfredatın veri turudur: test uzmanı eğitimde kullanılan farklı veri türlerini, bunların dağılımını, varyasyonlarını, formatlarını ve aralıklarını belirler ve sonra bu veri türleriyle modeli test eder.",
+              "e": "Yanlış. Müfredat, MÖ sistemlerinin büyük ölçüde eğitim verisinin kalitesine bağlı olduğunu ve mevcut EDA alanının keşif testi yaklaşımıyla yakından ilişkili olduğunu belirtir."
+            }
+          },
+          "hints": [
+            "Her ifadeyi iki soruya göre kontrol edin: tecrübeye dayalı test nerede uygulanabilir ve yapay zekâya özgü biçimleri neye odaklanır?"
+          ]
+        },
+        "en": {
+          "stem": "Which TWO statements about experience-based testing of AI-based systems are consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is suitable only for the non-AI components, because the AI components of a system need systematic test techniques."
+            },
+            {
+              "id": "b",
+              "text": "Exploratory testing is especially useful with poor specifications or a test oracle problem, and should supplement systematic techniques."
+            },
+            {
+              "id": "c",
+              "text": "Tours for AI-based systems focus on navigation paths through the user interface rather than on ML concepts such as overfitting."
+            },
+            {
+              "id": "d",
+              "text": "A data tour identifies the types of training data, their distribution, variations, formats and ranges, and uses them to test the model."
+            },
+            {
+              "id": "e",
+              "text": "Exploratory data analysis is unrelated to exploratory testing, because it examines the training data rather than the behaviour of the system."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says error guessing, exploratory testing and checklist-based testing can all be applied to AI-based systems. Exploratory testing is especially useful with poor specifications or test oracle problems, but should supplement more systematic techniques such as metamorphic testing. Tours for AI-based systems might focus on bias, underfitting and overfitting, the data tour being one example, and EDA is closely related to the exploratory testing approach.",
+            "byOption": {
+              "a": "Incorrect. The syllabus says all three experience-based approaches can be applied to the testing of AI-based systems, and that experience-based testing is often suitable for them, especially for considering the data used for training and operational data.",
+              "b": "Correct. Poor specifications and test oracle problems are often the case for AI-based systems, so exploratory testing is often used there; the syllabus adds that it should supplement more systematic testing based on techniques such as metamorphic testing.",
+              "c": "Incorrect. The syllabus says typical tours for the exploratory testing of AI-based systems might focus on the concepts of bias, underfitting and overfitting in ML systems, with the data tour as its example.",
+              "d": "Correct. This is the syllabus's data tour: the tester identifies the different types of data used for training, their distribution, their variations, their format and ranges, and then uses those data types to test the model.",
+              "e": "Incorrect. The syllabus notes that ML systems are highly dependent on the quality of training data and that the existing field of EDA is closely related to the exploratory testing approach."
+            }
+          },
+          "hints": [
+            "Check each statement against two questions: where can experience-based testing be applied, and what do its AI-specific forms focus on?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0259",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.7",
+      "syllabusRef": "§9.7",
+      "objectives": [
+        "AI-9.7.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "test-technique-selection",
+        "metamorphic-testing",
+        "test-oracle-problem"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir girişim, çiftçilerin çektiği yaprak fotoğraflarından bitki hastalıklarını tanımlayan bir MÖ modelinin ilk sürümünü hazırlıyor. Beklenen sonuçları üretmek zor: bir teşhisi kesinleştirmek laboratuvar testi gerektiriyor ve ziraat uzmanları çoğu zaman aynı fikirde değil. Benzer bir sistem yok, önceki bir sürüm yok ve ne ticari araçlar ne de ikinci bir sistem kurmak için bütçe var. Yeni işe alınan test uzmanlarının test teknikleri konusunda deneyimi az, ama çiftliklerde büyümüşler ve bitkileri iyi tanıyorlar. Amaç, tek tek teşhisleri onaylamak değil, saha denemesinden önce hataları uygun maliyetle bulmak. Burada test doğrulayıcı problemini azaltmanın EN uygun yolu hangi tekniktir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bu amaçla başka bir ekibin geliştireceği ikinci bir hastalık sınıflandırıcısını sözde test doğrulayıcı olarak kullanan sırt sırta test."
+            },
+            {
+              "id": "b",
+              "text": "Takip fotoğraflarının, teşhis üzerindeki etkisi bilinen değişikliklerle kaynak fotoğraflardan türetildiği metamorfik test."
+            },
+            {
+              "id": "c",
+              "text": "Modelin iki varyantının çiftçilerin gönderdiği operasyonel fotoğraflara verdiği yanıtları karşılaştıran A/B testi."
+            },
+            {
+              "id": "d",
+              "text": "Işık, kamera açısı, bitki türü ve yaprak yaşı gibi fotoğraf niteliklerinin kombinasyonlarının ikili testi."
+            }
+          ],
+          "rationale": {
+            "summary": "Her işaret bir tekniğin ön koşuluna veya sınırına karşılık gelir. Metamorfik test, uygulama alanını anlamaları şartıyla deneyimsiz test uzmanları tarafından hataları uygun maliyetle bulmak için kullanılabilir; ticari araç yoktur ama birçok test elle üretilebilir; kesin sonuç vermemesi ise tek tek teşhislerin onaylanması gerekmediği için sorun değildir. Diğer seçeneklerin her birinin bu senaryoda bir ön koşulu eksiktir ya da test doğrulayıcı problemini ele almaz.",
+            "byOption": {
+              "a": "Yanlış. Sırt sırta test, sözde test doğrulayıcı görevi görecek eşdeğer bir sistem gerektirir ve etkili hata tespiti için bağımsız olarak geliştirilmiş bir sistem gerekebilir. Benzer bir sistem yoktur, kullanılabilecek önceki bir sürüm yoktur ve ikinci bir sınıflandırıcı kurmak için bütçe yoktur.",
+              "b": "Doğru. Test uzmanlarının teknik deneyimi az ama alan bilgisi güçlüdür; müfredatın metamorfik testi hataları uygun maliyetle bulmak için uygulayabileceğini söylediği profil tam olarak budur. Birçok test elle üretilebildiği için ticari araca gerek yoktur; kesin sonuç vermemesi de amaç teşhisleri onaylamak değil hata bulmak olduğu için kabul edilebilirdir.",
+              "c": "Yanlış. A/B testi mevcut sistemi kısmi bir test doğrulayıcı olarak kullanarak aynı sistemin iki varyantını karşılaştırır. İlk sürümde karşılaştırılacak mevcut bir varyant yoktur ve A/B testi kendisi test senaryosu üretmez.",
+              "d": "Yanlış. İkili test kombinasyon sayısını azalttığı için çok parametreli karmaşık sistemlerde çoğu zaman uygundur; ama seçilen her test yine de beklenen bir teşhis gerektirir. Doğru sonucu bilmenin zorluğunu, yani bu senaryodaki problemi azaltmaz."
+            }
+          },
+          "hints": [
+            "Her tekniğin çalışmak için neye ihtiyaç duyduğunu (başka bir sistem, önceki bir varyant, alan bilgisi, araçlar) sıralayın, sonra girişimin bunlardan hangilerine gerçekten sahip olduğunu kontrol edin."
+          ]
+        },
+        "en": {
+          "stem": "A start-up is preparing the first release of an ML model that identifies crop diseases from leaf photos taken by farmers. Producing expected results is difficult: confirming a diagnosis needs a laboratory test, and agronomists often disagree. No comparable system exists, there is no previous version, and there is no budget for commercial tools or for building a second system. The newly hired testers have little experience of test techniques but grew up on farms and know the crops well. The goal is to find defects cost-effectively before a field trial, not to certify individual diagnoses. Which technique is the MOST appropriate way to mitigate the test oracle problem here?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Back-to-back testing, using a second disease classifier, developed for the purpose by another team, as the pseudo-oracle."
+            },
+            {
+              "id": "b",
+              "text": "Metamorphic testing, deriving follow-up photos from source photos by changes with a known effect on the diagnosis."
+            },
+            {
+              "id": "c",
+              "text": "A/B testing, comparing the responses of two variants of the model on the operational photos sent in by farmers."
+            },
+            {
+              "id": "d",
+              "text": "Pairwise testing of combinations of photo attributes such as lighting, camera angle, crop type and leaf age."
+            }
+          ],
+          "rationale": {
+            "summary": "Each cue maps to a prerequisite or limitation of a technique. Metamorphic testing can be used by inexperienced testers to find defects cost-effectively, provided they understand the application domain; commercial tools are not available but many tests can be generated manually; and its limitation, that it does not give definitive results, does not matter because individual diagnoses need not be certified. Each alternative lacks a prerequisite in this scenario or does not address the oracle problem.",
+            "byOption": {
+              "a": "Incorrect. Back-to-back testing needs an equivalent system to act as the pseudo-oracle, and effective defect detection may require an independently developed one. No comparable system exists, there is no previous version to use, and there is no budget to build a second classifier.",
+              "b": "Correct. The testers lack technique experience but know the domain, which is exactly the profile the syllabus says can apply metamorphic testing to find defects cost-effectively. No commercial tool is needed, since many tests can be generated manually, and the fact that it gives no definitive results is acceptable because the goal is finding defects, not certifying diagnoses.",
+              "c": "Incorrect. A/B testing compares two variants of the same system, using the existing system as a partial oracle. For a first release there is no existing variant to compare with, and A/B testing does not generate test cases itself.",
+              "d": "Incorrect. Pairwise testing is often appropriate for complex systems with multiple parameters, because it reduces the number of combinations; but every selected test would still need an expected diagnosis. It does not mitigate the difficulty of knowing the correct result, which is the problem in this scenario."
+            }
+          },
+          "hints": [
+            "List what each technique needs in order to work (another system, an earlier variant, domain knowledge, tools), then check which of these the start-up actually has."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0260",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.7",
+      "syllabusRef": "§9.7",
+      "objectives": [
+        "AI-9.7.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "test-technique-selection",
+        "back-to-back-testing",
+        "pseudo-oracle"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Ulusal bir meteoroloji kurumu, iki saatlik yağış tahminlerini saniyeler içinde üreten bir MÖ modeli geliştiriyor. Yıllar önce ayrı bir araştırma enstitüsünün geliştirdiği ve yeni modelle hiçbir kodu paylaşmayan, fiziğe dayalı, yapay zekâ kullanmayan bir tahmin programı aynı ayrıntıda tahminler üretiyor ama her çalıştırma için birkaç saat gerektiriyor. Test için hazırlanan yapay hava durumları için doğru tahminler bilinmiyor; yani test uzmanları bir test doğrulayıcı problemiyle karşı karşıya. Test uzmanlarının meteoroloji bilgisi az ve her tahmin için olası bir hata olarak araştırılması gerekip gerekmediğini raporlamaları gerekiyor. Sisteme bir saldırı beklenmiyor. EN uygun teknik hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her MÖ tahminini aynı hava durumu için fiziğe dayalı programın ürettiği tahminle karşılaştıran sırt sırta test."
+            },
+            {
+              "id": "b",
+              "text": "Tahminleri arasındaki ilişkiler aracılığıyla kaynak hava durumlarından takip hava durumları türeten metamorfik test."
+            },
+            {
+              "id": "c",
+              "text": "Canlı tahmin isteklerini iki sisteme yönlendirip kullanıcıların ne kadar memnun olduğunu istatistiksel olarak karşılaştıran A/B testi."
+            },
+            {
+              "id": "d",
+              "text": "Girdi hava verisini hafifçe bozup hangi değişikliklerin tahminleri en çok değiştirdiğini izleyen karşıt test."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryo sırt sırta testin tüm ön koşullarını içerir: sözde test doğrulayıcı görevi görecek eşdeğer bir sistem vardır, bağımsız olarak geliştirilmiştir ve SUT ile hiçbir yazılımı paylaşmaz; yavaşlığı da fonksiyonel uygunluk test edilirken önemli değildir. Uyuşmazlıklar, test uzmanlarının raporlaması gereken tahmin bazındaki olası hatalar listesini doğrudan verir. Diğer tekniklerin her biri burada onları zayıflatan bir işaretle karşılaşır.",
+            "byOption": {
+              "a": "Doğru. SUT ile hiçbir yazılımı paylaşmayan, bağımsız olarak geliştirilmiş eşdeğer bir sistem, etkili sırt sırta testin ihtiyaç duyduğu şeydir. Yavaşlığı önemsizdir, çünkü fonksiyonel uygunlukta sözde test doğrulayıcının SUT'nin fonksiyonel olmayan kabul kriterlerini karşılaması gerekmez; ikisinin uyuşmadığı tahminler de raporlanacak olası hatalardır.",
+              "b": "Yanlış. Metamorfik test teknikte az deneyimi olan test uzmanlarınca uygulanabilir, ama yalnızca uygulama alanını anlıyorlarsa; çünkü ilişkiler gerekli fonksiyonun özelliklerinden gelir. Bu test uzmanlarının meteoroloji bilgisi azdır ve bağımsız eşdeğer bir sistem mevcuttur; dolayısıyla türetemeyecekleri ilişkilere dayanmaya gerek yoktur.",
+              "c": "Yanlış. A/B testi aynı sistemin iki varyantını, çoğu zaman operasyonel girdilerle, hangisinin daha iyi olduğunu belirlemek için istatistiksel olarak karşılaştırır. Fizik programı bir varyant değil farklı bir sistemdir ve görev bir kazanan seçmek değil, tek tek tahminlerdeki olası hataları işaretlemektir.",
+              "d": "Yanlış. Karşıt test tipik olarak karşıt örneklerin yanlış işlenmesinin önemli bir etkisi olabileceği ya da sistemin saldırıya uğrayabileceği durumlarda uygundur. Burada saldırı beklenmemektedir ve girdileri bozmak test uzmanlarının karşılaştığı test doğrulayıcı problemini çözmez."
+            }
+          },
+          "hints": [
+            "Senaryodaki olgulardan biri bir teknik için hazır bir kaynaktır; bir başka olgu ise aksi hâlde deneyimsiz test uzmanlarına uyacak tekniği zayıflatır."
+          ]
+        },
+        "en": {
+          "stem": "A national weather service is building an ML model that produces two-hour rainfall forecasts in seconds. A physics-based, non-AI forecasting program, developed years ago by a separate research institute and sharing no code with the new model, produces equally detailed forecasts but needs several hours per run. Correct forecasts for the synthetic weather situations prepared for testing are not known, so the testers face a test oracle problem. The testers have little knowledge of meteorology, and for each forecast they must report whether it should be investigated as a possible defect. No attack on the system is expected. Which technique is the MOST appropriate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Back-to-back testing, comparing each ML forecast with the physics-based program's forecast for the same situation."
+            },
+            {
+              "id": "b",
+              "text": "Metamorphic testing, deriving follow-up weather situations from source situations through relations between their forecasts."
+            },
+            {
+              "id": "c",
+              "text": "A/B testing, routing live forecast requests to both systems and statistically comparing how satisfied the users are."
+            },
+            {
+              "id": "d",
+              "text": "Adversarial testing, perturbing the input weather data slightly and monitoring which changes alter the forecasts most."
+            }
+          ],
+          "rationale": {
+            "summary": "The scenario contains every prerequisite of back-to-back testing: an equivalent system exists to act as the pseudo-oracle, it was developed independently and shares no software with the SUT, and its slowness does not matter when functional suitability is tested. Disagreements give exactly the per-forecast list of possible defects the testers must report. The other techniques each meet a cue that weakens them here.",
+            "byOption": {
+              "a": "Correct. An independently developed equivalent system that shares no software with the SUT is what effective back-to-back testing needs. Its slowness is irrelevant, because for functional suitability the pseudo-oracle need not meet the SUT's non-functional acceptance criteria, and forecasts on which the two disagree are the possible defects to report.",
+              "b": "Incorrect. Metamorphic testing can be applied by testers with little experience of the technique, but only if they understand the application domain, because the relations come from properties of the required function. These testers know little meteorology, and an independent equivalent system is available, so there is no need to rely on relations they cannot derive.",
+              "c": "Incorrect. A/B testing statistically compares two variants of the same system, often with operational inputs, to determine which is better. The physics program is a different system rather than a variant, and the task is to flag possible defects in individual forecasts, not to pick a winner.",
+              "d": "Incorrect. Adversarial testing is typically appropriate where mishandling adversarial examples could have a significant impact or where the system may be attacked. No attack is expected here, and perturbing inputs does not resolve the test oracle problem the testers face."
+            }
+          },
+          "hints": [
+            "One of the facts in the scenario is a ready-made resource for one technique; another fact rules out the technique that would otherwise suit inexperienced testers."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0261",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 9,
+      "section": "9.7",
+      "syllabusRef": "§9.7",
+      "objectives": [
+        "AI-9.7.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "test-technique-selection",
+        "pairwise-testing",
+        "combinatorial-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Ofis binaları için yapay zekâ tabanlı bir iklim kontrol sistemi, ısıtma ve havalandırma ayarlarına yedi parametreden karar veriyor: doluluk düzeyi (4 değer), dış sıcaklık aralığı (5), nem aralığı (3), günün saati (4), mevsim (4), pencere durumu (2) ve sensör durumu (3); bu da 5.760 kombinasyon eder. Bina mühendisleri tek bir kombinasyon için beklenen ayarları yerleşik bir hesaplamayla çıkarabiliyor, ama her hesaplama yaklaşık 20 dakika sürüyor ve test uzmanlarına iki iş günü ayırabiliyorlar. Kontrol sistemi dış erişimi olmayan yalıtılmış bir ağda çalışıyor ve test penceresi yalnızca birkaç yüz test çalıştırmasına izin veriyor. Bu sistem için EN uygun test tekniği hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ayarları arasındaki ilişkiler aracılığıyla başarılı olmuş bir kaynak kombinasyondan takip kombinasyonları türeten metamorfik test."
+            },
+            {
+              "id": "b",
+              "text": "Herhangi iki parametrenin her değer çiftinin en az bir kez yer aldığı bir kombinasyon kümesi seçen ikili test."
+            },
+            {
+              "id": "c",
+              "text": "Sensör okumalarını hafifçe bozup hangi bozulmaların ayarları en çok değiştirdiğini izleyen karşıt test."
+            },
+            {
+              "id": "d",
+              "text": "Kontrol sisteminin iki varyantını işletimde yan yana çalıştırıp enerji tüketimlerini istatistiksel olarak karşılaştıran A/B testi."
+            }
+          ],
+          "rationale": {
+            "summary": "Belirleyici işaret, çok parametreli karmaşık bir yapay zekâ tabanlı sistem ve test penceresinin izin verdiğinden çok daha fazla kombinasyondur (4 × 5 × 3 × 4 × 4 × 2 × 3 = 5.760); müfredat böyle durumlarda ikili testin çoğu zaman uygun olduğunu söyler. Yavaş hesaplama metamorfik teste çekebilir, ama ikili testin gerektirdiği yaklaşık 20 test için mühendislerin ayırabildiği süre (yaklaşık 48 hesaplama) yeterlidir; saldırı yüzeyi yoktur ve yalnızca bir kontrol sistemi vardır.",
+            "byOption": {
+              "a": "Yanlış. Metamorfik test özellikle beklenen sonuçları üretmenin sorunlu olduğu yerlerde yararlıdır. Burada hesaplama yavaştır ama sorunlu değildir: mühendislerin iki günü yaklaşık 48 hesaplamaya yeter ve ikili testin gerektirdiği yaklaşık 20 testi rahatça karşılar. Asıl zorluk 5.760 kombinasyondan hangilerinin seçileceğidir ve metamorfik test bunu söylemez; parametre etkileşimlerinin kapsanmasını değil, başarılı bir kaynak testten takip testleri türetmeyi sağlar.",
+              "b": "Doğru. İkili test, çok parametreli karmaşık yapay zekâ tabanlı sistemlerde çoğu zaman uygundur. En az, en büyük iki değer sayısının çarpımı kadar teste, yani 5 × 4 = 20 teste ihtiyaç duyar ve bir araç bu alt sınıra yakın bir küme üretir; bu birkaç yüz testin çok altındadır. Her biri 20 dakikalık yaklaşık 20 hesaplama da mühendislerin ayırabildiği iki güne sığar.",
+              "c": "Yanlış. Karşıt test tipik olarak karşıt örneklerin yanlış işlenmesinin önemli bir etkisi olabileceği ya da sistemin saldırıya uğrayabileceği durumlarda uygundur. Dış erişimi olmayan yalıtılmış bir ağ saldırı işaretini ortadan kaldırır; okumaları bozmak da 5.760 kombinasyondan küçük bir küme seçmeye yardım etmez.",
+              "d": "Yanlış. A/B testi aynı sistemin iki varyantını karşılaştırır; test senaryosu üretmez ve tasarımına yol göstermez. Yalnızca bir kontrol sistemi vardır ve görev varyantlar arasında seçim yapmak değil, test seçmektir."
+            }
+          },
+          "hints": [
+            "Senaryodaki her olguyu tartın: hangisi gerçek engeldir, hangisi her tekniğin ne kadar teste ihtiyaç duyacağını hesapladığınızda engel olmaktan çıkar?"
+          ]
+        },
+        "en": {
+          "stem": "An AI-based climate controller for office buildings decides heating and ventilation settings from seven parameters: occupancy level (4 values), outdoor temperature band (5), humidity band (3), time of day (4), season (4), window state (2) and sensor condition (3), which gives 5,760 combinations. For any single combination the building engineers can work out the expected settings with an established calculation, but each calculation takes them about 20 minutes and they can give the testers two working days. The controller runs on an isolated network with no external access, and the test window allows only a few hundred test executions. Which test technique is the MOST appropriate for this system?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Metamorphic testing, deriving follow-up combinations from a passed source combination through relations between their settings."
+            },
+            {
+              "id": "b",
+              "text": "Pairwise testing, selecting a set of combinations in which every pair of values of any two parameters appears at least once."
+            },
+            {
+              "id": "c",
+              "text": "Adversarial testing, slightly perturbing the sensor readings and monitoring which perturbations change the settings most."
+            },
+            {
+              "id": "d",
+              "text": "A/B testing, running two variants of the controller side by side in operation and comparing their energy use statistically."
+            }
+          ],
+          "rationale": {
+            "summary": "The deciding cue is a complex AI-based system with multiple parameters and far more combinations (4 × 5 × 3 × 4 × 4 × 2 × 3 = 5,760) than the test window allows; the syllabus says pairwise testing is often appropriate there. The slow calculation may tempt towards metamorphic testing, but the engineers' time (about 48 calculations) covers the roughly 20 tests pairwise testing needs; there is no attack surface and only one controller.",
+            "byOption": {
+              "a": "Incorrect. Metamorphic testing is particularly useful where generating expected results is problematic. Here the calculation is slow but not problematic: the engineers' two days allow about 48 calculations, which comfortably cover the roughly 20 tests pairwise testing needs. The actual difficulty is which of the 5,760 combinations to select, and MT does not answer it; it derives follow-up tests from a passed source test rather than covering parameter interactions.",
+              "b": "Correct. Pairwise testing is often appropriate for complex AI-based systems with multiple parameters. It needs at least as many tests as the product of the two largest value counts, 5 × 4 = 20, and a tool produces a set close to that bound, well inside a few hundred tests, and some 20 calculations of 20 minutes each fit in the two days the engineers can give.",
+              "c": "Incorrect. Adversarial testing is typically appropriate where mishandling adversarial examples could have a significant impact or where the system may be attacked. An isolated network with no external access removes the attack cue, and perturbing readings does not help choose a small set out of 5,760 combinations.",
+              "d": "Incorrect. A/B testing compares two variants of the same system and does not generate test cases or guide their design. There is only one controller, and the task is to select tests, not to choose between variants."
+            }
+          },
+          "hints": [
+            "Weigh each fact in the scenario: which one is the real obstacle, and which one stops being an obstacle once you count how many tests each technique would need?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

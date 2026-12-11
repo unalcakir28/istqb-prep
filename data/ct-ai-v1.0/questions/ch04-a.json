@@ -1,0 +1,1856 @@
+{
+  "chunk": "ch04-a",
+  "chapter": 4,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0091",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.1",
+      "syllabusRef": "§4.1",
+      "objectives": [
+        "AI-4.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "data-preparation",
+        "data-pre-processing",
+        "transformation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi onay modeli için veri hazırlayan bir veri mühendisi, 'çalışma türü' alanındaki metin kategorilerini sayılara çeviriyor ve gelir değerlerini sıfır ile bir arasında kalacak şekilde yeniden ölçekliyor. Bu adımların HER İKİSİ hangi veri hazırlığı faaliyetine aittir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Temizleme, çünkü iki adım da aksi halde yanlış ya da eksik kalacak değerleri düzeltir."
+            },
+            {
+              "id": "b",
+              "text": "Dönüşüm, çünkü iki adım da eldeki verinin biçimini ya da ölçeğini yeniden düzenler."
+            },
+            {
+              "id": "c",
+              "text": "Öznitelik çıkarımı, çünkü iki adım da mevcut özniteliklerden yeni ve tekrarsız öznitelikler türetir."
+            },
+            {
+              "id": "d",
+              "text": "Örnekleme, çünkü iki adım da modelin daha ucuza oluşturulması için veriyi azaltır."
+            }
+          ],
+          "rationale": {
+            "summary": "Veri ön işleme temizleme, dönüşüm, artırma ve örneklemeden oluşur. Kategorik veriyi sayısal veriye çevirmek ve sayısal veriyi aynı aralık kullanılacak şekilde ölçeklemek, müfredatın dönüşüm için verdiği örneklerdir; normalleştirme özellikle verinin sıfır ile bir arasında kalmasını sağlar.",
+            "byOption": {
+              "a": "Yanlış. Temizleme yanlış veriyi, yinelenen veriyi ve aykırı değerleri kaldırır ya da düzeltir; eksik değerlerin yerine tahmini değerler de koyabilir (eksik değer atama). Buradaki kategoriler ve gelirler yanlış ya da eksik değildir, yalnızca farklı biçimde ifade edilmektedir.",
+              "b": "Doğru. Dönüşüm eldeki verinin biçimini değiştirir. Müfredat kategorik verinin sayısal veriye çevrilmesini örnek olarak verir; sayısal veride ise aynı aralığın kullanılması için ölçekleme de dönüşüme dahildir, verinin sıfır ile bir arasında kalmasını sağlayan normalleştirme gibi.",
+              "c": "Yanlış. Öznitelik çıkarımı öznitelik mühendisliğine aittir: mevcut özniteliklerden bilgilendirici ve tekrarsız öznitelikler türetir ve genellikle daha küçük bir veri seti verir. Mühendis aynı iki alanı korur, yalnızca değerlerinin gösterimini değiştirir.",
+              "d": "Yanlış. Örnekleme, büyük veri setindeki örüntüler hâlâ gözlemlenebilecek şekilde mevcut verinin bir kısmını seçer ve maliyeti ve süreyi azaltmayı amaçlar. Bu iki adımda hiçbir kayıt atılmamaktadır."
+            }
+          },
+          "hints": [
+            "Her aday faaliyetin veriye ne yaptığını hatırlayın: düzeltir mi, ondan yeni nitelikler mi türetir, yalnızca bir kısmını mı tutar, yoksa onu yeniden mi ifade eder? Sonra bunu iki adımla karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "While preparing data for a loan-approval model, a data engineer converts the text categories of the 'employment type' field into numbers and rescales the income values so that they lie between zero and one. Which data preparation activity do BOTH steps belong to?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cleaning, because both steps correct values that would otherwise be incorrect or missing."
+            },
+            {
+              "id": "b",
+              "text": "Transformation, because both steps change the format or the scale of the data they are given."
+            },
+            {
+              "id": "c",
+              "text": "Feature extraction, because both steps derive new, non-redundant features from the existing ones."
+            },
+            {
+              "id": "d",
+              "text": "Sampling, because both steps cut down the data so that the model can be built more cheaply."
+            }
+          ],
+          "rationale": {
+            "summary": "Data pre-processing comprises cleaning, transformation, augmentation and sampling. Converting categorical data into numerical data and scaling numerical data so that the same range is used are both examples of transformation given in the syllabus; normalization in particular gives the data a range between zero and one.",
+            "byOption": {
+              "a": "Incorrect. Cleaning removes or corrects incorrect data, duplicate data and outliers, and may replace missing values with estimated ones (data imputation). The categories and incomes here are not wrong or missing; they are only expressed differently.",
+              "b": "Correct. Transformation changes the format of the given data. The syllabus names converting categorical data into numerical data as an example, and for numerical data it includes scaling so that the same range is used, such as normalization to a range between zero and one.",
+              "c": "Incorrect. Feature extraction belongs to feature engineering: it derives informative, non-redundant features from the existing ones, typically giving a smaller dataset. The engineer keeps the same two fields and only changes how their values are represented.",
+              "d": "Incorrect. Sampling selects part of the available dataset, in a way that still lets the patterns of the larger dataset be observed, to reduce cost and time. No records are dropped in either step."
+            }
+          },
+          "hints": [
+            "For each candidate activity, recall what it does to the data: corrects it, derives new attributes from it, keeps only part of it, or re-expresses it. Then compare that with the two steps."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0092",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.1",
+      "syllabusRef": "§4.1.1",
+      "objectives": [
+        "AI-4.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "data-preparation",
+        "challenges",
+        "data-pipeline"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi, bir dolandırıcılık tespit modeli için yürütülen veri hazırlığının neden sürekli bütçeyi aştığını ve güvenilmez veri ürettiğini inceliyor. Müfredata göre aşağıdakilerden HANGİ İKİSİ veri hazırlığının zorluklarındandır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Veri birkaç farklı kaynaktan geldiğinde yüksek kaliteli veri elde etmenin güçlüğü."
+            },
+            {
+              "id": "b",
+              "text": "Hazırlık sırasında veri hattına giren hataların kontrolüne yeterli öncelik verilmemesi."
+            },
+            {
+              "id": "c",
+              "text": "Veri hazırlığı model oluşturmaktan çok daha az efor aldığı için yeterince planlanmaması."
+            },
+            {
+              "id": "d",
+              "text": "Her hazırlık faaliyetinin tek bir sabit sırayla koşması ve hiçbir adımın atlanamaması."
+            },
+            {
+              "id": "e",
+              "text": "Eksik değer atamanın eksik değerli her kaydı silmesi ve temizlemenin veri setini küçültmesi."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat veri hazırlığının şu zorluklarını sayar: uygulama alanı, verinin kendisi ve özellikleri ile hazırlık teknikleri hakkında bilgi gereksinimi; birden çok kaynaktan yüksek kaliteli veri elde etmenin güçlüğü; ölçeklenebilir ve performans açısından verimli bir veri hattını otomatikleştirmenin güçlüğü; maliyetler; veri hattına giren hataların kontrolüne yeterli öncelik verilmemesi; ve örneklem yanlılığının araya girmesi.",
+            "byOption": {
+              "a": "Doğru. Birden çok kaynaktan yüksek kaliteli veri elde etmenin güçlüğü, müfredatın veri hazırlığı için saydığı zorluklardan biridir.",
+              "b": "Doğru. Müfredat, veri hazırlığı sırasında veri hattına giren hataların kontrolüne yeterli öncelik verilmemesini bir zorluk olarak sayar; veri hattının kendisi de hataların girebildiği bir yerdir.",
+              "c": "Yanlış. Bu, efor oranlarını tersine çevirir. Veri hazırlığı MÖ iş akışı eforunun ortalama %43'ünü, model seçimi ve oluşturma ise %17'sini alır; bu yüzden muhtemelen en çok kaynak tüketen faaliyettir. Maliyet bir zorluktur, ama hazırlık küçük olduğu için değil büyük olduğu için.",
+              "d": "Yanlış. Bu, müfredatın faaliyetleri sunduğu sırayı zorunlu sayar. Sıra yalnızca mantıksaldır: farklı projeler faaliyetlerin sırasını değiştirebilir ya da yalnızca bir alt kümesini kullanabilir.",
+              "e": "Yanlış. Bu, eksik değer atamayı değil eksik kayıtları silmeyi anlatır. Eksik değer atama, eksik değerlerin yerine ortalama, medyan ya da mod gibi tahmini ya da öngörülen değerler koyar; kayıtlar korunur."
+            }
+          },
+          "hints": [
+            "Her seçeneği, zorluklar listesiyle eşleştirmeden önce §4.1'in efor, sıra ve eksik değer atama hakkında söyledikleriyle karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "A test manager is investigating why data preparation for a fraud-detection model keeps overrunning its budget and producing unreliable data. According to the syllabus, WHICH TWO of the following are challenges of data preparation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The difficulty of getting high-quality data when it comes from several different sources."
+            },
+            {
+              "id": "b",
+              "text": "Not giving enough priority to checking for defects introduced into the data pipeline."
+            },
+            {
+              "id": "c",
+              "text": "Data preparation takes far less effort than model building, so it tends to be under-planned."
+            },
+            {
+              "id": "d",
+              "text": "Every preparation activity must run in one fixed order, so no step can ever be skipped."
+            },
+            {
+              "id": "e",
+              "text": "Data imputation deletes every record with a missing value, so cleaning shrinks the dataset."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus lists these challenges of data preparation: the knowledge needed of the application domain, of the data and its properties, and of the preparation techniques; the difficulty of getting high-quality data from multiple sources; the difficulty of automating a scalable, performance-efficient data pipeline; the costs; not giving sufficient priority to checking for defects introduced into the data pipeline; and the introduction of sample bias.",
+            "byOption": {
+              "a": "Correct. The difficulty of getting high-quality data from multiple sources is one of the challenges the syllabus lists for data preparation.",
+              "b": "Correct. The syllabus lists not giving sufficient priority to checking for defects introduced into the data pipeline during data preparation as a challenge; the pipeline itself is a place where defects can be introduced.",
+              "c": "Incorrect. This reverses the effort figures. Data preparation takes on average 43% of the ML workflow effort against 17% for model selection and building, which makes it probably the most resource-intensive activity. Cost is a challenge because preparation is large, not small.",
+              "d": "Incorrect. This treats the order in which the syllabus presents the activities as mandatory. The order is only logical: different projects may reorder the activities or use only a subset of them.",
+              "e": "Incorrect. This describes deleting incomplete records, not imputation. Data imputation replaces missing values with estimated or guessed values, for example the mean, median or mode, so the records are kept."
+            }
+          },
+          "hints": [
+            "Check each option against what §4.1 itself says about effort, ordering and imputation before matching it to the list of challenges."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0093",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.1",
+      "syllabusRef": "§4.1",
+      "objectives": [
+        "AI-4.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "data-preparation",
+        "data-pipeline",
+        "exploratory-data-analysis",
+        "feature-selection"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, bir rüzgâr türbini izleme modeli için veri hazırlığını planlıyor. Veri hazırlığının düzenlenmesine ilişkin hangi ifade müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Keşifsel veri analizi, yalnızca son veriyi görsün diye tüm hazırlık adımları bitene kadar bekletilir."
+            },
+            {
+              "id": "b",
+              "text": "Ön işleme, yalnızca geçersiz görünen değerleri kaldırdığı sürece veri için hiçbir risk taşımaz."
+            },
+            {
+              "id": "c",
+              "text": "Operasyonel veri hattındaki adımlar otomatikleştirilmeli, tek seferlik adımlar elle yapılabilir."
+            },
+            {
+              "id": "d",
+              "text": "Öznitelik seçimi mevcut tüm öznitelikleri tutmalıdır, çünkü herhangi birini çıkarmak doğruluğu her zaman düşürür."
+            }
+          ],
+          "rationale": {
+            "summary": "Keşifsel veri analizi veri hazırlığı faaliyetlerine paralel yürür. Her ön işleme adımı yararlı geçerli veriyi değiştirme ya da geçersiz veri ekleme riski taşır. Öznitelik seçimi çoğu zaman modeli etkilemesi beklenmeyen öznitelikleri çıkarır ve bu doğruluğu artırabilir. Veri kaynağının belirlenmesi gibi tek seferlik adımlar elle yapılabilir; operasyonel veri hattındaki adımlar ise genellikle canlı veri üzerinde çalışır ve otomatikleştirilmelidir.",
+            "byOption": {
+              "a": "Yanlış. Keşifsel veri analizi genellikle veri hazırlığı faaliyetlerine paralel olarak, genel hazırlık görevini desteklemek için yürütülür: veri analizi verideki eğilimleri keşfeder, veri görselleştirme bu eğilimleri grafiğe döker.",
+              "b": "Yanlış. Müfredat tüm ön işlemelerin yararlı geçerli veriyi değiştirme ya da geçersiz veri ekleme riski taşıdığını belirtir; yalnızca geçersiz görünen değerleri kaldırmak geçerli değerleri de kaldırabilir.",
+              "c": "Doğru. Veri kaynağının belirlenmesi gibi bazı adımlar yalnızca bir kez yapılır ve elle yürütülebilir. Operasyonel veri hattının parçası olan adımlar ise genellikle canlı veri üzerinde çalışır ve bu görevler otomatikleştirilmelidir.",
+              "d": "Yanlış. Öznitelik seçimi, model eğitimine ve tahmine katkı yapma olasılığı en yüksek öznitelikleri tutar ve pratikte çoğu zaman modeli etkilemesi beklenmeyen öznitelikleri çıkarır. Bu tür alakasız bilgiyi (gürültüyü) çıkarmak eğitim sürelerini kısaltabilir, aşırı uyumu önleyebilir, doğruluğu artırabilir ve modelleri daha genellenebilir kılabilir."
+            }
+          },
+          "hints": [
+            "Her seçeneği §4.1'in hazırlık faaliyetlerinin zamanlaması ve riskleri ile hangi özniteliklerin tutulacağı hakkında söyledikleriyle karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "A team is planning data preparation for a wind-turbine monitoring model. Which statement about organising its data preparation is consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Exploratory data analysis is held back until every preparation step is done, so it sees only the final data."
+            },
+            {
+              "id": "b",
+              "text": "Pre-processing carries no risk to the data as long as it only removes values that look invalid."
+            },
+            {
+              "id": "c",
+              "text": "Operational pipeline steps normally work on live data and should be automated; one-off steps can be manual."
+            },
+            {
+              "id": "d",
+              "text": "Feature selection should keep every available feature, since removing any of them always lowers accuracy."
+            }
+          ],
+          "rationale": {
+            "summary": "Exploratory data analysis runs in parallel with the data preparation activities. Every pre-processing step risks changing useful valid data or adding invalid data. Feature selection often removes features not expected to affect the model, which can increase accuracy. One-off steps, such as identifying the data source, can be manual; steps in the operational data pipeline normally work on live data and should be automated.",
+            "byOption": {
+              "a": "Incorrect. Exploratory data analysis is typically carried out in parallel with the data preparation activities, to support the overall task: data analysis discovers trends in the data and data visualization plots them.",
+              "b": "Incorrect. The syllabus notes that all pre-processing carries a risk that it may change useful valid data or add invalid data; removing values that merely look invalid can remove valid ones.",
+              "c": "Correct. Some steps, such as identifying the data source, are performed just once and can be performed manually. Steps that are part of the operational data pipeline normally work on live data, and these tasks should be automated.",
+              "d": "Incorrect. Feature selection keeps the features most likely to contribute to model training and prediction, and in practice often removes those not expected to have any effect on the model. Removing such irrelevant information (noise) can reduce training times, prevent overfitting, increase accuracy and make models more generalizable."
+            }
+          },
+          "hints": [
+            "Compare each option with what §4.1 says about the timing and the risks of the preparation activities, and about which features to keep."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0094",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.2",
+      "syllabusRef": "§4.2",
+      "objectives": [
+        "AI-4.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "validation-dataset",
+        "test-dataset",
+        "model-tuning"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip bir görüntü sınıflandırıcısını, her turda doğrulama veri setiyle kontrol ederek birçok tur boyunca ayarlıyor ve doğrulama doğruluğu %94'e ulaşıyor. Ardından ayarlanmış modeli test veri seti üzerinde bir kez çalıştırıyor ve %87 elde ediyor. Ayarlanmış modelin kalitesini hangi değer daha gerçekçi yansıtır ve neden?",
+          "options": [
+            {
+              "id": "a",
+              "text": "%94, çünkü doğrulama veri seti her turda kullanıldığından daha kapsamlı kontrol edilmiş sonucu verir."
+            },
+            {
+              "id": "b",
+              "text": "%87, çünkü test veri seti eğitimden ayrı tutulduğu için geliştirilen model ondan etkilenmiş olamaz."
+            },
+            {
+              "id": "c",
+              "text": "Tek başına hiçbiri; ikisi de eşdeğer veri setlerinden geldiği için kalite değeri ortalamaları, %90,5'tir."
+            },
+            {
+              "id": "d",
+              "text": "%94, çünkü test veri seti yalnızca modelin çalıştığını doğrular, doğruluğunu ölçmek için kullanılmaz."
+            }
+          ],
+          "rationale": {
+            "summary": "Doğrulama veri seti modeli değerlendirmek ve ardından ayarlamak için kullanılır; ayarlama bittiğinde modeli zaten şekillendirmiştir. Test veri seti (dışarıda tutulan veri seti olarak da bilinir) ayrı tutulur ve eğitim sırasında kullanılmaz; böylece model ondan etkilenmez ve test sonuçları modelin kalitesini gerçekten yansıtır.",
+            "byOption": {
+              "a": "Yanlış. Sorun tam da bu tekrarlı kullanımdır. Doğrulama veri seti modeli değerlendirmek ve ardından ayarlamak için kullanılır; birçok turdan sonra model bu veriye göre ayarlanmıştır ve doğrulama skoru artık bağımsız bir ölçü değildir.",
+              "b": "Doğru. Test veri seti ayrı tutulur ve eğitim sırasında kullanılmaz; böylece geliştirilen model ondan etkilenmez ve test sonuçları modelin kalitesini gerçekten yansıtır.",
+              "c": "Yanlış. Çalıştırmalar arasında ortalama almak, müfredatın veri sınırlı olduğunda eğitim ve doğrulama verisinin çoklu bölme kombinasyonları için anlattığı yöntemdir ve birden çok ayarlanmış modelin ortalama performansını verir. Bir ayarlama değerini bir test değeriyle karıştırmaz; 'eşdeğer' veri setlerinin nasıl seçildiğini anlatır, rollerin birbirinin yerine geçebileceğini değil.",
+              "d": "Yanlış. Test veri seti ayarlanmış modeli test etmek için kullanılır ve buna doğruluğunu ölçmek de dahildir; müfredatın uygulamalı egzersizi, ayarlama ile test arasındaki farkı göstermek için doğrulama ve test veri setleriyle elde edilen doğruluğu karşılaştırır."
+            }
+          },
+          "hints": [
+            "Her veri setinin, doğruluk değeri ölçülmeden önce ne için kullanılmış olduğunu düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A team tunes an image classifier over many rounds, checking each round against the validation dataset, until validation accuracy reaches 94%. It then runs the tuned model once on the test dataset and gets 87%. Which figure gives the truer reflection of the tuned model's quality, and why?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The 94%, because the validation dataset was used in every round and so gives the more thoroughly checked result."
+            },
+            {
+              "id": "b",
+              "text": "The 87%, because the test dataset was kept apart from training, so the model could not be influenced by it."
+            },
+            {
+              "id": "c",
+              "text": "Neither alone; the quality figure is their average, 90.5%, since both come from equivalent datasets."
+            },
+            {
+              "id": "d",
+              "text": "The 94%, because a test dataset only confirms that the model runs and is not used to measure its accuracy."
+            }
+          ],
+          "rationale": {
+            "summary": "The validation dataset is used to evaluate and then tune the model, so by the end of tuning it has already shaped the model. The test dataset (also known as the holdout dataset) is kept separate and not used during training, so that the model is not influenced by it and test results give a true reflection of the model's quality.",
+            "byOption": {
+              "a": "Incorrect. The repeated use is exactly the problem. The validation dataset is used for evaluating and subsequently tuning the model, so after many rounds the model has been adjusted towards that data and its validation score is no longer an independent measure.",
+              "b": "Correct. The test dataset is kept separate and is not used during training, to ensure the developed model is not influenced by it and that test results give a true reflection of the model's quality.",
+              "c": "Incorrect. Averaging across runs is what the syllabus describes for multiple split combinations of training and validation data when data is limited, giving the average performance of several tuned models. It does not mix a tuning figure with a test figure; 'equivalent' describes how the datasets are selected, not interchangeable roles.",
+              "d": "Incorrect. The test dataset is used for testing the tuned model, which includes measuring its accuracy; the syllabus's hands-on exercise compares the accuracy achieved with the validation and the test datasets to show the difference between tuning and testing."
+            }
+          },
+          "hints": [
+            "Consider what each dataset had been used for before its accuracy figure was taken."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0095",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.2",
+      "syllabusRef": "§4.2",
+      "objectives": [
+        "AI-4.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "validation-dataset",
+        "test-dataset",
+        "cross-validation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekibin elinde yalnızca 1.500 etiketli kayıt var. Bunları ayrı eğitim, doğrulama ve test veri setlerine bölmek etkili eğitim için çok az veri bırakacak. Müfredat bu durum için hangi yaklaşımı anlatır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1.500 kaydın hepsini birleştirip üzerinde K-katlı çapraz doğrulama çalıştırmak; böylece test verisi de katlara katılır."
+            },
+            {
+              "id": "b",
+              "text": "Test veri setini ayrı tutup kalanı defalarca eğitim ve doğrulama verisine bölmek, sonuçların ortalamasını almak."
+            },
+            {
+              "id": "c",
+              "text": "Doğrulama veri setini bırakıp modeli test veri seti üzerinde ayarlamak; böylece eğitime en çok veri kalır."
+            },
+            {
+              "id": "d",
+              "text": "1.500 kaydın hepsiyle eğitmek ve test için kayıt kalmadığından aynı eğitim verisi üzerindeki doğruluğu raporlamak."
+            }
+          ],
+          "rationale": {
+            "summary": "Veri sınırlıysa eğitim ve doğrulama veri setleri birleştirilebilir, test veri seti ise ayrı tutulur. Birleşik veri birçok kez bölünür (örneğin %80 eğitim, %20 doğrulama) ve veri rastgele atanır; eğitim, doğrulama ve ayarlama birden çok ayarlanmış model üretir ve genel performans tüm çalıştırmaların ortalaması olarak hesaplanabilir. Yöntemler arasında bölme testi (split-test), bootstrap, K-katlı çapraz doğrulama ve birini dışarıda bırakan çapraz doğrulama vardır.",
+            "byOption": {
+              "a": "Yanlış. Bu, test verisini tekrarlı bölmelere katar. Yalnızca eğitim ve doğrulama verisi birleştirilip yeniden bölünür; test veri seti, model ondan etkilenmesin diye ayrı kalır.",
+              "b": "Doğru. Müfredatın sınırlı veri için yaklaşımı budur: eğitim ve doğrulama verisini birleştirmek, test veri setini ayrı tutmak, çoklu bölme kombinasyonları oluşturmak ve genel model performansını tüm çalıştırmaların ortalaması olarak hesaplamak.",
+              "c": "Yanlış. Test verisi üzerinde ayarlama yapmak onu bir doğrulama veri setine çevirir: model, kendisini test etmesi gereken veriden etkilenir ve test sonuçları artık kalitesini gerçekten yansıtmaz.",
+              "d": "Yanlış. Eğitim verisi üzerinde ölçmek hiçbir bağımsız sonuç vermez. Müfredat test veri setini, test sonuçları modelin kalitesini yansıtsın diye ayrı ve eğitim sırasında kullanılmadan tutar."
+            }
+          },
+          "hints": [
+            "Veri ne kadar kıt olursa olsun müfredatın eğitim sırasında modele hiç göstermediği veri setini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A team has only 1,500 labelled records. Splitting them into separate training, validation and test datasets would leave too little data for effective training. Which approach does the syllabus describe for this situation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Merge all 1,500 records and run K-fold cross validation over them, so the test data also takes part in the folds."
+            },
+            {
+              "id": "b",
+              "text": "Keep the test dataset apart, re-split the rest many times into training and validation sets, and average."
+            },
+            {
+              "id": "c",
+              "text": "Drop the validation dataset and tune the model on the test dataset, which leaves the most data for training."
+            },
+            {
+              "id": "d",
+              "text": "Train on all 1,500 records and report the accuracy on that same training data, as no records remain for testing."
+            }
+          ],
+          "rationale": {
+            "summary": "With limited data, the training and validation datasets may be combined while the test dataset is kept separate. The combined data is split many times (for example 80% training and 20% validation) with random assignment, training, validation and tuning produce multiple tuned models, and the overall performance may be calculated as the average across all runs. Methods include split-test, bootstrap, K-fold cross validation and leave-one-out cross validation.",
+            "byOption": {
+              "a": "Incorrect. This folds the test data into the repeated splits. Only the training and validation data are combined and re-split; the test dataset stays separate so that the model is not influenced by it.",
+              "b": "Correct. This is the syllabus's approach for limited data: combine the training and validation data, keep the test dataset separate, create multiple split combinations, and calculate the overall model performance as the average across all runs.",
+              "c": "Incorrect. Tuning on the test data turns it into a validation dataset: the model is then influenced by the very data meant to test it, so the test results no longer give a true reflection of its quality.",
+              "d": "Incorrect. Measuring on the training data gives no independent result at all. The syllabus keeps the test dataset separate and unused during training precisely so that test results reflect the model's quality."
+            }
+          },
+          "hints": [
+            "Recall which dataset the syllabus never lets the model see during training, even when data is scarce."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0096",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.2",
+      "syllabusRef": "§4.2",
+      "objectives": [
+        "AI-4.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "training-dataset",
+        "validation-dataset",
+        "test-dataset",
+        "data-split"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, yeni bir MÖ modeli için tek ve büyük bir başlangıç veri setini eğitim, doğrulama ve test veri setlerine bölmek üzere. Bu veri setleriyle ilgili hangi ifade müfredatla uyumludur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test veri seti, eğitim verisinden bağımsız olsun diye eğitim verisinden farklı bir kaynaktan gelmelidir."
+            },
+            {
+              "id": "b",
+              "text": "Optimal bir bölme oranı yoktur; 60:20:20 ile 80:10:10 (eğitim:doğrulama:test) tipik bir kılavuz aralığıdır."
+            },
+            {
+              "id": "c",
+              "text": "Bölme asla rastgele yapılmamalıdır, çünkü işletim verisini ancak elle seçilmiş bir bölme temsil edebilir."
+            },
+            {
+              "id": "d",
+              "text": "Her ayarlama turu değerlendirme için yeni veri istediğinden üç veri seti içinde en büyüğü doğrulama veri setidir."
+            }
+          ],
+          "rationale": {
+            "summary": "Mantıksal olarak üç veri seti eşdeğerdir: tek bir başlangıç veri setinden rastgele seçilirler. Bölme için optimal bir oran yoktur; kılavuz olarak kullanılan tipik oranlar (eğitim:doğrulama:test) 60:20:20 ile 80:10:10 arasındadır. Bölme çoğu zaman rastgele yapılır; veri seti küçükse ya da ortaya çıkan veri setlerinin beklenen işletim verisini temsil etmeme riski varsa rastgele yapılmaz.",
+            "byOption": {
+              "a": "Yanlış. Üç veri seti mantıksal olarak eşdeğerdir ve tek bir başlangıç veri setinden rastgele seçilir. Test sonuçlarının bağımsızlığı, test veri setinin başka bir kaynaktan gelmesinden değil, ayrı tutulup eğitim sırasında kullanılmamasından gelir.",
+              "b": "Doğru. Müfredat, birleşik veri setini bölmek için optimal bir oran olmadığını belirtir ve kılavuz olarak kullanılabilecek tipik oranları 60:20:20 ile 80:10:10 (eğitim:doğrulama:test) arası olarak verir.",
+              "c": "Yanlış. Bu, yönlendirmeyi tersine çevirir. Bölme çoğu zaman rastgele yapılır; yalnızca veri seti küçükse ya da ortaya çıkan veri setlerinin beklenen işletim verisini temsil etmeme riski varsa rastgele yapılmaz.",
+              "d": "Yanlış. Tipik kılavuz oranlarında en büyük pay (%60 ile %80) eğitim veri setinindir, doğrulama veri seti %10 ile %20 alır. Doğrulama veri seti modeli değerlendirmek ve ayarlamak için kullanılır; bunun için en büyük olması gerekmez."
+            }
+          },
+          "hints": [
+            "Müfredatın üç veri setinin nasıl elde edildiğini ve oranlarını ne kadar kesin belirlediğini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A team is about to split one large initial dataset into the training, validation and test datasets for a new ML model. Which statement about these datasets agrees with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The test dataset should come from a different source than the training data so that it is independent of it."
+            },
+            {
+              "id": "b",
+              "text": "There is no optimal ratio; 60:20:20 to 80:10:10 (training:validation:test) is a typical guideline range."
+            },
+            {
+              "id": "c",
+              "text": "The split should never be random, because only a hand-picked split can represent the operational data."
+            },
+            {
+              "id": "d",
+              "text": "The validation dataset is the largest of the three, since every tuning round needs fresh data to evaluate on."
+            }
+          ],
+          "rationale": {
+            "summary": "Logically, the three datasets are equivalent: they are randomly selected from a single initial dataset. There is no optimal ratio for the split; typical guideline ratios range from 60:20:20 to 80:10:10 (training:validation:test). The split is often random, unless the dataset is small or there is a risk that the resulting datasets will not represent the expected operational data.",
+            "byOption": {
+              "a": "Incorrect. The three datasets are logically equivalent, randomly selected from a single initial dataset. The test results stay independent because the test dataset is kept separate and not used during training, not because it comes from another source.",
+              "b": "Correct. The syllabus states that there is no optimal ratio for splitting the combined dataset, and gives 60:20:20 to 80:10:10 (training:validation:test) as the typical ratios that may be used as a guideline.",
+              "c": "Incorrect. This inverts the guidance. Splitting is often done randomly; it is avoided only when the dataset is small or there is a risk that the resulting datasets will not represent the expected operational data.",
+              "d": "Incorrect. In the typical guideline ratios the training dataset takes the largest share (60% to 80%) and the validation dataset 10% to 20%. The validation dataset is used to evaluate and tune the model, which does not require it to be the largest."
+            }
+          },
+          "hints": [
+            "Recall how the syllabus says the three datasets are obtained, and how firmly it prescribes their proportions."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0097",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.3",
+      "syllabusRef": "§4.3",
+      "objectives": [
+        "AI-4.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "dataset-quality",
+        "unbalanced-data",
+        "sensor-placement"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir belediye, tümü ana yollara kurulmuş kameralardan gelen iki milyon görüntüyle bir trafik analizi modeli eğitiyor. Kameralar doğru çalışıyor, ancak çoğunlukla ara sokakları kullanan bisikletler görüntülerin çok azında yer alıyor. Bu durum hangi veri seti kalite sorununu EN İYİ örnekler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yanlış veri, çünkü kameralar şehrin trafiğinin yanlış bir resmini yakalamış durumdadır."
+            },
+            {
+              "id": "b",
+              "text": "Dengesiz veri; verileri yakalayan sensörlerin nereye yerleştirildiğinden kaynaklanan."
+            },
+            {
+              "id": "c",
+              "text": "Yetersiz veri, çünkü algoritmanın örüntü bulabilmesi için çok az veri vardır."
+            },
+            {
+              "id": "d",
+              "text": "Alakasız veri, çünkü ana yol görüntülerinin problemle hiçbir ilgisi yoktur."
+            }
+          ],
+          "rationale": {
+            "summary": "Dengesiz veri; uygunsuz yanlılıktan, sensörlerin kötü yerleştirilmesinden (müfredatın örneği tavan yüksekliğine konmuş yüz tanıma kameralarıdır), veri setlerinin bulunabilirliğindeki değişkenlikten ve veri tedarikçilerinin farklı motivasyonlarından kaynaklanabilir. Burada her değer doğrudur ve toplamda veri boldur; sorun, durumların ne kadar eşit temsil edildiğindedir.",
+            "byOption": {
+              "a": "Yanlış. Yanlış veri, yanlış yakalanmış (örneğin arızalı bir sensör yüzünden) ya da yanlış girilmiş (örneğin kopyala-yapıştır sırasında) veridir. Kameralar doğru çalıştığından her görüntü doğrudur; sorun, durumların dengesiz karışımıdır.",
+              "b": "Doğru. Sensörlerin kötü yerleştirilmesi, müfredatın dengesiz veri için saydığı nedenlerden biridir. Yalnızca ana yollardaki kameralar, çoğunlukla ara sokakları kullanan bisikletlerin veride az temsil edilmesine yol açar.",
+              "c": "Yanlış. Yetersiz veri, kullanılan öğrenme algoritmasının örüntüleri tanıması için çok az veri olmasıdır ve büyük bir veri setinde bile tek bir durum türü için geçerli olabilir: bisikletli görüntülerin azlığı, modelin bisikletler hakkında öğrenebileceklerini gerçekten sınırlayabilir. Ancak soru kökü nedeni veriyor: kameraların nereye yerleştirildiği. Müfredat sensörlerin kötü yerleştirilmesini dengesiz veri altında sayar; bu nedenle bu durumu dengesiz veri daha iyi tanımlar.",
+              "d": "Yanlış. Alakasız veri, ele alınan problemle ilgisi olmayan, sonuçları olumsuz etkileyebilen ve kaynak israfına yol açabilen veridir. Ana yol trafiğinin görüntüleri bir trafik analizi modeli için ilgilidir."
+            }
+          },
+          "hints": [
+            "Verinin neyinin yolunda olduğunu senaryodan okuyun, sonra neyinin sorunlu olduğuna karar verin."
+          ]
+        },
+        "en": {
+          "stem": "A city trains a traffic-analysis model on two million images from cameras that were all installed on main roads. The cameras work correctly, but bicycles, which mostly use side streets, appear in very few of the images. Which dataset quality issue does this BEST illustrate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Wrong data, because the cameras captured an inaccurate picture of the city's traffic."
+            },
+            {
+              "id": "b",
+              "text": "Unbalanced data, resulting from where the sensors that captured the data were placed."
+            },
+            {
+              "id": "c",
+              "text": "Insufficient data, because there is too little data for the algorithm to find patterns."
+            },
+            {
+              "id": "d",
+              "text": "Irrelevant data, because images of main roads have nothing to do with the problem."
+            }
+          ],
+          "rationale": {
+            "summary": "Unbalanced data may result from inappropriate bias, poor placement of sensors (the syllabus's example is facial recognition cameras placed at ceiling height), variability in the availability of datasets, and differing motivations of data suppliers. Here every value is right and there is plenty of data overall; what is wrong is how evenly the cases are represented.",
+            "byOption": {
+              "a": "Incorrect. Wrong data was captured incorrectly, for example through a faulty sensor, or entered incorrectly, for example through copy-paste errors. The cameras work correctly, so each image is right; the issue is the uneven mix of cases.",
+              "b": "Correct. Poor placement of sensors is one of the causes of unbalanced data that the syllabus names. Cameras only on main roads under-represent bicycles, which mostly use side streets.",
+              "c": "Incorrect. Insufficient data means too little data for the learning algorithm in use to recognise patterns, and that can hold for one kind of case even inside a large dataset: the few bicycle images may well limit what the model learns about bicycles. But the stem names the cause, which is where the cameras were placed. The syllabus files poor placement of sensors under unbalanced data, so unbalanced data describes this situation better.",
+              "d": "Incorrect. Irrelevant data is data not relevant to the problem being addressed, which may adversely influence the results and waste resources. Images of main-road traffic are relevant to a traffic-analysis model."
+            }
+          },
+          "hints": [
+            "Note what the scenario says is fine about the data before deciding what is wrong with it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0098",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.3",
+      "syllabusRef": "§4.3",
+      "objectives": [
+        "AI-4.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "dataset-quality",
+        "fairness",
+        "unbalanced-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Aday ön eleme modeli geliştiren bir ekip, cinsiyet dengesini desteklemek için sektöründe yetersiz temsil edilen grupların eğitim verisinde başvuran nüfusundakinden daha büyük pay almasını sağlayacak şekilde kayıtları bilinçli olarak seçiyor. Müfredat bu şekilde seçilen veriyi nasıl nitelendirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Adil olmayan veri olarak; çünkü bir gruba yanlı her veri tanım gereği adil değildir."
+            },
+            {
+              "id": "b",
+              "text": "Güvenlik sorunu olarak; çünkü kayıtlar eğitim verisine bilerek eklenmiştir."
+            },
+            {
+              "id": "c",
+              "text": "Dengeli olmayabilse de amacı nedeniyle adil kabul edilebilecek veri olarak."
+            },
+            {
+              "id": "d",
+              "text": "Dengeli veri olarak; çünkü ek kayıtlar azınlıklara karşı olan yanlılığı ortadan kaldırır."
+            }
+          ],
+          "rationale": {
+            "summary": "Adillik öznel bir kalite özelliğidir ama çoğu zaman saptanabilir. Çeşitliliği ya da cinsiyet dengesini desteklemek için seçilen veri, azınlıklar ya da dezavantajlı gruplar lehine olumlu yönde yanlı olabilir; müfredat böyle bir verinin adil kabul edilebileceğini ama dengeli olmayabileceğini belirtir. Adillik ile denge bu yüzden ayrı kalite boyutlarıdır.",
+            "byOption": {
+              "a": "Yanlış. Bu, her yanlılığı adaletsizlikle bir tutar. Müfredat adilliği öznel bir kalite özelliği olarak ele alır; çeşitliliği desteklemek için azınlıklar lehine olumlu yönde yanlı veri adil kabul edilebilir.",
+              "b": "Yanlış. Güvenlik sorunları, eğitim verisine kasıtlı olarak yerleştirilmiş, modelin yanlış sonuç vermesine yol açabilecek sahte ya da yanıltıcı veridir. Bu kayıtlar gerçektir ve belirtilen bir amaç için açıkça seçilmiştir.",
+              "c": "Doğru. Müfredatın kendi örneği budur: çeşitliliği ya da cinsiyet dengesini desteklemek için seçilen veri, azınlıklar ya da dezavantajlı gruplar lehine olumlu yönde yanlı olabilir ve böyle bir veri adil kabul edilebilir ama dengeli olmayabilir.",
+              "d": "Yanlış. Bu, adilliği dengeyle birleştirir. Seçim bu gruplara başvuranlar arasındaki paylarından daha büyük bir pay verir, yani onların lehine olumlu yönde yanlıdır: bu veriyi adil yapabilir, ama dengesiz bırakabilir; dengesiz veri, amacı ne olursa olsun eşit olmayan temsille ilgilidir."
+            }
+          },
+          "hints": [
+            "Ekibin neyi amaçladığını ve bu amacın hangi kalite boyutlarını etkilediğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "To support gender balancing, a team building a candidate-screening model deliberately selects records so that groups under-represented in its industry make up a larger share of the training data than of the applicant population. How does the syllabus characterise data selected in this way?",
+          "options": [
+            {
+              "id": "a",
+              "text": "As unfair data, because any data biased towards one group is unfair by definition."
+            },
+            {
+              "id": "b",
+              "text": "As a security issue, since the records were added to the training data on purpose."
+            },
+            {
+              "id": "c",
+              "text": "As data that may be considered fair, given its aim, though it may be unbalanced."
+            },
+            {
+              "id": "d",
+              "text": "As balanced data, because the extra records remove the bias against minorities."
+            }
+          ],
+          "rationale": {
+            "summary": "Fairness is a subjective quality characteristic but can often be identified. To support diversity or gender balancing, selected data may be positively biased towards minorities or disadvantaged groups; the syllabus notes that such data may be considered fair but may not be balanced. Fairness and balance are therefore separate quality aspects.",
+            "byOption": {
+              "a": "Incorrect. This equates any bias with unfairness. The syllabus treats fairness as a subjective quality characteristic, and data positively biased towards minorities to support diversity may be considered fair.",
+              "b": "Incorrect. Security issues are fraudulent or misleading data deliberately inserted into the training data, which may make the model inaccurate. These records are genuine and were selected openly for a stated goal.",
+              "c": "Correct. The syllabus's own example: data selected to support diversity or gender balancing may be positively biased towards minorities or disadvantaged groups, and such data may be considered fair but may not be balanced.",
+              "d": "Incorrect. This merges fairness with balance. The selection gives these groups a larger share than they have among applicants, so it is positively biased towards them: that can make the data fair, but it may leave the data unbalanced, and unbalanced data is about uneven representation, whatever its intent."
+            }
+          },
+          "hints": [
+            "Ask what the team intended, and which quality aspects that intention affects."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0099",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.3",
+      "syllabusRef": "§4.3",
+      "objectives": [
+        "AI-4.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "dataset-quality",
+        "incomplete-data",
+        "obsolete-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir lojistik şirketi, dağıtım filosunun yakıt maliyetlerini tahmin etmek için bir veri seti hazırlıyor. Bazı kamyonlarda araç içi bir donanım arızasından sonra saatler boyunca GPS okumaları eksik, veri setindeki yakıt fiyatları ise altı yıl önce toplanmış. Bu veri seti HANGİ İKİ veri seti kalite sorununu gösterir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Eksik veri: belirli zaman aralıklarına ait değerler atlanmıştır."
+            },
+            {
+              "id": "b",
+              "text": "Eskimiş veri: veri, tahminlerin gerektirdiği kadar güncel değildir."
+            },
+            {
+              "id": "c",
+              "text": "Yetersiz veri: herhangi bir örüntü öğrenilebilecek kadar kayıt yoktur."
+            },
+            {
+              "id": "d",
+              "text": "Yinelenen veri: aynı okumalar birden fazla kez kaydedilmiştir."
+            },
+            {
+              "id": "e",
+              "text": "Güvenlik sorunları: veriye bilerek yanıltıcı değerler konmuştur."
+            }
+          ],
+          "rationale": {
+            "summary": "İki sorun iki ayrı kalite boyutuna karşılık gelir. Saatler boyunca eksik kalan okumalar eksik veridir ve eksik verinin nedenleri arasında donanım sorunları vardır. Altı yıllık yakıt fiyatları eskimiş veridir: öğrenme ve tahmin için kullanılan veri mümkün olduğunca güncel olmalıdır ve birkaç yıl önceki finansal veriler büyük olasılıkla yanlış sonuçlara yol açar.",
+            "byOption": {
+              "a": "Doğru. Eksik veride değerler eksiktir; örneğin belirli bir zaman aralığının verisi atlanmış olabilir. Müfredat eksik verinin nedenleri arasında donanım sorunlarını sayar.",
+              "b": "Doğru. Eskimiş veri güncelliğini yitirmiş veridir; müfredat birkaç yıl önceki finansal verileri kullanmanın büyük olasılıkla yanlış sonuçlara yol açacağı uyarısını yapar.",
+              "c": "Yanlış. Yetersiz veri, öğrenme algoritmasının örüntüleri tanıması için toplamda çok az veri olmasıdır. Veri setinin küçük olduğuna dair bir bilgi yoktur; eksik saatler verinin içindeki boşluklardır, yani eksikliktir.",
+              "d": "Yanlış. Yinelenen veri, modeli gereğinden fazla etkileyebilen tekrarlı kayıtlardır. Arıza okumaları tekrarlamamış, ortadan kaldırmıştır.",
+              "e": "Yanlış. Bir kalite boyutu olarak güvenlik sorunları, eğitim verisine kasıtlı olarak yerleştirilmiş sahte ya da yanıltıcı veridir. Burada hiçbir şey yerleştirilmemiştir; boşluk bir donanım arızasından kaynaklanmıştır."
+            }
+          },
+          "hints": [
+            "Anlatılan iki sorunu ayrı ayrı, tanımı ona uyan kalite boyutuyla eşleştirin."
+          ]
+        },
+        "en": {
+          "stem": "A logistics company prepares a dataset to predict fuel costs for its delivery fleet. For some trucks, the GPS readings for whole hours are missing after an on-board hardware outage, and the fuel prices in the dataset were collected six years ago. WHICH TWO dataset quality issues does this dataset show?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Incomplete data: values for certain time intervals are missing."
+            },
+            {
+              "id": "b",
+              "text": "Obsolete data: the data is not as current as the predictions need."
+            },
+            {
+              "id": "c",
+              "text": "Insufficient data: too few records exist for any pattern to be learned."
+            },
+            {
+              "id": "d",
+              "text": "Duplicate data: the same readings were stored more than once."
+            },
+            {
+              "id": "e",
+              "text": "Security issues: misleading values were deliberately put into the data."
+            }
+          ],
+          "rationale": {
+            "summary": "The two problems map to two different quality aspects. Readings missing for whole hours are incomplete data, whose causes include hardware issues. Six-year-old fuel prices are obsolete data: data used for learning and prediction should be as current as possible, and financial data from several years ago may well lead to inaccurate results.",
+            "byOption": {
+              "a": "Correct. Incomplete data has missing values, for example the data for a particular time interval may have been omitted; the syllabus names hardware issues among its reasons.",
+              "b": "Correct. Obsolete data is out of date; the syllabus warns that using financial data from several years ago may well lead to inaccurate results.",
+              "c": "Incorrect. Insufficient data means too little data overall for the learning algorithm to recognise patterns. Nothing says the dataset is small; the missing hours are gaps within the data, which is incompleteness.",
+              "d": "Incorrect. Duplicate data is repeated records, which may unduly influence the model. The outage removed readings rather than repeating them.",
+              "e": "Incorrect. As a quality aspect, security issues are fraudulent or misleading data deliberately inserted into the training data. Nothing was inserted here; the gap came from a hardware outage."
+            }
+          },
+          "hints": [
+            "Match each of the two described problems separately to the quality aspect whose description fits it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0100",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.4",
+      "syllabusRef": "§4.4",
+      "objectives": [
+        "AI-4.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "data-quality",
+        "reduced-accuracy",
+        "obsolete-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir perakendeci, talep tahmini modelini yalnızca birkaç yıl önceki satış verileriyle, hiç yeni veri olmadan eğitiyor. Müfredat bu veri kalitesi sorunundan hangi hata kategorisinin doğmasını bekler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Azalmış doğruluk; çünkü eskimiş veri bu kategorinin sayılan nedenleri arasındadır."
+            },
+            {
+              "id": "b",
+              "text": "Yanlı model; çünkü eski veri geçmişin müşteri gruplarını bugünkülere göre kayırır."
+            },
+            {
+              "id": "c",
+              "text": "Güvenliği ihlal edilmiş model; çünkü güncel olmayan veri modeli saldırganlara açık bırakır."
+            },
+            {
+              "id": "d",
+              "text": "Hiçbiri; çünkü verinin yaşı yalnızca modelin ne kadar sürede eğitildiğini etkiler."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat veri kalitesi sorunlarından doğan hataları üç kategoriye ayırır. Azalmış doğruluk; yanlış, eksik, yanlış etiketlenmiş, yetersiz, eskimiş, alakasız ve ön işlenmemiş veriden kaynaklanır. Yanlı model; eksik, dengesiz, adil olmayan, yinelenen ve çeşitlilikten yoksun veriden kaynaklanır. Güvenliği ihlal edilmiş model ise veri gizliliği ve güvenlik kısıtlamalarından kaynaklanır.",
+            "byOption": {
+              "a": "Doğru. Eskimiş veri, müfredatın azalmış doğruluk için saydığı nedenlerden biridir; kalite sorunları tablosu da birkaç yıl önceki finansal verileri kullanmanın büyük olasılıkla yanlış sonuçlara yol açacağını ekler.",
+              "b": "Yanlış. Yanlı model; eksik, dengesiz, adil olmayan, yinelenen ve çeşitlilikten yoksun veriden kaynaklanır. Müfredat eskimiş veriyi orada saymaz; azalmış doğruluğun nedenleri arasında sayar.",
+              "c": "Yanlış. Güvenliği ihlal edilmiş model veri gizliliği ve güvenlik kısıtlamalarından kaynaklanır; örneğin verideki gizlilik sorunları saldırganların modelden kişisel bilgileri tersine mühendislikle çıkarmasına olanak verebilir. Verinin yaşının bununla ilgisi yoktur.",
+              "d": "Yanlış. Müfredat güncelliğini yitirmiş veriyi eğitim süresine değil yanlış sonuçlara bağlar. Kaynak israfından alakasız veri için söz edilir; düşük kaliteli veri genel olarak hem hatalı modellere hem de hatalı tahminlere yol açabilir."
+            }
+          },
+          "hints": [
+            "Müfredatın üç hata kategorisinin her biri altında hangi veri sorunlarını saydığını hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A retailer trains a demand-forecasting model only on sales data from several years ago, with no newer data. Which category of defects does the syllabus expect to result from this data quality issue?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reduced accuracy, as obsolete data is among the listed causes of that category."
+            },
+            {
+              "id": "b",
+              "text": "A biased model, because old data favours the customer groups of the past over today's."
+            },
+            {
+              "id": "c",
+              "text": "A compromised model, because outdated data leaves the model open to attackers."
+            },
+            {
+              "id": "d",
+              "text": "None, because the age of the data affects only how long the model takes to train."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus sorts the defects that result from data quality issues into three categories. Reduced accuracy is caused by wrong, incomplete, mislabeled, insufficient, obsolete, irrelevant and not pre-processed data. A biased model is caused by incomplete, unbalanced, unfair or duplicated data and data lacking diversity. A compromised model results from data privacy and security restrictions.",
+            "byOption": {
+              "a": "Correct. Obsolete data is one of the causes the syllabus lists for reduced accuracy; its quality-issue entry adds that using financial data from several years ago may well lead to inaccurate results.",
+              "b": "Incorrect. A biased model is caused by incomplete, unbalanced, unfair or duplicated data and data lacking diversity. The syllabus does not list obsolete data there; it lists it among the causes of reduced accuracy.",
+              "c": "Incorrect. A compromised model results from data privacy and security restrictions, for example privacy issues that let attackers reverse engineer personal information from the model. The age of the data has nothing to do with this.",
+              "d": "Incorrect. The syllabus links out-of-date data to inaccurate results, not to training time. Wasting resources is mentioned for irrelevant data, and poor-quality data in general can result in flawed models and flawed predictions."
+            }
+          },
+          "hints": [
+            "Recall which data problems the syllabus lists under each of its three defect categories."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0101",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.4",
+      "syllabusRef": "§4.4",
+      "objectives": [
+        "AI-4.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "data-quality",
+        "biased-model",
+        "duplicate-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir veri taşıma sırasında bir bölgenin tüm müşteri kayıtları, müşteri kaybı tahmin modelini eğitmek için kullanılan veri setine iki kez aktarıldı. Müfredat bu tür veriyle model üzerinde hangi etkiyi ilişkilendirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yanlı model; çünkü tekrarlanan kayıtlar o bölgeye modelde gereğinden fazla etki kazandırabilir."
+            },
+            {
+              "id": "b",
+              "text": "Güvenliği ihlal edilmiş model; çünkü yinelenen kişisel kayıtlar gizlilik riskini ikiye katlar."
+            },
+            {
+              "id": "c",
+              "text": "Modele hiçbir etkisi olmaz; çünkü yinelenenler yeni bilgi katmaz, yalnızca depolama maliyeti getirir."
+            },
+            {
+              "id": "d",
+              "text": "Azalmış doğruluk; çünkü yinelenen kayıtlar eğitim verisini güncelliğini yitirmiş hale getirir."
+            }
+          ],
+          "rationale": {
+            "summary": "Yinelenen veri bir veri seti kalite sorunudur, çünkü tekrarlanan kayıtlar ortaya çıkan MÖ modelini gereğinden fazla etkileyebilir. Müfredatın hata kategorilerinde yinelenen veri; eksik, dengesiz, adil olmayan ve çeşitlilikten yoksun veriyle birlikte yanlı modelin nedenlerinden biridir.",
+            "byOption": {
+              "a": "Doğru. Müfredat yinelenen veriyi yanlı modelin nedenleri arasında sayar; kalite sorunları tablosu da nedenini açıklar: tekrarlanan kayıtlar ortaya çıkan MÖ modelini gereğinden fazla etkileyebilir, burada bir bölgenin ağırlığını ikiye katlayarak.",
+              "b": "Yanlış. Güvenliği ihlal edilmiş model, saldırganların kişisel bilgileri tersine mühendislikle çıkarmasına olanak veren gizlilik sorunları gibi veri gizliliği ve güvenlik kısıtlamalarından kaynaklanır. Yinelenme tek başına güvenliği ihlal edilmiş model değil, yanlı model altında yer alır.",
+              "c": "Yanlış. Bu, yinelenen kayıtları yalnızca bir depolama konusu sayar. Müfredat tekrarlanan veri kayıtlarının ortaya çıkan modeli gereğinden fazla etkileyebileceğini söyler; yinelenen veriyi bu yüzden yanlı modelin nedenleri arasında sayar.",
+              "d": "Yanlış. Güncelliğini yitirmiş veri eskimiş veridir ve azalmış doğruluğun nedenlerindendir. Kayıtları iki kez aktarmak onların güncelliğini değiştirmez; müfredat yinelenen veriyi yanlı model altında sayar."
+            }
+          },
+          "hints": [
+            "§4.3'ün yinelenen veri için verdiği etkiyi ve §4.4'ün yinelenen veriyi hangi hata kategorisi altında saydığını hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "During a data migration, all customer records from one region were imported twice into the dataset used to train a churn-prediction model. Which effect on the model does the syllabus associate with this kind of data?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A biased model, since the repeated records may give that one region undue influence."
+            },
+            {
+              "id": "b",
+              "text": "A compromised model, since duplicated personal records double the privacy exposure."
+            },
+            {
+              "id": "c",
+              "text": "No effect on the model, since duplicates add no new information, only storage cost."
+            },
+            {
+              "id": "d",
+              "text": "Reduced accuracy, since the duplicated records make the training data out of date overall."
+            }
+          ],
+          "rationale": {
+            "summary": "Duplicate data is a dataset quality issue because repeated records may unduly influence the resultant ML model. In the syllabus's categories of defects, duplicated data is one of the causes of a biased model, alongside incomplete, unbalanced and unfair data and data lacking diversity.",
+            "byOption": {
+              "a": "Correct. The syllabus lists duplicated data among the causes of a biased model, and its quality-issue entry explains why: repeated records may unduly influence the resultant ML model, here by doubling one region's weight.",
+              "b": "Incorrect. A compromised model results from data privacy and security restrictions, such as privacy issues that let attackers reverse engineer personal information. Duplication alone is filed under a biased model, not a compromised one.",
+              "c": "Incorrect. This treats duplicates as a storage matter only. The syllabus says repeated data records may unduly influence the resultant model, which is why it lists duplicated data among the causes of a biased model.",
+              "d": "Incorrect. Data being out of date is obsolete data, a cause of reduced accuracy. Importing records twice does not change how current they are; the syllabus places duplicated data under a biased model."
+            }
+          },
+          "hints": [
+            "Recall the effect §4.3 gives for duplicate data, and the defect category under which §4.4 files duplicated data."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0102",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.4",
+      "syllabusRef": "§4.4",
+      "objectives": [
+        "AI-4.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "data-quality",
+        "compromised-model",
+        "data-privacy"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Aşağıdaki durumlardan hangisi müfredatın güvenliği ihlal edilmiş model dediği şeye bir örnektir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yalnızca kadınlardan toplanan veriyle eğitilen bir hastalık tahmini modeli işletimde yalnızca kadınlar için kullanılıyor."
+            },
+            {
+              "id": "b",
+              "text": "Saldırganlar hasta kayıtlarıyla eğitilmiş bir modeli sorgulayıp kişisel bilgileri ondan tersine mühendislikle çıkarıyor."
+            },
+            {
+              "id": "c",
+              "text": "Tek bir cinsiyetten toplanan tıbbi veriyle eğitilen bir model her cinsiyetten hasta için tahmin yapmakta kullanılıyor."
+            },
+            {
+              "id": "d",
+              "text": "Çok sayıda yanlış etiketlenmiş görüntüyle eğitilmiş bir model, üretimde gördüğü nesneleri yanlış sınıflandırıyor."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredatın düşük veri kalitesinden doğan üç hata kategorisi azalmış doğruluk, yanlı model ve güvenliği ihlal edilmiş modeldir. Güvenliği ihlal edilmiş model veri gizliliği ve güvenlik kısıtlamalarından kaynaklanır: verideki gizlilik sorunları, saldırganların modelden bilgiyi tersine mühendislikle çıkarmasına olanak veren güvenlik açıklarına yol açabilir ve bu da sonradan kişisel bilgilerin sızmasına neden olabilir.",
+            "byOption": {
+              "a": "Yanlış. Bu, müfredatın yanlı model için belirttiği istisnadır: tek bir cinsiyetten toplanan veri büyük olasılıkla modeli olumsuz etkiler, ancak model işletimde yalnızca o cinsiyet için tahmin yapmakta kullanılacaksa durum farklıdır. Bu, güvenliği ihlal edilmiş model değildir ve hata olması da gerekmez.",
+              "b": "Doğru. Müfredatın güvenliği ihlal edilmiş model için verdiği örnek budur: verideki gizlilik sorunları, saldırganların modelden bilgiyi tersine mühendislikle çıkarmasına ve kişisel bilgileri sızdırmasına olanak veren güvenlik açıklarına yol açar.",
+              "c": "Yanlış. Bu, yanlı modeli anlatır: belirli bir özniteliğin verisi eksiktir, yani veri çeşitlilikten yoksundur ve model eğitildiği grubun dışında kullanılmaktadır.",
+              "d": "Yanlış. Bu, nedenleri arasında yanlış etiketlenmiş veri bulunan azalmış doğruluğu anlatır. Yanlış sınıflandırma, güvenliği ihlal edilmiş modeli tanımlayan gizlilik ve güvenlik açığı değildir."
+            }
+          },
+          "hints": [
+            "Her seçenek üç hata kategorisinden birine ya da birinin istisnasına uyar; seçmeden önce her biri için kategoriyi belirleyin."
+          ]
+        },
+        "en": {
+          "stem": "Which of the following situations is an example of what the syllabus calls a compromised model?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A disease-prediction model trained only on data from women is used operationally for women only."
+            },
+            {
+              "id": "b",
+              "text": "Attackers query a model trained on patient records and reverse engineer personal data from it."
+            },
+            {
+              "id": "c",
+              "text": "A model trained on medical data from one gender is used to predict for patients of every gender."
+            },
+            {
+              "id": "d",
+              "text": "A model trained on many mislabeled images misclassifies the objects it is shown in production."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus's three categories of defects from poor data quality are reduced accuracy, a biased model and a compromised model. A compromised model results from data privacy and security restrictions: privacy issues in the data can lead to security vulnerabilities that let attackers reverse engineer information from the model, which might then cause leakage of personal information.",
+            "byOption": {
+              "a": "Incorrect. This is the exception the syllabus notes for a biased model: data gathered from one gender is likely to harm the model unless the model is only used operationally to make predictions for that gender. It is not a compromised model and need not be a defect at all.",
+              "b": "Correct. This is the syllabus's illustration of a compromised model: privacy issues in the data lead to security vulnerabilities that let attackers reverse engineer information from the model and leak personal information.",
+              "c": "Incorrect. This describes a biased model: data for a particular feature is missing, so the data lacks diversity, and the model is used beyond the group it was trained on.",
+              "d": "Incorrect. This describes reduced accuracy, whose causes include mislabeled data. Misclassification is not the privacy and security exposure that defines a compromised model."
+            }
+          },
+          "hints": [
+            "Each option fits one of the three defect categories, or an exception to one; identify the category for each before choosing."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0103",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.5",
+      "syllabusRef": "§4.5.1",
+      "objectives": [
+        "AI-4.5.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "data-labelling",
+        "ai-assisted-labelling"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, sokak görüntülerinde yayaları tanıyıp etraflarına sınırlayıcı kutular çizen bir araç kullanıyor. Ardından bir kişi her kutuyu onaylıyor ya da gerektiğinde düzeltiyor. Müfredat bu veri etiketleme yaklaşımına ne ad verir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kitle kaynaklı etiketleme"
+            },
+            {
+              "id": "b",
+              "text": "Dış kaynaklı etiketleme"
+            },
+            {
+              "id": "c",
+              "text": "Yapay zekâ destekli etiketleme"
+            },
+            {
+              "id": "d",
+              "text": "Hibrit etiketleme"
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ destekli etiketlemede yapay zekâ tabanlı araçlar veriyi tanır ve etiketler ya da benzer verileri kümeler; sonuçlar ardından iki adımlı bir sürecin parçası olarak bir insan tarafından onaylanır ya da gerekirse tamamlanır (örneğin sınırlayıcı kutu düzeltilerek).",
+            "byOption": {
+              "a": "Yanlış. Kitle kaynaklı etiketlemede etiketlemeyi geniş bir birey grubu yapar ve kalitesini yönetmek zor olduğundan aynı veriyi birkaç etiketleyici etiketleyebilir. Burada ilk etiketleme adımını bir araç yapmaktadır.",
+              "b": "Yanlış. Dış kaynaklı etiketlemede etiketlemeyi harici, uzman bir kuruluş yapar. Burada etiketleri bir araç üretir ve bir kişi onaylar; bu farklı bir yaklaşımdır.",
+              "c": "Doğru. Yapay zekâ tabanlı bir araç veriyi tanır ve etiketler, bir insan da sonuçları onaylar ya da örneğin sınırlayıcı kutuyu düzelterek tamamlar. Müfredat bu iki adımlı sürece yapay zekâ destekli etiketleme der.",
+              "d": "Yanlış. Hibrit etiketleme diğer yaklaşımların bir birleşimidir; örneğin yapay zekâ tabanlı kitle yönetimi araçlarına sahip harici bir kuruluşun yönettiği kitle kaynaklı etiketleme. İnsan onayı adımı, yapay zekâ destekli etiketlemenin kendi parçasıdır."
+            }
+          },
+          "hints": [
+            "Etiketleri önce kimin ya da neyin koyduğunu ve kişinin sonrasında hangi rolü üstlendiğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A team uses a tool that recognises pedestrians in street images and draws bounding boxes around them. A person then confirms each box, or adjusts it where needed. Which data labelling approach does the syllabus call this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Crowdsourced labelling"
+            },
+            {
+              "id": "b",
+              "text": "Outsourced labelling"
+            },
+            {
+              "id": "c",
+              "text": "AI-assisted labelling"
+            },
+            {
+              "id": "d",
+              "text": "Hybrid labelling"
+            }
+          ],
+          "rationale": {
+            "summary": "In AI-assisted labelling, AI-based tools recognise and annotate data or cluster similar data, and the results are then confirmed or perhaps supplemented by a human (for example by modifying the bounding box), as part of a two-step process.",
+            "byOption": {
+              "a": "Incorrect. In crowdsourced labelling a large group of individuals performs the labelling, and several annotators may label the same data because its quality is hard to manage. Here the first labelling step is done by a tool.",
+              "b": "Incorrect. In outsourced labelling an external specialist organization performs the labelling. Here a tool produces the labels and a person confirms them, which is a different approach.",
+              "c": "Correct. An AI-based tool recognises and annotates the data, and a human confirms or supplements the results, for example by modifying a bounding box. The syllabus calls this two-step process AI-assisted labelling.",
+              "d": "Incorrect. Hybrid labelling is a combination of the other approaches, for example crowdsourced labelling managed by an external organization with AI-based crowd-management tools. The human confirmation step is part of AI-assisted labelling itself."
+            }
+          },
+          "hints": [
+            "Ask who or what applies the labels first, and what role the person plays afterwards."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0104",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.5",
+      "syllabusRef": "§4.5.1",
+      "objectives": [
+        "AI-4.5.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "data-labelling",
+        "pre-labeled-dataset"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredata göre veri etiketleme ihtiyacı bazen tamamen nasıl ortadan kaldırılabilir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Veri setini artırarak; artırma, etiketsiz örneklerden etiketli örnekler üretir."
+            },
+            {
+              "id": "b",
+              "text": "Uygun, önceden etiketlenmiş bir veri setini, örneğin kamuya açık bir tanesini yeniden kullanarak."
+            },
+            {
+              "id": "c",
+              "text": "Benzer verileri yapay zekâ tabanlı bir araçla kümeleyerek; böylece denetimli öğrenme etikete ihtiyaç duymaz."
+            },
+            {
+              "id": "d",
+              "text": "Etiketlemeyi dış kaynağa vererek; böylece proje ekibinin hiçbir veriyi etiketlemesi gerekmez."
+            }
+          ],
+          "rationale": {
+            "summary": "Uygun olduğu durumlarda önceden etiketlenmiş bir veri seti yeniden kullanılabilir ve böylece veri etiketlemeye hiç gerek kalmaz; bu tür veri setlerinin birçoğu, örneğin Kaggle üzerinde, kamuya açıktır. Diğer yollar ya etiket sağlamaz ya da etiketlemeyi yalnızca başka birine yaptırır.",
+            "byOption": {
+              "a": "Yanlış. Artırma, veri setindeki örnek sayısını çoğaltan ve sağlamlık için karşıt örnekler ekleyebilen bir veri ön işleme faaliyetidir. Etiketsiz veriye etiket sağlamaz.",
+              "b": "Doğru. Müfredat, uygun olduğu durumlarda önceden etiketlenmiş bir veri setinin yeniden kullanılabileceğini, böylece veri etiketlemeye tamamen gerek kalmayacağını ve bu tür veri setlerinin birçoğunun, örneğin Kaggle üzerinde, kamuya açık olduğunu belirtir.",
+              "c": "Yanlış. Denetimli öğrenme etiketli veri ister; veri etiketleme de veriyi buna uygun hale getirmek için yapılır. Benzer verileri kümelemek, yapay zekâ tabanlı araçların yapay zekâ destekli etiketlemede yaptığı işlerden biridir ve bu da bir etiketleme yaklaşımıdır.",
+              "d": "Yanlış. Dış kaynak kullanımı etiketlemeyi harici, uzman bir kuruluşa taşır; veri yine etiketlenmek zorundadır, dolayısıyla etiketleme ihtiyacı ortadan kalkmaz."
+            }
+          },
+          "hints": [
+            "Etiketlemeyi kimin yaptığını değiştiren seçenekleri, etiketleme işinin kendisini ortadan kaldıran seçenekten ayırın."
+          ]
+        },
+        "en": {
+          "stem": "According to the syllabus, how can the need for data labelling sometimes be avoided altogether?",
+          "options": [
+            {
+              "id": "a",
+              "text": "By augmenting the dataset, which generates labelled samples from unlabelled ones."
+            },
+            {
+              "id": "b",
+              "text": "By reusing a suitable pre-labeled dataset, for example one that is publicly available."
+            },
+            {
+              "id": "c",
+              "text": "By having an AI-based tool cluster similar data, so supervised learning needs no labels."
+            },
+            {
+              "id": "d",
+              "text": "By outsourcing the labelling, so that the project team no longer has to label any data."
+            }
+          ],
+          "rationale": {
+            "summary": "Where applicable, it may be possible to reuse a pre-labeled dataset and so avoid the need for data labelling altogether; many such datasets are publicly available, for example from Kaggle. The other routes either do not supply labels or still involve labelling, only by someone else.",
+            "byOption": {
+              "a": "Incorrect. Augmentation is a data pre-processing activity that increases the number of samples in a dataset and can add adversarial examples for robustness. It does not supply labels for unlabelled data.",
+              "b": "Correct. The syllabus notes that, where applicable, a pre-labeled dataset may be reused, avoiding data labelling altogether, and that many such datasets are publicly available, for example from Kaggle.",
+              "c": "Incorrect. Supervised learning needs labelled data; data labelling exists to make data suitable for it. Clustering similar data is one thing AI-based tools do within AI-assisted labelling, which is still a labelling approach.",
+              "d": "Incorrect. Outsourcing moves the labelling to an external specialist organization; the data still has to be labelled, so the need for labelling is not avoided."
+            }
+          },
+          "hints": [
+            "Separate the options that change who does the labelling from any option that removes the labelling work itself."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0105",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.5",
+      "syllabusRef": "§4.5.1",
+      "objectives": [
+        "AI-4.5.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "data-labelling",
+        "crowdsourced-labelling"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredata göre veri etiketleme yaklaşımlarıyla ilgili hangi ifade doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dış kaynaklı etiketleme, birbirinden bağımsız çalışan geniş bir birey grubu tarafından yapılır."
+            },
+            {
+              "id": "b",
+              "text": "Kitle kaynaklı etiketlemede bir etiket seçilmeden önce aynı veriyi birkaç etiketleyici etiketleyebilir."
+            },
+            {
+              "id": "c",
+              "text": "Dahili etiketlemeyi yalnızca bu işe ayrılmış bir ekip yapar, geliştiriciler ya da test uzmanları asla yapmaz."
+            },
+            {
+              "id": "d",
+              "text": "Hibrit etiketleme, her öğeyi bir kez içeride bir kez dışarıda etiketleyip ortalamasını almak demektir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat beş etiketleme yaklaşımı sayar: dahili (geliştiriciler, test uzmanları ya da kurum içinde etiketleme için kurulmuş bir ekip), dış kaynaklı (harici, uzman bir kuruluş), kitle kaynaklı (geniş bir birey grubu), yapay zekâ destekli (bir araç etiketler, bir insan onaylar ya da tamamlar) ve hibrit (bunların birleşimi). Kitle kaynaklı etiketlemenin kalitesini yönetmek zor olduğundan aynı veriyi birkaç etiketleyici etiketleyebilir ve ardından kullanılacak etikete karar verilir.",
+            "byOption": {
+              "a": "Yanlış. Geniş bir birey grubu kitle kaynaklı etiketlemeyi anlatır. Dış kaynaklı etiketlemeyi harici, uzman bir kuruluş yapar.",
+              "b": "Doğru. Kitle kaynaklı etiketlemenin kalitesini yönetmek zor olduğundan, aynı veriyi etiketlemesi birkaç etiketleyiciden istenebilir ve ardından kullanılacak etiket üzerine karar verilir.",
+              "c": "Yanlış. Dahili etiketlemeyi geliştiriciler, test uzmanları ya da kurum içinde etiketleme için kurulmuş bir ekip yapabilir.",
+              "d": "Yanlış. Hibrit etiketleme, etiketleme yaklaşımlarının bir birleşimidir; örneğin yapay zekâ tabanlı kitle yönetimi araçlarına sahip harici bir kuruluşun yönettiği kitle kaynaklı etiketleme. Müfredat iki kez etiketleyip ortalama almak gibi bir kural koymaz."
+            }
+          },
+          "hints": [
+            "Her yaklaşım için etiketlemeyi kimin yaptığını ve müfredatın ona bağladığı kalite önlemini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "Which statement about the approaches to data labelling is correct according to the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Outsourced labelling is carried out by a large group of individuals working independently."
+            },
+            {
+              "id": "b",
+              "text": "In crowdsourced labelling, several annotators may label the same data, then a label is chosen."
+            },
+            {
+              "id": "c",
+              "text": "Internal labelling is done only by a dedicated labelling team, never by developers or testers."
+            },
+            {
+              "id": "d",
+              "text": "Hybrid labelling means labelling each item once internally and once externally, then averaging."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus names five labelling approaches: internal (developers, testers or a team set up within the organization), outsourced (an external specialist organization), crowdsourced (a large group of individuals), AI-assisted (a tool annotates, a human confirms or supplements) and hybrid (a combination of these). Because crowdsourced labelling quality is hard to manage, several annotators may label the same data and a decision is then taken on the label to use.",
+            "byOption": {
+              "a": "Incorrect. A large group of individuals describes crowdsourced labelling. Outsourced labelling is done by an external specialist organization.",
+              "b": "Correct. Due to the difficulty of managing the quality of crowdsourced labelling, several annotators may be asked to label the same data, and a decision is then taken on the label to be used.",
+              "c": "Incorrect. Internal labelling may be performed by developers, by testers, or by a team within the organization that is set up for the labelling.",
+              "d": "Incorrect. Hybrid labelling is a combination of the labelling approaches, for example crowdsourced labelling managed by an external organization that has AI-based crowd-management tools; the syllabus sets no rule of labelling twice and averaging."
+            }
+          },
+          "hints": [
+            "For each approach, recall who performs the labelling and any quality measure the syllabus attaches to it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0106",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.5",
+      "syllabusRef": "§4.5.2",
+      "objectives": [
+        "AI-4.5.2"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "mislabeled-data",
+        "systemic-errors"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir etiketleme kılavuzu, etiketleyicilere her elektrikli scooter'ı yanlışlıkla bisiklet olarak etiketlemelerini söyledi ve etiketleyicilerin hepsi buna uydu; böylece veri setindeki her elektrikli scooter görüntüsü bisiklet olarak etiketlendi. Bu, müfredattaki hangi yanlış etiketlenme nedenine uyar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Etiketleyicilerin rastgele insan hataları"
+            },
+            {
+              "id": "b",
+              "text": "Yönlendirmeden doğan sistematik insan hataları"
+            },
+            {
+              "id": "c",
+              "text": "Kötü niyetli etiketleyicilerin kasıtlı yanlış etiketleri"
+            },
+            {
+              "id": "d",
+              "text": "Seçimin yoruma açık olduğu yerde öznel değerlendirme"
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat yanlış etiketlenmiş verinin insan kaynaklı birkaç nedenini ayırır: rastgele insan hataları (örneğin yanlış düğmeye basmak), sistematik insan hataları (örneğin etiketleyicilere yanlış talimat ya da yetersiz eğitim verilmesi), kötü niyetli etiketleyicilerin kasıtlı yanlış etiketleri ve seçimin yoruma açık olduğu yerlerde çelişen etiketlere yol açan öznel değerlendirmeler.",
+            "byOption": {
+              "a": "Yanlış. Rastgele insan hataları, yanlış düğmeye basmak gibi tek tek dikkatsizliklerdir. Burada her etiketleyici, tam da kılavuzun söylediği gibi tutarlı biçimde etiketlemiştir.",
+              "b": "Doğru. Sistematik insan hataları, etiketleyicilere yanlış talimat ya da yetersiz eğitim verildiğinde ortaya çıkar; herkesin uyduğu yanlış bir kılavuz her seferinde aynı yanlış etiketi üretir.",
+              "c": "Yanlış. Kasıtlı yanlış etiketler kötü niyetli veri etiketleyicilerinden gelir. Buradaki etiketleyiciler iyi niyetle kılavuza uymuştur.",
+              "d": "Yanlış. Öznel değerlendirme, seçimin yoruma açık olduğu yerlerde geçerlidir ve farklı etiketleyiciler arasında çelişen etiketlere yol açar. Burada talimat açıktır ve etiketlerin hepsi birbiriyle uyumludur."
+            }
+          },
+          "hints": [
+            "Yanlış etiketlerin etiketleyiciden etiketleyiciye değişip değişmediğini ve bu örüntünün nereden geldiğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A labelling guideline wrongly told annotators to tag every e-scooter as a bicycle, and all the annotators followed it, so every e-scooter image in the dataset is labelled as a bicycle. Which reason for mislabeled data in the syllabus does this match?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Random errors made by the annotators"
+            },
+            {
+              "id": "b",
+              "text": "Systemic errors in how labellers were directed"
+            },
+            {
+              "id": "c",
+              "text": "Deliberate errors by malicious annotators"
+            },
+            {
+              "id": "d",
+              "text": "Subjective judgement where the choice is open to interpretation"
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus separates several human causes of mislabeled data: random errors (for example pressing the wrong button), systemic errors (for example labellers given wrong instructions or poor training), deliberate errors by malicious annotators, and subjective judgements that lead to conflicting labels where the choice is open to interpretation.",
+            "byOption": {
+              "a": "Incorrect. Random errors are individual slips, such as pressing the wrong button. Here every annotator labelled consistently, exactly as the guideline said.",
+              "b": "Correct. Systemic errors arise where the labellers are given the wrong instructions or poor training; a wrong guideline followed by everyone produces the same wrong label every time.",
+              "c": "Incorrect. Deliberate errors are made by malicious data annotators. The annotators here acted in good faith and followed the guideline.",
+              "d": "Incorrect. Subjective judgement applies where the choice is open to interpretation, and it leads to conflicting labels from different annotators. Here the instruction was unambiguous and the labels all agree."
+            }
+          },
+          "hints": [
+            "Ask whether the wrong labels vary from annotator to annotator or are the same every time, and where that pattern comes from."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0107",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.5",
+      "syllabusRef": "§4.5.2",
+      "objectives": [
+        "AI-4.5.2"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "mislabeled-data",
+        "ml-based-labelling",
+        "labelling-tools"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, MÖ tabanlı bir etiketleme yaklaşımının ürettiği etiketlerin, hiçbir insan etiketleyici dikkatsizlik yapamayacağı için yanlışsız olacağını varsayıyor. Müfredatın bu varsayımla çelişen ifadesi hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "MÖ tabanlı etiketleme yaklaşımları olasılıksaldır; bu yüzden bazı yanlış etiketler üretebilir."
+            },
+            {
+              "id": "b",
+              "text": "Hiçbiri: yanlış etiketleme yalnızca etiketleyicilerin dikkatsizliğinden gelir, kimse etiketlemeyince ortadan kalkar."
+            },
+            {
+              "id": "c",
+              "text": "Hiçbiri: denetimli öğrenme yanlış etiketlenmiş öğeleri bulur ve model eğitilirken düzeltir."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca, bu araçların kötü niyetli etiketleyicilerin kasıtlı olarak yanlış etiketlediği veriden öğrenmesi."
+            }
+          ],
+          "rationale": {
+            "summary": "Denetimli öğrenme verinin doğru etiketlendiğini varsayar, ama pratikte her öğenin doğru etiketlenmiş olması nadirdir. Müfredat, yanlış etiketlenme nedenleri arasında hiçbir insan dikkatsizliği içermeyen iki neden sayar: etiketlemeyi destekleyen araçlardaki hatalar ve MÖ tabanlı etiketleme yaklaşımlarının olasılıksal yapısı.",
+            "byOption": {
+              "a": "Doğru. Müfredat, MÖ tabanlı etiketleme yaklaşımlarının olasılıksal olduğunu ve bunun bazı yanlış etiketlere yol açabileceğini belirtir.",
+              "b": "Yanlış. Bu, yanlış etiketlemeyi etiketleyicilerin rastgele insan hatalarına indirger. Müfredat, etiketleme araçlarındaki hatalar ve MÖ tabanlı etiketlemenin olasılıksal yapısı gibi hiçbir insan dikkatsizliği içermeyen nedenler de sayar.",
+              "c": "Yanlış. Bu, müfredatı tersine çevirir: denetimli öğrenme verinin etiketleyiciler tarafından doğru etiketlendiğini varsayar; yanlış etiketleri bulmaz ya da düzeltmez.",
+              "d": "Yanlış. Kötü niyetli etiketleyicilerin kasıtlı yanlış etiketleri ayrı bir yanlış etiketlenme nedenidir. Müfredatın MÖ tabanlı etiketlemenin kendisi için verdiği neden, olasılıksal olmasıdır."
+            }
+          },
+          "hints": [
+            "Müfredattaki yanlış etiketlenme nedenlerinden hangilerinin bir kişinin yanılmasını gerektirmediğini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A team assumes that labels produced by an ML-based labelling approach will be free of mistakes, because no human annotator could have slipped. What does the syllabus say that contradicts this assumption?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ML-based approaches to labelling are probabilistic, so they can produce some incorrect labels."
+            },
+            {
+              "id": "b",
+              "text": "Nothing: mislabeling comes only from annotators' slips, so it disappears once no person labels."
+            },
+            {
+              "id": "c",
+              "text": "Nothing: supervised learning detects mislabeled items and corrects them while the model trains."
+            },
+            {
+              "id": "d",
+              "text": "Only that such tools learn from data that malicious annotators have deliberately mislabeled."
+            }
+          ],
+          "rationale": {
+            "summary": "Supervised learning assumes the data is labelled correctly, yet it is rare in practice for every item to be. Among the reasons for mislabeled data, the syllabus lists two that involve no human slip at all: defects in the tools used to support labelling, and the probabilistic nature of ML-based approaches to labelling.",
+            "byOption": {
+              "a": "Correct. The syllabus states that ML-based approaches to labelling are probabilistic, and that this can lead to some incorrect labels.",
+              "b": "Incorrect. This narrows mislabeling to random errors by annotators. The syllabus also lists causes with no human slip, such as defects in labelling tools and the probabilistic nature of ML-based labelling.",
+              "c": "Incorrect. This reverses the syllabus: supervised learning assumes that the data is correctly labelled by the annotators; it does not detect or correct wrong labels.",
+              "d": "Incorrect. Deliberate errors by malicious data annotators are a separate reason for mislabeled data. The reason the syllabus gives for ML-based labelling itself is that it is probabilistic."
+            }
+          },
+          "hints": [
+            "Recall which reasons for mislabeled data in the syllabus do not involve a person making a mistake."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0108",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 4,
+      "section": "4.5",
+      "syllabusRef": "§4.5.2",
+      "objectives": [
+        "AI-4.5.2"
+      ],
+      "kLevel": "K1",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "mislabeled-data",
+        "translation",
+        "domain-knowledge"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredat aşağıdakilerden HANGİ İKİSİNİ bir veri setindeki verinin yanlış etiketlenme nedenleri olarak verir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bir dilde doğru olan etiketler, veri çevrildiğinde yanlış hale gelir."
+            },
+            {
+              "id": "b",
+              "text": "Etiketleyiciler, etiketleme işinin gerektirdiği alan bilgisinden yoksundur."
+            },
+            {
+              "id": "c",
+              "text": "Etiketleyiciler dosyaları klasörlere ayırmak yerine görüntüdeki nesnelerin etrafına dikdörtgen çizer."
+            },
+            {
+              "id": "d",
+              "text": "Veri setindeki kayıtlar, model eğitilmeden birkaç yıl önce toplanmıştır."
+            },
+            {
+              "id": "e",
+              "text": "Modeli etkilemesi beklenmeyen öznitelikler eğitim başlamadan önce çıkarılır."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat yanlış etiketlenmenin dokuz nedenini sayar: rastgele insan hataları, sistematik insan hataları, kötü niyetli etiketleyicilerin kasıtlı yanlış etiketleri, çeviri kaynaklı yanlış etiketler, seçimin yoruma açık olduğu yerlerde öznel değerlendirmeler, gerekli alan bilgisinin eksikliği, karmaşık sınıflandırma görevleri, etiketleme araçlarındaki hatalar ve MÖ tabanlı etiketlemenin olasılıksal yapısı. Çeldiriciler bir etiketleme tekniği, ayrı bir veri seti kalite sorunu ve bir öznitelik mühendisliği adımıdır; hiçbiri yanlış etiketlerin nedeni değildir.",
+            "byOption": {
+              "a": "Doğru. Müfredat, çevirinin bir dilde doğru etiketlenmiş veriyi alıp başka bir dilde yanlış etiketleyebileceğini belirtir.",
+              "b": "Doğru. Gerekli alan bilgisinin eksikliği, müfredatın yanlış etiketleme için saydığı nedenlerden biridir.",
+              "c": "Yanlış. Görüntüdeki nesnelerin etrafına dikdörtgen çizmek yaygın bir etiketleme tekniğidir (annotation); dosyaları sınıflarına göre klasörlere ayırmak ise etiketlemenin en basit biçimidir. Birini diğerine tercih etmek bir yanlış etiketlenme nedeni değildir.",
+              "d": "Yanlış. Güncelliğini yitirmiş veri eskimiş veridir; yanlış sonuçlara yol açabilen, kendi başına bir veri seti kalite sorunudur. Etiketlerin doğru olup olmadığı hakkında bir şey söylemez: eski bir kayıt da doğru etiketi taşıyabilir.",
+              "e": "Yanlış. Modeli etkilemesi beklenmeyen öznitelikleri çıkarmak, öznitelik mühendisliğinin parçası olan öznitelik seçimidir. Etiketlerin doğru olup olmadığıyla değil, hangi niteliklerin tutulacağıyla ilgilidir."
+            }
+          },
+          "hints": [
+            "Bazı seçenekler bir etiketin neden yanlış çıktığını değil, verinin nasıl etiketlendiğini ya da hazırlandığını anlatır."
+          ]
+        },
+        "en": {
+          "stem": "WHICH TWO of the following does the syllabus give as reasons for data in a dataset being mislabeled?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Labels that were correct in one language become wrong when the data is translated."
+            },
+            {
+              "id": "b",
+              "text": "Annotators lack the domain knowledge that the labelling task requires."
+            },
+            {
+              "id": "c",
+              "text": "Annotators draw rectangles around objects in images instead of sorting files into folders."
+            },
+            {
+              "id": "d",
+              "text": "Records in the dataset were collected several years before the model is trained."
+            },
+            {
+              "id": "e",
+              "text": "Features not expected to affect the model are removed before training starts."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus lists nine reasons for mislabeled data: random errors, systemic errors, deliberate errors by malicious annotators, translation errors, subjective judgements where the choice is open to interpretation, lack of the required domain knowledge, complex classification tasks, defects in labelling tools, and the probabilistic nature of ML-based labelling. The distractors are a labelling technique, a separate dataset quality issue and a feature engineering step; none of them is a cause of wrong labels.",
+            "byOption": {
+              "a": "Correct. The syllabus notes that translation errors may take correctly labelled data in one language and mislabel it in another.",
+              "b": "Correct. A lack of the required domain knowledge is one of the syllabus's reasons for incorrect labelling.",
+              "c": "Incorrect. Drawing rectangles around objects in images is annotation, a common labelling technique; sorting files into folders by class is labelling in its simplest form. Choosing one technique over the other is not a reason for mislabeling.",
+              "d": "Incorrect. Data that is out of date is obsolete data, a dataset quality issue in its own right that can lead to inaccurate results. It says nothing about whether the labels are right: an old record can still carry the correct label.",
+              "e": "Incorrect. Removing features that are not expected to affect the model is feature selection, part of feature engineering. It concerns which attributes are kept, not whether the labels are right."
+            }
+          },
+          "hints": [
+            "Some options describe how data is labelled or prepared rather than why a label ends up wrong."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

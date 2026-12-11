@@ -1,0 +1,141 @@
+{
+  "chunk": "ch10",
+  "chapter": 10,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-10.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§10.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemlerde test ortamını farklılaştıran faktörler",
+          "paragraphs": [
+            "Yapay zekâ tabanlı sistemler çok çeşitli işletim ortamlarında kullanılır, bu yüzden test ortamları da aynı ölçüde çeşitlidir. Müfredat, test ortamının geleneksel bir sistemin test ortamından farklılaşmasına yol açabilecek altı özellik sayar: kendi kendine öğrenme, otonomi, çoklu ajan yapısı, açıklanabilirlik, donanım ve büyük veri.",
+            "Kendi kendine öğrenme: kendi kendine öğrenen sistemlerin ve bazı otonom sistemlerin, ilk dağıtımda tam tanımlanmamış olabilecek değişen işletim ortamlarına uyum sağlaması beklenir. Bu tanımsız değişiklikleri taklit eden bir test ortamı tanımlamak doğası gereği zordur; test uzmanlarının hayal gücünü ve test ortamına belirli bir düzeyde rastgelelik eklenmesini gerektirebilir. Otonomi: otonom sistemlerin, insan müdahalesi olmadan ortamdaki değişikliklere yanıt vermesi ve otonominin insan operatörlere geri devredilmesi gereken durumları da tanıması beklenir. Bu devir koşullarını belirleyip taklit etmek, test ortamının sistemi uç noktalara zorlamasını gerektirebilir; amacı tehlikeli ortamlarda çalışmak olan sistemler için temsil edici, tehlikeli bir test ortamı kurmak ayrıca zor olabilir.",
+            "Çoklu ajan: test edilen sistem (SUT) başka yapay zekâ tabanlı sistemlerle birlikte çalışacaksa, test ortamı o sistemlerin deterministik olmayan davranışını taklit edebilmek için kendisi de bir düzeyde deterministik olmama içermek zorunda kalabilir. Açıklanabilirlik: bazı sistemlerin kararlarını nasıl verdiğini belirlemek zordur; bunu dağıtımdan önce anlamak önemliyse, test ortamına kararların nasıl alındığını açıklayan araçlar eklenmesi gerekebilir.",
+            "Donanım: bazı yapay zekâ tabanlı sistemler, yapay zekâya özgü işlemciler gibi bu amaçla tasarlanmış donanımlarda çalışır; böyle bir donanımın test ortamına dahil edilmesi gerekip gerekmediği test planlamasında ele alınmalıdır. Büyük veri: sistem büyük veri (yüksek hacimli, yüksek hızlı ve/veya yüksek çeşitlilikte veri) tüketecekse, bunun test ortamının parçası olarak kurulması dikkatli planlama ve uygulama ister."
+          ],
+          "keyPoints": [
+            "Yapay zekâ tabanlı sistemler çok çeşitli işletim ortamlarında kullanıldığı için test ortamları da çeşitlidir.",
+            "Farklılaştıran altı özellik: kendi kendine öğrenme, otonomi, çoklu ajan yapısı, açıklanabilirlik, donanım ve büyük veri.",
+            "Kendi kendine öğrenen sistemler için tanımsız ortam değişikliklerini taklit etmek test uzmanlarının hayal gücünü ve test ortamında rastgeleliği gerektirebilir.",
+            "Otonom sistemlerde otonominin insana geri devredileceği koşulları taklit etmek, test ortamının sistemi uç noktalara zorlamasını gerektirebilir.",
+            "Amacı tehlikeli ortamlarda çalışmak olan otonom sistemler için temsil edici, tehlikeli test ortamları kurmak zor olabilir.",
+            "Çoklu ajan sistemlerinde test ortamı, SUT'nin etkileşimde bulunduğu sistemlerin deterministik olmama özelliğini taklit etmek için kendisi de deterministik olmama içerebilir.",
+            "Kararların nasıl verildiğini dağıtımdan önce anlamak önemliyse, test ortamına açıklama araçları eklenebilir.",
+            "Yapay zekâya özgü işlemci gibi özel donanımı test ortamına dahil etme ihtiyacı test planlamasında değerlendirilir.",
+            "Büyük veri (yüksek hacim, yüksek hız ve/veya yüksek çeşitlilik) tüketen sistemler için test ortamı dikkatli planlama ve uygulama gerektirir."
+          ],
+          "commonMistakes": [
+            "İyi bir test ortamının her zaman tamamen deterministik ve önceden tanımlanmış olması gerektiği sanılır; oysa kendi kendine öğrenen sistemler için rastgelelik, çoklu ajan sistemleri için deterministik olmama, ortama bilerek eklenmesi gereken özellikler olabilir.",
+            "Otonomi testinin yalnızca sistemin insan müdahalesi olmadan çalışıp çalışmadığını kontrol ettiği sanılır; oysa sistemin otonomiyi insan operatörlere ne zaman geri devretmesi gerektiğini tanıması da beklenir ve bu koşulları taklit etmek sistemi uç noktalara zorlamayı gerektirebilir.",
+            "Açıklanabilirliğin yalnızca modelin bir özelliği olduğu ve test ortamını ilgilendirmediği sanılır; oysa kararların nasıl verildiğini dağıtımdan önce anlamak önemliyse, test ortamının kendisi açıklama araçları içermek zorunda kalabilir."
+          ]
+        },
+        "en": {
+          "title": "Factors that set AI test environments apart",
+          "paragraphs": [
+            "AI-based systems are used in a wide variety of operational environments, so their test environments are equally diverse. The syllabus names six characteristics that can make the test environment differ from that of a conventional system: self-learning, autonomy, multi-agency, explainability, hardware and big data.",
+            "Self-learning: self-learning systems, and some autonomous systems, are expected to adapt to changing operational environments that may not have been fully defined when the system was first deployed. Defining a test environment that mimics these undefined changes is inherently difficult and may require imagination from the testers and a level of randomness built into the test environment. Autonomy: autonomous systems are expected to respond to changes in their environment without human intervention, and also to recognise situations where autonomy should be ceded back to human operators. Identifying and mimicking the circumstances for ceding autonomy may require the test environment to push the system to extremes, and for systems whose purpose is to work in hazardous environments, setting up a representative, hazardous test environment can be challenging.",
+            "Multi-agency: where the system under test (SUT) is expected to work in concert with other AI-based systems, the test environment may itself need a level of non-determinism so that it can mimic the non-determinism of the systems the SUT interacts with. Explainability: for some systems it is hard to determine how they made their decisions; where this must be understood before deployment, the test environment may need to include tools that explain how decisions are made.",
+            "Hardware: some AI-based systems are hosted on hardware designed for the purpose, such as AI-specific processors, and whether such hardware must be included in the test environment should be considered in test planning. Big data: where the system is expected to consume big data (high-volume, high-velocity and/or high-variety data), setting this up as part of the test environment needs careful planning and implementation."
+          ],
+          "keyPoints": [
+            "AI-based systems are used in a wide variety of operational environments, so their test environments are equally diverse.",
+            "The six differentiating characteristics are self-learning, autonomy, multi-agency, explainability, hardware and big data.",
+            "Mimicking undefined environmental changes for self-learning systems may require imagination from the testers and randomness in the test environment.",
+            "Mimicking the circumstances in which an autonomous system cedes autonomy back to humans may require the test environment to push the system to extremes.",
+            "For autonomous systems meant to work in hazardous environments, setting up representative, hazardous test environments can be challenging.",
+            "For multi-agent systems the test environment may need its own non-determinism to mimic the non-determinism of the systems the SUT interacts with.",
+            "Where understanding how decisions are made matters before deployment, the test environment may include tools that explain those decisions.",
+            "The need to include special hardware such as AI-specific processors in the test environment is considered during test planning.",
+            "A test environment for a system that consumes big data (high volume, high velocity and/or high variety) needs careful planning and implementation."
+          ],
+          "commonMistakes": [
+            "It is often assumed that a good test environment must always be fully deterministic and predefined; in fact randomness for self-learning systems and non-determinism for multi-agent systems may be properties that have to be built into the environment on purpose.",
+            "Testing autonomy is often taken to mean only checking that the system works without human intervention; in fact the system is also expected to recognise when autonomy should be ceded back to human operators, and mimicking those circumstances may require pushing the system to extremes.",
+            "Explainability is often seen as a property of the model alone that does not concern the test environment; in fact, where it matters to understand before deployment how decisions are made, the test environment itself may need to include tools that explain them."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-10.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§10.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Sanal test ortamlarının faydaları",
+          "paragraphs": [
+            "Sanal test ortamı, yapay zekâ tabanlı bir sistemi gerçek dünyada kurulması tehlikeli, nadir, pahalı, yavaş ya da imkânsız olan koşullarda test etmeyi mümkün kılar. Müfredat altı fayda sayar: tehlikeli senaryolar, sıra dışı senaryolar, aşırı senaryolar, zaman alan senaryolar, gözlemlenebilirlik ve kontrol edilebilirlik, mevcudiyet.",
+            "Üç senaryo türü kolayca karıştırılır. Tehlikeli senaryolar SUT'yi, insanlar dahil etkileşimdeki diğer sistemleri ya da işletim ortamını (örneğin ağaçlar, binalar) tehlikeye atmadan test edilir. Sıra dışı senaryolar, gerçek işletimde kurulması çok zaman alan ya da pahalı olan senaryolardır; örneğin tam güneş tutulması ya da dört otobüsün aynı kavşağa aynı anda girmesi gibi nadir bir olayı beklemek. Gerçek dünyada oluşturulması zor sınır durumları da sanal ortamda daha kolay, tekrar tekrar ve yeniden üretilebilir şekilde oluşturulur. Aşırı senaryolar ise gerçekte kurulması pahalı ya da imkânsız olanlardır: nükleer bir felaket ya da derin uzay keşfi.",
+            "Zaman alan senaryolar sanal ortamda kısaltılmış zaman ölçeklerinde (örneğin saniyede birkaç kez) çalıştırılabilir; gerçek zamanda kurulup çalıştırılmaları saatler ya da günler sürebilir. Ayrıca birden çok sanal test ortamı, genellikle bulutta, paralel çalıştırılabilir; bu da gerçek sistem donanımıyla mümkün olmayabilecek kadar çok senaryonun eşzamanlı yürütülmesini sağlar. Kontrol edilebilirlik çok daha yüksektir (örneğin olağandışı bir finansal alım satım koşulları kümesinin aynen yeniden oluşturulması); gözlemlenebilirlik de çok daha iyidir, çünkü ortamın dijital olarak sağlanan tüm parçaları sürekli izlenip kaydedilebilir. Mevcudiyet: donanımın simülasyonu, henüz geliştirilmemiş ya da çok pahalı olduğu için başka türlü erişilemeyecek donanım bileşenleriyle (simüle edilmiş olarak) test yapmayı mümkün kılar.",
+            "Sanal test ortamları belirli bir sistem için özel olarak kurulabilir, genel amaçlı olabilir ya da belirli uygulama alanlarını desteklemek için geliştirilebilir; ticari ve açık kaynaklı seçenekler vardır. Müfredattaki örnekler: Blender oyun motoruna dayanan, tekli ya da çoklu mobil robot simülatörü Morse; Facebook AI'ın, sanal robotlar gibi bedenlenmiş ajanları foto-gerçekçi 3B ortamlarda eğitmek için oluşturduğu AI Habitat; NVIDIA'nın otonom araçlar için bulut tabanlı, milyarlarca millik test üretebilen platformu DRIVE Constellation; eğitim verisi hazırlama, MÖ modeli üretme ve sentetik veriyle sistemin yürütülmesini simüle etme imkânı veren MATLAB ve Simulink."
+          ],
+          "keyPoints": [
+            "Tehlikeli senaryolar SUT'yi, insanlar dahil diğer sistemleri ya da işletim ortamını tehlikeye atmadan test edilebilir.",
+            "Sıra dışı senaryolar, gerçek işletimde kurulması çok zaman alan ya da pahalı olan senaryolardır; örneğin nadir bir olayı beklemek.",
+            "Gerçek dünyada oluşturulması zor sınır durumları sanal ortamda daha kolay, tekrar tekrar ve yeniden üretilebilir şekilde oluşturulabilir.",
+            "Aşırı senaryolar, gerçekte kurulması pahalı ya da imkânsız olan senaryolardır.",
+            "Zaman alan senaryolar sanal ortamda kısaltılmış zaman ölçeklerinde çalıştırılabilir.",
+            "Birden çok sanal test ortamı, genellikle bulutta, paralel çalıştırılarak birçok senaryo eşzamanlı yürütülebilir.",
+            "Sanal ortamlar çok daha yüksek kontrol edilebilirlik sağlar.",
+            "Sanal ortamlarda ortamın dijital olarak sağlanan tüm parçaları sürekli izlenip kaydedilebildiği için gözlemlenebilirlik çok daha iyidir.",
+            "Donanım simülasyonu, henüz geliştirilmemiş ya da çok pahalı donanım bileşenleriyle test yapmayı mümkün kılar.",
+            "Sanal test ortamları sisteme özel, genel ya da alana özgü olabilir; ticari ve açık kaynaklı olanları vardır."
+          ],
+          "commonMistakes": [
+            "Sanal test ortamının tek faydasının emniyet, yani tehlikeli senaryoları zararsız hale getirmek olduğu sanılır; oysa müfredat zamanın kısaltılmasını, paralel çalıştırmayı, kontrol edilebilirlik ve gözlemlenebilirliği ve henüz mevcut olmayan donanımın simülasyonunu da fayda olarak sayar.",
+            "Sıra dışı senaryolar ile aşırı senaryolar aynı şey sanılır; oysa sıra dışı senaryo, gerçek işletimde kurulması çok zaman alan ya da pahalı olan bir senaryodur (örneğin nadir bir olayı beklemek), aşırı senaryo ise gerçekte kurulması pahalı ya da imkânsız olan bir durumdur.",
+            "Özel donanım henüz geliştirilmediyse sistem testinin beklemek zorunda olduğu sanılır; oysa sanal test ortamı donanımı simüle ederek, henüz geliştirilmemiş ya da çok pahalı bileşenlerle test yapmayı mümkün kılar."
+          ]
+        },
+        "en": {
+          "title": "Benefits of virtual test environments",
+          "paragraphs": [
+            "A virtual test environment lets an AI-based system be tested under conditions that would be dangerous, rare, expensive, slow or impossible to set up in the real world. The syllabus lists six benefits: dangerous scenarios, unusual scenarios, extreme scenarios, time-intensive scenarios, observability and controllability, and availability.",
+            "Three of the scenario types are easily confused. Dangerous scenarios can be tested without endangering the SUT, other interacting systems including humans, or the operational environment (e.g., trees, buildings). Unusual scenarios are those that would be very time consuming or expensive to set up for real operations, for example waiting for a rare event such as a full solar eclipse or four buses entering the same road intersection simultaneously. Edge cases that are difficult to create in the real world can likewise be created more easily, repeatedly and reproducibly in a virtual environment. Extreme scenarios are those that would be expensive or impossible to set up in reality: a nuclear disaster or deep space exploration.",
+            "Time-intensive scenarios can run in reduced timescales (e.g., several times per second) in a virtual environment, where in real time they might take hours or days to set up and run. Multiple virtual test environments can also run in parallel, typically in the cloud, so that many scenarios run concurrently, which may not be possible on actual system hardware. Controllability is far greater (e.g., an unusual set of financial trading conditions can be replicated exactly), and observability is far better, because all digitally provided parts of the environment can be continuously monitored and recorded. Availability: simulating hardware allows the system to be tested with (simulated) hardware components that would otherwise be unavailable, because they have not been developed yet or are too expensive.",
+            "Virtual test environments may be built for a specific system, may be generic, or may support specific application domains, and both commercial and open-source ones exist. The syllabus examples are Morse, a simulator for single or multiple mobile robots based on the Blender game engine; AI Habitat, created by Facebook AI to train embodied agents such as virtual robots in photo-realistic 3D environments; DRIVE Constellation, NVIDIA's cloud-based platform for self-driving cars that can generate billions of miles of testing; and MATLAB and Simulink, which can prepare training data, produce ML models and simulate the execution of AI-based systems using synthetic data."
+          ],
+          "keyPoints": [
+            "Dangerous scenarios can be tested without endangering the SUT, other systems including humans, or the operational environment.",
+            "Unusual scenarios are those that would be very time consuming or expensive to set up for real operations, for example waiting for a rare event.",
+            "Edge cases that are hard to create in the real world can be created more easily, repeatedly and reproducibly in a virtual environment.",
+            "Extreme scenarios are those that would be expensive or impossible to set up in reality.",
+            "Time-intensive scenarios can be run in reduced timescales in a virtual environment.",
+            "Multiple virtual test environments can run in parallel, typically in the cloud, so many scenarios run concurrently.",
+            "Virtual environments provide far greater controllability.",
+            "Virtual environments give far better observability because all digitally provided parts of the environment can be continuously monitored and recorded.",
+            "Simulating hardware allows testing with components that have not been developed yet or are too expensive.",
+            "Virtual test environments may be system-specific, generic or domain-specific, and both commercial and open-source ones exist."
+          ],
+          "commonMistakes": [
+            "Safety, making dangerous scenarios harmless, is often taken to be the only benefit of a virtual test environment; in fact the syllabus also lists compressed timescales, parallel execution, controllability and observability, and simulation of hardware that is not yet available.",
+            "Unusual and extreme scenarios are often taken to be the same thing; in fact an unusual scenario is one that would be very time consuming or expensive to set up for real operations (for example waiting for a rare event), while an extreme scenario is one that is expensive or impossible to set up in reality.",
+            "It is often assumed that system testing has to wait until special hardware has been developed; in fact a virtual test environment can simulate the hardware, so testing can proceed with components that are not yet developed or are too expensive."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

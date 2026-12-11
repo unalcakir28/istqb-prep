@@ -134,7 +134,7 @@ function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-const K_ORDER: Record<string, number> = { K1: 1, K2: 2, K3: 3 };
+const K_ORDER: Record<string, number> = { K1: 1, K2: 2, K3: 3, K4: 4 };
 
 function highestKLevel(levels: string[]): string | null {
   if (levels.length === 0) return null;

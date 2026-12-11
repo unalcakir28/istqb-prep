@@ -1,0 +1,441 @@
+{
+  "chunk": "ch09",
+  "chapter": 9,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-9.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Karşıt saldırılar, veri zehirlenmesi ve testin rolü",
+          "paragraphs": [
+            "Bir MÖ sistemine iki ayrı uçtan saldırılabilir. Karşıt saldırı, eğitilmiş modele verilen geçerli girdileri belli belirsiz bozar ve modelin yanlış tahmin yapmasına yol açar. Veri zehirlenmesi ise modelin girdilerini değil eğitim verisini hedef alır, böylece model yanlış davranışı öğrenir. Test ikisine karşı da yardımcı olur: zayıflığı saldırgandan önce bulur ve zehirlenmeyi tespit eder.",
+            "Bozulmuş girdilere karşıt örnek denir. İlk olarak spam filtrelerinde fark edildiler: bir spam e-posta okunabilirliğini yitirmeden hafifçe değiştirilerek filtre kandırılabiliyordu. Bugün daha çok görüntü sınıflandırıcılarla anılırlar: insan gözünün göremeyeceği birkaç pikseli değiştirmek, bir sinir ağının görüntüyü yüksek bir güvenle çok farklı bir nesne olarak sınıflandırmasına yetebilir. Karşıt örnekler genellikle aktarılabilirdir: bir MÖ sistemini arızaya uğratan örnek, aynı görev için eğitilmiş başka bir sistemi de çoğu zaman arızaya uğratır, o sistem farklı veriyle eğitilmiş ve farklı bir mimariye dayanıyor olsa bile. Beyaz kutu saldırısında saldırgan modeli eğitmek için kullanılan algoritmayı, model ayarlarını ve parametreleri bilir; girdilerde küçük değişiklikler yapıp hangilerinin çıktılarda büyük değişikliğe yol açtığını izler. Kara kutu saldırısında saldırgan modeli keşfederek benzer işlevselliğe sahip bir kopya model kurar, karşıt örnekleri bu kopya üzerinde beyaz kutu yaklaşımıyla bulur ve aktarılabilirlik sayesinde bunlar normalde asıl modelde de işe yarar. Kopya kurulamıyorsa yüksek hacimli otomatik testle farklı karşıt örnekler keşfedilip sonuçları gözlenebilir.",
+            "Karşıt test, güvenlik açıklarını bulmak için karşıt saldırıları bilerek gerçekleştirmektir; amaç gelecekteki arızalara karşı önleyici tedbir almaktır. Bulunan karşıt örnekler eğitim verisine eklenir, böylece model onları doğru tanımayı öğrenir. Veri zehirlenmesinde saldırgan eğitim verisini iki sonuçtan biri için manipüle eder: gelecekteki izinsiz girişleri kolaylaştırmak üzere arka kapılar veya sinir ağı truva atları yerleştirir ya da, daha sık olarak, bozuk eğitim verisiyle (örneğin yanlış etiketlenmiş veriyle) modelin yanlış tahminler yapmasını sağlar. Saldırı hedefli olabilir (belirli durumlarda yanlış sınıflandırma) ya da hizmet dışı bırakma saldırısında olduğu gibi gelişigüzel. Microsoft Tay sohbet robotunda görece az sayıda zararlı Twitter konuşması, geri bildirim yoluyla sistemi eğiterek sonraki konuşmaları bozdu. Sık görülen bir biçim, spam filtresini çarpıtmak için milyonlarca spam e-postanın spam değilmiş gibi raporlanmasıdır. Herkese açık, yaygın kullanılan yapay zekâ veri setlerinin zehirlenebilmesi ayrı bir endişe konusudur.",
+            "Müfredat zehirlenmeyi tespit etmek için dört yol sayar. Zehirli veri aykırı değer olarak görünebileceğinden keşifsel veri analizi (EDA) kullanılabilir. Eğitim verisinin kaynağından emin olmak için veri edinim politikaları gözden geçirilebilir. İşletimdeki bir sistem zehirli veriyle beslenerek saldırıya uğrayabiliyorsa A/B testi, güncellenen sürümün önceki sürümle hâlâ yakından uyumlu olup olmadığını kontrol eder. Son olarak, güncellenen sistemin güvenilir bir test paketiyle regresyon testi de sistemin zehirlenip zehirlenmediğini ortaya koyabilir."
+          ],
+          "keyPoints": [
+            "Karşıt saldırı, eğitilmiş modele verilen geçerli girdileri belli belirsiz bozarak yanlış tahmine yol açar; bozulmuş girdilere karşıt örnek denir.",
+            "Karşıt örnekler genellikle aktarılabilirdir: farklı veriyle eğitilmiş ve farklı mimarideki, aynı görevi yapan başka bir MÖ sistemini de çoğu zaman arızaya uğratırlar.",
+            "Beyaz kutu saldırısında saldırgan eğitim algoritmasını, model ayarlarını ve parametreleri bilir.",
+            "Kara kutu saldırısında saldırgan bir kopya model kurar, karşıt örnekleri onun üzerinde bulur ve aktarılabilirliğe güvenir.",
+            "Karşıt test, güvenlik açıklarını bulmak için karşıt saldırı yapmaktır; bulunan karşıt örnekler eğitim verisine eklenir.",
+            "Veri zehirlenmesi eğitim verisini manipüle eder: ya arka kapı veya sinir ağı truva atı yerleştirir ya da, daha sık olarak, bozuk veriyle yanlış tahmine yol açar.",
+            "Zehirlenme EDA ile (aykırı değerler), veri edinim politikalarının gözden geçirilmesiyle, önceki sürüme karşı A/B testiyle veya güvenilir bir test paketiyle regresyon testiyle tespit edilebilir."
+          ],
+          "commonMistakes": [
+            "Karşıt örneğin bariz biçimde bozuk veya geçersiz bir girdi olduğu sanılır; oysa karşıt örnek, insanın fark edemeyeceği kadar az değiştirilmiş (örneğin gözle görülmeyen birkaç pikseli değişmiş) geçerli bir girdidir ve model sınıflandırmasını yüksek güvenle değiştirir.",
+            "Modelin iç yapısı gizli tutulursa karşıt saldırıdan korunulacağı sanılır; oysa kara kutu saldırısında saldırgan bir kopya model kurar, karşıt örnekleri onun üzerinde bulur ve örnekler aktarılabilir olduğundan genellikle asıl modelde de işe yarar.",
+            "Karşıt saldırı ile veri zehirlenmesi aynı saldırı sanılır; oysa karşıt saldırı eğitilmiş modele verilen girdileri bozar, veri zehirlenmesi ise eğitim verisini manipüle ederek modelin yanlış davranışı öğrenmesine yol açar."
+          ]
+        },
+        "en": {
+          "title": "Adversarial attacks, data poisoning and the role of testing",
+          "paragraphs": [
+            "An ML system can be attacked from two ends. An adversarial attack subtly perturbs valid inputs passed to the trained model so that it makes incorrect predictions. Data poisoning targets the training data instead of the model's inputs, so the model learns the wrong behaviour. Testing helps against both: it finds the weakness before an attacker does, and it detects poisoning.",
+            "The perturbed inputs are called adversarial examples. They were first noticed with spam filters, which could be tricked by slightly modifying a spam email without losing its readability. Today they are more associated with image classifiers: changing a few pixels invisible to the human eye can persuade a neural network to classify the image as a very different object, with a high degree of confidence. Adversarial examples are generally transferable: one that makes an ML system fail will often make another system trained for the same task fail, even when that system was trained with different data and is based on a different architecture. In a white-box attack the attacker knows the algorithm used to train the model and the model settings and parameters; they make small perturbations to inputs and watch which cause large changes in the outputs. In a black-box attack the attacker explores the model, builds a duplicate model with similar functionality, finds adversarial examples on the duplicate with a white-box approach and, thanks to transferability, these normally work on the original too. If no duplicate can be built, high-volume automated testing may discover different adversarial examples.",
+            "Adversarial testing means performing adversarial attacks on purpose to identify vulnerabilities, so that preventive measures can be taken against future failures. The adversarial examples found are added to the training data so that the model learns to recognise them correctly. In data poisoning the attacker manipulates the training data for one of two results: inserting backdoors or neural network Trojans to facilitate future intrusions or, more often, using corrupted training data (for example mislabelled data) to make the trained model give incorrect predictions. The attack may be targeted (misclassification in specific situations) or indiscriminate, as with a denial-of-service attack. In the Microsoft Tay chatbot, a relatively small number of harmful Twitter conversations trained the system through feedback to produce tainted conversations later. A common form is falsely reporting millions of spam emails as not spam to skew spam filtering software. The possible poisoning of public, widely used AI datasets is a further concern.",
+            "The syllabus names four ways to detect poisoning. Exploratory data analysis (EDA) can be used, because poisoned data may show up as outliers. Data acquisition policies can be reviewed to ensure the provenance of training data. Where an operational system may be attacked by feeding it poisoned data, A/B testing checks that the updated version is still closely aligned with the previous one. Finally, regression testing of the updated system with a trusted test suite can also determine whether it has been poisoned."
+          ],
+          "keyPoints": [
+            "An adversarial attack subtly perturbs valid inputs to a trained model to cause incorrect predictions; the perturbed inputs are adversarial examples.",
+            "Adversarial examples are generally transferable: they often make another ML system trained for the same task fail, even one with different training data and architecture.",
+            "In a white-box attack the attacker knows the training algorithm, the model settings and the parameters.",
+            "In a black-box attack the attacker builds a duplicate model, finds adversarial examples on it and relies on transferability.",
+            "Adversarial testing performs adversarial attacks to identify vulnerabilities; the adversarial examples found are added to the training data.",
+            "Data poisoning manipulates the training data, either to insert backdoors or neural network Trojans or, more often, to cause incorrect predictions with corrupted data.",
+            "Poisoning can be detected with EDA (outliers), reviews of data acquisition policies, A/B testing against the previous version, or regression testing with a trusted test suite."
+          ],
+          "commonMistakes": [
+            "An adversarial example is often taken to be an obviously corrupted or invalid input; in fact it is a valid input changed so subtly (for example a few pixels invisible to the eye) that a human sees no difference, while the model changes its classification with high confidence.",
+            "Keeping a model's internals secret is often thought to protect it from adversarial attacks; in fact in a black-box attack the attacker builds a duplicate model, finds adversarial examples on it, and because the examples are transferable they usually work on the original too.",
+            "Adversarial attacks and data poisoning are often treated as one attack; in fact an adversarial attack perturbs the inputs given to a trained model, whereas data poisoning manipulates the training data so that the model learns the wrong behaviour."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-9.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemlerde ikili test",
+          "paragraphs": [
+            "Yapay zekâ tabanlı bir sistemde ilgilenilen parametre sayısı, özellikle sistem büyük veri kullanıyorsa ya da otonom bir araç gibi dış dünyayla etkileşiyorsa son derece yüksek olabilir. Eksiksiz test, bu parametrelerin tüm olası değerlerinin tüm kombinasyonlarını gerektirir ve pratikte sonsuz sayıda test demektir. Bu yüzden sınırlı sürede çalıştırılabilecek bir alt kümeyi seçmek için test teknikleri kullanılır.",
+            "Her biri çok sayıda ayrık değer alabilen çok sayıda parametrenin birleştirilebildiği durumlarda kombinasyonlu test, test senaryosu sayısını önemli ölçüde azaltır; ideal olarak test paketinin hata tespit yeteneğinden ödün vermeden. Birkaç kombinasyonlu test tekniği vardır, ama pratikte en yaygın kullanılanı ikili testtir: anlaşılması kolaydır ve geniş araç desteği vardır. Ayrıca araştırmalar çoğu hatanın az sayıda parametre içeren etkileşimlerden kaynaklandığını göstermiştir. Azalmanın boyutunu görmek için bir örnek: dört, dört, dört, üç ve üç değerli beş parametre 4 × 4 × 4 × 3 × 3 = 576 kombinasyon verir. İkili bir küme yalnızca her iki parametrenin her değer çiftini en az bir kez kapsamak zorundadır; dört değerli iki parametrenin 16 değer çifti olduğundan alt sınır 16 testtir ve bir araç bu sınıra yakın bir küme üretir.",
+            "Yine de ikili test bile bazı sistemlerde kapsamlı test paketleri üretir; gereken sayıda testi çalıştırmak için otomasyon ve sanal test ortamları çoğu zaman zorunlu hâle gelir. Otonom araçlarda sistem testinin üst düzey test senaryoları hem aracın çalışması beklenen farklı ortamları hem de çeşitli araç işlevlerini çalıştırmalıdır. Parametreler bu yüzden ortam kısıtlarını (yol türleri ve yüzeyleri, hava ve trafik koşulları, görüş mesafesi) ve otonom sürüş işlevlerini (uyarlanabilir hız sabitleyici, şeritte tutma yardımı, şerit değiştirme yardımı) içerir. Bunlara ek olarak sensör girdileri farklı etkinlik düzeylerinde ele alınabilir: örneğin bir video kamerasının girdisi yolculuk ilerledikçe ve kamera kirlendikçe kötüleşir.",
+            "Otonom araçlar gibi emniyet açısından kritik yapay zekâ tabanlı sistemlerde kombinasyonlu testin ne kadar titiz olması gerektiği araştırmalarda henüz net değildir. İkili test orada yeterli olmayabilir, ama yaklaşımın hata bulmada etkili olduğu bilinmektedir."
+          ],
+          "keyPoints": [
+            "Çok parametreli yapay zekâ tabanlı sistemlerde (örneğin otonom araçlarda) tüm değerlerin tüm kombinasyonlarını eksiksiz test etmek pratikte imkânsızdır.",
+            "Kombinasyonlu test, ideal olarak test paketinin hata tespit yeteneğinden ödün vermeden test senaryosu sayısını önemli ölçüde azaltır.",
+            "İkili test en yaygın kombinasyonlu test tekniğidir, çünkü anlaşılması kolaydır ve geniş araç desteği vardır.",
+            "Araştırmalara göre çoğu hata az sayıda parametre içeren etkileşimlerden kaynaklanır.",
+            "İkili test paketleri bile büyük olabilir; bu yüzden otomasyon ve sanal test ortamları çoğu zaman gerekli olur.",
+            "Emniyet açısından kritik sistemler için gereken titizlik henüz net değildir; ikili test yeterli olmayabilir, ama hata bulmada etkilidir."
+          ],
+          "commonMistakes": [
+            "İkili testin test paketini elle çalıştırılabilecek kadar küçülttüğü sanılır; oysa otonom araç gibi sistemlerde ikili test paketi bile kapsamlı olabilir ve otomasyon ile sanal test ortamları çoğu zaman zorunlu hâle gelir.",
+            "İkili testin emniyet açısından kritik yapay zekâ tabanlı sistemler için yeterliliği kanıtlanmış bir standart olduğu sanılır; oysa orada gereken titizlik araştırmalarda henüz net değildir ve ikili test yeterli olmayabilir, yalnızca hata bulmada etkili olduğu bilinmektedir.",
+            "Parametrelerin yalnızca sistemin doğrudan girdileri olduğu sanılır; oysa otonom araç örneğinde parametreler ortam kısıtlarını, araç işlevlerini ve farklı etkinlik düzeylerindeki sensör girdilerini de kapsar."
+          ]
+        },
+        "en": {
+          "title": "Pairwise testing for AI-based systems",
+          "paragraphs": [
+            "The number of parameters of interest for an AI-based system can be extremely high, especially when the system uses big data or interacts with the outside world, as a self-driving car does. Exhaustive testing would need every combination of every possible value of these parameters, which means a practically infinite number of tests. Test techniques are therefore used to select a subset that can be run in the limited time available.",
+            "Where numerous parameters, each with many discrete values, can be combined, combinatorial testing reduces the number of test cases significantly, ideally without compromising the defect detection capability of the test suite. There are several combinatorial techniques, but in practice pairwise testing is the most widely used: it is easy to understand and has ample tool support. In addition, research has shown that most defects are caused by interactions involving few parameters. An example shows the size of the reduction: five parameters with four, four, four, three and three values give 4 × 4 × 4 × 3 × 3 = 576 combinations. A pairwise set only has to cover every value pair of every two parameters at least once; two four-valued parameters have 16 value pairs, so the lower bound is 16 tests, and a tool produces a set close to that bound.",
+            "Even so, pairwise testing can produce extensive test suites for some systems, and automation and virtual test environments often become necessary to run the required number of tests. For self-driving cars, the high-level test scenarios of system testing must exercise both the different environments the cars are expected to operate in and the various vehicle functions. The parameters therefore include environment constraints (road types and surfaces, weather and traffic conditions, visibility) and self-driving functions (adaptive cruise control, lane keeping assistance, lane change assistance). Sensor inputs can also be considered at varying levels of effectiveness: for example, the input from a video camera degrades as the journey progresses and the camera gets dirtier.",
+            "Research is not yet clear on the level of rigour that combinatorial testing needs for safety-critical AI-based systems such as self-driving cars. Pairwise testing may not be sufficient there, but the approach is known to be effective at finding defects."
+          ],
+          "keyPoints": [
+            "Exhaustively testing every combination of every value is practically impossible for AI-based systems with many parameters, such as self-driving cars.",
+            "Combinatorial testing significantly reduces the number of test cases, ideally without compromising the test suite's defect detection capability.",
+            "Pairwise testing is the most widely used combinatorial technique because it is easy to understand and has ample tool support.",
+            "Research shows that most defects are caused by interactions involving few parameters.",
+            "Even pairwise test suites can be large, so automation and virtual test environments are often necessary.",
+            "The rigour needed for safety-critical systems is not yet clear; pairwise testing may not be sufficient, but it is effective at finding defects."
+          ],
+          "commonMistakes": [
+            "Pairwise testing is often thought to shrink the test suite enough to run by hand; in fact for systems such as self-driving cars even a pairwise suite can be extensive, and automation and virtual test environments often become necessary.",
+            "Pairwise testing is often taken to be a proven sufficient standard for safety-critical AI-based systems; in fact research is not yet clear on the rigour needed there and pairwise may not be sufficient, although it is known to be effective at finding defects.",
+            "Parameters are often taken to mean only the system's direct inputs; in fact in the self-driving example they also include environment constraints, vehicle functions and sensor inputs at varying levels of effectiveness."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-9.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Sırt sırta test ve sözde test doğrulayıcı",
+          "paragraphs": [
+            "Sırt sırta test, yapay zekâ tabanlı sistemlerdeki test doğrulayıcı problemine (bkz. Bölüm 8.7) olası çözümlerden biridir; diferansiyel test olarak da bilinir. Sistemin alternatif bir versiyonu sözde test doğrulayıcı olarak kullanılır ve onun çıktıları test edilen sistemin (SUT) ürettiği test sonuçlarıyla karşılaştırılır. Sözde test doğrulayıcı mevcut bir sistem olabilir ya da farklı bir ekip tarafından, belki farklı bir platformda, farklı bir mimariyle ve farklı bir programlama diliyle geliştirilebilir.",
+            "Fonksiyonel uygunluk test edilirken (fonksiyonel olmayan gereksinimlerin aksine), sözde test doğrulayıcı olarak kullanılan sistem SUT ile aynı fonksiyonel olmayan kabul kriterlerini karşılamak zorunda değildir. Örneğin o kadar hızlı çalışması gerekmeyebilir; bu da onu çok daha ucuza inşa edilebilir kılar. MÖ bağlamında bir MÖ sözde test doğrulayıcısı farklı çerçeveler, algoritmalar ve model ayarlarıyla oluşturulabilir; bazı durumlarda yapay zekâ kullanmayan geleneksel bir yazılım da bu işi görebilir. Uygulamada bu teknik, test senaryolarının mevcut olmasını ya da üretilmesini ve eşdeğer bir sistemi gerektirir; regresyon testinde sözde test doğrulayıcı sistemin önceki bir sürümü olabilir.",
+            "Sözde test doğrulayıcının hata tespitinde etkili olması için onunla SUT arasında ortak yazılım bulunmamalıdır. Aksi hâlde ikisinde de bulunan aynı hata, ikisi de hatalıyken iki test sonucunun eşleşmesine yol açabilir. Yapay zekâ tabanlı sistemler geliştirilirken çok sayıda olgunlaşmamış, yeniden kullanılabilir, açık kaynaklı yapay zekâ yazılımı kullanıldığından, kodun sözde test doğrulayıcı ile SUT arasında yeniden kullanılması sözde test doğrulayıcıyı zayıflatabilir. Yeniden kullanılabilir yapay zekâ çözümlerinin yetersiz dokümantasyonu da test uzmanlarının bu sorunun yaşandığını fark etmesini zorlaştırabilir. Bu yüzden etkili hata tespiti için bağımsız olarak geliştirilmiş bir sistem gerekebilir.",
+            "Ayrım şuradadır: sırt sırta test hataları tespit etmek için kullanılır; A/B testi ise aynı sistemin iki varyantını karşılaştırıp hangisinin daha iyi olduğunu belirler. Örneğin bir görüntü sınıflandırıcı (SUT) ile farklı bir çerçeve ve algoritmayla kurulmuş, daha yavaş ama bağımsız bir sınıflandırıcı aynı test girdileriyle çalıştırıldığında, iki çıktının uyuşmadığı her girdi incelenecek olası bir hatayı işaret eder."
+          ],
+          "keyPoints": [
+            "Sırt sırta test (diferansiyel test), sistemin alternatif bir versiyonunu sözde test doğrulayıcı olarak kullanıp çıktılarını SUT'ninkilerle karşılaştırarak test doğrulayıcı problemine çözüm sunar.",
+            "Sözde test doğrulayıcı mevcut bir sistem olabilir ya da farklı bir ekip tarafından, belki farklı platform, mimari ve programlama diliyle geliştirilebilir.",
+            "Fonksiyonel uygunluk testinde sözde test doğrulayıcı SUT'nin fonksiyonel olmayan kabul kriterlerini karşılamak zorunda değildir; örneğin daha yavaş olabilir ve bu onu çok daha ucuz kılar.",
+            "Bir MÖ sözde test doğrulayıcısı farklı çerçeveler, algoritmalar ve model ayarlarıyla kurulabilir; bazen yapay zekâ kullanmayan geleneksel yazılım da kullanılabilir.",
+            "Sözde test doğrulayıcı ile SUT ortak yazılım paylaşmamalıdır; yoksa aynı hata iki sonucun da eşleşmesine yol açabilir.",
+            "Teknik test senaryoları ve eşdeğer bir sistem gerektirir; regresyon testinde sistemin önceki sürümü sözde test doğrulayıcı olabilir."
+          ],
+          "commonMistakes": [
+            "Sözde test doğrulayıcının SUT ile aynı performans ve diğer fonksiyonel olmayan kriterleri karşılaması gerektiği sanılır; oysa fonksiyonel uygunluk test edilirken bu zorunlu değildir, örneğin daha yavaş çalışabilir ve bu yüzden çok daha ucuza inşa edilebilir.",
+            "Sözde test doğrulayıcıyı SUT ile aynı açık kaynaklı yapay zekâ kütüphaneleriyle kurmanın zararsız olduğu sanılır; oysa ortak yazılım, ikisinde de bulunan aynı hatanın iki sonucun eşleşmesine yol açmasına neden olabilir ve yetersiz dokümantasyon bunun fark edilmesini zorlaştırır.",
+            "Sırt sırta test ile A/B testi aynı şey sanılır; oysa sırt sırta test sözde test doğrulayıcı kullanarak hataları tespit etmeye yöneliktir, A/B testi ise aynı sistemin iki varyantını istatistiksel olarak karşılaştırıp hangisinin daha iyi olduğunu belirler."
+          ]
+        },
+        "en": {
+          "title": "Back-to-back testing and the pseudo-oracle",
+          "paragraphs": [
+            "Back-to-back testing is one of the potential solutions to the test oracle problem (see Section 8.7) when testing AI-based systems; it is also known as differential testing. An alternative version of the system is used as a pseudo-oracle, and its outputs are compared with the test results produced by the system under test (SUT). The pseudo-oracle could be an existing system, or it could be developed by a different team, possibly on a different platform, with a different architecture and in a different programming language.",
+            "When functional suitability is being tested (as opposed to non-functional requirements), the system used as a pseudo-oracle is not constrained to meet the same non-functional acceptance criteria as the SUT. For example, it may not have to execute as quickly, which can make it far less expensive to build. In ML, an ML pseudo-oracle can be created with different frameworks, algorithms and model settings; in some situations conventional, non-AI software can also do the job. In practice the technique requires test cases to be available or generated and an equivalent system; for regression testing the pseudo-oracle can be a previous version of the system.",
+            "For a pseudo-oracle to be effective in detecting defects, there should be no common software in it and the SUT. Otherwise the same defect in both could make the two test results match when both are defective. Because so much immature, reusable, open-source AI software is used to develop AI-based systems, reusing code between the pseudo-oracle and the SUT can compromise the pseudo-oracle. Poor documentation of reusable AI solutions can also make it hard for testers to recognise that this is happening. This is why an independently developed system may be required for effective defect detection.",
+            "The distinction is this: back-to-back testing is used to detect defects, whereas A/B testing compares two variants of the same system to determine which is better. For example, when an image classifier (the SUT) and a slower but independent classifier built with a different framework and algorithm are run on the same test inputs, every input on which the two outputs disagree points to a possible defect to investigate."
+          ],
+          "keyPoints": [
+            "Back-to-back testing (differential testing) addresses the test oracle problem by using an alternative version of the system as a pseudo-oracle and comparing its outputs with the SUT's.",
+            "The pseudo-oracle can be an existing system or one developed by a different team, possibly on a different platform, architecture and programming language.",
+            "For functional suitability testing the pseudo-oracle need not meet the SUT's non-functional acceptance criteria; for example it may be slower, which makes it far cheaper.",
+            "An ML pseudo-oracle can be built with different frameworks, algorithms and model settings; sometimes conventional non-AI software can be used.",
+            "The pseudo-oracle and the SUT should share no common software, otherwise the same defect can make both results match.",
+            "The technique needs test cases and an equivalent system; for regression testing a previous version of the system can act as the pseudo-oracle."
+          ],
+          "commonMistakes": [
+            "The pseudo-oracle is often assumed to need the same performance and other non-functional qualities as the SUT; in fact this is not required when functional suitability is tested, so it may run slower and be far cheaper to build.",
+            "Building the pseudo-oracle on the same open-source AI libraries as the SUT is often seen as harmless; in fact shared software can let the same defect in both make the two results match, and poor documentation makes this hard to notice.",
+            "Back-to-back testing and A/B testing are often treated as the same thing; in fact back-to-back testing uses a pseudo-oracle to detect defects, while A/B testing statistically compares two variants of the same system to determine which is better."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-9.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemlerde A/B testi",
+          "paragraphs": [
+            "A/B testi, programın iki varyantının (A ve B) aynı girdilere verdiği yanıtların, hangisinin daha iyi olduğunu belirlemek amacıyla karşılaştırıldığı bir yöntemdir. İstatistiksel bir test yaklaşımıdır: programlar arasındaki farkı belirlemek için genellikle birkaç test çalıştırmasının sonuçlarının karşılaştırılması gerekir. Basit bir örnek, ikiye bölünmüş bir pazarlama listesine iki promosyon teklifinin e-postayla gönderilmesidir: listenin yarısı A teklifini, yarısı B teklifini alır ve hangi teklifin daha başarılı olduğu ileride hangisinin kullanılacağını belirler. Birçok e-ticaret ve web tabanlı şirket, tüketici tercihlerini anlamak için farklı tüketicileri farklı işlevlere yönlendirerek A/B testini üretimde kullanır.",
+            "A/B testi, test doğrulayıcı problemine bir çözüm yaklaşımıdır: mevcut sistem kısmi bir test doğrulayıcı olarak kullanılır. A/B testi test senaryosu üretmez ve testlerin nasıl tasarlanacağına dair yol göstermez, ancak testlerde çoğu zaman operasyonel girdiler kullanılır.",
+            "Üzerinde anlaşılmış kabul kriterleri, örneğin Bölüm 5'teki MÖ fonksiyonel performans metrikleri varsa, A/B testi yapay zekâ tabanlı bir sistemin güncellemelerini test etmek için kullanılabilir: sistem her güncellendiğinde, güncellenen varyantın önceki varyant kadar ya da ondan daha iyi performans gösterdiği kontrol edilir. Bu basit bir sınıflandırıcıya da çok daha karmaşık sistemlere de uygulanabilir; örneğin bir akıllı şehir ulaşım yönlendirme sisteminin etkinliğini artırmaya yönelik bir güncelleme, iki varyantın ardışık haftalardaki ortalama işe gidiş geliş süreleri karşılaştırılarak test edilebilir. Kendi kendine öğrenen sistemlerde ise sistem bir değişiklik yaptığında otomatik testler çalıştırılır ve ortaya çıkan sistem özellikleri değişiklik öncesindekilerle karşılaştırılır; sistem iyileşmişse değişiklik kabul edilir, değilse sistem önceki durumuna geri döner.",
+            "A/B testi veri zehirlenmesine karşı da işe yarar: zehirli veriyle beslenebilecek işletimdeki bir sistemde, güncellenen sürümün önceki sürümle hâlâ yakından uyumlu olduğunu kontrol eder. Sırt sırta testten önemli bir farkı amacındadır: A/B testi aynı sistemin iki varyantını karşılaştırır, sırt sırta test ise hataları tespit etmek için kullanılır."
+          ],
+          "keyPoints": [
+            "A/B testi, iki varyantın (A ve B) aynı girdilere verdiği yanıtları, hangisinin daha iyi olduğunu belirlemek için karşılaştırır.",
+            "İstatistiksel bir yaklaşımdır; genellikle birkaç test çalıştırmasının sonuçlarının karşılaştırılmasını gerektirir.",
+            "Mevcut sistemi kısmi bir test doğrulayıcı olarak kullanarak test doğrulayıcı problemine çözüm sunar.",
+            "Test senaryosu üretmez ve test tasarımına yol göstermez; testlerde çoğu zaman operasyonel girdiler kullanılır.",
+            "MÖ fonksiyonel performans metrikleri gibi anlaşılmış kabul kriterleri varsa, her güncellenen varyantın öncekinden en az onun kadar iyi olduğunu kontrol eder.",
+            "Kendi kendine öğrenen bir sistemde değişiklik, otomatik testler iyileşme gösterirse kabul edilir; aksi hâlde sistem önceki durumuna döner.",
+            "Zehirli veriyle beslenebilecek bir sistemde güncellenen sürümün önceki sürümle hâlâ yakından uyumlu olup olmadığını kontrol edebilir."
+          ],
+          "commonMistakes": [
+            "A/B testinin bir test tasarım tekniği olduğu sanılır; oysa A/B testi test senaryosu üretmez ve testlerin nasıl tasarlanacağına yol göstermez, yalnızca iki varyantın yanıtlarını karşılaştırır ve çoğu zaman operasyonel girdiler kullanır.",
+            "A/B testinin hataları tespit etmek için alternatif bir sistemi doğrulayıcı olarak kullandığı sanılır; bu sırt sırta testtir, A/B testi ise aynı sistemin iki varyantını karşılaştırıp hangisinin daha iyi olduğunu belirler.",
+            "A/B testinin yalnızca pazarlama tekliflerine veya web arayüzlerine uygun olduğu sanılır; oysa basit bir sınıflandırıcının güncellemelerini, akıllı şehir ulaşım yönlendirmesi gibi karmaşık sistemleri ve kendi kendine öğrenen sistemleri test etmek için de kullanılabilir."
+          ]
+        },
+        "en": {
+          "title": "A/B testing for AI-based systems",
+          "paragraphs": [
+            "A/B testing is a method in which the responses of two variants of a program (A and B) to the same inputs are compared to determine which of the two is better. It is a statistical testing approach: determining the difference between the programs typically requires comparing the results of several test runs. A simple example is emailing two promotional offers to a marketing list divided into two sets: half the list gets offer A, half gets offer B, and the success of each offer decides which is used in the future. Many e-commerce and web-based companies use A/B testing in production, diverting different consumers to different functionality to identify consumer preferences.",
+            "A/B testing is one approach to the test oracle problem: the existing system is used as a partial oracle. A/B testing does not generate test cases and gives no guidance on how tests should be designed, although operational inputs are often used in the tests.",
+            "Where there are agreed acceptance criteria, such as the ML functional performance metrics of Chapter 5, A/B testing can be used to test updates to an AI-based system: whenever the system is updated, it checks that the updated variant performs as well as, or better than, the previous variant. This works for a simple classifier and for far more complex systems; for example, an update meant to make a smart city transport routing system more effective can be tested by comparing the average commute times of the two variants in consecutive weeks. For self-learning systems, automated tests run whenever the system makes a change, and the resulting system characteristics are compared with those before the change; if the system has improved the change is accepted, otherwise the system reverts to its previous state.",
+            "A/B testing also helps against data poisoning: for an operational system that may be fed poisoned data, it checks that the updated version is still closely aligned with the previous one. One major difference from back-to-back testing is purpose: A/B testing compares two variants of the same system, while back-to-back testing is used to detect defects."
+          ],
+          "keyPoints": [
+            "A/B testing compares the responses of two variants (A and B) to the same inputs to determine which is better.",
+            "It is a statistical approach that typically requires comparing the results of several test runs.",
+            "It addresses the test oracle problem by using the existing system as a partial oracle.",
+            "It does not generate test cases or guide test design; operational inputs are often used in the tests.",
+            "With agreed acceptance criteria such as ML functional performance metrics, it checks that each updated variant performs at least as well as the previous one.",
+            "In a self-learning system a change is accepted if automated tests show an improvement; otherwise the system reverts to its previous state.",
+            "For a system that may be fed poisoned data, it can check that the updated version is still closely aligned with the previous one."
+          ],
+          "commonMistakes": [
+            "A/B testing is often taken to be a test design technique; in fact it generates no test cases and gives no guidance on test design, it only compares the responses of two variants, often using operational inputs.",
+            "A/B testing is often thought to use an alternative system as an oracle to detect defects; that is back-to-back testing, while A/B testing compares two variants of the same system to determine which is better.",
+            "A/B testing is often thought to suit only marketing offers or web interfaces; in fact it can also test updates to a simple classifier, complex systems such as smart city transport routing, and self-learning systems."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-9.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Metamorfik testi uygulamak",
+          "paragraphs": [
+            "Metamorfik test (MT), test senaryolarını başarılı olmuş bir kaynak test senaryosundan üretir. Bir veya daha fazla takip test senaryosu, kaynak test senaryosu bir metamorfik ilişkiye (MR) göre değiştirilerek (başkalaştırılarak) oluşturulur. MR, test nesnesinin gerekli bir fonksiyonunun bir özelliğine dayanır ve test girdilerindeki bir değişikliğin beklenen sonuçlara nasıl yansıdığını tanımlar. MT'yi geleneksel tekniklerden ayıran şey budur: takip test senaryolarının beklenen sonuçları mutlak değerlerle değil, kaynak test senaryosunun beklenen sonucuna göre göreceli olarak tanımlanır.",
+            "Uygulamalı bir örnek: bir sayı kümesinin ortalamasını hesaplayan bir program için kaynak test senaryosu {4, 8, 12} girdisi ve 8 beklenen sonucuyla çalıştırılmış ve geçmiş olsun. MR1 (sıra değişimi, sonuç aynı): {12, 4, 8} için beklenen sonuç yine 8'dir; hesap yapmaya gerek yoktur ve büyük bir kümede her yeni sıralama ayrı bir takip test senaryosu olur. MR2 (her elemanı bir çarpanla çarpmak, sonuç da aynı çarpanla çarpılır): ×2 ile {8, 16, 24} için beklenen sonuç 16, ×3 ile {12, 24, 36} için 24'tür; her yeni çarpan yeni bir takip test senaryosu demektir, yani potansiyel olarak sonsuz sayıda. Kaynakla aynı beklenen sonucu veren MR'lerin yanında farklı sonuç veren MR'ler de yaygındır. Kaynak test senaryosunun doğruluğu bilinemediğinde bile MT işe yarar: ömür tahmini yapan yapay zekâ tabanlı bir aktüerya programı, içilen sigara sayısı 0 olan bir profil için 79 yaş tahmin etsin; bu değerin doğru olup olmadığını kimse bilmez. MR, sigara sayısı artarsa tahmin edilen ölüm yaşının düşmesini veya en azından aynı kalmasını söyler. Takip test senaryosu aynı profili günde 10 sigarayla çalıştırır ve beklenen sonuç 79 veya altıdır. Program 81 döndürürse ilişki bozulmuştur ve bir hata ortaya çıkmıştır; tek tek çıktıların doğruluğu bilinmez, ama aralarındaki ilişkinin geçerli olması gerekir.",
+            "MT çoğu test nesnesine, hem fonksiyonel hem fonksiyonel olmayan teste uygulanabilir; örneğin kurulabilirlik testi, kurulum parametrelerinin farklı sıralarda seçilebildiği farklı hedef yapılandırmaları kapsar. Ucuz bir test doğrulayıcı olmadığı için beklenen sonuçları üretmenin zor olduğu yerlerde özellikle yararlıdır: büyük veri analizine dayanan bazı yapay zekâ tabanlı sistemler veya test uzmanlarının MÖ algoritmasının tahminlerini nasıl türettiğini bilmediği sistemler bunlardandır. Yapay zekâ alanında görüntü tanıma, arama motorları, rota optimizasyonu ve ses tanıma gibi alanlarda kullanılmıştır.",
+            "MT nispeten yenidir, ilk kez 1998'de önerilmiştir. Kolay anlaşılan bir kavrama dayanır; tekniği uygulamada az deneyimi olan ama uygulama alanını anlayan test uzmanları tarafından uygulanabilir ve maliyeti geleneksel tekniklere benzerdir. Hata ortaya çıkarmada da etkilidir: araştırmalar, yalnızca üç ila altı çeşitli MR'nin geleneksel bir test doğrulayıcıya dayalı tekniklerle bulunabilecek hataların %90'ından fazlasını ortaya çıkarabildiğini göstermiştir. İyi tanımlanmış MR'lerden ve bir kaynak test senaryosundan takip test senaryoları otomatik olarak üretilebilir; ticari araç henüz yoktur, ama birçok test elle üretilebilir ve Google, açık kaynak hâline getirilen GraphicsFuzz aracıyla Android grafik sürücülerini otomatik MT ile test etmektedir. Sınırı da buradan gelir: beklenen sonuçlar mutlak değil göreceli olduğundan MT kesin sonuç sağlamaya uygun değildir."
+          ],
+          "keyPoints": [
+            "Takip test senaryosu, bir kaynak test senaryosunun bir metamorfik ilişkiye (MR) göre değiştirilmesiyle üretilir.",
+            "MR, gerekli bir fonksiyonun bir özelliğine dayanır ve test girdilerindeki bir değişikliğin beklenen sonuçlara nasıl yansıdığını tanımlar.",
+            "Takip test senaryolarının beklenen sonuçları mutlak değil, kaynağın beklenen sonucuna göre görecelidir; kaynakla aynı da olabilir, farklı da.",
+            "MT, ucuz bir test doğrulayıcının olmadığı durumlarda, örneğin büyük veriye dayanan veya tahmin mantığı anlaşılmayan yapay zekâ tabanlı sistemlerde özellikle yararlıdır.",
+            "Hiçbir kaynak test senaryosu doğrulanamıyorsa MT çıktılar arasındaki ilişkilerin geçerliliğini kontrol eder ve programa olan güveni artırır.",
+            "Araştırmalara göre üç ila altı çeşitli MR, geleneksel bir test doğrulayıcıyla bulunabilecek hataların %90'ından fazlasını ortaya çıkarabilir.",
+            "Tekniği az bilen ama uygulama alanını anlayan test uzmanları MT'yi geleneksel tekniklere benzer maliyetle uygulayabilir; ticari araç yoktur, ama testler elle üretilebilir."
+          ],
+          "commonMistakes": [
+            "Her takip test senaryosunun beklenen sonucunun bağımsız olarak hesaplanması gerektiği sanılır; oysa beklenen sonuç MR aracılığıyla kaynaktan türetilir: sayıların sırası değişirse ortalama aynı kalır, her eleman iki ile çarpılırsa ortalama da iki ile çarpılır.",
+            "Geçen bir MT çalıştırmasının çıktıların doğru olduğunu kanıtladığı sanılır; oysa beklenen sonuçlar mutlak değil göreceli olduğundan MT kesin sonuç sağlamaz ve kaynak doğrulanamadığında yalnızca çıktılar arasındaki ilişkiler kontrol edilmiş olur.",
+            "Bir MR'nin her zaman beklenen sonucu değiştirmeden bırakması gerektiği sanılır; oysa takip test senaryosunun beklenen sonucunun kaynaktakinden farklı olduğu MR'ler yaygındır, örneğin girdileri ikiyle çarpmak beklenen ortalamayı da ikiyle çarpar.",
+            "MT'nin yalnızca yapay zekânın fonksiyonel testine uygun olduğu sanılır; oysa çoğu test nesnesine ve fonksiyonel olmayan teste de uygulanabilir, örneğin kurulum parametrelerinin farklı sıralarda seçildiği kurulabilirlik testine."
+          ]
+        },
+        "en": {
+          "title": "Applying metamorphic testing",
+          "paragraphs": [
+            "Metamorphic testing (MT) generates test cases from a source test case that has passed. One or more follow-up test cases are generated by changing (metamorphising) the source test case according to a metamorphic relation (MR). An MR is based on a property of a required function of the test object and describes how a change in a test case's inputs is reflected in its expected results. This is what sets MT apart from traditional techniques: the expected results of the follow-up test cases are not described as absolute values but relative to the expected result of the source test case.",
+            "A worked example: for a program that averages a set of numbers, a source test case with input {4, 8, 12} and expected result 8 has been run and passed. MR1 (reorder, same result): for {12, 4, 8} the expected result is again 8; no calculation is needed, and with a large set every new ordering is a separate follow-up test case. MR2 (multiply every element by a factor, the result is multiplied by the same factor): with ×2, {8, 16, 24} expects 16; with ×3, {12, 24, 36} expects 24; every new factor is a new follow-up test case, potentially an infinite number. Besides MRs that keep the source's expected result, MRs that change it are common. MT also works when the source test case cannot be verified: an AI-based actuarial program that predicts age at death returns 79 for a profile smoking 0 cigarettes, and nobody knows whether that value is correct. The MR says that if the number of cigarettes smoked increases, the predicted age at death should decrease or at least stay the same. The follow-up test case runs the same profile with 10 cigarettes a day, and its expected result is 79 or lower. If the program returns 81, the relation is broken and a defect has been revealed; the individual outputs are not known to be correct, but the relation between them must hold.",
+            "MT can be used for most test objects and applies to both functional and non-functional testing; for example, installability testing covers different target configurations where the installation parameters can be selected in different sequences. It is particularly useful where generating expected results is problematic because there is no inexpensive test oracle: some AI-based systems based on the analysis of big data, or those where testers are unclear how the ML algorithm derives its predictions. In AI it has been used to test image recognition, search engines, route optimisation and voice recognition, among others.",
+            "MT is relatively new, first proposed in 1998. It is based on an easily understood concept, can be applied by testers with little experience of the technique who understand the application domain, and costs about the same as traditional techniques. It is also effective at revealing defects: research shows that only three to six diverse MRs can reveal over 90% of the defects that techniques based on a traditional test oracle could detect. Follow-up test cases can be generated automatically from well-specified MRs and a source test case; no commercial tools are available yet, but many tests can be generated manually, and Google applies automated MT to Android graphics drivers with the GraphicsFuzz tool, which has been open-sourced. The limitation follows from the same idea: since expected results are relative rather than absolute, MT is not suitable for providing definitive results."
+          ],
+          "keyPoints": [
+            "A follow-up test case is generated by changing a source test case according to a metamorphic relation (MR).",
+            "An MR is based on a property of a required function and describes how a change in the test inputs is reflected in the expected results.",
+            "Follow-up expected results are relative to the source's expected result, not absolute; they may be the same as it or different.",
+            "MT is particularly useful when there is no inexpensive test oracle, for example in AI-based systems based on big data or whose prediction logic is unclear.",
+            "When no source test case can be verified, MT checks that the relationships between outputs hold, which improves confidence in the program.",
+            "Research shows that three to six diverse MRs can reveal over 90% of the defects detectable with a traditional test oracle.",
+            "Testers with little experience of the technique who understand the domain can apply MT at a cost similar to traditional techniques; there are no commercial tools, but tests can be generated manually."
+          ],
+          "commonMistakes": [
+            "The expected result of every follow-up test case is often thought to need an independent calculation; in fact it is derived from the source through the MR: reordering the numbers keeps the average the same, and doubling every element doubles it.",
+            "A passing MT run is often read as proof that the outputs are correct; in fact MT gives no definitive results because expected results are relative, and when the source cannot be verified only the relationships between outputs have been checked.",
+            "An MR is often assumed to always leave the expected result unchanged; in fact MRs where the follow-up's expected result differs from the source's are common, for example doubling the inputs doubles the expected average.",
+            "MT is often thought to suit only functional testing of AI; in fact it applies to most test objects and to non-functional testing too, for example installability testing where installation parameters are selected in different sequences."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-9.6.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.6",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemlerde tecrübeye dayalı test",
+          "paragraphs": [
+            "Tecrübeye dayalı test hata tahminleme, keşif testi ve kontrol listesine dayalı test etmeyi kapsar ve üçü de yapay zekâ tabanlı sistemlere uygulanabilir. Hata tahminleme genellikle test uzmanının bilgisine, tipik geliştirici insan hatalarına ve benzer sistemlerdeki (veya önceki sürümlerdeki) arızalara dayanır. Yapay zekâya uygulanmış bir örnek, MÖ sistemlerinin geçmişte sistematik olarak yanlı eğitim verisi yüzünden nasıl arızaya uğradığına dair bilgiyi kullanmaktır.",
+            "Keşif testinde testler yinelemeli olarak tasarlanır, üretilir ve yürütülür; sonraki testler önceki testlerin sonuçlarından türetilebilir. Yapay zekâ tabanlı sistemlerde sık görülen zayıf spesifikasyonlar veya test doğrulayıcı problemleri olduğunda özellikle yararlıdır, bu yüzden bu bağlamda sık kullanılır; ama metamorfik test gibi tekniklere dayanan daha sistematik testin yerine değil, onu tamamlamak için kullanılmalıdır. Tur, test uzmanlarının belirli bir odak etrafında düzenlenmiş keşif testi yaparken başvurduğu strateji ve hedefler kümesi için kullanılan bir metafordur. Yapay zekâ tabanlı sistemlerde tipik turlar MÖ'deki yanlılık, yetersiz uyum ve aşırı uyum kavramlarına odaklanabilir. Örneğin modeli test etmek için bir veri turu yapılabilir: test uzmanı eğitimde kullanılan farklı veri türlerini, bunların dağılımını, varyasyonlarını, formatlarını ve aralıklarını belirler ve sonra bu veri türleriyle modeli test eder.",
+            "MÖ sistemleri büyük ölçüde eğitim verisinin kalitesine bağlıdır ve keşifsel veri analizi (EDA) keşif testi yaklaşımıyla yakından ilişkilidir. EDA, verinin örüntüler, ilişkiler, eğilimler ve aykırı değerler açısından incelenmesidir; etkileşimli ve hipotez odaklıdır: veri belli beklentilerle keşfedilir, veride görülene göre beklentiler düzeltilir ve süreç yinelenir. EDA tipik olarak iki alanda araç desteği ister: analistlerin karmaşık veriyi daha iyi anlaması için veriyle etkileşim ve analiz sonuçlarını kolayca göstermek için veri görselleştirme. Başlıca veri görselleştirmeyle yürütülen keşif teknikleri, kullanılan MÖ algoritmasının sağlamasını yapmaya, verimli modellere yol açan değişiklikleri belirlemeye ve alan uzmanlığından yararlanmaya yardımcı olabilir. Örneğin bir EDA, eğitim verisindeki eksik veriyi veya olası yanlılığı ortaya çıkarabilir.",
+            "Kontrol listesine dayalı test etme için örnek Google'dır: Google, MÖ sistemleri için şirket içinde test kontrol listesi olarak kullandığı, iddialar (assertion) biçiminde yazılmış yirmi sekiz MÖ testinden oluşan bir sete sahiptir. Testler dört alana yedişer madde olarak dağılır: MÖ verisi (örneğin öznitelik beklentileri bir şemada tanımlanmıştır, veri hattında uygun gizlilik kontrolleri vardır), model geliştirme (örneğin tüm hiperparametreler ayarlanmıştır, daha basit bir model daha iyi değildir), MÖ altyapısı (örneğin eğitim tekrarlanabilirdir, servis edilen modeller geri alınabilir) ve izleme testleri (örneğin eğitim ile servis arasında çarpıklık yoktur, tahmin kalitesi gerilememiştir). Google bu kontrol listesinin MÖ sistemleri için etkili bir yaklaşım olduğunu görmüştür."
+          ],
+          "keyPoints": [
+            "Yapay zekâ tabanlı sistemlerde tecrübeye dayalı test hata tahminleme, keşif testi ve kontrol listesine dayalı test etmeyi kapsar.",
+            "MÖ için hata tahminleme geçmiş arızalara dair bilgiden yararlanabilir; örneğin sistematik olarak yanlı eğitim verisi yüzünden arızaya uğrayan MÖ sistemleri.",
+            "Keşif testi zayıf spesifikasyonlarda veya test doğrulayıcı problemi olduğunda özellikle yararlıdır ve metamorfik test gibi sistematik teknikleri tamamlamalıdır.",
+            "Tur, keşif testini belirli bir odak etrafında düzenler; yapay zekâ turları yanlılık, yetersiz uyum ve aşırı uyuma odaklanabilir, örneğin bir veri turu.",
+            "EDA veriyi örüntüler, ilişkiler, eğilimler ve aykırı değerler açısından etkileşimli ve hipotez odaklı biçimde inceler; veriyle etkileşim ve veri görselleştirme araçlarıyla desteklenir.",
+            "Google'ın MÖ test kontrol listesi, iddialar biçiminde yazılmış 28 testi dört alanda toplar: veri, model geliştirme, altyapı ve izleme."
+          ],
+          "commonMistakes": [
+            "Test doğrulayıcı problemi olduğunda keşif testinin sistematik tekniklerin yerini alabileceği sanılır; oysa keşif testi bu bağlamda sık kullanılsa da metamorfik test gibi tekniklere dayalı daha sistematik testi tamamlamak için kullanılmalıdır.",
+            "EDA'nın veriye tek seferlik istatistiksel bir özet çıkarmak olduğu sanılır; oysa EDA etkileşimli ve hipotez odaklıdır: veri beklentilerle keşfedilir, görülene göre beklentiler düzeltilir ve süreç yinelenir.",
+            "Google'ın MÖ test kontrol listesinin yalnızca model doğruluğunu ölçtüğü sanılır; oysa liste veri, model geliştirme, altyapı ve izleme alanlarını kapsar ve veri hattındaki gizlilik kontrolleri veya servis edilen modellerin geri alınabilmesi gibi maddeler içerir."
+          ]
+        },
+        "en": {
+          "title": "Experience-based testing of AI-based systems",
+          "paragraphs": [
+            "Experience-based testing includes error guessing, exploratory testing and checklist-based testing, and all three can be applied to AI-based systems. Error guessing is typically based on the tester's knowledge, typical developer errors and failures in similar systems (or previous versions). An example applied to AI is using knowledge of how ML systems have failed in the past because of systemically biased training data.",
+            "In exploratory testing, tests are designed, generated and executed iteratively, and later tests can be derived from the results of earlier ones. It is especially useful when there are poor specifications or test oracle problems, which is often the case for AI-based systems, so it is often used in this context; but it should supplement, not replace, more systematic testing based on techniques such as metamorphic testing. A tour is a metaphor for a set of strategies and goals that testers refer to when they perform exploratory testing organised around a special focus. Typical tours for AI-based systems might focus on bias, underfitting and overfitting in ML systems. For example, a data tour can be applied to test the model: the tester identifies the different types of data used for training, their distribution, variations, formats and ranges, and then uses those data types to test the model.",
+            "ML systems depend heavily on the quality of training data, and exploratory data analysis (EDA) is closely related to the exploratory testing approach. EDA examines data for patterns, relationships, trends and outliers; it is interactive and hypothesis-driven: data are explored with expectations, the expectations are revised based on what is seen in the data, and the process is repeated. EDA typically needs tool support in two areas: interaction with the data, so that analysts can better understand complex data, and data visualisation, so that they can easily display analysis results. Exploratory techniques driven mainly by data visualisation can help validate the ML algorithm being used, identify changes that result in efficient models, and leverage domain expertise. For example, EDA can reveal missing data or potential bias in the training data.",
+            "For checklist-based testing, Google is the example: it has a set of twenty-eight ML tests written as assertions, used within Google as a testing checklist for ML systems. The tests fall into four areas of seven items each: ML data (for example, feature expectations are captured in a schema; the data pipeline has appropriate privacy controls), model development (for example, all hyperparameters have been tuned; a simpler model is not better), ML infrastructure (for example, training is reproducible; serving models can be rolled back) and monitoring tests (for example, training and serving are not skewed; prediction quality has not regressed). Google has found this checklist to be an effective approach for ML systems."
+          ],
+          "keyPoints": [
+            "Experience-based testing of AI-based systems includes error guessing, exploratory testing and checklist-based testing.",
+            "Error guessing for ML can draw on knowledge of past failures, for example ML systems that failed because of systemically biased training data.",
+            "Exploratory testing is especially useful with poor specifications or a test oracle problem, and should supplement systematic techniques such as metamorphic testing.",
+            "A tour organises exploratory testing around a special focus; AI tours may focus on bias, underfitting and overfitting, for example a data tour.",
+            "EDA examines data for patterns, relationships, trends and outliers in an interactive, hypothesis-driven way, supported by data interaction and data visualisation tools.",
+            "Google's ML test checklist groups 28 tests written as assertions into four areas: data, model development, infrastructure and monitoring."
+          ],
+          "commonMistakes": [
+            "Exploratory testing is often thought to replace systematic techniques when there is a test oracle problem; in fact, although it is often used in that context, it should supplement more systematic testing based on techniques such as metamorphic testing.",
+            "EDA is often taken to be a one-off statistical summary of the data; in fact it is interactive and hypothesis-driven: data are explored with expectations, the expectations are revised based on what is seen, and the process is repeated.",
+            "Google's ML test checklist is often thought to measure only model accuracy; in fact it covers data, model development, infrastructure and monitoring, with items such as privacy controls in the data pipeline and the ability to roll back serving models."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-9.7.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§9.7",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Bir senaryo için test tekniklerini seçmek",
+          "paragraphs": [
+            "Yapay zekâ tabanlı bir sistem tipik olarak hem yapay zekâ hem de yapay zekâ olmayan bileşenler içerir. Yapay zekâ olmayan bileşenler için teknik seçimi genellikle herhangi bir geleneksel testteki gibidir; yapay zekâ bileşenleri için ise seçim daha kısıtlı olabilir. Bir test doğrulayıcı problemi algılandığında (yani beklenen sonuçları üretmek zor olduğunda), algılanan risklere göre şu üç teknikle bu problem azaltılabilir. Sırt sırta test, test senaryolarının mevcut olmasını veya üretilmesini ve sözde test doğrulayıcı görevi görecek eşdeğer bir sistemi gerektirir; regresyon testinde bu sistem önceki sürüm olabilir, ama etkili hata tespiti için bağımsız olarak geliştirilmiş bir sistem gerekebilir. A/B testi çoğu zaman operasyonel girdileri test senaryosu olarak kullanır ve normalde aynı sistemin iki varyantını istatistiksel analizle karşılaştırır; yeni bir varyantın veri zehirlenmesini kontrol etmek veya kendi kendine öğrenen bir sistemin otomatik regresyon testi için kullanılabilir. Metamorfik test, uygulama alanını anlamaları şartıyla deneyimsiz test uzmanlarının bile hataları uygun maliyetle bulmasını sağlar; ama beklenen sonuçlar mutlak değil kaynak test senaryolarına göre göreceli olduğundan kesin sonuç vermeye uygun değildir. Ticari araç desteği yoktur, ama birçok test elle üretilebilir.",
+            "Başka işaretler başka teknikleri öne çıkarır. Karşıt test, karşıt örneklerin yanlış işlenmesinin önemli bir etkisi olabilecek veya sistemin saldırıya uğrayabileceği MÖ modelleri için tipik olarak uygundur; benzer şekilde saldırıya uğrayabilecek MÖ sistemleri için veri zehirlenmesi testi uygun olabilir. Karmaşık ve çok parametreli yapay zekâ tabanlı sistemlerde ikili test çoğu zaman uygundur. Tecrübeye dayalı test, özellikle eğitimde kullanılan veri ve operasyonel veri ele alınırken çoğu zaman uygundur: EDA kullanılan MÖ algoritmasının sağlamasını yapmak, verimlilik iyileştirmelerini belirlemek ve alan uzmanlığından yararlanmak için kullanılabilir ve Google MÖ test kontrol listesinin MÖ sistemleri için etkili olduğunu görmüştür. Sinir ağları özelinde ise ağın kapsamı görev açısından kritik sistemler için çoğu zaman uygundur; bazı kapsam kriterleri diğerlerinden daha titiz kapsam ister.",
+            "Seçim yaparken senaryodaki her işareti bir tekniğin ön koşuluna veya sınırına eşleştirin. Örnek: bir banka, müşterilerin bildirdiği dolandırıcılık işaretleriyle haftalık olarak kendini yeniden eğiten bir dolandırıcılık tespit modeli işletiyor. Yeni işlemler için beklenen sonuç bilinmiyor, bağımsız geliştirilmiş eşdeğer bir sistem yok ve bildirimler kötü niyetli kişilerce sahte olarak gönderilebilir. Kendi kendine öğrenme ve her hafta yeni bir varyant, A/B testini öne çıkarır: önceki varyant kısmi test doğrulayıcı olur, operasyonel girdiler test senaryosu işlevi görür, otomatik regresyon testi ve yeni varyantın zehirlenip zehirlenmediğinin kontrolü aynı karşılaştırmayla yapılır. Saldırgan veri gönderebildiği için eğitim verisi üzerinde EDA da aykırı değerleri yakalamak üzere uygundur. Sırt sırta test burada zayıf kalır, çünkü önceki sürümü sözde test doğrulayıcı yapmak regresyonu kontrol etse de etkili hata tespiti için gereken bağımsız sistem yoktur. Metamorfik test ek güven sağlayabilir ama her haftalık güncelleme için kesin bir kabul ya da ret sonucu veremez.",
+            "Senaryo değişince ağırlık da değişir. Kesin sonuç gerekiyorsa metamorfik test tek başına yetmez; bağımsız bir eşdeğer sistem varsa sırt sırta test güçlenir; ekip deneyimsiz ama alanı biliyorsa metamorfik test uygun maliyetli bir seçenektir; çok sayıda ortam ve işlev parametresi varsa ikili test, görev açısından kritik bir sinir ağı varsa ağ kapsamı öne çıkar."
+          ],
+          "keyPoints": [
+            "Yapay zekâ olmayan bileşenler için teknik seçimi genellikle geleneksel testteki gibidir; yapay zekâ bileşenleri için seçim daha kısıtlı olabilir.",
+            "Sırt sırta test, test senaryoları ve eşdeğer bir sözde test doğrulayıcı gerektirir; regresyon testinde bu önceki sürüm olabilir, etkili hata tespiti için bağımsız bir sistem gerekebilir.",
+            "A/B testi operasyonel girdilerle aynı sistemin iki varyantını istatistiksel olarak karşılaştırır; yeni bir varyantın veri zehirlenmesi kontrolüne ve kendi kendine öğrenen sistemlerin otomatik regresyon testine uyar.",
+            "Metamorfik test, alanı anlayan deneyimsiz test uzmanlarının bile hataları uygun maliyetle bulmasını sağlar, ama kesin sonuç vermeye uygun değildir.",
+            "Karşıt test, karşıt örneklerin yanlış işlenmesinin önemli etkisi olabilecek veya saldırıya açık MÖ modellerine; veri zehirlenmesi testi saldırıya açık MÖ sistemlerine uygundur.",
+            "Karmaşık ve çok parametreli yapay zekâ tabanlı sistemlerde ikili test çoğu zaman uygundur.",
+            "Tecrübeye dayalı test (EDA ve Google'ın MÖ test kontrol listesi dâhil) özellikle eğitim verisi ve operasyonel veri ele alınırken uygundur.",
+            "Görev açısından kritik sistemlerdeki sinir ağları için ağ kapsamı çoğu zaman uygundur."
+          ],
+          "commonMistakes": [
+            "Senaryo kesin bir geçti ya da kaldı sonucu istese de metamorfik test seçilir; oysa metamorfik testin beklenen sonuçları mutlak değil göreceli olduğundan kesin sonuç vermeye uygun değildir.",
+            "Eşdeğer bağımsız bir sistem olmasa da sırt sırta test seçilir; oysa sırt sırta test eşdeğer bir sözde test doğrulayıcı gerektirir ve etkili hata tespiti için bağımsız geliştirilmiş, SUT ile ortak yazılım paylaşmayan bir sistem gerekebilir.",
+            "Yapay zekâ tabanlı bir sistemin her bileşeninin yapay zekâya özgü teknikler gerektirdiği sanılır; oysa yapay zekâ olmayan bileşenler için teknik seçimi genellikle geleneksel testteki gibidir.",
+            "Yeni bir işlevi kapsayacak testleri tasarlamak için A/B testi seçilir; oysa A/B testi test senaryosu üretmez ve test tasarımına yol göstermez, yalnızca iki varyantı karşılaştırır."
+          ]
+        },
+        "en": {
+          "title": "Selecting test techniques for a scenario",
+          "paragraphs": [
+            "An AI-based system typically includes both AI and non-AI components. For the non-AI components, technique selection is generally the same as in any conventional testing; for the AI components the choice may be more constrained. Where a test oracle problem is perceived (that is, generating expected results is difficult), it can be mitigated, based on the perceived risks, with three techniques. Back-to-back testing requires test cases to be available or generated and an equivalent system to act as a pseudo-oracle; for regression testing this can be a previous version, but an independently developed system may be required for effective defect detection. A/B testing often uses operational inputs as test cases and normally compares two variants of the same system using statistical analysis; it can be used to check a new variant for data poisoning or for automated regression testing of a self-learning system. Metamorphic testing lets even inexperienced testers find defects cost-effectively, provided they understand the application domain; but because its expected results are relative to the source test cases rather than absolute, it is not suitable for providing definitive results. There is no commercial tool support, but many tests can be generated manually.",
+            "Other cues point to other techniques. Adversarial testing is typically appropriate for ML models where mishandling adversarial examples could have a significant impact, or where the system may be attacked; similarly, testing for data poisoning may be appropriate for ML systems that may be attacked. Where AI-based systems are complex and have multiple parameters, pairwise testing is often appropriate. Experience-based testing is often suitable, especially when considering the data used for training and operational data: EDA can be used to validate the ML algorithm being used, identify efficiency improvements and leverage domain expertise, and Google has found its ML test checklist effective for ML systems. For neural networks specifically, coverage of the network is often suitable for mission-critical systems, with some coverage criteria requiring more rigorous coverage than others.",
+            "When selecting, map each cue in the scenario to a technique's prerequisite or limitation. Example: a bank runs a fraud detection model that retrains itself weekly from fraud flags reported by customers. Expected results for new transactions are unknown, no independently developed equivalent system exists, and malicious users can submit false reports. Self-learning and a new variant every week point to A/B testing: the previous variant serves as a partial oracle, operational inputs serve as test cases, and one comparison covers both automated regression testing and the check that the new variant has not been poisoned. Because attackers can submit data, EDA on the training data is also appropriate to catch outliers. Back-to-back testing is weaker here: using the previous version as the pseudo-oracle would check for regression, but the independent system needed for effective defect detection does not exist. Metamorphic testing could add confidence, but it cannot give a definitive accept or reject result for each weekly update.",
+            "When the scenario changes, so does the weighting. If definitive results are required, metamorphic testing alone is not enough; if an independent equivalent system exists, back-to-back testing becomes stronger; if the team is inexperienced but knows the domain, metamorphic testing is a cost-effective option; many environment and function parameters point to pairwise testing, and a mission-critical neural network points to network coverage."
+          ],
+          "keyPoints": [
+            "Technique selection for non-AI components is generally the same as in conventional testing; for AI components the choice may be more constrained.",
+            "Back-to-back testing needs test cases and an equivalent pseudo-oracle; for regression testing this can be the previous version, and effective defect detection may require an independent system.",
+            "A/B testing statistically compares two variants of the same system using operational inputs; it suits checking a new variant for data poisoning and automated regression testing of self-learning systems.",
+            "Metamorphic testing lets even inexperienced testers who understand the domain find defects cost-effectively, but it is not suitable for providing definitive results.",
+            "Adversarial testing suits ML models where mishandling adversarial examples could have significant impact or that may be attacked; data poisoning testing suits ML systems that may be attacked.",
+            "Pairwise testing is often appropriate for complex AI-based systems with multiple parameters.",
+            "Experience-based testing (including EDA and Google's ML test checklist) is suitable especially when considering training data and operational data.",
+            "Coverage of the network is often suitable for neural networks in mission-critical systems."
+          ],
+          "commonMistakes": [
+            "Metamorphic testing is chosen even when the scenario requires a definitive pass or fail result; in fact its expected results are relative rather than absolute, so it is not suitable for providing definitive results.",
+            "Back-to-back testing is chosen even though no equivalent independent system exists; in fact it requires an equivalent pseudo-oracle, and effective defect detection may need an independently developed system that shares no software with the SUT.",
+            "Every component of an AI-based system is often assumed to need AI-specific techniques; in fact technique selection for the non-AI components is generally the same as in conventional testing.",
+            "A/B testing is chosen to design tests that cover a new function; in fact A/B testing generates no test cases and gives no guidance on test design, it only compares two variants."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

@@ -31,7 +31,8 @@
           "properties": {
             "K1": { "type": "integer", "minimum": 0 },
             "K2": { "type": "integer", "minimum": 0 },
-            "K3": { "type": "integer", "minimum": 0 }
+            "K3": { "type": "integer", "minimum": 0 },
+              "K4": { "type": "integer", "minimum": 0 }
           }
         }
       }
@@ -46,7 +47,7 @@
         "properties": {
           "id": { "type": "string" },
           "chapter": { "type": "integer", "minimum": 1 },
-          "kLevel": { "enum": ["K1", "K2", "K3"] },
+          "kLevel": { "enum": ["K1", "K2", "K3", "K4"] },
           "questions": { "type": "integer", "minimum": 1 },
           "pointsPerQuestion": {
             "type": "integer",

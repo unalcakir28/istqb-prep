@@ -7,7 +7,7 @@ This file is for Claude Code sessions working in this repo. It holds only what e
 **ISTQB-PREP** — a **free, open-source, bilingual (TR/EN)** mock exam and study platform for ISTQB certification exam preparation. The product name matches the repo name (D-01).
 **Priority: CTFL v4.0.1 (Foundation Level).** The architecture is designed to cover all levels, but content comes Foundation-first.
 
-**Status: working MVP.** Study, practice and exam run on one shared session shell. All 64 lesson cards are published and the pool holds 302 published questions, at least 4 per objective. A second certification, **CT-AI v2.0**, is live beside it (ADR-0006): 43 lesson cards and 129 questions, 3 per objective, picked on the home screen. What is open: `TODO.md`.
+**Status: working MVP.** Study, practice and exam run on one shared session shell. All 64 lesson cards are published and the pool holds 302 published questions, at least 4 per objective. A second certification, **CT-AI v2.0**, is live beside it (ADR-0006): 43 lesson cards and 129 questions, 3 per objective, picked on the home screen. **CT-AI v1.0**, the version TTB examines until 21.10.2027, is live too: 67 lesson cards and 201 questions, 3 per objective, with 2-point K3 and K4 questions. What is open: `TODO.md`.
 
 ## Read these first
 
@@ -80,7 +80,7 @@ yarn publish:questions  # review -> published; --reviewer is mandatory (the only
 yarn publish:lessons    # the same script with --kind lessons; --reviewer is mandatory
 yarn sync:data          # data/ -> public/data/ (needed when data/ changes while the dev server runs)
 yarn test               # Vitest (unit)
-yarn e2e                # Playwright: 92 specs across 12 files — flow + axe accessibility (its own dev server, 5183)
+yarn e2e                # Playwright: 94 specs across 12 files — flow + axe accessibility (its own dev server, 5183)
 yarn e2e:ui             # the same specs in Playwright's UI mode
 yarn build              # tsc -b && vite build (CI gate)
 yarn lighthouse         # lhci autorun — asserts >=95 in all 4 categories; needs `yarn build` first

@@ -1,0 +1,2498 @@
+{
+  "chunk": "ch08-a",
+  "chapter": 8,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0211",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.1",
+      "syllabusRef": "§8.1",
+      "objectives": [
+        "AI-8.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "self-learning-system",
+        "insufficient-testing-time",
+        "test-automation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir bankanın dolandırıcılık tespit sistemi, işlem örüntüleri değiştikçe üretimde günde birkaç kez kendini yeniden eğitiyor. Test ekibi her değişiklikten sonra yeni kontrollerini elle koşturmaya çalışıyor, ancak ekip işini bitirmeden bir sonraki değişiklik geliyor. Bu, kendi kendine öğrenen sistemleri test etmenin hangi zorluğudur ve müfredat bunun nasıl ele alınmasını önerir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yetersiz test süresi; sistem kendini her değiştirdiğinde kendiliğinden çalışan testlerle otomatik sürekli test."
+            },
+            {
+              "id": "b",
+              "text": "Kaynak gereksinimleri; sistemin kendini yeniden eğitirken kullanabileceği işlem süresi ve belleğe sınır koymak."
+            },
+            {
+              "id": "c",
+              "text": "Karmaşık test ortamı; işletim ortamındaki yüksek riskli her değişikliği taklit eden bir hata enjeksiyon aracı."
+            },
+            {
+              "id": "d",
+              "text": "İstenmeyen davranış değişiklikleri; uzun vadeli davranışı biçimlendirmesinler diye aynı testleri artık tekrarlamamak."
+            }
+          ],
+          "rationale": {
+            "summary": "Kendi kendine öğrenen bir sistem hızlı uyum sağlıyorsa, her değişiklikten sonra yeni testleri elle koşturmaya yetecek zaman olmayabilir. Müfredat buna yetersiz test süresi der ve sistemin ne kadar hızlı öğrenip uyum sağlaması gerektiğine dair kabul kriterleriyle ve otomatik sürekli testle ele alır. Diğer seçenekler, belirtileri bu senaryoda görünmeyen başka kendi kendine öğrenme zorluklarını adlandırır.",
+            "byOption": {
+              "a": "Doğru. Ekip, hızlı uyum sağlayan bir sisteme yetişemiyor; bu, yetersiz test süresi zorluğudur. Müfredat, sistem kendini değiştirdiğinde otomatik olarak çalışan testler yazmanın gerekebileceğini söyler ve çözüm olarak uygun kabul kriterlerini ve otomatik sürekli testi gösterir.",
+              "b": "Yanlış. Bu, kaynak gereksinimleri zorluğunu anlatır: sistemin kendi kendine öğrenirken kullanabileceği işlem süresini ve belleği sınırlayan kabul kriterleri. Senaryodaki sorun yeniden eğitimin ne kadar kaynak tükettiği değil, test uzmanlarının her değişiklikten sonra zamanında test edememesidir.",
+              "c": "Yanlış. Bu, karmaşık test ortamı zorluğunu anlatır: test ortamının yüksek riskli işletim ortamı değişikliklerini, gerekirse bir hata enjeksiyon aracıyla taklit edebilmesi. Buradaki ekip değişiklikleri zaten görüyor; eksik olan, her birinden sonra test edecek zamandır.",
+              "d": "Yanlış. Bu, istenmeyen davranış değişikliklerine karşılık gelir: aynı testlerin tekrarlanması kendi kendine öğrenen sistemi o testlerde daha iyi hale getirip uzun vadeli davranışını değiştirebilir. Senaryoda testlerin sistemi değiştirdiğine dair bir işaret yok; sorun değişikliğin hızıdır."
+            }
+          },
+          "hints": [
+            "Ekibin burada neyden yoksun kaldığını sorun: değişiklikler hakkında bilgiden mi, kaynaktan mı, uygun bir ortamdan mı, yoksa zamandan mı?"
+          ]
+        },
+        "en": {
+          "stem": "A bank's fraud-detection system retrains itself in production several times a day as transaction patterns shift. After each change the test team tries to run its new checks by hand, but the next change arrives before the team has finished. Which challenge of testing self-learning systems is this, and how does the syllabus suggest addressing it?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Insufficient testing time; automated continuous testing, with tests that run whenever the system changes itself."
+            },
+            {
+              "id": "b",
+              "text": "Resource requirements; limits on the processing time and memory the system may use while it retrains itself."
+            },
+            {
+              "id": "c",
+              "text": "Complex test environment; a fault injection tool that mimics every high-risk change in the operating environment."
+            },
+            {
+              "id": "d",
+              "text": "Undesirable behavior modifications; no longer repeating the same tests, so they do not shape long-term behavior."
+            }
+          ],
+          "rationale": {
+            "summary": "If a self-learning system adapts quickly, there may not be enough time to execute new tests manually after each change. The syllabus calls this insufficient testing time and addresses it with acceptance criteria on how quickly the system is expected to learn and adapt, plus automated continuous testing. The other options name other self-learning challenges whose symptoms do not appear in this scenario.",
+            "byOption": {
+              "a": "Correct. The team cannot keep pace with a system that adapts quickly, which is the insufficient testing time challenge. The syllabus says tests may need to be written so that they run automatically when the system changes itself, and names appropriate acceptance criteria and automated continuous testing as the way to address it.",
+              "b": "Incorrect. This describes the resource requirements challenge: acceptance criteria that limit the processing time and memory the system may use for self-learning. The scenario's problem is not how much the retraining consumes but that the testers cannot test after each change in time.",
+              "c": "Incorrect. This describes the complex test environment challenge: making the test environment mimic high-risk operational environment changes, possibly with a fault injection tool. The team here already sees the changes; what it lacks is the time to test after each one.",
+              "d": "Incorrect. This refers to undesirable behavior modifications, where repeating the same tests makes a self-learning system better at those tests and can change its long-term behavior. Nothing in the scenario suggests the tests are changing the system; the problem is the pace of change."
+            }
+          },
+          "hints": [
+            "Ask what the team is short of here: information about the changes, resources, a suitable environment, or time."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0212",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.1",
+      "syllabusRef": "§8.1",
+      "objectives": [
+        "AI-8.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "self-learning-system",
+        "undesirable-behavior-modification",
+        "test-management"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir perakendeci, kendi kendine öğrenen müşteri hizmetleri sohbet robotunu, ayrı bir kopyası olmadığı için doğrudan üretim sisteminde test ediyor. Her gece aynı 50 senaryolu test konuşması robota karşı koşturuluyor. Birkaç hafta sonra robot tam olarak bu konuşmaları sorunsuz yönetirken diğer müşteri konuşmalarını yönetmesi kötüleşiyor. Bu, kendi kendine öğrenen sistemleri test etmenin hangi zorluğunu gösterir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Beklenmedik değişiklik: sistem görülemeyen bir gerçekleştirim geliştirmiştir, bu yüzden önceden geçen testler başarısız olabilir."
+            },
+            {
+              "id": "b",
+              "text": "İstenmeyen davranış değişikliği: tekrarlanan testler sistemin öğrendiği girdilerdir ve uzun vadeli davranışını biçimlendirir."
+            },
+            {
+              "id": "c",
+              "text": "İşletim ortamının yetersiz belirtilmesi: saldırganlar veriyi beklenen aralıkların dışındaki girdilerle zehirlemektedir."
+            },
+            {
+              "id": "d",
+              "text": "Birden fazla geçerli sonuç: aynı konuşma farklı geçerli yanıtlara yol açabilir, bu yüzden test sonuçları tekrarlanamaz."
+            }
+          ],
+          "rationale": {
+            "summary": "Kendi kendine öğrenen bir sistem davranışını girdilerine göre değiştirir ve test uzmanları bunu engelleyemeyebilir; örneğin üretim sistemi test edildiğinde. Aynı testlerin tekrarlanması sistemi bu testlere yanıt vermede daha etkili kılabilir ve böylece uzun vadeli davranışını etkileyebilir. Testin sistemin davranışını olumsuz yönde değiştirmesini önlemek, test senaryosu tasarımı ve test yönetimi için bir zorluktur.",
+            "byOption": {
+              "a": "Yanlış. Beklenmedik değişiklik, sistemin kendi gerçekleştirimini test uzmanlarının göremeyeceği biçimde değiştirmesidir; bu, uygun test tasarlamayı zorlaştırır ve önceki testlerin sonuçlarını değiştirebilir. Burada senaryolu testler geçmeye devam ediyor; sorun, onları koşturmanın sistemi eğitmiş olmasıdır.",
+              "b": "Doğru. Testler üretim sisteminde koşturuluyor, dolayısıyla robot onlardan öğreniyor; aynı 50 konuşmanın tekrarlanması onu tam bu konuşmalarda daha iyi yaptı ve uzun vadeli davranışını etkiledi. Müfredat bunu önlemeyi test senaryosu tasarımı ve test yönetimi için bir zorluk olarak görür.",
+              "c": "Yanlış. Bu, çevresel girdiler beklenen aralıkların dışına çıktığında ya da eğitim verisinde yansıtılmadığında kendi kendine öğrenen sistemin değişmesini anlatır; bu girdiler veri zehirlenmesi saldırıları olabilir. Buradaki girdiler, test uzmanlarının kendi senaryolu konuşmalarıdır; düşmanca ya da beklenmedik veri değildir.",
+              "d": "Yanlış. Bu, birden fazla geçerli sonucun tekrarlanabilirliği zorlaştırdığı olasılıksal ve deterministik olmayan sistemlerin bir zorluğudur. Senaryo, tek tek koşular arasındaki farkı değil, robotun davranışının haftalar içinde testlere doğru kaymasını anlatıyor."
+            }
+          },
+          "hints": [
+            "Gece koşturulan test konuşmalarının, sohbet robotunun gözünden ne olduğunu düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A retailer tests its self-learning customer-service chatbot directly on the production system, because no separate copy exists. Every night the same 50 scripted test conversations are run against it. After some weeks the chatbot handles exactly those conversations flawlessly, while its handling of other customer conversations gets worse. Which challenge of testing self-learning systems does this illustrate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Unexpected change: the system has devised an implementation that cannot be seen, so tests that passed earlier may fail."
+            },
+            {
+              "id": "b",
+              "text": "Undesirable behavior modification: the repeated tests are inputs the system learns from, shaping its long-term behavior."
+            },
+            {
+              "id": "c",
+              "text": "Insufficient specification of the operational environment: attackers poison the data with inputs outside expected ranges."
+            },
+            {
+              "id": "d",
+              "text": "Multiple valid outcomes: the same conversation can lead to different valid replies, so test results cannot be reproduced."
+            }
+          ],
+          "rationale": {
+            "summary": "A self-learning system modifies its behavior based on its inputs, and testers may not be able to prevent this, for example when the production system is being tested. Repeating the same tests can make the system more effective at responding to those tests and so influence its long-term behavior. Preventing testing from adversely changing the system's behavior is a challenge for test case design and test management.",
+            "byOption": {
+              "a": "Incorrect. Unexpected change is about the system altering its own implementation in ways testers cannot see, which makes suitable tests hard to design and can change the results of earlier tests. Here the scripted tests keep passing; the issue is that running them has trained the system.",
+              "b": "Correct. The tests run on the production system, so the chatbot learns from them; repeating the same 50 conversations made it better at exactly those and influenced its long-term behavior. The syllabus calls preventing this a challenge for test case design and test management.",
+              "c": "Incorrect. This describes a self-learning system changing because environmental inputs fall outside expected ranges or are not reflected in the training data, which may include data poisoning attacks. The inputs here are the testers' own scripted conversations, not hostile or unexpected data.",
+              "d": "Incorrect. This is a challenge of probabilistic and non-deterministic systems, where several valid outcomes make reproducibility hard. The scenario describes the chatbot's behavior drifting toward the tests over weeks, not variation between individual runs."
+            }
+          },
+          "hints": [
+            "Think about what the nightly test conversations are from the chatbot's point of view."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0213",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.1",
+      "syllabusRef": "§8.1",
+      "objectives": [
+        "AI-8.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "self-learning-system",
+        "acceptance-criteria",
+        "baseline"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Kendi kendine öğrenen bir müzik öneri sisteminin ürün sahibi, sistemin kendi kendine öğrenmesi için tek bir kabul kriteri yazıyor: \"Sistem öğrendikçe iyileşmelidir.\" Müfredat bu beklentiyi test edilebilir hale getirmek için hangi İKİ eylemi önerir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Asgari bir iyileşme düzeyi istemek; bunu gerekirse çevresel faktörlerin ne kadar değiştiğine bağlamak."
+            },
+            {
+              "id": "b",
+              "text": "Ne kadar küçük olursa olsun ölçülebilir her iyileşmeyi kriteri karşılamış saymak."
+            },
+            {
+              "id": "c",
+              "text": "Sistemin güncel temel fonksiyonel performansının sürekli bir kaydını tutmak."
+            },
+            {
+              "id": "d",
+              "text": "Her öğrenme döngüsünden sonra orijinal paketi değiştirmeden koşturup değişen her sonucu başarısız saymak."
+            },
+            {
+              "id": "e",
+              "text": "Kriterin yerine her dinleyici profili için tek bir kesin beklenen öneri koymak."
+            }
+          ],
+          "rationale": {
+            "summary": "Sistem kendi kendine öğrendiğinde iyileşme beklentilerinin tanımlanması gerekebilir ve basit bir \"iyileşme\"nin ötesindeki her şey hızla karmaşıklaşır: asgari bir iyileşme beklenebilir ya da gereken iyileşme çevresel faktörlere bağlanabilir. Müfredat bunu, bu daha karmaşık kabul kriterlerini belirleyip onlara karşı test ederek ve sistemin güncel temel fonksiyonel performansının sürekli kaydını tutarak ele alır.",
+            "byOption": {
+              "a": "Doğru. Müfredat tam olarak bu iyileştirmeleri verir: herhangi bir iyileşme yerine asgari bir iyileşme ya da çevresel faktörlere bağlı bir iyileşme; örneğin bir çevresel faktör belirli bir miktardan fazla değişirse bir işlevde en az %10 iyileşme.",
+              "b": "Yanlış. Bu, kriteri basit \"iyileşme\" düzeyinde bırakır; müfredatın işaret ettiği zayıflık da budur: sadece herhangi bir iyileşme değil, asgari bir iyileşme beklenebilir.",
+              "c": "Doğru. Güncel temel fonksiyonel performansın sürekli kaydını tutmak, müfredatın karmaşık kabul kriterlerine verdiği yanıtın ikinci yarısıdır; bir temel değer olmadan iyileşmeyi ölçecek bir şey yoktur.",
+              "d": "Yanlış. Bu, kendi kendine öğrenmeyi sıradan bir regresyon sorunu gibi ele alır. Sistem kendini değiştirdiğinde önceden geçen testlerin sonuçları değişebilir; müfredat davranış değiştikçe geçerliliğini koruyan testler ve gözlemlenen yeni davranışlara dayanan yeni testler ister.",
+              "e": "Yanlış. Her durum için tek bir kesin çıktı, beklenen sonucun geleneksel biçimidir. İyileşmeyi hiç ifade etmez; ayrıca müfredat, kendini değiştiren bir sistemde işlevsel beklentilerin sık sık güncellenmesi gerekebileceği konusunda uyarır."
+            }
+          },
+          "hints": [
+            "Bir kriter, ne kadar iyileşmenin yeterli sayıldığını ve neye göre ölçüldüğünü söylediğinde test edilebilir olur."
+          ]
+        },
+        "en": {
+          "stem": "The product owner of a self-learning music recommender writes one acceptance criterion for its self-learning: \"The system must improve as it learns.\" Which TWO actions does the syllabus suggest for making this expectation testable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Require a minimum level of improvement, possibly tied to how far environmental factors change."
+            },
+            {
+              "id": "b",
+              "text": "Accept any measurable improvement, however small, as meeting the criterion."
+            },
+            {
+              "id": "c",
+              "text": "Keep a continuous record of the system's current baseline functional performance."
+            },
+            {
+              "id": "d",
+              "text": "Rerun the original suite unchanged after each learning cycle and fail any changed result."
+            },
+            {
+              "id": "e",
+              "text": "Replace the criterion with one exact expected recommendation for each listener profile."
+            }
+          ],
+          "rationale": {
+            "summary": "When a system self-learns, expectations for its improvement may need to be defined, and anything beyond simple \"improvement\" quickly becomes complex: a minimum improvement may be expected, or the required improvement may be linked to environmental factors. The syllabus addresses this by specifying and testing against those more complex acceptance criteria and by maintaining a continuous record of the current system baseline functional performance.",
+            "byOption": {
+              "a": "Correct. The syllabus gives exactly these refinements: a minimum improvement rather than simply any improvement, or an improvement linked to environmental factors, such as a minimum 10% improvement in a function if an environmental factor changes by more than a given amount.",
+              "b": "Incorrect. This keeps the criterion at simple \"improvement\", which is the weakness the syllabus points out: a minimum improvement might be expected rather than simply any improvement.",
+              "c": "Correct. Maintaining a continuous record of the current baseline functional performance is the second half of the syllabus's answer to complex acceptance criteria; without a baseline there is nothing to measure an improvement against.",
+              "d": "Incorrect. This treats self-learning as an ordinary regression problem. When a system changes itself, the results of previously passing tests can change; the syllabus asks for tests that remain relevant as behavior changes and for new tests based on observed new behavior.",
+              "e": "Incorrect. One exact expected output per case is the conventional form of an expected result. It does not express improvement at all, and for a system that modifies itself the syllabus warns that functional expectations may need frequent updating."
+            }
+          },
+          "hints": [
+            "A criterion is testable when it says how much improvement counts and what it is measured against."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0214",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.2",
+      "syllabusRef": "§8.2",
+      "objectives": [
+        "AI-8.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "autonomy",
+        "autonomous-system",
+        "boundary-value-analysis",
+        "operational-environment"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Otonom bir ilaçlama dronunun, rüzgâr hızı 30 km/sa'i her aştığında kontrolü çiftçiye geri vermesi belirtilmiş. Test ekibi sınır değer analizini müfredatın otonomi testi için önerdiği biçimde kullanmak istiyor. Hangi yaklaşım bu öneriyle örtüşür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "İşletim ortamına uygulamak: 30 km/sa'in iki yanında, ona yakın rüzgâr koşulları oluşturup kontrolün geri verilip verilmediğine bakmak."
+            },
+            {
+              "id": "b",
+              "text": "İlaçlama oranı girdi alanına uygulamak: kabul edilen en küçük ve en büyük oranları girip her birinin kabul ya da reddedildiğine bakmak."
+            },
+            {
+              "id": "c",
+              "text": "Eğitim verisine uygulamak: model yeniden eğitilmeden önce verinin 30 km/sa'e yakın kaydedilmiş uçuşları içerip içermediğine bakmak."
+            },
+            {
+              "id": "d",
+              "text": "Dronun açıklamalarına uygulamak: kontrolü geri verirken gösterdiği gerekçenin neden olarak rüzgâr hızını belirttiğine bakmak."
+            }
+          ],
+          "rationale": {
+            "summary": "Otonom sistemler ne zaman insan müdahalesine ihtiyaç duyduklarını belirlemek zorundadır; bu yüzden otonomiyi test etmek, sistemin bu kararı vermek zorunda kalacağı koşulları oluşturmak demektir. Müfredat, işletim ortamına uygulanan sınır değer analizinin bu koşulları üretmeye yardımcı olabileceğini söyler. Belirtilen sınırın hemen içindeki ve hemen dışındaki rüzgâr hızları dronun kararını doğrudan sınar.",
+            "byOption": {
+              "a": "Doğru. Önemli olan sınır, dronun kontrolü bırakıp bırakmayacağına karar vermesi gereken çevresel sınırdır. Müfredatın önerdiği gibi sınır değer analizini işletim ortamına uygulamak, bu kararın koşullarını sınırın iki yanında oluşturur.",
+              "b": "Yanlış. Bu, bir girdi alanına uygulanan geleneksel sınır değer analizidir ve girdi doğrulamasını test eder. Dronun kontrolü geri verip vermeyeceğine karar vermek zorunda kaldığı çevresel koşulları oluşturmaz.",
+              "c": "Yanlış. Bu, eğitim verisinin ilgili koşulları ne kadar kapsadığına dair bir kontroldür. Dronun işletimdeki kararını çalıştırmaz; müfredat sınır değer analizini eğitim verisine değil, işletim ortamına uygular.",
+              "d": "Yanlış. Bu, açıklanabilirlikle, yani bir girdi ile bir çıktı arasındaki bağla ilgilidir. Dronun kontrolü doğru anda geri verip vermediği, gösterdiği gerekçeye bakılarak test edilmez."
+            }
+          },
+          "hints": [
+            "Devri tetikleyen sınırın gerçekte nerede olduğunu sorun: bir girdi alanında mı, veride mi, yoksa dronun çalıştığı dünyada mı?"
+          ]
+        },
+        "en": {
+          "stem": "An autonomous crop-spraying drone is specified to hand control back to the farmer whenever the wind speed exceeds 30 km/h. The test team wants to use boundary value analysis in the way the syllabus suggests for testing autonomy. Which approach matches that suggestion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Apply it to the operating environment: create wind conditions close to 30 km/h on both sides and check whether control is handed back."
+            },
+            {
+              "id": "b",
+              "text": "Apply it to the spray-rate input field: enter the smallest and largest accepted rates and check that each one is accepted or rejected correctly."
+            },
+            {
+              "id": "c",
+              "text": "Apply it to the training data: check that the data includes flights recorded close to 30 km/h before the model is retrained again."
+            },
+            {
+              "id": "d",
+              "text": "Apply it to the drone's explanations: check that the reason it gives for handing back control names the wind speed as the cause."
+            }
+          ],
+          "rationale": {
+            "summary": "Autonomous systems must determine when they require human intervention, so testing autonomy means creating the conditions in which the system has to make that decision. The syllabus says boundary value analysis applied to the operating environment may help generate these conditions. Wind speeds just inside and just outside the specified limit exercise the drone's decision directly.",
+            "byOption": {
+              "a": "Correct. The boundary that matters is the environmental one at which the drone must decide whether to relinquish control. Applying boundary value analysis to the operating environment, as the syllabus suggests, creates the conditions for that decision on both sides of the limit.",
+              "b": "Incorrect. This is conventional boundary value analysis on an input field, which tests input validation. It does not create the environmental conditions in which the drone has to decide whether to hand control back.",
+              "c": "Incorrect. This is a check of how well the training data covers the relevant conditions. It does not exercise the drone's decision in operation, and the syllabus applies boundary value analysis to the operating environment, not to the training data.",
+              "d": "Incorrect. This concerns explainability, the link between an input and an output. Whether the drone hands control back at the right moment is not tested by reading the reason it gives."
+            }
+          },
+          "hints": [
+            "Ask where the limit that triggers the hand-over actually lies: in an input field, in the data, or in the world the drone operates in."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0215",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.2",
+      "syllabusRef": "§8.2",
+      "objectives": [
+        "AI-8.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "autonomy",
+        "autonomous-system",
+        "human-intervention"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Otonom bir depo forkliftı için bir test uzmanı şu otonomi testlerini yazmış: forklift, sensörlerinden biri arızalandığında, haritalanmış bölgesinin dışına sürüldüğünde ve kontrol yapılmadan sekiz saatten fazla çalıştığında insan müdahalesi talep etmelidir. Müfredat buna ek olarak hangi tür testi ister?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Forkliftın otonom çalışmaya devam etmesi gereken durumlarda gereksiz yere insan müdahalesi talep edip etmediği."
+            },
+            {
+              "id": "b",
+              "text": "Forkliftın, belirlenmiş bir süre geçtiğinde ve kontrolü bırakması gerektiğinde insan müdahalesi talep edip etmediği."
+            },
+            {
+              "id": "c",
+              "text": "Forkliftın, işletim ortamındaki bir değişiklik otonomisinin sınırlarını aştığında insan müdahalesi talep edip etmediği."
+            },
+            {
+              "id": "d",
+              "text": "Forkliftın kendi seferlerinden daha iyi rotalar öğrenip öğrenmediği ve sipariş verisinin profili değiştiğinde başa çıkıp çıkmadığı."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat üç tür otonomi testi sayar: sistemin kontrolü bırakması gereken bir senaryoda (ortam değişikliği ya da otonomisinin sınırlarını aşması gibi) insan müdahalesi talep edip etmediği, bunu belirlenmiş bir süre geçtikten sonra yapıp yapmadığı ve hâlâ otonom çalışması gerekirken gereksiz yere insan müdahalesi talep edip etmediği. Test uzmanının seti ilk ikisini kapsıyor, üçüncüsünü atlıyor.",
+            "byOption": {
+              "a": "Doğru. Test uzmanı yalnızca kontrolün gerektiğinde geri verildiğine bakıyor. Müfredat ayrıca sistemin hâlâ otonom çalışması gerekirken gereksiz yere insan müdahalesi talep edip etmediğinin test edilmesini ister; eksik olan tür budur.",
+              "b": "Yanlış. Bu tür zaten kapsanmış: sekiz saat testi, forkliftın belirlenmiş bir süre sonra kontrolü bıraktığını sınar; bu, müfredattaki otonomi testlerinden biridir.",
+              "c": "Yanlış. Bu tür zaten kapsanmış: sensör arızası ve haritalanmış bölge testleri, forkliftın bir ortam değişikliği ya da otonomisinin sınırlarını aşması nedeniyle kontrolü bırakması gereken senaryolardır.",
+              "d": "Yanlış. Kendi deneyiminden öğrenmek ve değişen veri profiliyle (kavram kayması) başa çıkmak, farklı bir yapay zekâya özgü kalite özelliği olan evrimin kabul kriterleridir. Forkliftın kontrolü ne zaman devretmesi ya da devretmemesi gerektiği hakkında bir şey söylemezler."
+            }
+          },
+          "hints": [
+            "Mevcut testleri, sınadıkları kararın yönüne göre ayırın."
+          ]
+        },
+        "en": {
+          "stem": "For an autonomous warehouse forklift, a tester has written these autonomy tests: the forklift must request human intervention when one of its sensors fails, when it is driven outside its mapped zone, and when it has operated for more than eight hours without a check. Which further kind of test does the syllabus call for?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Whether the forklift unnecessarily requests human intervention in situations where it should keep working autonomously."
+            },
+            {
+              "id": "b",
+              "text": "Whether the forklift requests human intervention when a specified period of time has passed and it should relinquish control."
+            },
+            {
+              "id": "c",
+              "text": "Whether the forklift requests human intervention when a change in its operational environment exceeds the limits of its autonomy."
+            },
+            {
+              "id": "d",
+              "text": "Whether the forklift learns better routes from its own trips and copes when the profile of its order data changes."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus names three kinds of autonomy test: whether the system requests human intervention in a scenario where it should relinquish control (such as an environment change or exceeding the limits of its autonomy), whether it does so after a specified period of time, and whether it unnecessarily requests human intervention when it should still be working autonomously. The tester's set covers the first two and omits the third.",
+            "byOption": {
+              "a": "Correct. The tester only checks that control is handed back when it must be. The syllabus also asks whether the system unnecessarily requests human intervention while it should still be working autonomously, which is the missing kind of test.",
+              "b": "Incorrect. This kind is already covered: the eight-hour test checks that the forklift relinquishes control after a specified period of time, which is one of the syllabus's autonomy tests.",
+              "c": "Incorrect. This kind is already covered: the sensor-failure and mapped-zone tests are scenarios in which the forklift should relinquish control because of an environment change or because it exceeds the limits of its autonomy.",
+              "d": "Incorrect. Learning from its own experience and coping with a changed data profile (concept drift) are acceptance criteria for evolution, a different AI-specific quality characteristic. They say nothing about when the forklift should or should not hand over control."
+            }
+          },
+          "hints": [
+            "Sort the existing tests by the direction of the decision they check."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0216",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.2",
+      "syllabusRef": "§8.2",
+      "objectives": [
+        "AI-8.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "autonomy",
+        "autonomous-system",
+        "operational-environment"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi, yapay zekâ tabanlı bir liman römorkörünün otonomisini test etmenin neden dikkatli planlama gerektirdiğini bir paydaşa anlatıyor. Müfredata göre hangi ifade otonomi testinin gerçek bir zorluğunu anlatır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Otonomi ancak römorkör düzenli hizmete girdikten sonra test edilebilir, çünkü hiçbir test onun karar vermesi gereken koşulları oluşturamaz."
+            },
+            {
+              "id": "b",
+              "text": "Otonomiyi belirleyen parametrelerin işletim ortamında nasıl ortaya çıktığını tanımlamak ve buna uygun senaryolar kurmak zor olabilir."
+            },
+            {
+              "id": "c",
+              "text": "Önce römorkörün iç karar yapısı okunup anlaşılmalıdır, çünkü otonomi beyaz kutu yöntemiyle, yapıya bakılarak doğrulanır."
+            },
+            {
+              "id": "d",
+              "text": "Her otonomi testi birçok kez tekrarlanmalıdır, çünkü otonom bir sistem her koşuda farklı bir geçerli sonuç verir."
+            }
+          ],
+          "rationale": {
+            "summary": "Otonom sistemler ne zaman insan müdahalesine ihtiyaç duyduklarını ve ne zaman duymadıklarını belirlemek zorundadır; bu yüzden otonomiyi test etmek, sistemin bu kararı vereceği koşulları oluşturmayı gerektirir. Müfredat zorluğu da adlandırır: otonomiyi belirleyen parametrelerin işletim ortamında nasıl kendini gösterdiğini tanımlamak ve otonominin doğasına bağlı test senaryoları oluşturmak.",
+            "byOption": {
+              "a": "Yanlış. Bu, müfredatla çelişir: müfredat otonomi testinin, sistemin karar verme yeteneğini kullanacağı koşulların oluşturulmasını gerektirdiğini söyler ve bunları üretmek için işletim ortamına uygulanan sınır değer analizini önerir. Testin hizmete girişi beklemesi gerekmez.",
+              "b": "Doğru. Müfredatın adlandırdığı zorluk budur: otonomiyi belirleyen parametrelerin işletim ortamında nasıl kendini gösterdiğini tanımlamak ve otonominin doğasına bağlı test senaryolarını oluşturmak zor olabilir.",
+              "c": "Yanlış. Bu, 8.5'teki karmaşıklık sorununu karıştırır: yazılımın ürettiği iç yapı insanların anlayamayacağı kadar karmaşık olabilir ve sistem yalnızca kara kutu olarak test edilebilir. Müfredat otonomiyi yapıya bakarak değil, koşullar oluşturup verilen karara bakarak test eder.",
+              "d": "Yanlış. İstatistiksel olarak geçerli bir sonuç için testi tekrarlamak, olasılıksal davranışa verilen bir yanıttır (8.4). Otonom olmak, sonucun her koşuda farklı olması anlamına gelmez ve müfredatın otonomi testi için adlandırdığı zorluk bu değildir."
+            }
+          },
+          "hints": [
+            "Otonomi testi doğru durumları oluşturmaya dayanır; bu durumları belirtmeyi neyin zorlaştırdığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A test manager explains to a stakeholder why testing the autonomy of an AI-based harbour tugboat needs careful planning. According to the syllabus, which statement describes a real difficulty of autonomy testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Autonomy can only be tested once the tug is in regular commercial service, since no test can create the conditions in which it must decide."
+            },
+            {
+              "id": "b",
+              "text": "Defining how the parameters that determine autonomy appear in the operating environment, and building scenarios to suit, can be hard."
+            },
+            {
+              "id": "c",
+              "text": "The tug's internal decision structure must first be read and fully understood, because autonomy is verified by white-box inspection."
+            },
+            {
+              "id": "d",
+              "text": "Each autonomy test has to be repeated many times, because an autonomous system gives a different valid outcome on every run."
+            }
+          ],
+          "rationale": {
+            "summary": "Autonomous systems must determine when they require human intervention and when they do not, so testing autonomy requires creating conditions in which the system exercises that decision. The syllabus names the difficulty: defining how the parameters that determine autonomy manifest themselves in the operating environment, and creating test scenarios that depend on the nature of the autonomy.",
+            "byOption": {
+              "a": "Incorrect. This contradicts the syllabus, which says autonomy testing requires conditions to be created for the system to exercise its decision-making, and suggests boundary value analysis applied to the operating environment to generate them. Testing does not have to wait for live service.",
+              "b": "Correct. This is the challenge the syllabus names: it can be hard to define how the parameters that determine autonomy manifest themselves in the operating environment, and to create test scenarios that depend on the nature of the autonomy.",
+              "c": "Incorrect. This mixes in the complexity problem of section 8.5, where a software-generated internal structure is too complex for humans to understand and the system can only be tested as a black box. The syllabus tests autonomy by creating conditions and observing the decision, not by inspecting structure.",
+              "d": "Incorrect. Repeating a test to obtain a statistically valid result is a response to probabilistic behavior (section 8.4). Being autonomous does not mean the outcome differs on every run, and it is not the difficulty the syllabus names for autonomy testing."
+            }
+          },
+          "hints": [
+            "Autonomy testing depends on creating the right situations; ask what makes those situations hard to specify."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0217",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.3",
+      "syllabusRef": "§8.3",
+      "objectives": [
+        "AI-8.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "bias",
+        "sample-bias",
+        "training-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir işe alım modeli tek bir bölgeden gelen adayları kayırıyor. Ekip, nedenin eğitim örneklerinin nasıl toplandığında yattığından şüpheleniyor: örneklerin çoğu tek bir iş ortağının web sitesinden başvuran adaylardan gelmiş olabilir. Müfredat bu tür yanlılığı bulmayı hangi test etkinliğiyle ilişkilendirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Öğrenme algoritmasının yanlılığa yol açıp açmadığını görmek için modeli eğitimi, değerlendirmesi ve ayarlanması sırasında analiz etmek."
+            },
+            {
+              "id": "b",
+              "text": "Eğitim verisinin nereden geldiğini ve nasıl elde edildiğini, ayrıca verinin nasıl ön işlendiğini gözden geçirmek."
+            },
+            {
+              "id": "c",
+              "text": "Girdilerdeki değişikliklerin çok sayıda etkileşim boyunca çıktıları nasıl etkilediğini ölçmek ve sonuçları aday gruplarına göre ayırmak."
+            },
+            {
+              "id": "d",
+              "text": "Etiği kapsamak için modeli AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi bir kontrol listesine karşı kontrol etmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Şüphelenilen neden, modelin uygulandığı veri uzayını tam temsil etmeyen eğitim verisidir; bu, örneklem yanlılığıdır. Müfredat örneklem yanlılığının, eğitim verisinin kaynağı ve onu elde etmek için kullanılan süreçler ile MÖ iş akışındaki veri ön işleme gözden geçirilerek belirlendiğini söyler. Algoritmik yanlılık eğitim, değerlendirme ve ayarlama sırasında, uygunsuz yanlılık ise sistemin davranışında aranır.",
+            "byOption": {
+              "a": "Yanlış. Eğitim, değerlendirme ve ayarlama sırasında yapılan analiz, müfredatın yanlış yapılandırılmış öğrenme algoritmasından doğan algoritmik yanlılığı belirleme yoludur. Ekibin şüphesi algoritmayla değil, verinin nasıl toplandığıyla ilgilidir.",
+              "b": "Doğru. Çoğunlukla tek bir kanaldan toplanan veri, modelin kullanıldığı adayları temsil etmeyebilir; bu, örneklem yanlılığıdır. Müfredat bunu eğitim verisinin kaynağını ve elde edilme süreçlerini, ayrıca veriyi etkilemiş olabilecek ön işlemeyi gözden geçirerek belirler.",
+              "c": "Yanlış. Girdi değişikliklerinin çıktıları çok sayıda etkileşim boyunca nasıl etkilediğini etkilenen insan gruplarına göre ölçmek, uygunsuz yanlılığın sistemin davranışında aranma yoludur. Bir grubun dezavantajlı olduğunu gösterebilir, ama şüphelenilen nedenin bulunduğu yere, yani eğitim verisinin nasıl toplandığına bakmaz.",
+              "d": "Yanlış. Bir sistemi AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi bir kontrol listesine karşı kontrol etmek, müfredatın etik için verdiği kabul kriteridir. Temel gereksinimlere karşı genel bir gözden geçirmedir; eğitim verisinin toplanma biçiminden doğan bir yanlılığın yerini bulmanın yolu değildir."
+            }
+          },
+          "hints": [
+            "Önce ekibin üç yanlılık türünden hangisinden şüphelendiğine, sonra bunun MÖ iş akışında nerede ortaya çıkacağına karar verin."
+          ]
+        },
+        "en": {
+          "stem": "A recruitment model favours applicants from one region. The team suspects the cause lies in how the training examples were gathered: most of them may have come from applicants who applied through a single partner's website. Which testing activity does the syllabus associate with finding this kind of bias?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Analysing the model during its training, evaluation and tuning, to see whether the learning algorithm introduces the bias."
+            },
+            {
+              "id": "b",
+              "text": "Reviewing where the training data came from and how it was acquired, together with how the data was pre-processed."
+            },
+            {
+              "id": "c",
+              "text": "Measuring how changes in inputs affect outputs over many interactions and grouping the results by applicant group."
+            },
+            {
+              "id": "d",
+              "text": "Checking the model against a checklist such as the EC Assessment List for Trustworthy AI, to cover ethics."
+            }
+          ],
+          "rationale": {
+            "summary": "The suspected cause is training data that does not fully represent the data space the model is applied to, which is sample bias. The syllabus says sample bias is identified by reviewing the source of the training data and the processes used to acquire it, and by reviewing the data pre-processing in the ML workflow. Algorithmic bias is looked for during training, evaluation and tuning, and inappropriate bias in the system's behavior.",
+            "byOption": {
+              "a": "Incorrect. Analysis during training, evaluation and tuning is how the syllabus identifies algorithmic bias, which comes from the learning algorithm being configured incorrectly. The team's suspicion concerns how the data was collected, not the algorithm.",
+              "b": "Correct. Data gathered mainly through one channel may not represent the applicants the model is used for, which is sample bias. The syllabus identifies it by reviewing the training data's source and acquisition processes, and the pre-processing that may have affected the data.",
+              "c": "Incorrect. Measuring how input changes affect outputs over many interactions, grouped by the people affected, is how inappropriate bias is looked for in the system's behavior. It can show that a group is disadvantaged but does not examine how the training data was gathered, which is where the suspected cause lies.",
+              "d": "Incorrect. Checking a system against a checklist such as the EC Assessment List for Trustworthy AI is the syllabus's acceptance criterion for ethics. It is a general review against key requirements, not a way to locate a bias that arose from how the training data was collected."
+            }
+          },
+          "hints": [
+            "First decide which of the three kinds of bias the team suspects, then where in the ML workflow it would arise."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0218",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.3",
+      "syllabusRef": "§8.3",
+      "objectives": [
+        "AI-8.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "bias",
+        "inappropriate-bias",
+        "hidden-variables"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi puanlama modeli, başvuranların etnik kökenini girdi olarak almıyor. Yine de bir tüketici derneği, modelin bir etnik gruptan başvuranlara olumsuz davrandığından şüpheleniyor. Müfredat bunun nasıl test edilmesini önerir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Etnik köken aldığı girdilerden biri olmadığına göre modelin o gruba karşı yanlı olamayacağı sonucuna varmak."
+            },
+            {
+              "id": "b",
+              "text": "Başvuranlar hakkında modelden ayrı olarak demografik veri edinip bunu modelin kararlarıyla ilişkilendirmek."
+            },
+            {
+              "id": "c",
+              "text": "Hangi girdilerinin o reddi belirlediğini görmek için reddedilen tek bir başvuruya bir açıklanabilirlik yöntemi uygulamak."
+            },
+            {
+              "id": "d",
+              "text": "Ön işleme adımının, veri modele ulaşmadan önce etnik köken sütununu gerçekten kaldırdığını kontrol etmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Yanlılık, girdi verisinde açıkça bulunmayan ama algoritmanın, örneğin görünüşte ilgisiz özniteliklerin birleşiminden çıkardığı gizli değişkenlere dayanabilir. Grup üyeliğinin yanlılığı değerlendirmek için önemli olduğu ama modele girdi olmadığı durumda müfredat, demografik veri gibi bu özelliklere dair ek bilgi edinip sonuçlarla ilişkilendirmeyi önerir.",
+            "byOption": {
+              "a": "Yanlış. Bu, müfredatın uyardığı yanılgıdır: algoritma gizli değişkenleri görünüşte ilgisiz özniteliklerden çıkarabilir; bu yüzden bir özelliği girdilerin dışında bırakmak o gruba karşı yanlılığı dışlamaz.",
+              "b": "Doğru. Grup üyeliği yanlılığı değerlendirmek için önemlidir ama modelin girdisi değildir; müfredat bu durumda demografik veri gibi ek bilgi edinip sonuçlarla ilişkilendirmeyi önerir. Bu, modelin çıkardığı gizli değişkenlere dayanan yanlılığı ortaya çıkarabilir.",
+              "c": "Yanlış. Tek bir başvuruya uygulanan bir açıklanabilirlik yöntemi en fazla o başvurunun girdilerinin çıktısıyla nasıl ilişkili olduğunu gösterir. Şüphe bütün bir başvuran grubuna nasıl davranıldığıyla ilgilidir ve tek bir vaka bunu gösteremez.",
+              "d": "Yanlış. Veri ön işlemeyi gözden geçirmek, veride örneklem yanlılığına yol açabilecek etkileri bulmanın bir yoludur. Sütunun kaldırıldığını doğrulamak yalnızca senaryonun zaten söylediğini, etnik kökenin açık bir girdi olmadığını doğrular; diğer özniteliklerden çıkarılan yanlılığı ortaya çıkarmaz."
+            }
+          },
+          "hints": [
+            "Bir modelin, üyeliği kendisine hiç söylenmeyen bir grubu nasıl dezavantajlı duruma düşürebileceğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A credit-scoring model does not receive applicants' ethnicity as an input. A consumer group nevertheless suspects that it treats applicants of one ethnic group unfavourably. How does the syllabus suggest testing for this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Conclude that the model cannot be biased against that group, since ethnicity is not one of the inputs it receives."
+            },
+            {
+              "id": "b",
+              "text": "Obtain demographic data on the applicants separately from the model and correlate it with the model's decisions."
+            },
+            {
+              "id": "c",
+              "text": "Apply an explainability method to one rejected application to see which of its inputs drove that refusal."
+            },
+            {
+              "id": "d",
+              "text": "Check that the pre-processing step really removed the ethnicity column before the data reached the model."
+            }
+          ],
+          "rationale": {
+            "summary": "Bias can rest on hidden variables that are not explicitly present in the input data but are inferred by the algorithm, for example from combinations of seemingly unrelated features. Where group membership is relevant to assessing bias but is not an input to the model, the syllabus suggests obtaining additional information about such attributes, such as demographic data, and correlating it with the results.",
+            "byOption": {
+              "a": "Incorrect. This is the misconception the syllabus warns against: an algorithm can infer hidden variables from seemingly unrelated features, so leaving an attribute out of the inputs does not rule out bias against that group.",
+              "b": "Correct. Group membership matters for assessing the bias but is not a model input, so the syllabus suggests obtaining additional information such as demographic data and correlating it with the results, which can expose bias based on hidden variables the model infers.",
+              "c": "Incorrect. An explainability method applied to one application shows, at most, how that application's inputs relate to its output. The suspicion concerns how a whole group of applicants is treated, which a single case cannot show.",
+              "d": "Incorrect. Reviewing data pre-processing is a way to find effects on the data that could cause sample bias. Confirming that the column was removed only confirms what the scenario already states, that ethnicity is not an explicit input; it does not reveal bias inferred from other features."
+            }
+          },
+          "hints": [
+            "Ask how a model could disadvantage a group whose membership it is never told."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0219",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.3",
+      "syllabusRef": "§8.3",
+      "objectives": [
+        "AI-8.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "bias",
+        "positive-bias",
+        "independent-dataset"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir MÖ sisteminin yanlılık açısından test edilmesiyle ilgili hangi İKİ ifade müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Uygunsuz yanlılığı dengelemek için bilerek pozitif yanlılık eklenebilir ve bu eylemler de değerlendirilir."
+            },
+            {
+              "id": "b",
+              "text": "Bağımsız veri seti yanlılığı çoğu zaman bulur, ama öznitelikler birleşebildiğinden onu doğuran tüm veriyi bulmak zordur."
+            },
+            {
+              "id": "c",
+              "text": "Girdi değişikliklerinin farklı gruplar için çıktıları nasıl etkilediğini ölçmek yayından önce yapılır, üretimde asla yapılmaz."
+            },
+            {
+              "id": "d",
+              "text": "Algoritmik yanlılık, sistem yayına alındıktan sonra sonuçlarını nüfus sayımı verileriyle karşılaştırarak belirlenir."
+            },
+            {
+              "id": "e",
+              "text": "Örneklem yanlılığı veri ön işleme gözden geçirilerek bulunamaz, çünkü onu yalnızca ham veri kaynağı ortaya çıkarabilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Bir MÖ sistemi hem farklı yanlılıklara hem de uygunsuz yanlılığı gidermek için yapılan eylemlere karşı değerlendirilir; bu eylemler bilerek eklenen pozitif yanlılığı içerebilir. Bağımsız bir veri setiyle test etmek yanlılığı çoğu zaman ortaya çıkarabilir, ama algoritma görünüşte ilgisiz özniteliklerin birleşimlerini kullanabildiği için yanlılığa yol açan verinin tamamını belirlemek zordur. Çeldiriciler her yanlılık türünün nerede ya da ne zaman arandığını yanlış yerleştirir.",
+            "byOption": {
+              "a": "Doğru. Müfredat, bir MÖ sisteminin farklı yanlılıklara ve uygunsuz yanlılığı gidermek için yapılan eylemlere karşı değerlendirilmesi gerektiğini ve bunun, uygunsuz yanlılığı dengelemek için bilerek pozitif yanlılık eklemeyi içerebileceğini söyler.",
+              "b": "Doğru. Müfredat, bağımsız bir veri setiyle test etmenin yanlılığı çoğu zaman ortaya çıkarabileceğini, ancak MÖ algoritması istenmeyen yanlılık yaratmak için görünüşte ilgisiz öznitelikleri birleştirebildiğinden yanlılığa yol açan verinin tamamını belirlemenin zor olabileceğini söyler.",
+              "c": "Yanlış. Müfredat, LIME metoduna benzeyen bu ölçümün yayın öncesi testin parçası olarak olduğu gibi üretim ortamında da yapılabileceğini söyler.",
+              "d": "Yanlış. Algoritmik yanlılık, sistem yayına alındıktan sonra sonuçları nüfus sayımı verileriyle karşılaştırılarak değil, modelin eğitimi, değerlendirmesi ve ayarlanması sırasında yapılan analizle aranır.",
+              "e": "Yanlış. Müfredat, MÖ iş akışındaki veri ön işlemenin gözden geçirilmesini, verinin örneklem yanlılığına yol açacak biçimde etkilenip etkilenmediğini belirlemenin bir yolu olarak, verinin kaynağının ve elde edilişinin gözden geçirilmesinin yanında sayar."
+            }
+          },
+          "hints": [
+            "Her ifadede bir kısıtlama (\"asla\", \"bulunamaz\", \"yalnızca\") arayın ve müfredatın bunu gerçekten koyup koymadığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "Which TWO statements about testing an ML system for bias are consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Positive bias may be introduced on purpose to counter inappropriate bias, and such actions are evaluated too."
+            },
+            {
+              "id": "b",
+              "text": "An independent dataset can often reveal bias, but finding all data that causes it is hard, as features combine."
+            },
+            {
+              "id": "c",
+              "text": "Measuring how input changes affect outputs for different groups is done before release, never in production."
+            },
+            {
+              "id": "d",
+              "text": "Algorithmic bias is identified by comparing the system's results with census data after the system is released."
+            },
+            {
+              "id": "e",
+              "text": "Sample bias cannot be found by reviewing data pre-processing, because only the raw data source can reveal it."
+            }
+          ],
+          "rationale": {
+            "summary": "An ML system is evaluated against the different biases and against the actions taken to remove inappropriate bias, which may include deliberately introduced positive bias. Testing with an independent dataset can often detect bias, but identifying all the data that causes it is difficult because the algorithm can use combinations of seemingly unrelated features. The distractors misplace where each kind of bias is looked for or when.",
+            "byOption": {
+              "a": "Correct. The syllabus says an ML system should be evaluated against the different biases and against the actions taken to remove inappropriate bias, which may involve positive bias being deliberately introduced to counter it.",
+              "b": "Correct. The syllabus says testing with an independent dataset can often detect bias, but it can be difficult to identify all the data that causes it, because the ML algorithm can combine seemingly unrelated features to create unwanted bias.",
+              "c": "Incorrect. The syllabus says this measurement, which resembles the LIME method, may be carried out in a production environment as well as in testing before release.",
+              "d": "Incorrect. Algorithmic bias is looked for by analysis during the model's training, evaluation and tuning, not by comparing the system's results with census data after release.",
+              "e": "Incorrect. The syllabus lists reviewing the pre-processing of data in the ML workflow as a way to identify whether the data has been affected in a way that could cause sample bias, alongside reviewing the data's source and acquisition."
+            }
+          },
+          "hints": [
+            "Check each statement for a restriction (\"never\", \"cannot\", \"only\") and ask whether the syllabus really imposes it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0220",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.4",
+      "syllabusRef": "§8.4",
+      "objectives": [
+        "AI-8.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "non-deterministic-system",
+        "probabilistic-system",
+        "expected-result",
+        "tolerance"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir teslimat rotası iyileştiricisi, aynı siparişler ve başlangıç koşulları için farklı ama eşit derecede geçerli rotalar döndürebiliyor. Otomatik regresyon testleri her rotayı saklanmış tek bir beklenen rotayla karşılaştırıyor ve ara sıra başarısız oluyor. Müfredat test uzmanına ne yapmasını önerir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Doğru çalışan bir sistem aynı girdilere aynı rotayı döndüreceği için farklı çıkan her rotayı bir arıza olarak kaydetmek."
+            },
+            {
+              "id": "b",
+              "text": "İlk koşudaki rotayı beklenen sonuç olarak saklamak ve sonraki tüm koşuları saklanan bu rotayla karşılaştırmak."
+            },
+            {
+              "id": "c",
+              "text": "Sonucun kabul edilebilirliğine bakmak; örneğin toplam mesafenin en iyi çözümün kabul edilen toleransı içinde olması."
+            },
+            {
+              "id": "d",
+              "text": "Deterministik olmayan bir sistemin çıktısı test edilemeyeceği için iyileştiriciyi regresyon paketinden çıkarmak."
+            }
+          ],
+          "rationale": {
+            "summary": "Deterministik olmayan bir sistem aynı ön koşullar ve girdiler için birden fazla geçerli sonuç verebilir; bu, beklenen sonucu tanımlamayı zorlaştırır ve testler regresyon testi için yeniden kullanıldığında ve otomatikleştirildiğinde sorun çıkarır. Test uzmanının gerekli davranışı daha derinden bilmesi gerekir; böylece kesin bir beklenen değer yerine testin geçip geçmediğine dair makul kontroller tanımlar. Bu beklenen sonuçlar tolerans içerebilir.",
+            "byOption": {
+              "a": "Yanlış. Bu, geleneksel deterministik varsayımı uygular. Deterministik olmayan bir sistemde aynı ön koşullar ve girdiler için birden fazla sonuç geçerli olabilir; dolayısıyla farklı bir rota tek başına arıza değildir.",
+              "b": "Yanlış. İlk koşunun çıktısını dondurmak, birkaç geçerli sonuçtan birini kesin beklenen değer olarak seçmektir; sonraki geçerli rotalar yine başarısız olur. Bu, testlerin ara sıra başarısız olmasına yol açan kesin değer karşılaştırmasının aynısıdır.",
+              "c": "Doğru. Müfredat test uzmanından kesin bir beklenen değer yerine testin geçip geçmediğine dair makul kontroller tanımlamasını ister ve bu beklenen sonuçların tolerans içerebileceğini söyler; örneğin gerçek sonucun optimal çözümün belirli bir yüzdesi içinde olup olmadığı.",
+              "d": "Yanlış. Müfredat birden fazla geçerli sonucu, daha gelişmiş beklenen sonuçlarla ele alınacak bir zorluk olarak görür; testi bırakmak için bir neden olarak değil. Testleri çıkarmak regresyon risklerini kontrolsüz bırakır."
+            }
+          },
+          "hints": [
+            "Testin gerçekte neye karar vermesi gerektiğini sorun: rotanın aynı olup olmadığına mı, yoksa yeterince iyi olup olmadığına mı?"
+          ]
+        },
+        "en": {
+          "stem": "A delivery-route optimizer may return different, equally valid routes for the same orders and start conditions. Its automated regression tests compare each route with one stored expected route, and they fail intermittently. What does the syllabus suggest the tester do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Log each differing route as a failure, since a correctly working system returns the same route for the same inputs."
+            },
+            {
+              "id": "b",
+              "text": "Store the route from the first run as the expected result and compare all later runs with that stored route."
+            },
+            {
+              "id": "c",
+              "text": "Check whether each result is acceptable, e.g. total distance within an agreed tolerance of the best solution."
+            },
+            {
+              "id": "d",
+              "text": "Remove the optimizer from the regression suite, since the output of a non-deterministic system cannot be tested."
+            }
+          ],
+          "rationale": {
+            "summary": "A non-deterministic system may give several valid outcomes for the same preconditions and inputs, which makes expected results harder to define and causes trouble when tests are reused for regression testing and automated. The tester needs a deeper knowledge of the required behavior so as to define reasonable checks of whether the test has passed, rather than an exact expected value; such expected results may include tolerances.",
+            "byOption": {
+              "a": "Incorrect. This applies the conventional, deterministic assumption. For a non-deterministic system several outcomes can be valid for the same preconditions and inputs, so a different route is not in itself a failure.",
+              "b": "Incorrect. Freezing the first run's output simply picks one of several valid outcomes as the exact expected value, so later valid routes would still fail. This is the same exact-value comparison that causes the intermittent failures.",
+              "c": "Correct. The syllabus asks the tester to define reasonable checks of whether the test has passed instead of an exact expected value, and says such expected results may include tolerances, such as whether the actual result is within a given percentage of the optimal solution.",
+              "d": "Incorrect. The syllabus treats multiple valid outcomes as a challenge to be handled with more sophisticated expected results, not as a reason to stop testing. Dropping the tests would leave regression risks unchecked."
+            }
+          },
+          "hints": [
+            "Ask what the test should really decide: whether the route is identical, or whether it is good enough."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0221",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.4",
+      "syllabusRef": "§8.4",
+      "objectives": [
+        "AI-8.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "probabilistic-system",
+        "statistically-valid-result",
+        "expected-result"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Olasılıksal bir model, bir makine parçasının önümüzdeki ay içinde arızalanma olasılığını tahmin ediyor ve aynı girdiyle her koşturulduğunda biraz farklı bir tahmin döndürüyor. Bir test uzmanı testi bir kez koşturuyor, tahminin kabul edilen tolerans içinde olduğunu görüyor ve testi geçti olarak işaretliyor. Bir meslektaşı itiraz ediyor. Hangi itiraz müfredatla desteklenir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Burada tolerans kabul edilemez; olasılıksal bir sistemin beklenen sonucu tek bir kesin değer olarak belirtilmelidir."
+            },
+            {
+              "id": "b",
+              "text": "Tek bir kesin çıktının mümkün olmadığı yerde, istatistiksel olarak geçerli bir sonuç için test çoğu zaman birkaç kez koşturulur."
+            },
+            {
+              "id": "c",
+              "text": "Test, model yeniden eğitildikten sonra tekrar koşturulmalıdır; çünkü yalnızca kendi kendine öğrenen sistemler değişken çıktı üretir."
+            },
+            {
+              "id": "d",
+              "text": "Tahminin amaçlanan biçimde hesaplandığını doğrulamak için modelin iç yapısına bakılmalıdır."
+            }
+          ],
+          "rationale": {
+            "summary": "Sistemin olasılıksal doğası nedeniyle bir testten tek bir kesin çıktı alınamıyorsa, müfredat istatistiksel olarak geçerli bir test sonucu elde etmek için testin çoğu zaman birkaç kez koşturulması gerektiğini söyler. Tolerans, kabul edilebilir çıktının ne olduğunu tanımlar; olasılıksal bir sistemde tek bir koşuyu temsilî kılmaz.",
+            "byOption": {
+              "a": "Yanlış. Müfredat bu tür sistemler için toleranslı beklenen sonuçlara açıkça izin verir; tek bir kesin değer istemek, olasılıksal davranışa uymayan geleneksel yaklaşımdır.",
+              "b": "Doğru. Olasılıksal bir sistemin tek bir koşusu temsilî olmayabilir. Müfredat, tek bir kesin çıktının mümkün olmadığı durumda test uzmanının istatistiksel olarak geçerli bir sonuç üretmek için testi çoğu zaman birkaç kez koşturması gerektiğini söyler.",
+              "c": "Yanlış. Değişken çıktılar kendi kendine öğrenen sistemlerle sınırlı değildir: olasılıksal ve deterministik olmayan sistemler, işletimde hiç öğrenmeden aynı ön koşullar ve girdiler için farklı geçerli çıktılar döndürebilir.",
+              "d": "Yanlış. Bu, yapıya dayalı testten ödünç alınmıştır. Müfredat karmaşık yapay zekâ tabanlı sistemler için, yazılımın ürettiği iç yapının insanların anlayamayacağı kadar karmaşık olabileceğini ve yararlı bilgi katmayabileceğini belirtir; kaç koşu gerektiği sorusunu da yanıtlamaz."
+            }
+          },
+          "hints": [
+            "Çıktısı bir dağılımdan çekilen bir sistem hakkında tek bir koşunun ne söyleyebileceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A probabilistic model estimates the chance that a machine part will fail within the next month, and returns a slightly different estimate each time it is run with the same input. A tester runs a test once, sees an estimate inside the agreed tolerance, and marks the test as passed. A colleague objects. Which objection is supported by the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tolerances are not allowed here; a probabilistic system's expected result must be stated as one exact value."
+            },
+            {
+              "id": "b",
+              "text": "Where no single definitive output is possible, a test is often run several times to get a statistically valid result."
+            },
+            {
+              "id": "c",
+              "text": "The test should be run again after the model retrains, because only self-learning systems ever produce varying outputs."
+            },
+            {
+              "id": "d",
+              "text": "The model's internal structure should be inspected to confirm that it computed the estimate in the intended way."
+            }
+          ],
+          "rationale": {
+            "summary": "Where a single definitive output from a test is not possible because of the probabilistic nature of the system, the syllabus says it is often necessary to run the test several times to generate a statistically valid test result. A tolerance defines what an acceptable output is; it does not make one run representative of a probabilistic system.",
+            "byOption": {
+              "a": "Incorrect. The syllabus explicitly allows expected results with tolerances for such systems; demanding one exact value is the conventional approach that does not fit probabilistic behavior.",
+              "b": "Correct. One run of a probabilistic system may not be representative. The syllabus says that where a single definitive output is not possible, the tester often needs to run the test several times to generate a statistically valid result.",
+              "c": "Incorrect. Varying outputs are not limited to self-learning systems: probabilistic and non-deterministic systems can return different valid outputs for the same preconditions and inputs without any learning in operation.",
+              "d": "Incorrect. This borrows from structure-based testing. For complex AI-based systems the syllabus notes that an internal structure generated by software may be too complex for humans to understand and add no useful information; it does not answer the question of how many runs are needed."
+            }
+          },
+          "hints": [
+            "Consider what a single run can tell you about a system whose output is a draw from a distribution."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0222",
+      "revision": 3,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.4",
+      "syllabusRef": "§8.4",
+      "objectives": [
+        "AI-8.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "non-deterministic-system",
+        "confirmation-testing",
+        "test-automation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yalnızca geleneksel yazılım test etmiş bir ekip, aynı ön koşullar ve girdiler için birkaç geçerli sonuç verebilen yapay zekâ tabanlı bir sistemi devralıyor. Müfredat ekibin mevcut uygulamalarından hangi İKİSİNİN bu yüzden zorlaştığını belirtir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hata düzeltmesinden sonra testleri onaylama testinde yeniden kullanmak."
+            },
+            {
+              "id": "b",
+              "text": "Açıklanabilirlik düzeyi sistem gereksinimlerine uyan bir MÖ modeli seçmek."
+            },
+            {
+              "id": "c",
+              "text": "Gerçek çıktıları beklenen sonuçlarla karşılaştıran otomatik testler koşturmak."
+            },
+            {
+              "id": "d",
+              "text": "Henüz hiç kod yazılmadan bir gereksinim spesifikasyonunu gözden geçirmek."
+            },
+            {
+              "id": "e",
+              "text": "Her test senaryosunu, kapsamak üzere tasarlandığı gereksinime kadar geriye doğru izlemek."
+            }
+          ],
+          "rationale": {
+            "summary": "Aynı ön koşullar ve girdilerle yapılan bir testten birden fazla geçerli sonuç çıkması, beklenen sonuçları tanımlamayı zorlaştırır. Müfredat bunun zorluk yarattığı durumları sayar: testler onaylama testi için yeniden kullanıldığında, regresyon testi için yeniden kullanıldığında, testin tekrarlanabilirliği önemli olduğunda ve testler otomatikleştirildiğinde.",
+            "byOption": {
+              "a": "Doğru. Testleri onaylama testi için yeniden kullanmak müfredatın saydığı durumlardan biridir: birkaç sonuç geçerliyse, düzeltmeden sonraki koşu ilk koşudan farklı çıkabilir ve test uzmanına hatanın giderilip giderilmediğini söylemez.",
+              "b": "Yanlış. Modeli sistemin gerektirdiği açıklanabilirlik ve test edilebilirliğe göre seçmek, şeffaflık, yorumlanabilirlik ve açıklanabilirlik bölümünün önerisidir. Bir testin aynı sonucu iki kez vermesine bağlı değildir.",
+              "c": "Doğru. Test otomasyonu müfredatın saydığı durumlardan biridir: tek bir kesin beklenen değerle yapılan otomatik karşılaştırma, geçerli ama farklı sonuçları başarısız olarak raporlar.",
+              "d": "Yanlış. Bir spesifikasyonu gözden geçirmek statik testtir; hiçbir test koşturulmaz, dolayısıyla sistem çıktılarının değişkenliği onu etkilemez.",
+              "e": "Yanlış. Test senaryolarını gereksinimlere kadar izlemek, test dokümantasyonunu test esasına bağlayan bir izlenebilirlik uygulamasıdır. Bir testin her koşturulduğunda karşılaştırılabilir bir sonuç vermesine dayanmaz; bu yüzden birden fazla geçerli sonucun olması onu zorlaştırmaz."
+            }
+          },
+          "hints": [
+            "Her koşturulduğunda karşılaştırılabilir bir sonuç vermesine dayanan uygulamaları arayın."
+          ]
+        },
+        "en": {
+          "stem": "A team that has only tested conventional software takes over an AI-based system that can give several valid outcomes for the same preconditions and inputs. Which TWO of its existing practices does the syllabus name as made more difficult by this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reusing existing tests for confirmation testing after a defect has been fixed."
+            },
+            {
+              "id": "b",
+              "text": "Selecting an ML model whose level of explainability fits the system requirements."
+            },
+            {
+              "id": "c",
+              "text": "Running automated tests that compare actual outputs with expected results."
+            },
+            {
+              "id": "d",
+              "text": "Reviewing a requirements specification before any code has been written."
+            },
+            {
+              "id": "e",
+              "text": "Tracing each test case back to the requirement it was designed to cover."
+            }
+          ],
+          "rationale": {
+            "summary": "Multiple valid outcomes from a test with the same preconditions and inputs make expected results harder to define. The syllabus lists the situations where this causes difficulty: when tests are reused for confirmation testing, when they are reused for regression testing, where reproducibility of testing is important, and when the tests are automated.",
+            "byOption": {
+              "a": "Correct. Reusing tests for confirmation testing is one of the situations the syllabus lists: if several outcomes are valid, a rerun after a fix may differ from the original run without telling the tester whether the defect is gone.",
+              "b": "Incorrect. Choosing a model by the explainability and testability the system requires is advice from the section on transparency, interpretability and explainability. It does not depend on a test giving the same outcome twice.",
+              "c": "Correct. Test automation is one of the situations the syllabus lists: an automated comparison against one exact expected value reports valid but different outcomes as failures.",
+              "d": "Incorrect. Reviewing a specification is static testing; no test is executed, so the variability of the system's outputs does not affect it.",
+              "e": "Incorrect. Tracing test cases to requirements is a traceability practice that links test documentation to the test basis. It does not depend on a test producing a comparable outcome each time it runs, so multiple valid outcomes do not make it harder."
+            }
+          },
+          "hints": [
+            "Look for the practices that rely on a test giving a comparable result each time it runs."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0223",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.5",
+      "syllabusRef": "§8.5",
+      "objectives": [
+        "AI-8.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "complexity",
+        "black-box-testing",
+        "internal-structure"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, tedarikçisinin eğitimle ürettiği derin bir sinir ağının milyonlarca ağırlığına tam erişime sahip. Bir yönetici, yapı görünür olduğu için ekibin ağı artık kara kutu olarak ele almak zorunda olmadığını ve testlerini bu yapıyı okuyarak türetebileceğini savunuyor. Müfredat bu durum hakkında ne söyler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Savunma doğrudur: yapı görünür olunca ağ, geleneksel yöntemle yazılmış kod gibi okunup test edilebilir."
+            },
+            {
+              "id": "b",
+              "text": "Savunma doğrudur: ağırlıklar öğrenilen örüntüleri kodlar, bu yüzden beklenen sonuçlar onlardan okunur ve test doğrulayıcı problemi ortadan kalkar."
+            },
+            {
+              "id": "c",
+              "text": "Yazılımın ürettiği bir yapı insanların anlayamayacağı kadar karmaşık olabilir; görünür olması teste yararlı bilgi katmaz."
+            },
+            {
+              "id": "d",
+              "text": "Yapı yalnızca tedarikçi onu gizlediği sürece sorundur; erişim verildiğinde ağın karmaşıklığı testi artık etkilemez."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ tabanlı bir sistemin iç yapısı yazılım tarafından üretildiğinde insanların anlayamayacağı kadar karmaşık olabilir. Müfredat bunun, sistemin yalnızca kara kutu olarak test edilebileceği bir duruma yol açtığını ve iç yapı görünür olsa bile teste yardımcı olacak ek yararlı bilgi sağlamadığını söyler.",
+            "byOption": {
+              "a": "Yanlış. Geleneksel yöntemle yazılmış bir program, bir geliştiricinin verdiği kararları yansıtır ve bir insan tarafından izlenebilir. Ağın yapısı eğitimle üretilmiştir; müfredat böyle bir yapının insanların anlayamayacağı kadar karmaşık olabileceğini söyler.",
+              "b": "Yanlış. Müfredat karmaşıklığı test doğrulayıcı probleminin ortadan kalkmasıyla değil, ortaya çıkmasıyla ilişkilendirir: test uzmanları beklenen sonuçları normalde yaptıkları gibi belirleyemez ve ağırlıkları okumak beklenen sonuç vermez.",
+              "c": "Doğru. Müfredat, yazılımın ürettiği bir iç yapının insanların anlayamayacağı kadar karmaşık olabileceğini, bu yüzden sistemin yalnızca kara kutu olarak test edilebileceğini söyler; yapı görünür olsa bile teste yardımcı olacak ek yararlı bilgi sağlamaz.",
+              "d": "Yanlış. Müfredat sorunu yapıya erişimde değil, üretilen yapının karmaşıklığında görür: görünür bir iç yapının bile teste yararlı bilgi katmadığını açıkça söyler."
+            }
+          },
+          "hints": [
+            "İki soruyu ayırın: ekip yapıyı görebiliyor mu ve bir insan onu anlamlandırabilir mi?"
+          ]
+        },
+        "en": {
+          "stem": "A team has full access to the millions of weights of a deep neural network that its supplier produced by training. A manager argues that, because the structure is visible, the team no longer has to treat the network as a black box and can derive its tests from reading that structure. What does the syllabus say about this situation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The argument holds: once the structure is visible, the network can be read and tested much like conventionally written code."
+            },
+            {
+              "id": "b",
+              "text": "The argument holds: the weights encode the learned patterns, so expected results can be read from them and the oracle problem disappears."
+            },
+            {
+              "id": "c",
+              "text": "A structure generated by software can be too complex for humans to understand; being visible, it adds no useful information for testing."
+            },
+            {
+              "id": "d",
+              "text": "The structure is only a problem while the supplier hides it; once access is granted, the network's complexity no longer affects testing."
+            }
+          ],
+          "rationale": {
+            "summary": "When the internal structure of an AI-based system is generated by software, it can be too complex for humans to understand. The syllabus says this leads to a situation where the system can only be tested as a black box, and that even when the internal structure is visible, it provides no additional useful information to help with the testing.",
+            "byOption": {
+              "a": "Incorrect. A conventionally written program reflects decisions a developer made and can be followed by a human. The network's structure was generated by training, and the syllabus says such a structure can be too complex for humans to understand.",
+              "b": "Incorrect. The syllabus links complexity to the test oracle problem, not to its removal: testers cannot determine expected results as they normally would, and reading weights gives no expected results.",
+              "c": "Correct. The syllabus says a software-generated internal structure can be too complex for humans to understand, so the system can only be tested as a black box; even when the structure is visible, it provides no additional useful information to help with the testing.",
+              "d": "Incorrect. The syllabus places the problem in the complexity of the generated structure, not in access to it: it explicitly says that a visible internal structure still adds no useful information for testing."
+            }
+          },
+          "hints": [
+            "Separate two questions: can the team see the structure, and can a human make sense of it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0224",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.5",
+      "syllabusRef": "§8.5",
+      "objectives": [
+        "AI-8.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "complexity",
+        "test-oracle-problem",
+        "pattern-recognition"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Yapay zekâ tabanlı bir sistem, güvenlik analistlerinin haftalarca analizden sonra bile bulamadığı saldırı örüntülerini yıllara yayılan ağ kayıtlarında arıyor. Müfredat bu tür bir amacı neden bir test zorluğu olarak görür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sistem kullanımda kendi davranışını değiştirmeye devam eder, bu yüzden önceden geçen testlerin sonuçları değişebilir."
+            },
+            {
+              "id": "b",
+              "text": "Test uzmanları beklenen sonuçları alışılmış yoldan belirleyemez; bu bir test doğrulayıcı problemine yol açar."
+            },
+            {
+              "id": "c",
+              "text": "Kayıtlar beklenen aralıkların dışında girdiler içerebilir ve bir saldırgan bunları veriyi zehirlemek için kullanabilir."
+            },
+            {
+              "id": "d",
+              "text": "Aynı kayıt dosyası birkaç geçerli çıktıya yol açabilir, bu yüzden testler güvenilir biçimde tekrarlanamaz."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ tabanlı sistemler çoğu zaman insanların yapamayacağı kadar karmaşık görevler için kullanılır; örneğin büyük veri hacimlerinde insanların elle bulamayacağı örüntüleri bulmak. Böyle sistemlerin gerekli davranışını beklenen sonuçları üretecek derinlikte anlamak zordur; test uzmanları beklenen sonuçları normalde yaptıkları gibi belirleyemez. Müfredat buna test doğrulayıcı problemi der.",
+            "byOption": {
+              "a": "Yanlış. Önceden geçen testlerin sonuçlarının değişmesi, kendi kendine öğrenen sistemlerdeki beklenmedik değişiklik zorluğudur. Senaryo sistemin kendini değiştirdiğinden söz etmiyor; zorluk, görevin insan analizinin ötesinde olmasından doğuyor.",
+              "b": "Doğru. Sistem tam da analistlerin bulamadığı örüntüleri bulduğu için kullanılıyor. Müfredat bunun, gerekli davranışı beklenen sonuçları üretecek derinlikte anlamayı zorlaştırdığını söyler; bu bir test doğrulayıcı problemidir.",
+              "c": "Yanlış. Veri zehirlenmesi saldırıları dahil, beklenen aralıkların dışındaki çevresel girdiler kendi kendine öğrenen sistemler ve güvenlik için bir zorluktur. Örüntü bulma amacının beklenen sonucu belirlemeyi neden zorlaştırdığını açıklamaz.",
+              "d": "Yanlış. Aynı girdiler için birkaç geçerli sonuç, olasılıksal ve deterministik olmayan sistemlerin zorluğudur. Senaryodaki zorluk sistem hep aynı yanıtı verse de sürerdi, çünkü doğru yanıtın ne olduğunu kimse bilmiyor."
+            }
+          },
+          "hints": [
+            "Test uzmanlarının bir çıktının doğru olup olmadığını söyleyebilmesi için önce neyi bilmesi gerektiğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "An AI-based system searches years of network logs for intrusion patterns that the security analysts themselves could not find, even after weeks of analysis. Why does the syllabus regard this kind of purpose as a testing challenge?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The system will keep changing its own behavior in use, so the results of previously passing tests can change."
+            },
+            {
+              "id": "b",
+              "text": "The testers cannot determine the expected results in the usual way, which leads to a test oracle problem."
+            },
+            {
+              "id": "c",
+              "text": "The logs may include inputs outside the expected ranges, which an attacker can use to poison the data."
+            },
+            {
+              "id": "d",
+              "text": "The same log file can lead to several valid outputs, so the tests cannot be reproduced reliably."
+            }
+          ],
+          "rationale": {
+            "summary": "AI-based systems are often used for tasks too complex for humans to perform, such as finding patterns in large volumes of data that humans cannot find manually. Understanding the required behavior of such systems in enough depth to generate expected results is hard, so testers cannot determine expected results as they normally would. The syllabus calls this a test oracle problem.",
+            "byOption": {
+              "a": "Incorrect. Previously passing tests changing their results is the unexpected change challenge of self-learning systems. The scenario says nothing about the system modifying itself; the difficulty comes from the task being beyond human analysis.",
+              "b": "Correct. The system is used precisely because it finds patterns the analysts cannot find. The syllabus says this makes it hard to understand the required behavior deeply enough to generate expected results, which is a test oracle problem.",
+              "c": "Incorrect. Environmental inputs outside expected ranges, including data poisoning attacks, are a challenge for self-learning systems and for security. They are not why a pattern-finding purpose makes expected results hard to set.",
+              "d": "Incorrect. Several valid outcomes for the same inputs is the challenge of probabilistic and non-deterministic systems. The scenario's difficulty would remain even if the system always gave the same answer, because nobody knows what the right answer is."
+            }
+          },
+          "hints": [
+            "Ask what the testers would need to know before they could say whether an output is right."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0225",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.5",
+      "syllabusRef": "§8.5",
+      "objectives": [
+        "AI-8.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "complexity",
+        "interacting-components",
+        "probabilistic-system"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir sesli asistan, konuşmayı metne çevirmek için bir MÖ modeli, kullanıcının niyetini bu metinden çıkarmak için ikinci bir MÖ modeli kullanıyor. Her iki model de olasılıksal sonuçlar veriyor ve tek başına test edildiğinde kendi MÖ fonksiyonel performans kriterlerini karşıladı. Müfredat geriye kalan zorluk olarak neyi belirtir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kayda değer bir şey kalmaz: iki model de kriterlerini karşıladığı için birleşik sistem bu sonuçlarla yeterince doğrulanmıştır."
+            },
+            {
+              "id": "b",
+              "text": "İki olasılıksal bileşen arasındaki etkileşimleri kavramak zor olabilir, bu yüzden tüm riskleri belirlemek güçtür."
+            },
+            {
+              "id": "c",
+              "text": "Her modelin tek başına kullanılan test seti küçüktü; ikisini daha fazla veriyle ayrı ayrı yeniden test etmek kalan açığı kapatır."
+            },
+            {
+              "id": "d",
+              "text": "Etkileşimler yalnızca deterministik bileşenlerde önemlidir; iki model de olasılıksal olduğundan her birini ayrı test etmek yeterlidir."
+            }
+          ],
+          "rationale": {
+            "summary": "Deterministik olmayan sistemlerle ilgili sorunlar, yapay zekâ tabanlı bir sistem her biri olasılıksal sonuç veren birkaç etkileşimli bileşenden oluştuğunda daha da ağırlaşır. Yapay zekâ bileşenleri arasındaki etkileşimler karmaşık ve anlaşılması zor olabilir; bu, tüm riskleri belirlemeyi ve sistemi yeterince doğrulayan testler tasarlamayı zorlaştırır.",
+            "byOption": {
+              "a": "Yanlış. Her modelin kriterlerini tek başına karşılaması, birleşik davranış hakkında çok az şey söyler. Müfredat, her biri olasılıksal sonuç veren yapay zekâ bileşenleri arasındaki etkileşimlerin sistemi yeterince doğrulayan testler tasarlamayı zorlaştırdığı konusunda uyarır.",
+              "b": "Doğru. Müfredatın birkaç yapay zekâ bileşeninden oluşan sistemler hakkındaki tespiti budur: etkileşimleri karmaşık ve anlaşılması zor olabilir; bu, tüm riskleri belirlemeyi ve sistemi yeterince doğrulayan testler tasarlamayı güçleştirir.",
+              "c": "Yanlış. Tek başına kullanılan daha büyük bir test seti her modelin kendi ölçümünü netleştirebilir, ama bileşenleri yine ayrı ayrı test eder. Müfredatın belirttiği zorluk bileşenler arasındaki etkileşimlerdedir ve modellerden birini tek başına test etmek bu etkileşimleri sınamaz.",
+              "d": "Yanlış. Bu, müfredatı tersine çevirir: sorunlar tam da etkileşen her bileşen olasılıksal sonuç verdiğinde ağırlaşır."
+            }
+          },
+          "hints": [
+            "İlk modelin yaptığı bir yanlışın nereye vardığına bakın."
+          ]
+        },
+        "en": {
+          "stem": "A voice assistant uses one ML model to turn speech into text and a second ML model to work out the user's intent from that text. Each model gives probabilistic results, and each has met its own ML functional performance criteria when tested in isolation. What does the syllabus identify as the challenge that remains?",
+          "options": [
+            {
+              "id": "a",
+              "text": "None of substance: both models met their criteria, so the combined system is adequately verified by those results."
+            },
+            {
+              "id": "b",
+              "text": "Interactions between the two probabilistic components can be hard to grasp, so identifying all risks is difficult."
+            },
+            {
+              "id": "c",
+              "text": "Each model's isolated test set was too small; retesting both alone with more data would close the remaining gap."
+            },
+            {
+              "id": "d",
+              "text": "Interactions matter only for deterministic components; as both models are probabilistic, testing each alone is enough."
+            }
+          ],
+          "rationale": {
+            "summary": "The problems with non-deterministic systems are exacerbated when an AI-based system consists of several interacting components, each providing probabilistic results. The interactions between AI components can be complex and difficult to comprehend, which makes it difficult to identify all the risks and to design tests that verify the system adequately.",
+            "byOption": {
+              "a": "Incorrect. Passing each model's criteria in isolation says little about the combined behavior. The syllabus warns that interactions between AI components, each providing probabilistic results, make it difficult to design tests that verify the system adequately.",
+              "b": "Correct. This is the syllabus's point about systems built from several AI components: their interactions can be complex and difficult to comprehend, making it hard to identify all the risks and to design tests that verify the system adequately.",
+              "c": "Incorrect. A larger isolated test set may sharpen the measurement of each model on its own, but it still tests the components separately. The challenge the syllabus names lies in the interactions between the components, which isolated testing of either model does not exercise.",
+              "d": "Incorrect. This reverses the syllabus: the problems are exacerbated precisely when each interacting component provides probabilistic results."
+            }
+          },
+          "hints": [
+            "Look at where a mistake by the first model ends up."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0226",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.6",
+      "syllabusRef": "§8.6",
+      "objectives": [
+        "AI-8.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "transparency",
+        "documentation",
+        "implementation"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir hastane, MÖ tabanlı bir triyaj sistemi satın alıyor. Tedarikçi; eğitim verisinin kaynaklarını, verinin nasıl etiketlendiğini ve hangi algoritmanın kullanıldığını anlatan belgeler teslim ediyor. Hastanenin test ekibinden sistemin şeffaflığını test etmesi isteniyor. Müfredat bunun için hangi yaklaşımı anlatır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Belgelenen veri ve algoritma bilgilerini gerçek gerçekleştirimle karşılaştırmak ve ne kadar örtüştüklerini değerlendirmek."
+            },
+            {
+              "id": "b",
+              "text": "Hemşirelere soru formlarıyla sistemin her triyaj kararı için verdiği gerekçeleri ne kadar anladıklarını sormak."
+            },
+            {
+              "id": "c",
+              "text": "Test girdilerine bozulmalar uygulayıp triyaj çıktılarının nasıl değiştiğini analiz etmek ve çıktıları hangi girdilerin belirlediğini görmek."
+            },
+            {
+              "id": "d",
+              "text": "Triyaj modelinin doğruluğunu, tedarikçinin daha önce hiç görmediği bağımsız bir test veri setinde ölçmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Şeffaflık, veri ve algoritma hakkında belgelenen bilgilerin gerçek gerçekleştirimle karşılaştırılması ve ne kadar örtüştüklerinin belirlenmesiyle test edilebilir. Bozulmalara dayalı dinamik test müfredatın açıklanabilirlik yaklaşımıdır; kullanıcı anketleri ve soru formları ise yorumlanabilirlik ve açıklanabilirlik için anlama düzeyini ölçer.",
+            "byOption": {
+              "a": "Doğru. Müfredatın şeffaflığın test edilebileceğini söylediği yol budur: veri ve algoritma hakkında belgelenen bilgileri gerçek gerçekleştirimle karşılaştırmak ve ne kadar örtüştüklerini belirlemek.",
+              "b": "Yanlış. Kullanıcı anketleri ve soru formları, müfredatın yorumlanabilirlik ve açıklanabilirlik için anlama düzeyini ölçme yoludur. Hemşirelerin gerekçeleri ne kadar kavradığını söyler; belgelerin gerçekleştirimle örtüşüp örtüşmediğini değil.",
+              "c": "Yanlış. LIME metodunda olduğu gibi girdi bozulmalarıyla yapılan dinamik test, açıklanabilirliği, yani girdiler ile çıktılar arasındaki ilişkiyi anlamanın bir yoludur. Tedarikçinin belgelerini gerçekleştirimle karşılaştırmaz.",
+              "d": "Yanlış. Bağımsız bir test veri setindeki doğruluk, bir MÖ fonksiyonel performans ölçüsüdür. Bir model, belgeleri verisini ya da algoritmasını yanlış anlatırken de doğru sonuç verebilir."
+            }
+          },
+          "hints": [
+            "Şeffaflık, sistemin nasıl kurulduğu hakkında ne bilinebildiğiyle ilgilidir; bu bilginin neyle karşılaştırılacağını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A hospital buys an ML-based triage system. The supplier delivers documentation describing the sources of the training data, how the data was labelled and which algorithm was used. The hospital's test team is asked to test the system's transparency. Which approach does the syllabus describe for this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Compare the documented data and algorithm information with the actual implementation to see how closely they match."
+            },
+            {
+              "id": "b",
+              "text": "Ask nurses in questionnaires how well they understand the reasons the system gives for each of its triage decisions."
+            },
+            {
+              "id": "c",
+              "text": "Apply perturbations to test inputs and analyse how the triage outputs change, to see which inputs drive them."
+            },
+            {
+              "id": "d",
+              "text": "Measure the triage model's accuracy on an independent test dataset that the supplier has never seen or used before."
+            }
+          ],
+          "rationale": {
+            "summary": "Transparency can be tested by comparing the information documented on the data and algorithm with the actual implementation and determining how closely they match. Perturbation-based dynamic testing is the syllabus's approach to explainability, and user surveys and questionnaires measure the level of understanding for interpretability and explainability.",
+            "byOption": {
+              "a": "Correct. This is how the syllabus says transparency can be tested: by comparing the information documented on the data and the algorithm with the actual implementation and determining how closely they match.",
+              "b": "Incorrect. User surveys and questionnaires are how the syllabus measures the level of understanding for interpretability and explainability. They say how well nurses grasp the reasons, not whether the documentation matches the implementation.",
+              "c": "Incorrect. Dynamic testing with input perturbations, as in the LIME method, is a way to understand explainability: the relationship between inputs and outputs. It does not check the supplier's documentation against the implementation.",
+              "d": "Incorrect. Accuracy on an independent test dataset is an ML functional performance measure. A model can be accurate while its documentation misdescribes its data or algorithm."
+            }
+          },
+          "hints": [
+            "Transparency is about what can be known about how the system was built; ask what that knowledge would be checked against."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0227",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.6",
+      "syllabusRef": "§8.6",
+      "objectives": [
+        "AI-8.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "explainability",
+        "lime-method",
+        "model-agnostic"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test uzmanı, müşteri e-postalarını sınıflandıran bir modele LIME metodunu uyguluyor. Şikâyet olarak sınıflandırılan bir e-posta için LIME, \"iade\" kelimesini öne çıkarıyor. Test uzmanının raporunda şu yazıyor: \"LIME, bu e-postanın şikâyet olarak sınıflandırılmasının nedeninin 'iade' kelimesi olduğunu kanıtlamıştır.\" Bu ifadedeki sorun nedir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "LIME, modelin iç yapısına tam erişim gerektirir; test uzmanının bu erişimi olmadığı için sonuç geçersizdir."
+            },
+            {
+              "id": "b",
+              "text": "LIME bir çıktı için kesin bir gerekçe değil olası gerekçeler verir; \"kanıtlamıştır\" sonucu abartır."
+            },
+            {
+              "id": "c",
+              "text": "LIME yalnızca görüntü sınıflandırma modellerine uygulanabilir, bu yüzden bir metin sınıflandırıcısında hiç kullanılamaz."
+            },
+            {
+              "id": "d",
+              "text": "LIME sınıflandırıcının bir test setindeki doğruluğunu ölçer, bu yüzden tek bir e-postanın neden öyle sınıflandırıldığını söylemez."
+            }
+          ],
+          "rationale": {
+            "summary": "LIME metodu modelden bağımsızdır: girdiler ile çıktılar arasındaki ilişkiyi test uzmanlarına göstermek için dinamik olarak enjekte edilen girdi bozulmalarını ve çıktıların analizini kullanır. Model açıklanabilirliği sağlamada etkili olabilir, ancak çıktılar için kesin bir neden değil yalnızca olası nedenler sunmakla sınırlıdır ve tüm algoritma türlerine uygulanamaz.",
+            "byOption": {
+              "a": "Yanlış. LIME modelden bağımsızdır. Yalnızca bazı açıklanabilirlik yöntemleri belirli bir model türüne özgüdür ve modele erişim gerektirir.",
+              "b": "Doğru. Müfredat, LIME'ın çıktılar için kesin bir neden değil yalnızca olası nedenler sunmakla sınırlı olduğunu söyler. Öne çıkan kelime makul bir açıklamadır, kanıt değildir.",
+              "c": "Yanlış. Müfredat, LIME gibi modelden bağımsız bir yöntemi hem görüntü sınıflandırma hem de metin sınıflandırma modelleri için önerir. LIME'ın tüm algoritma türlerine uygulanamadığını belirtir, ama onu görüntülerle sınırlamaz.",
+              "d": "Yanlış. Bir test setindeki doğruluk bir MÖ fonksiyonel performans ölçüsüdür. LIME ise bir açıklanabilirlik metodudur: girdilere bozulmalar enjekte edip çıktıları analiz ederek girdilerin çıktılarla nasıl ilişkili olduğunu gösterir."
+            }
+          },
+          "hints": [
+            "Girdileri bozup çıktıları izleyen bir yöntemin bir neden hakkında neyi kesinleştirebileceğini ve neyi kesinleştiremeyeceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A tester applies the LIME method to a model that classifies customer e-mails. For one e-mail classified as a complaint, LIME highlights the word \"refund\". The tester's report states: \"LIME has proven that 'refund' is the reason this e-mail was classified as a complaint.\" What is wrong with this statement?",
+          "options": [
+            {
+              "id": "a",
+              "text": "LIME needs full access to the model's internal structure, which the tester did not have, so its result is invalid."
+            },
+            {
+              "id": "b",
+              "text": "LIME gives possible reasons for an output rather than a definitive reason, so \"proven\" overstates the result."
+            },
+            {
+              "id": "c",
+              "text": "LIME can only be applied to image classification models, so it cannot be used on a text classifier at all."
+            },
+            {
+              "id": "d",
+              "text": "LIME measures the classifier's accuracy on a test set, so it says nothing about why a single e-mail was classified."
+            }
+          ],
+          "rationale": {
+            "summary": "The LIME method is model-agnostic: it uses dynamically injected input perturbations and analysis of the outputs to give testers a view of the relationship between inputs and outputs. It can be an effective way to provide model explainability, but it is limited to providing possible reasons for the outputs rather than a definitive reason, and it is not applicable to all types of algorithm.",
+            "byOption": {
+              "a": "Incorrect. LIME is model-agnostic. Only some explainability methods are specific to a particular type of model and require access to it.",
+              "b": "Correct. The syllabus says LIME is limited to providing possible reasons for the outputs rather than a definitive reason. The highlighted word is a plausible explanation, not a proof.",
+              "c": "Incorrect. The syllabus suggests a model-agnostic method such as LIME for both image classification and text classification models. It notes that LIME is not applicable to all types of algorithm, but nothing restricts it to images.",
+              "d": "Incorrect. Accuracy on a test set is an ML functional performance measure. LIME is an explainability method: it injects perturbations into the inputs and analyses the outputs to give a view of how the inputs relate to the outputs."
+            }
+          },
+          "hints": [
+            "Consider what a method that perturbs inputs and watches outputs can and cannot establish about a cause."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0228",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.6",
+      "syllabusRef": "§8.6",
+      "objectives": [
+        "AI-8.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "interpretability",
+        "explainability",
+        "stakeholders",
+        "user-survey"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir banka, kredi görevlilerinden düzenleyicilere kadar farklı paydaşlarının MÖ tabanlı kredi modelini ve modelin ürettiği açıklamaları ne kadar iyi anladığını test etmek istiyor. Hangi İKİ ifade müfredatı yansıtır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yorumlanabilirlik büyük ölçüde kime yönelik olduğuna bağlıdır; paydaşların gereken anlama derinliği farklıdır."
+            },
+            {
+              "id": "b",
+              "text": "Yorumlanabilirlik modelin sabit bir özelliğidir, bu yüzden tek bir ölçüm her paydaş grubu için geçerlidir."
+            },
+            {
+              "id": "c",
+              "text": "Bu test yapıldığında genellikle kullanıcı anketleri ve/veya soru formları biçimini alır."
+            },
+            {
+              "id": "d",
+              "text": "Anlama düzeyini ölçmek kolaydır, çünkü aynı sistemin paydaşları aynı yetenek düzeyine ve aynı görüşlere sahiptir."
+            },
+            {
+              "id": "e",
+              "text": "MÖ'de açıklanabilirlik başlıca, eğitim verisi eksiksiz belgelenemeyecek kadar büyük olduğu için düşüktür."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ tabanlı bir sistemin yorumlanabilirliği büyük ölçüde kimin için söz konusu olduğuna bağlıdır; farklı paydaşların altta yatan teknolojiyi kavraması gereken düzey farklıdır. Yorumlanabilirlik ve açıklanabilirlik için anlama düzeyini ölçmek zordur, çünkü paydaşların yetenekleri farklıdır ve aynı fikirde olmayabilirler; tipik paydaş profillerini belirlemek de zor olabilir. Bu test yapıldığında genellikle kullanıcı anketleri ve/veya soru formları biçimini alır.",
+            "byOption": {
+              "a": "Doğru. Müfredat, yapay zekâ tabanlı bir sistemin yorumlanabilirliğinin büyük ölçüde kimin için söz konusu olduğuna bağlı olduğunu söyler; çünkü farklı paydaşların altta yatan teknolojiyi ne kadar iyi kavraması gerektiğine dair gereksinimleri farklıdır.",
+              "b": "Yanlış. Bu, yorumlanabilirliği paydaşa bağlayan müfredatla çelişir: bir kredi görevlisi ile bir düzenleyici aynı modeli çok farklı düzeylerde anlamaya ihtiyaç duyabilir.",
+              "c": "Doğru. Müfredat, yorumlanabilirlik ve açıklanabilirlik testi yapıldığında genellikle kullanıcı anketleri ve/veya soru formları biçimini aldığını söyler.",
+              "d": "Yanlış. Müfredat tersini söyler: paydaşların yetenek düzeyleri farklı olduğu ve aynı fikirde olmayabilecekleri için anlama düzeyini ölçmek zordur; tipik paydaş profillerini belirlemek de zor olabilir.",
+              "e": "Yanlış. Müfredat MÖ'deki düşük açıklanabilirlik için başka bir neden verir: çıktıyı üreten modelin kendisi kod (algoritma) tarafından üretilir ve insanların bir problem hakkında düşünme biçimini yansıtmaz."
+            }
+          },
+          "hints": [
+            "Aynı modelin bir paydaş için anlaşılması kolay, bir başkası için zor olup olamayacağını düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A bank wants to test how well its different stakeholders, from loan officers to regulators, understand its ML-based credit model and the explanations it produces. Which TWO statements reflect the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Interpretability depends heavily on who it applies to, since stakeholders need different depths of understanding."
+            },
+            {
+              "id": "b",
+              "text": "Interpretability is a fixed property of the model, so one measurement holds for every stakeholder group."
+            },
+            {
+              "id": "c",
+              "text": "Where this testing is performed, it typically takes the form of user surveys and/or questionnaires."
+            },
+            {
+              "id": "d",
+              "text": "Measuring understanding is straightforward, since the stakeholders of one system share the same ability and views."
+            },
+            {
+              "id": "e",
+              "text": "Explainability is low in ML mainly because the training data is too large to be documented completely."
+            }
+          ],
+          "rationale": {
+            "summary": "The interpretability of an AI-based system depends heavily on who it applies to, since different stakeholders need to grasp the underlying technology to different degrees. Measuring the level of understanding for interpretability and explainability is challenging because stakeholders vary in ability and may not agree, and typical stakeholder profiles can be hard to identify. Where it is performed, this testing typically takes the form of user surveys and/or questionnaires.",
+            "byOption": {
+              "a": "Correct. The syllabus says the interpretability of an AI-based system is heavily dependent on who it applies to, because different stakeholders have different requirements for how well they need to grasp the underlying technology.",
+              "b": "Incorrect. This contradicts the syllabus, which ties interpretability to the stakeholder: a loan officer and a regulator may need very different levels of understanding of the same model.",
+              "c": "Correct. The syllabus says that where testing of interpretability and explainability is performed, it typically takes the form of user surveys and/or questionnaires.",
+              "d": "Incorrect. The syllabus says the opposite: measuring the level of understanding is challenging because stakeholders vary in their levels of ability and may not agree, and typical stakeholder profiles may be hard to identify.",
+              "e": "Incorrect. The syllabus gives a different reason for low explainability in ML: the model generating the output is itself generated by code (the algorithm) and does not reflect the way humans think about a problem."
+            }
+          },
+          "hints": [
+            "Think about whether the same model can be easy to understand for one stakeholder and hard for another."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0229",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.7",
+      "syllabusRef": "§8.7",
+      "objectives": [
+        "AI-8.7.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-oracle",
+        "ground-truth"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, bir şehrin ertesi günkü elektrik talebini tahmin eden bir modeli test ediyor. Ekipten biri şöyle diyor: \"Yarınki gerçek talebi öğrenmeden hiçbir test doğrulayıcımız olamaz.\" Bunu EN İYİ hangi ifade düzeltir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gerçek talep, gerçek değerdir; test doğrulayıcının beklenen değer vermesi gerekmez, doğru çalışmayı yargılayacak bir yol yeter."
+            },
+            {
+              "id": "b",
+              "text": "Gerçek değer ile test doğrulayıcı aynı şeydir, bu yüzden ekip test için gerçekten yarınki gerçek talebi beklemelidir."
+            },
+            {
+              "id": "c",
+              "text": "Test doğrulayıcı problemi yalnızca geleneksel sistemleri etkiler; yapay zekâ tabanlı bir sistemde test doğrulayıcı kendi tahminidir."
+            },
+            {
+              "id": "d",
+              "text": "Test doğrulayıcı yalnızca kendi kendine öğrenen sistemler için gerekir; işletimde öğrenmeyen bir model test doğrulayıcıya ihtiyaç duymaz."
+            }
+          ],
+          "rationale": {
+            "summary": "Test doğrulayıcı, bir testin beklenen sonucunu belirlemek için kullanılan kaynaktır. Gerçek değer (ground truth), yapay zekâ tabanlı sistemin tahmin etmeye çalıştığı gerçek dünyadaki asıl sonuçtur. Müfredat ikisini ayırır: test doğrulayıcı mutlaka bir beklenen değer sağlamayabilir, yalnızca sistemin doğru çalışıp çalışmadığını belirleyecek bir mekanizma sunabilir.",
+            "byOption": {
+              "a": "Doğru. Yarınki gerçek talep, gerçek değerdir. Müfredat test doğrulayıcının bundan farklı olduğunu söyler: hiç beklenen değer sağlamayabilir, yalnızca sistemin doğru çalışıp çalışmadığını belirleyecek bir mekanizma sunabilir.",
+              "b": "Yanlış. Ekip üyesinin yaptığı karışıklık budur. Müfredat gerçek dünyadaki asıl sonuç olan gerçek değeri, yalnızca doğruluğu yargılayacak bir mekanizma sunabilen test doğrulayıcıdan açıkça ayırır.",
+              "c": "Yanlış. Müfredat beklenen sonuçların belirlenmesini yapay zekâ tabanlı sistemlerin testindeki büyük bir sorun olarak anlatır. Sistemin kendi tahminini test doğrulayıcı olarak kullanmak, tanımı gereği her testi geçirir.",
+              "d": "Yanlış. Her testin beklenen sonucunu belirleyecek bir kaynağa ihtiyacı vardır. Kendi kendine öğrenen sistemler, işlevsel beklentilerin sık sık güncellenmesi gerekebildiği için ek bir test doğrulayıcı problemi getirir; ama test doğrulayıcıya ihtiyaç duyan tek sistemler onlar değildir."
+            }
+          },
+          "hints": [
+            "Bir test doğrulayıcının yanıtın ne olduğunu mu, yoksa yalnızca yanıtın kabul edilebilir olup olmadığını mı söylemesi gerektiğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A team is testing a model that predicts a city's electricity demand for the next day. One team member says: \"We cannot have any test oracle until we know tomorrow's actual demand.\" Which statement BEST corrects this?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Actual demand is the ground truth; an oracle need not give an expected value, only a way to judge correct behavior."
+            },
+            {
+              "id": "b",
+              "text": "Ground truth and test oracle are the same thing, so the team must indeed wait for tomorrow's actual demand to test it."
+            },
+            {
+              "id": "c",
+              "text": "The test oracle problem affects only conventional systems; for an AI-based system its own prediction is the oracle."
+            },
+            {
+              "id": "d",
+              "text": "A test oracle is needed only for self-learning systems; a model that does not learn in operation needs no oracle."
+            }
+          ],
+          "rationale": {
+            "summary": "A test oracle is the source used to determine the expected result of a test. The ground truth is the actual result in the real world that the AI-based system is trying to predict. The syllabus distinguishes the two: a test oracle may not necessarily provide an expected value, but only a mechanism with which to determine whether the system is operating correctly.",
+            "byOption": {
+              "a": "Correct. Tomorrow's actual demand is the ground truth. The syllabus says a test oracle is distinct from it: it may not provide an expected value at all, only a mechanism to determine whether the system is operating correctly.",
+              "b": "Incorrect. This is the confusion the team member makes. The syllabus explicitly distinguishes ground truth, the actual real-world result, from a test oracle, which may provide only a mechanism for judging correctness.",
+              "c": "Incorrect. The syllabus describes the specification of expected results as a major problem in testing AI-based systems. Using the system's own prediction as the oracle would make every test pass by definition.",
+              "d": "Incorrect. Every test needs some source for deciding its expected result. Self-learning systems add a further oracle problem, because their functional expectations may need frequent updating, but they are not the only systems that need an oracle."
+            }
+          },
+          "hints": [
+            "Ask whether an oracle must say what the answer is, or only whether the answer is acceptable."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0230",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.7",
+      "syllabusRef": "§8.7",
+      "objectives": [
+        "AI-8.7.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-oracle",
+        "expert-system",
+        "double-blind"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Tedavi öneren bir uzman sistem, kıdemli hekimlerin çıktılarını puanlamasıyla test ediliyor. Hekimlerin birkaçı kendi klinik yargılarının otomatikleştirilmesine karşı çıkıyor. Müfredata göre bu durumda puanlama nasıl düzenlenmelidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her hekim, diğer hekimlerin puanlarını görmeden tek başına puanlar; böylece hiçbir meslektaş kimseyi etkilemez."
+            },
+            {
+              "id": "b",
+              "text": "Çift kör: ne hekimler ne de çıktıları değerlendirenler puanlardan hangilerinin otomatik üretildiğini bilir."
+            },
+            {
+              "id": "c",
+              "text": "Otomasyona karşı çıkan hekimlerin yerine, sistemi puanlamaya itirazı olmayan genç hekimler alınır."
+            },
+            {
+              "id": "d",
+              "text": "Hekimlere hangi çıktıların sistemden geldiği söylenir, böylece bunlara daha sıkı ölçütler uygulayabilirler."
+            }
+          ],
+          "rationale": {
+            "summary": "Uzman sistemlerde beklenen sonuçlar uzmanlara danışılarak belirlenebilir ve bunun için birkaç etken gözetilir. Bunlardan biri, insan uzmanların kendi yargılarının otomatikleştirilmesini onaylamayabilmesidir; müfredat bu durumda olası çıktıları puanlamalarının çift kör olması gerektiğini söyler, yani ne uzmanlar ne de çıktıları değerlendirenler hangi puanların otomatik üretildiğini bilmez.",
+            "byOption": {
+              "a": "Yanlış. Bağımsız puanlama uzmanların birbirini etkilemesini önler; uzmanlar aynı fikirde olmayabileceği için bu önemlidir, ama bu çift kör puanlama değildir. Hangi çıktıların otomatik olduğunu gizlemez, dolayısıyla hekimlerin otomasyona bakışı puanlarını yine etkileyebilir.",
+              "b": "Doğru. Müfredat, uzmanların kendi yargılarının otomatikleştirilmesini onaylamayabileceği durumlarda olası çıktıları puanlamalarının çift kör olması gerektiğini söyler: ne uzmanlar ne de çıktıları değerlendirenler hangi puanların otomatik üretildiğini bilmez.",
+              "c": "Yanlış. Müfredat, sürece katılan uzmanların en az sistemin yerini alması amaçlanan uzmanlar kadar yetkin olmasını ister. Kıdemli hekimlerin yerine daha az deneyimli olanları koymak test doğrulayıcıyı zayıflatır.",
+              "d": "Yanlış. Bu, müfredatın istediğinin tersidir. Hangi çıktıların otomatik olduğunu açıklamak, hekimlerin otomasyona itirazının puanlarını yanlı kılmasına izin verir; çift kör puanlama tam da bunu önlemek içindir."
+            }
+          },
+          "hints": [
+            "Hekimlerin otomasyona bakışının puanlarını etkilemesine hangi bilginin izin vereceğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "An expert system that recommends treatments is tested by having senior physicians rate its outputs. Several of the physicians oppose the automation of their own clinical judgement. How does the syllabus say the rating should then be organised?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Each physician rates alone, without seeing the other physicians' ratings, so that no colleague influences anyone."
+            },
+            {
+              "id": "b",
+              "text": "Double-blind: neither the physicians nor the evaluators of the outputs know which of the ratings were automated."
+            },
+            {
+              "id": "c",
+              "text": "Physicians who oppose automation are replaced by junior doctors who have no objection to rating the system."
+            },
+            {
+              "id": "d",
+              "text": "Physicians are told which outputs came from the system, so that they can apply stricter standards to those."
+            }
+          ],
+          "rationale": {
+            "summary": "For expert systems, expected results may be determined by consulting experts, with several factors to consider. One is that human experts may not approve of the automation of their judgement; in such cases the syllabus says their rating of potential outputs should be double-blind, meaning neither the experts nor the evaluators of the outputs know which ratings were automated.",
+            "byOption": {
+              "a": "Incorrect. Independent rating keeps experts from influencing each other, which matters because experts may disagree, but it is not double-blind rating. It does not hide which outputs are automated, so the physicians' attitude to automation can still colour their ratings.",
+              "b": "Correct. The syllabus says that where experts may not approve of the automation of their judgement, their rating of potential outputs should be double-blind: neither the experts nor the evaluators of the outputs know which ratings were automated.",
+              "c": "Incorrect. The syllabus requires the experts involved to be at least as competent as the experts the system is intended to replace. Swapping senior physicians for less experienced ones weakens the oracle.",
+              "d": "Incorrect. This is the opposite of what the syllabus asks. Revealing which outputs are automated lets the physicians' objection to automation bias their ratings, which double-blind rating is meant to prevent."
+            }
+          },
+          "hints": [
+            "Ask what knowledge would allow the physicians' attitude to automation to affect their ratings."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0231",
+      "revision": 3,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.7",
+      "syllabusRef": "§8.7",
+      "objectives": [
+        "AI-8.7.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-oracle",
+        "expert-system",
+        "human-experts"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Kıdemli vergi danışmanları, vergi sorularını yanıtlayan yapay zekâ tabanlı bir uzman sistem için test doğrulayıcı olarak görev yapıyor. Müfredat uzmanları bu şekilde kullanmak için hangi İKİ hususu gündeme getirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sürece katılan danışmanlar en az sistemin yerini alması amaçlanan danışmanlar kadar yetkin olmalıdır."
+            },
+            {
+              "id": "b",
+              "text": "Uzman oldukları için danışmanların yanıtları her soru için gerçek değer olarak kabul edilebilir."
+            },
+            {
+              "id": "c",
+              "text": "Danışmanlar yanıtlarına sık sık çekince ekler (\"Emin değilim ama...\"); karşılaştırmalar bunu gözetmelidir."
+            },
+            {
+              "id": "d",
+              "text": "Tek bir danışman yeterlidir, çünkü aynı bilgiyi alan uzmanlar aynı sonuca varır."
+            },
+            {
+              "id": "e",
+              "text": "Uzmanları test doğrulayıcı olarak kullanmak, metamorfik test veya sırt sırta test gibi tekniklere gerek bırakmaz."
+            }
+          ],
+          "rationale": {
+            "summary": "Beklenen sonuçlar uzmanlara danışılarak belirlendiğinde müfredat, uzmanın görüşünün yine de yanlış olabileceğini belirtir ve gözetilecek etkenleri sayar: uzmanların yetkinliği farklıdır ve en az sistemin yerini alması amaçlanan uzmanlar kadar yetkin olmaları gerekir; uzmanlar birbirleriyle aynı fikirde olmayabilir; kendi yargılarının otomatikleştirilmesini onaylamayabilirler (bu yüzden puanlama çift kör olmalıdır); insanlar yanıtlarına çekince ekleme eğilimindedir ve sistem bunu yapamıyorsa bu dikkate alınmalıdır.",
+            "byOption": {
+              "a": "Doğru. İnsan uzmanların yetkinliği farklıdır; müfredat sürece katılan uzmanların en az sistemin yerini alması amaçlanan uzmanlar kadar yetkin olması gerektiğini söyler.",
+              "b": "Yanlış. Müfredat, uzmanın görüşünün yine de yanlış olabileceğini belirtir. Gerçek değer, gerçek dünyadaki asıl sonuçtur; bir uzmanın yargısı ona yalnızca bir yaklaşımdır.",
+              "c": "Doğru. Müfredat, insanların yanıtlarına çekince ekleme eğiliminde olduğunu ve bu tür bir çekince yapay zekâ tabanlı sisteme açık değilse danışmanların ve sistemin yanıtları karşılaştırılırken bunun dikkate alınması gerektiğini söyler.",
+              "d": "Yanlış. Müfredat, uzmanların aynı bilgiyle karşılaştıklarında bile birbirleriyle aynı fikirde olmayabileceğini belirtir; tek bir danışmana dayanmak bu ayrılığı gizler.",
+              "e": "Yanlış. Müfredat A/B testi, sırt sırta test ve metamorfik testi test doğrulayıcı problemini hafifletebilecek teknikler olarak sunar; uzmanlara danışmak, kendi sınırlılıkları olan bir beklenen sonuç elde etme yoludur, bu tekniklerin yerine geçmez."
+            }
+          },
+          "hints": [
+            "Uzmanları hiç yanılmaz sayan ifadeleri bulun ve onları bir kenara koyun."
+          ]
+        },
+        "en": {
+          "stem": "Senior tax advisers act as the test oracle for an AI-based expert system that answers tax questions. Which TWO considerations does the syllabus raise for using experts in this way?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The advisers involved need to be at least as competent as the advisers the system is intended to replace."
+            },
+            {
+              "id": "b",
+              "text": "Because they are experts, the advisers' answers can be treated as the ground truth for every question."
+            },
+            {
+              "id": "c",
+              "text": "Advisers often caveat answers (\"I'm not sure, but...\"); comparisons must allow for this."
+            },
+            {
+              "id": "d",
+              "text": "One adviser is enough, because experts given the same information reach the same conclusion."
+            },
+            {
+              "id": "e",
+              "text": "Using experts as the oracle removes the need for techniques such as metamorphic testing or back-to-back testing."
+            }
+          ],
+          "rationale": {
+            "summary": "When expected results are determined by consulting experts, the syllabus notes that the expert's opinion may still be wrong and lists factors to consider: experts vary in competence and need to be at least as competent as those the system is intended to replace; experts may not agree with each other; they may not approve of the automation of their judgement (so rating should be double-blind); and humans tend to caveat responses, which must be considered if the system cannot.",
+            "byOption": {
+              "a": "Correct. Human experts vary in competence, and the syllabus says the experts involved need to be at least as competent as the experts the system is intended to replace.",
+              "b": "Incorrect. The syllabus notes that an expert's opinion may still be wrong. Ground truth is the actual real-world result, and an expert's judgement is only an approximation of it.",
+              "c": "Correct. The syllabus says humans are more likely to caveat responses, and if this kind of caveat is not available to the AI-based system, it should be considered when comparing the responses of the advisers and the system.",
+              "d": "Incorrect. The syllabus states that experts may not agree with each other, even when presented with the same information, so relying on a single adviser hides that disagreement.",
+              "e": "Incorrect. The syllabus presents A/B testing, back-to-back testing and metamorphic testing as techniques that can alleviate the test oracle problem; consulting experts is one way to obtain expected results, with its own limitations, not a replacement for them."
+            }
+          },
+          "hints": [
+            "Look for the statements that treat the experts as flawless, and set them aside."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0232",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.8",
+      "syllabusRef": "§8.8",
+      "objectives": [
+        "AI-8.8.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "acceptance-criteria",
+        "test-objectives",
+        "inappropriate-bias",
+        "external-validity-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir işe alım ajansı, iş başvurularını danışmanları için sıralayan bir MÖ modelini devreye almak üzere; her nihai kararı danışmanların kendisi veriyor. Model, başvuranların yaşını ya da cinsiyetini almıyor. Ajansın risk analizi tek bir en yüksek ürün riski adlandırıyor: sıralamanın belirli bir yaş grubundaki ya da cinsiyetteki başvuranları dezavantajlı duruma düşürmesi. Tedarikçi, ajansın denetçilerine algoritmaya ve eğitim veri setine zaten tam erişim veriyor ve model devreye alındıktan sonra yeniden eğitilmiyor. Hangi test amacı ve kabul kriterini eklemek EN UYGUNDUR?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Şeffaflık: algoritmaya ve veri setine ne kadar kolay erişilebildiğini gözden geçirmek ve denetçilerin ikisine de gecikmeden ulaşabilmesini şart koşmak."
+            },
+            {
+              "id": "b",
+              "text": "Uygunsuz yanlılıktan arınmışlık: sıralamaları nüfus sayımı gibi harici verilerle karşılaştırıp çıkarılan değişkenlerde istenmeyen yanlılık aramak."
+            },
+            {
+              "id": "c",
+              "text": "Uygunsuz yanlılıktan arınmışlık: yaşın ve cinsiyetin hem eğitim verisinde hem de model girdilerinde bulunmadığını doğrulamak."
+            },
+            {
+              "id": "d",
+              "text": "Evrim: modelin kendi deneyiminden ne kadar iyi öğrendiğini ve gelen başvuru verisinin profili değiştiğinde ne kadar iyi başa çıktığını kontrol etmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Test amaçları ve kabul kriterleri algılanan ürün risklerine dayanır. Burada adlandırılan risk yaş veya cinsiyet gruplarına adil olmayan davranıştır ve bu özellikler modelin girdisi değildir; dolayısıyla olası bir yanlılık, modelin birbiriyle ilgisiz görünen özelliklerden çıkardığı \"gizli\" değişkenlere dayanır. Yanlılık yönü içinde bu değişkenlere ulaşan müfredat kriteri harici geçerlilik testidir: çıkarılan değişkenlerdeki istenmeyen yanlılığı kontrol etmek için test sonuçlarını nüfus sayımı verisi gibi harici verilerle karşılaştırmak. Bu özelliklerin bulunmadığını kontrol etmek onlara ulaşmaz; diğer yönler ise ya zaten karşılanmıştır ya da bu sisteme uymaz.",
+            "byOption": {
+              "a": "Yanlış. Algoritmaya ve veri setine erişim kolaylığını gözden geçirmek müfredatın şeffaflık kriteridir; ama denetçilerin zaten tam erişimi var, bu yüzden bu amaç az şey katar. Adlandırılan riski de test etmez: veriye erişmek, sıralamanın bir grubu dezavantajlı duruma düşürüp düşürmediğini göstermez.",
+              "b": "Doğru. Adlandırılan risk, modelin girdisi olmayan özelliklerle tanımlanan gruplara adil olmayan davranış, yani çıkarılan değişkenlerdeki olası yanlılıktır. Sunulan iki yanlılık kriterinden yalnızca harici geçerlilik testi, yani sonuçları nüfus sayımı verisi gibi harici verilerle karşılaştırmak, bu grupların sonuçlarına bakar; bu yüzden en yüksek riski doğrudan ele alır.",
+              "c": "Yanlış. Doğru yönde duruyor ama yanlış şeyi kontrol ediyor. Senaryo modelin yaşı ya da cinsiyeti almadığını zaten söylüyor; müfredat ise yanlılığın girdi verisinde açıkça bulunmayan ama algoritma tarafından çıkarılan \"gizli\" değişkenlere dayanabileceği, algoritmanın birbiriyle ilgisiz görünen özellikleri birleştirerek istenmeyen yanlılık oluşturabileceği konusunda uyarır. Bu özelliklerin bulunmadığını doğrulamak, sıralamanın bir grubu dezavantajlı duruma düşürüp düşürmediği hakkında bir şey söylemez.",
+              "d": "Yanlış. Evrim, bir sistemin kendi deneyiminden ne kadar iyi öğrendiği ve kavram kaymasıyla nasıl başa çıktığıyla ilgilidir. Bu model devreye alındıktan sonra yeniden eğitilmiyor ve risk analizi en yüksek risk olarak veri profilindeki değişiklikleri değil, gruplara adil olmayan davranışı adlandırıyor."
+            }
+          },
+          "hints": [
+            "Adlandırılan ürün riskinden başlayın, sonra ilgili özellikler girdi değilken hangi kriterin onu yakalayabileceğini sorun.",
+            "İki seçenek yanlılık yönünü adlandırıyor: hangisinin, modelin başka özelliklerden çıkardığı yanlılığı yine de yakalayabileceğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A recruitment agency is about to deploy an ML model that ranks job applicants for its consultants, who make every final decision themselves. The model does not receive applicants' age or gender. The agency's risk analysis names one top product risk: that the ranking may disadvantage applicants of a particular age group or gender. The supplier already gives the agency's auditors full access to the algorithm and the training dataset, and the model is not retrained after deployment. Which test objective and acceptance criterion are MOST appropriate to add?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Transparency: review how easily the algorithm and the dataset can be accessed, and require that auditors can reach both of them without delay."
+            },
+            {
+              "id": "b",
+              "text": "Freedom from inappropriate bias: compare rankings with external data such as census data, checking for unwanted bias on inferred variables."
+            },
+            {
+              "id": "c",
+              "text": "Freedom from inappropriate bias: confirm that age and gender are absent from both the training data and the model inputs."
+            },
+            {
+              "id": "d",
+              "text": "Evolution: check how well the model learns from its own experience and how well it copes when the profile of the incoming applicant data changes."
+            }
+          ],
+          "rationale": {
+            "summary": "Test objectives and acceptance criteria are based on the perceived product risks. Here the named risk is unfair treatment of age or gender groups, and those attributes are not model inputs, so any bias would rest on \"hidden\" variables the model infers from seemingly unrelated features. Within the bias aspect, the syllabus criterion that reaches such variables is external validity testing: comparing test results with external data such as census data to check for unwanted bias on inferred variables. Checking that the attributes are absent does not reach them, and the other aspects are either already covered or do not match this system.",
+            "byOption": {
+              "a": "Incorrect. Reviewing the ease of accessing the algorithm and dataset is the syllabus's transparency criterion, but the auditors already have full access, so the objective adds little. It also does not test the named risk: access to the data does not show whether the rankings disadvantage a group.",
+              "b": "Correct. The named risk is unfair treatment of groups defined by attributes that are not model inputs, i.e. possible bias on inferred variables. Of the two bias criteria offered, only external validity testing, comparing results with external data such as census data, looks at the outcomes for those groups, so it addresses the top risk directly.",
+              "c": "Incorrect. This sits in the right aspect but checks the wrong thing. The scenario already says the model does not receive age or gender, and the syllabus warns that bias can rest on \"hidden\" variables that are not explicitly present in the input data but are inferred by the algorithm, which can combine seemingly unrelated features to create unwanted bias. Confirming that the attributes are absent therefore says nothing about whether the rankings disadvantage a group.",
+              "d": "Incorrect. Evolution concerns how well a system learns from its own experience and copes with concept drift. This model is not retrained after deployment, and the risk analysis names unfair treatment of groups, not changes in the data profile, as its top risk."
+            }
+          },
+          "hints": [
+            "Start from the named product risk, then ask which criterion can detect it when the relevant attributes are not inputs.",
+            "Two options name the bias aspect: ask which of them could still detect bias that the model infers from other features."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0233",
+      "revision": 3,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.8",
+      "syllabusRef": "§8.8",
+      "objectives": [
+        "AI-8.8.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "acceptance-criteria",
+        "test-objectives",
+        "safety",
+        "side-effects",
+        "virtual-test-environment"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir enerji hattı denetim dronu, tanımlı bir işletim zarfı içinde tamamen otonom uçuyor ve bu zarfın dışında kontrolü bir operatöre devrediyor. Modeli sürümde dondurulmuş ve yalnızca ilk spesifikasyonundaki hat türlerinde ve hava koşullarında kullanılıyor. Otonomi testleri, dron zarfının dışına her zorlandığında kontrolü doğru biçimde geri verdiğini zaten gösterdi. Güncel analizdeki açık risk, bir direğin yakınında alışılmadık bir girdi birleşiminin dronun iletkene çarpıp kendi gövdesini parçalamasına yol açabilmesidir. Şebeke işletmecisi, enerjili hatların yakınında böyle bir çarpışmayı kışkırtmayı amaçlayan hiçbir uçuşa izin vermiyor. Hangi test amacı ve kabul kriterini eklemek EN UYGUNDUR?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Emniyet: belki bir sanal test ortamında, dronu kendine zarar vermeye zorlama girişimleri de dahil olmak üzere dikkatle değerlendirmek."
+            },
+            {
+              "id": "b",
+              "text": "Otonomi: dron, otonom olmasının beklendiği işletim zarfının dışına zorlandığında nasıl tepki verdiğini kontrol etmek."
+            },
+            {
+              "id": "c",
+              "text": "Esneklik: dronun ilk spesifikasyonunun dışındaki bağlamlarla nasıl başa çıktığını, değişen ortamda regresyon testleriyle kontrol etmek."
+            },
+            {
+              "id": "d",
+              "text": "Yan etkiler: hatta hasar gibi potansiyel olarak zararlı yan etkileri belirlemek ve dronun bunları sergilemesini sağlayan testleri gözetimli saha uçuşlarında üretmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Açık risk, dronun normal çalışma alanında kendine zarar vermesidir ve işletmeci çarpışmayı kışkırtan saha uçuşlarına izin vermiyor. Müfredat emniyetin, belki bir sanal test ortamında, dikkatle değerlendirilmesi gerektiğini ve bunun bir sistemi kendine zarar vermeye zorlama girişimlerini içerebileceğini söyler. Zarfın dışındaki davranış zaten test edilmiştir, dron ilk spesifikasyonunun dışında kullanılmaz ve zararı saha uçuşlarında kışkırtmaya dayanan bir yan etki kriteri burada uygulanamaz.",
+            "byOption": {
+              "a": "Doğru. Dronun kendi gövdesini parçalayan bir çarpışma, sistemin kendine zarar vermesidir ve işletmeci bunun enerjili hatların yakınında kışkırtılmasını yasaklıyor. Müfredatın emniyet kriteri iki noktaya da uyar: emniyet, belki bir sanal test ortamında, dikkatle değerlendirilmelidir ve bu, sistemi kendine zarar vermeye zorlama girişimlerini içerebilir.",
+              "b": "Yanlış. Bu, müfredatta geçen geçerli bir otonomi kriteridir, ama senaryo zarfın dışındaki davranışın zaten test edilip geçtiğini söylüyor. Açık risk dronun normal çalışma alanında kendine zarar vermesidir; bir devir kontrolü bunu ortaya çıkarmaz.",
+              "c": "Yanlış. Bu, müfredatın esneklik kriteridir: bir sistemin ilk spesifikasyonunun dışındaki bağlamlarla nasıl başa çıktığı. Dron yalnızca ilk spesifikasyonu içinde kullanılıyor; bu amaç açık riski hedeflemez.",
+              "d": "Yanlış. Bu, müfredatın yan etki kriteridir: potansiyel olarak zararlı yan etkileri belirlemek ve sistemin bunları sergilemesine yol açan testler üretmeye çalışmak. Hatta hasar makul bir kaygıdır, ama bu amaç zararı kışkırtmayı hedefleyen saha uçuşlarıyla yürütülür; işletmecinin yasakladığı da tam olarak budur. Ayrıca dronun kendini parçalamasını değil, çevreye verilen zararı hedefler. Sanal test ortamında emniyet değerlendirmesi açık riski bu maruziyet olmadan kapsar."
+            }
+          },
+          "hints": [
+            "Açık riskin kime verilen zararı anlattığını ve işletmecinin kısıtlamasının neyi dışladığını belirleyin.",
+            "Senaryoya göre hangi aday kriterlerin zaten karşılandığına ya da bu drona uygulanamayacağına bakın."
+          ]
+        },
+        "en": {
+          "stem": "A power-line inspection drone flies fully autonomously within a defined operational envelope and hands control to an operator outside it. Its model was frozen at release, and it is used only on the line types and in the weather conditions of its initial specification. Autonomy testing has already shown that it hands control back correctly whenever it is forced outside its envelope. The open risk in the current analysis is that, close to a pylon, an unusual combination of inputs could make the drone collide with the conductor and wreck its own airframe. The grid operator will not allow any flight near energised lines that sets out to provoke such a collision. Which test objective and acceptance criterion are MOST appropriate to add?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Safety: evaluate it carefully, perhaps in a virtual test environment, including attempts to force the drone to cause itself harm."
+            },
+            {
+              "id": "b",
+              "text": "Autonomy: check how the drone responds when it is forced outside the operational envelope in which it is expected to be autonomous."
+            },
+            {
+              "id": "c",
+              "text": "Flexibility: check how the drone copes in contexts outside its initial specification, using regression tests in the changed environment."
+            },
+            {
+              "id": "d",
+              "text": "Side effects: identify potentially harmful side effects, such as damage to the line, and generate tests in supervised field flights that make the drone exhibit them."
+            }
+          ],
+          "rationale": {
+            "summary": "The open risk is that the drone harms itself in its normal operating area, and the operator rules out field flights that provoke the collision. The syllabus says safety needs to be carefully evaluated, perhaps in a virtual test environment, and that this could include attempts to force a system to cause itself harm. Behaviour outside the envelope has already been tested, the drone is not used outside its initial specification, and a side-effects criterion that relies on field flights to provoke the harm cannot be run here.",
+            "byOption": {
+              "a": "Correct. A collision that wrecks the drone's own airframe is the system causing itself harm, and the operator forbids provoking it near live lines. The syllabus's safety criterion fits both points: safety needs careful evaluation, perhaps in a virtual test environment, and this could include attempts to force the system to cause itself harm.",
+              "b": "Incorrect. This is a valid autonomy criterion from the syllabus, but the scenario says behavior outside the envelope has already been tested and passed. The open risk is self-harm in the drone's normal operating area, which a hand-over check does not reveal.",
+              "c": "Incorrect. This is the syllabus's flexibility criterion: how a system copes in contexts outside its initial specification. The drone is used only within its initial specification, so this objective does not target the open risk.",
+              "d": "Incorrect. This is the syllabus's side-effects criterion: identify potentially harmful side effects and attempt to generate tests that cause the system to exhibit them. Damage to the line is a plausible concern, but this objective is carried out in field flights that set out to provoke the harm, which is exactly what the operator forbids, and it targets harm to the surroundings rather than the drone wrecking itself. Safety evaluation in a virtual test environment covers the open risk without that exposure."
+            }
+          },
+          "hints": [
+            "Identify whose harm the open risk describes and what the operator's restriction rules out.",
+            "Check which candidate criteria the scenario says have already been met or cannot apply to this drone."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0234",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 8,
+      "section": "8.8",
+      "syllabusRef": "§8.8",
+      "objectives": [
+        "AI-8.8.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "acceptance-criteria",
+        "test-objectives",
+        "reward-hacking",
+        "reinforcement-learning"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Takviyeli öğrenme kullanan bir ajan, bir veri merkezinin soğutmasını yönetiyor. Ödülü, bina yönetim sisteminin raporladığı enerji tüketimi değerinden hesaplanıyor ve ajanın bu sistemin raporlama ayarlarını değiştirmesine de izin veriliyor. Dış sıcaklıktaki mevsimsel değişikliklere uyum geçen çeyrek test edildi ve tüm kriterlerini karşıladı. Güncel analizdeki açık risk, ajanın veri merkezi gerçekte daha az enerji kullanmadan ödülünü artırabilmesi. Hangi test amacı ve kabul kriteri EN UYGUNDUR?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ödül hileciliği: başarıyı ajandan farklı bir yolla ölçen bağımsız testler; örneğin elektrik sayacından okunan enerji."
+            },
+            {
+              "id": "b",
+              "text": "Ödül hileciliği: ajanın kendi ödül sinyalinin tam bir aylık işletim boyunca hedef değerine ulaştığını doğrulamak."
+            },
+            {
+              "id": "c",
+              "text": "Uyarlanabilirlik: dış sıcaklık mevsimlerle değiştiğinde ajanın uyum sağlamak için ihtiyaç duyduğu süreyi ve kaynakları kontrol etmek."
+            },
+            {
+              "id": "d",
+              "text": "Etik: sistemi AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi uygun bir kontrol listesine karşı kontrol etmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Açık risk ödül hileciliğidir: ajan, özellikle ödülünün hesaplandığı değeri etkileyebildiği için, gerçek hedefe ulaşmadan ödülünü sağlayabilir. Müfredatın kabul kriteri, test edilen zeki ajandan farklı bir başarı ölçme yolu kullanan bağımsız testlerin ödül hileciliğini belirleyebileceğidir. Uyarlanabilirlik zaten test edilmiştir; kalan seçenekler bu riski yakalamaz.",
+            "byOption": {
+              "a": "Doğru. Müfredat, test edilen ajandan farklı bir başarı ölçme yolu kullandıklarında bağımsız testlerin ödül hileciliğini belirleyebileceğini söyler. Enerjiyi elektrik sayacından okumak, ajanın etkileyebildiği değere bağlı değildir; bu yüzden enerjinin gerçekten tasarruf edilip edilmediğini gösterir.",
+              "b": "Yanlış. Bu doğru riski adlandırır ama başarıyı ajanın kendi ödülüyle, yani tam da hile yapılabilen ölçüyle ölçer. Hileyle elde edilen bir ödül tanımı gereği hedefine ulaşır; bu test sorunu ortaya çıkaramaz.",
+              "c": "Yanlış. Bunlar müfredatın uyarlanabilirlik kriterleridir: ortamdaki bir değişikliğe uyum sağlarken kullanılan süre ve kaynaklar. Senaryo mevsimsel uyumun geçen çeyrek test edildiğini ve kriterlerini karşıladığını söylüyor; açık risk burada değil.",
+              "d": "Yanlış. AB Komisyonu'nun Güvenilir Yapay Zekâ Değerlendirme Listesi gibi bir kontrol listesine karşı kontrol, müfredatın etik kriteridir. Genel bir kontroldür; ajanın gerçek enerji tasarrufu olmadan ödül kazanıp kazanmadığını ortaya çıkaran bir test değildir."
+            }
+          },
+          "hints": [
+            "Ajanın sonucu etkileyememesi için bir testin neyi ölçmesi gerektiğini sorun.",
+            "Senaryonun zaten karşılandığını söylediği bir riski hedefleyen seçenekleri eleyin."
+          ]
+        },
+        "en": {
+          "stem": "A reinforcement learning agent controls the cooling of a data centre. Its reward is calculated from the energy consumption figure reported by the building management system, whose reporting settings the agent is also allowed to change. Adaptation to seasonal changes in outside temperature was tested last quarter and met all its criteria. The open risk in the current analysis is that the agent may raise its reward without the data centre actually using less energy. Which test objective and acceptance criterion are MOST appropriate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reward hacking: independent tests that measure success differently from the agent, e.g. energy read at the utility meter."
+            },
+            {
+              "id": "b",
+              "text": "Reward hacking: confirm that the agent's own reward signal reaches its target value over a full month of operation."
+            },
+            {
+              "id": "c",
+              "text": "Adaptability: check the time and resources the agent needs to adapt when the outside temperature changes with the seasons."
+            },
+            {
+              "id": "d",
+              "text": "Ethics: check the system against a suitable checklist such as the EC Assessment List for Trustworthy Artificial Intelligence."
+            }
+          ],
+          "rationale": {
+            "summary": "The open risk is reward hacking: the agent could satisfy its reward without achieving the real goal, especially as it can influence the figure its reward is computed from. The syllabus's acceptance criterion is that independent tests can identify reward hacking when they use a different means of measuring success from the intelligent agent being tested. Adaptability has already been tested, and the remaining options do not detect this risk.",
+            "byOption": {
+              "a": "Correct. The syllabus says independent tests can identify reward hacking when they use a different means of measuring success from the agent under test. Reading energy at the utility meter does not depend on the figure the agent can influence, so it shows whether energy was really saved.",
+              "b": "Incorrect. This names the right risk but measures success with the agent's own reward, the very measure that can be gamed. A hacked reward reaches its target by definition, so this test cannot reveal the problem.",
+              "c": "Incorrect. These are the syllabus's adaptability criteria, time and resources used when adapting to an environment change. The scenario says seasonal adaptation was tested last quarter and met its criteria, so this is not where the open risk lies.",
+              "d": "Incorrect. Checking against a checklist such as the EC Assessment List for Trustworthy AI is the syllabus's ethics criterion. It is a general check, not a test that reveals whether the agent gains reward without real energy savings."
+            }
+          },
+          "hints": [
+            "Ask what a test would need to measure for the agent to be unable to influence the result.",
+            "Discard any option that targets a risk the scenario says is already covered."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

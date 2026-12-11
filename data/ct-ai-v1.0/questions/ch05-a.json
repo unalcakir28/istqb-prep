@@ -1,0 +1,1547 @@
+{
+  "chunk": "ch05-a",
+  "chapter": 5,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0121",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.1",
+      "syllabusRef": "§5.1",
+      "objectives": [
+        "AI-5.1.1"
+      ],
+      "kLevel": "K3",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 2,
+      "tags": [
+        "confusion-matrix",
+        "precision",
+        "recall"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir dolandırıcılık tespit modeli, 40'ı gerçekte dolandırıcılık olan 1.000 kart işlemi üzerinde test ediliyor. Model 50 işlemi dolandırıcılık olarak işaretliyor ve işaretlenen bu işlemlerden 30'u gerçekte dolandırıcılık. Pozitif sınıf dolandırıcılıktır. Modelin hassasiyeti ve hatırlaması nedir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hassasiyet %75, hatırlama %60"
+            },
+            {
+              "id": "b",
+              "text": "Hassasiyet %60, hatırlama %75"
+            },
+            {
+              "id": "c",
+              "text": "Hassasiyet %97, hatırlama %75"
+            },
+            {
+              "id": "d",
+              "text": "Hassasiyet %60, hatırlama %97,9"
+            }
+          ],
+          "rationale": {
+            "summary": "Tanımdan: TP = 30 (işaretlenen ve dolandırıcılık olan), FP = 50 - 30 = 20 (işaretlenen ama meşru olan), FN = 40 - 30 = 10 (dolandırıcılık olup işaretlenmeyen) ve TN = 1.000 - 30 - 20 - 10 = 940. Hassasiyet = TP / (TP + FP) = 30 / 50 = %60; hatırlama = TP / (TP + FN) = 30 / 40 = %75.",
+            "byOption": {
+              "a": "Yanlış. İki değer yer değiştirmiş. %75, gerçekte dolandırıcılık olan işlemlerin ne kadarının bulunduğunu gösteren TP / (TP + FN) oranıdır, yani hatırlamadır; %60 ise işaretlenen işlemlerin ne kadarının dolandırıcılık olduğunu gösteren TP / (TP + FP) oranıdır, yani hassasiyettir. Yanlış toplama bölmek FP ile FN'yi yer değiştirir.",
+              "b": "Doğru. Hassasiyet 30 doğru pozitifi modelin işaretlediği 50 işlemin tamamına böler (%60); hatırlama ise onları gerçekte dolandırıcılık olan 40 işlemin tamamına böler (%75).",
+              "c": "Yanlış. %97, (TP + TN) / toplam = (30 + 940) / 1.000 değeridir; bu doğruluktur, yani tüm sınıflandırmalar içinde doğru olanların payı. Hassasiyet yalnızca pozitif tahmin edilen işlemlere bakar ve işaretlenen 50 işlemin yalnızca 30'u dolandırıcılıktır.",
+              "d": "Yanlış. %97,9, TN / (TN + FP) = 940 / 960 değeridir: gerçekte meşru olan işlemlerin işaretlenmeden bırakılan payı, yani 1 - FPR. Negatifleri anlatır; hatırlama ise gerçekte pozitif olan vakaların ne kadarının bulunduğunu gösterir, 40'tan 30'u."
+            }
+          },
+          "hints": [
+            "Her metrik için paydayı hangi işlem grubunun oluşturduğunu sorun: modelin işaretlediği her şey mi, yoksa gerçekte dolandırıcılık olan her şey mi?"
+          ]
+        },
+        "en": {
+          "stem": "A fraud detection model is tested on 1,000 card transactions, 40 of which are actually fraudulent. The model flags 50 transactions as fraudulent, and 30 of those flagged transactions are actually fraudulent. Fraudulent is the positive class. What are the model's precision and recall?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Precision 75%, recall 60%"
+            },
+            {
+              "id": "b",
+              "text": "Precision 60%, recall 75%"
+            },
+            {
+              "id": "c",
+              "text": "Precision 97%, recall 75%"
+            },
+            {
+              "id": "d",
+              "text": "Precision 60%, recall 97.9%"
+            }
+          ],
+          "rationale": {
+            "summary": "From the description: TP = 30 (flagged and fraudulent), FP = 50 - 30 = 20 (flagged but legitimate), FN = 40 - 30 = 10 (fraudulent but not flagged) and TN = 1,000 - 30 - 20 - 10 = 940. Precision = TP / (TP + FP) = 30 / 50 = 60%; recall = TP / (TP + FN) = 30 / 40 = 75%.",
+            "byOption": {
+              "a": "Incorrect. The two values are swapped. 75% is TP / (TP + FN), the share of actually fraudulent transactions that were found, which is recall; 60% is TP / (TP + FP), the share of flagged transactions that are fraudulent, which is precision. Dividing by the wrong total swaps FP and FN.",
+              "b": "Correct. Precision divides the 30 true positives by all 50 transactions the model flagged (60%); recall divides them by all 40 transactions that are actually fraudulent (75%).",
+              "c": "Incorrect. 97% is (TP + TN) / total = (30 + 940) / 1,000, which is accuracy: the share of all classifications that are correct. Precision looks only at the transactions predicted positive, and only 30 of the 50 flagged ones are fraudulent.",
+              "d": "Incorrect. 97.9% is TN / (TN + FP) = 940 / 960, the share of actually legitimate transactions that were left unflagged, that is 1 - FPR. It describes the negatives; recall describes how many actual positives were found, 30 of 40."
+            }
+          },
+          "hints": [
+            "For each metric, ask which group of transactions forms the denominator: everything the model flagged, or everything that is actually fraudulent."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0122",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.1",
+      "syllabusRef": "§5.1",
+      "objectives": [
+        "AI-5.1.1"
+      ],
+      "kLevel": "K3",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "confusion-matrix",
+        "f1-score"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test uzmanı, bir görüntü sınıflandırıcısının 200 test görüntüsündeki sonuçlarını, satırlarında gerçek sınıfın, sütunlarında tahmin edilen sınıfın yer aldığı bir matris olarak alıyor. Gerçek sınıfı pozitif olan satır: 45 pozitif tahmin, 45 negatif tahmin. Gerçek sınıfı negatif olan satır: 15 pozitif tahmin, 95 negatif tahmin. Modelin F1 skoru nedir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "0,70"
+            },
+            {
+              "id": "b",
+              "text": "0,625"
+            },
+            {
+              "id": "c",
+              "text": "0,60"
+            },
+            {
+              "id": "d",
+              "text": "0,30"
+            }
+          ],
+          "rationale": {
+            "summary": "Eksenler okunduğunda: TP = 45, FN = 45, FP = 15, TN = 95. Hassasiyet = 45 / (45 + 15) = 0,75 ve hatırlama = 45 / (45 + 45) = 0,50. F1 = 2 x (0,75 x 0,50) / (0,75 + 0,50) = 0,75 / 1,25 = 0,60.",
+            "byOption": {
+              "a": "Yanlış. 0,70, (TP + TN) / toplam = (45 + 95) / 200 değeridir; bu doğruluktur. F1 skoru doğru negatifleri hiç kullanmaz; hassasiyet ile hatırlamayı birleştirir.",
+              "b": "Yanlış. 0,625, hassasiyet (0,75) ile hatırlamanın (0,50) basit (aritmetik) ortalamasıdır. F1 skoru ise ikisinin harmonik ortalamasıdır; küçük olana doğru çekildiği için 0,60 çıkar.",
+              "c": "Doğru. Hassasiyet 0,75 ve hatırlama 0,50 iken harmonik ortalama 2 x 0,375 / 1,25 = 0,60'tır.",
+              "d": "Yanlış. 0,30, (hassasiyet x hatırlama) / (hassasiyet + hatırlama) = 0,375 / 1,25 değeridir; formülün 2 çarpanı unutulmuştur. F1 skoru bu çarpımı ikiyle çarpar ve 0,60 verir."
+            }
+          },
+          "hints": [
+            "Herhangi bir sayıyı almadan önce satır ve sütun etiketlerini okuyun, hassasiyet ile hatırlamayı bulun, sonra F1 skorunun hangi tür ortalama olduğunu kontrol edin."
+          ]
+        },
+        "en": {
+          "stem": "A tester receives the results of an image classifier on 200 test images as a matrix whose rows give the actual class and whose columns give the predicted class. Row for actual positive: 45 predicted positive, 45 predicted negative. Row for actual negative: 15 predicted positive, 95 predicted negative. What is the model's F1-score?",
+          "options": [
+            {
+              "id": "a",
+              "text": "0.70"
+            },
+            {
+              "id": "b",
+              "text": "0.625"
+            },
+            {
+              "id": "c",
+              "text": "0.60"
+            },
+            {
+              "id": "d",
+              "text": "0.30"
+            }
+          ],
+          "rationale": {
+            "summary": "Reading the axes: TP = 45, FN = 45, FP = 15, TN = 95. Precision = 45 / (45 + 15) = 0.75 and recall = 45 / (45 + 45) = 0.50. F1 = 2 x (0.75 x 0.50) / (0.75 + 0.50) = 0.75 / 1.25 = 0.60.",
+            "byOption": {
+              "a": "Incorrect. 0.70 is (TP + TN) / total = (45 + 95) / 200, which is accuracy. The F1-score does not use the true negatives at all; it combines precision and recall.",
+              "b": "Incorrect. 0.625 is the simple (arithmetic) average of precision 0.75 and recall 0.50. The F1-score is their harmonic mean, which is pulled toward the smaller value, so it comes out at 0.60.",
+              "c": "Correct. With precision 0.75 and recall 0.50, the harmonic mean is 2 x 0.375 / 1.25 = 0.60.",
+              "d": "Incorrect. 0.30 is (precision x recall) / (precision + recall) = 0.375 / 1.25, the formula without its factor of 2. The F1-score doubles that product, giving 0.60."
+            }
+          },
+          "hints": [
+            "Read the row and column labels before taking any number, work out precision and recall, and then check which kind of mean the F1-score is."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0123",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.1",
+      "syllabusRef": "§5.1",
+      "objectives": [
+        "AI-5.1.1"
+      ],
+      "kLevel": "K3",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 2,
+      "tags": [
+        "confusion-matrix",
+        "accuracy",
+        "precision",
+        "recall"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir tarama modeli, 20'si gerçekte hastalığa sahip (pozitif sınıf) 500 kişi üzerinde test ediliyor. Model bu 20 kişiden 18'ini işaretliyor; ayrıca hastalığı olmayan 80 kişiyi de işaretliyor. Bu sonuçlardan hesaplanan aşağıdaki değerlerden hangisi doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Doğruluk tam olarak %80'dir"
+            },
+            {
+              "id": "b",
+              "text": "Hassasiyet yaklaşık %18,4'tür"
+            },
+            {
+              "id": "c",
+              "text": "Hatırlama yaklaşık %18,4'tür"
+            },
+            {
+              "id": "d",
+              "text": "F1 skorunun değeri yaklaşık 0,54'tür"
+            }
+          ],
+          "rationale": {
+            "summary": "Dört hücre şöyledir: TP = 18, FN = 20 - 18 = 2, FP = 80 ve TN = 500 - 20 - 80 = 400. Hassasiyet = 18 / (18 + 80) = %18,4, hatırlama = 18 / 20 = %90, doğruluk = (18 + 400) / 500 = %83,6 ve F1 = 2 x (0,184 x 0,90) / (0,184 + 0,90) = 0,31. Model pozitiflerin neredeyse hepsini bulur, ama pozitif tahminlerinin çoğu yanlıştır.",
+            "byOption": {
+              "a": "Yanlış. %80, 400 / 500 değeridir: yalnızca doğru negatiflerin tüm vakalara bölümü. Doğruluk, doğru pozitifler dahil her doğru sınıflandırmayı sayar: (18 + 400) / 500 = %83,6.",
+              "b": "Doğru. Hassasiyet, doğru pozitifleri modelin işaretlediği her şeye böler: 18 / (18 + 80) = 18 / 98, yaklaşık %18,4. İşaretlemelerin beşte birinden azı gerçek bir vakadır.",
+              "c": "Yanlış. 18 / 98, hassasiyet formülüdür: TP / (TP + FP). Hatırlama ise gerçekte hastalığa sahip olan kişilere böler: TP / (TP + FN) = 18 / 20 = %90.",
+              "d": "Yanlış. 0,54, hassasiyet (yaklaşık 0,18) ile hatırlamanın (0,90) basit ortalamasıdır. F1 skoru ise ikisinin harmonik ortalamasıdır; küçük olana doğru çekilir ve yaklaşık 0,31 çıkar."
+            }
+          },
+          "hints": [
+            "Önce dört hücrenin hepsini bulun: hastalığı olmayan kaç kişi var ve bunların kaçı işaretlenmeden bırakıldı?"
+          ]
+        },
+        "en": {
+          "stem": "A screening model is tested on 500 people, 20 of whom actually have the condition (the positive class). It flags 18 of those 20 people, and it also flags 80 people who do not have the condition. Which of the following values calculated from these results is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Accuracy is exactly 80%"
+            },
+            {
+              "id": "b",
+              "text": "Precision is about 18.4%"
+            },
+            {
+              "id": "c",
+              "text": "Recall is about 18.4%"
+            },
+            {
+              "id": "d",
+              "text": "The F1-score is about 0.54"
+            }
+          ],
+          "rationale": {
+            "summary": "The four cells are TP = 18, FN = 20 - 18 = 2, FP = 80 and TN = 500 - 20 - 80 = 400. Precision = 18 / (18 + 80) = 18.4%, recall = 18 / 20 = 90%, accuracy = (18 + 400) / 500 = 83.6% and F1 = 2 x (0.184 x 0.90) / (0.184 + 0.90) = 0.31. The model finds almost every positive, but most of its positive predictions are wrong.",
+            "byOption": {
+              "a": "Incorrect. 80% is 400 / 500, the true negatives alone divided by all cases. Accuracy counts every correct classification, the true positives included: (18 + 400) / 500 = 83.6%.",
+              "b": "Correct. Precision divides the true positives by everything the model flagged: 18 / (18 + 80) = 18 / 98, about 18.4%. Fewer than one flag in five is an actual case.",
+              "c": "Incorrect. 18 / 98 is the precision formula, TP / (TP + FP). Recall divides by the people who actually have the condition, TP / (TP + FN) = 18 / 20 = 90%.",
+              "d": "Incorrect. 0.54 is the simple average of precision (about 0.18) and recall (0.90). The F1-score is their harmonic mean, which is pulled toward the smaller value and comes out at about 0.31."
+            }
+          },
+          "hints": [
+            "Derive all four cells first: how many people do not have the condition, and how many of them were left unflagged?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0124",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.2",
+      "syllabusRef": "§5.2",
+      "objectives": [
+        "AI-5.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "classification",
+        "regression",
+        "clustering",
+        "metrics"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir perakendecinin üç MÖ modeli var: her ödemeyi onaylandı ya da reddedildi olarak etiketleyen bir sınıflandırıcı, gelecek ayın satışlarını avro olarak tahmin eden bir regresyon modeli ve müşterileri hiçbir etiket olmadan segmentlere ayıran bir kümeleme modeli. Hangi MÖ fonksiyonel performans metrikleri seçimi üç modelin hepsine uyar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sınıflandırıcı: AUC; satış modeli: MSE; müşteri segmentleri: siluet katsayısı"
+            },
+            {
+              "id": "b",
+              "text": "Sınıflandırıcı: R-kare; satış modeli: AUC; müşteri segmentleri: siluet katsayısı"
+            },
+            {
+              "id": "c",
+              "text": "Sınıflandırıcı: AUC; satış modeli: siluet katsayısı; müşteri segmentleri: MSE"
+            },
+            {
+              "id": "d",
+              "text": "Sınıflandırıcı: siluet katsayısı; satış modeli: MSE; müşteri segmentleri: hassasiyet"
+            }
+          ],
+          "rationale": {
+            "summary": "Metrikler, çıktılar farklı olduğu için ayrışır. Sınıflandırıcı sınıf atar; bu yüzden tahminleri gerçek sınıflarla karşılaştırılır (karışıklık matrisi metrikleri, ROC eğrisi ve AUC). Regresyon modeli sayı tahmin eder; bu yüzden MSE ve R-kare, regresyon çizgisinin gerçek veri noktalarına ne kadar iyi oturduğunu gösterir. Kümelemenin etiketi yoktur; bu yüzden küme içi metrikler, kümeler arası metrikler ve siluet katsayısı kümelerin içindeki ve arasındaki mesafeleri anlatır.",
+            "byOption": {
+              "a": "Doğru. AUC bir denetimli sınıflandırma metriği, MSE bir denetimli regresyon metriği, siluet katsayısı ise bir denetimsiz kümeleme metriğidir.",
+              "b": "Yanlış. İlk ikisi yer değiştirmiş. Belirlilik katsayısı olan R-kare, bir regresyon modelinin bağımlı değişkenlere ne kadar iyi uyduğunu ölçer; AUC ise bir sınıflandırıcının sınıfları ne kadar iyi ayırt ettiğini ölçer. Hiçbiri diğerinin modeline uymaz.",
+              "c": "Yanlış. Son ikisi yer değiştirmiş. Siluet katsayısı kümelerin içindeki ve arasındaki ortalama mesafelere dayanır, dolayısıyla tahmin edilen satış rakamları hakkında bir şey söylemez; MSE ise tahminleri karşılaştırmak için gerçek değerlere ihtiyaç duyar ve etiketsiz bir gruplamada bunlar yoktur.",
+              "d": "Yanlış. Siluet katsayısı bir kümeleme metriğidir ve onay ya da ret kararlarını değerlendirmez; hassasiyet ise karşılaştırma için gerçek sınıflara ihtiyaç duyan karışıklık matrisinden gelir ve etiketsiz müşteri segmentlerinde gerçek sınıf yoktur."
+            }
+          },
+          "hints": [
+            "Her model için hangi tür çıktı ürettiğini ve bu çıktıyla karşılaştırılacak gerçek etiketlerin ya da değerlerin olup olmadığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A retailer has three ML models: a classifier that labels each payment as approved or rejected, a regression model that predicts next month's sales in euros, and a clustering model that groups customers into segments without any labels. Which choice of ML functional performance metrics fits all three models?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Classifier: AUC; sales model: MSE; customer segments: silhouette coefficient"
+            },
+            {
+              "id": "b",
+              "text": "Classifier: R-squared; sales model: AUC; customer segments: silhouette coefficient"
+            },
+            {
+              "id": "c",
+              "text": "Classifier: AUC; sales model: silhouette coefficient; customer segments: MSE"
+            },
+            {
+              "id": "d",
+              "text": "Classifier: silhouette coefficient; sales model: MSE; customer segments: precision"
+            }
+          ],
+          "rationale": {
+            "summary": "The metrics differ because the outputs differ. A classifier assigns classes, so its predictions are compared with actual classes (confusion matrix metrics, the ROC curve and AUC). A regression model predicts numbers, so MSE and R-squared show how well the regression line fits the actual data points. Clustering has no labels, so intra-cluster metrics, inter-cluster metrics and the silhouette coefficient describe distances within and between clusters.",
+            "byOption": {
+              "a": "Correct. AUC is a supervised classification metric, MSE a supervised regression metric and the silhouette coefficient an unsupervised clustering metric.",
+              "b": "Incorrect. The first two are swapped. R-squared, the coefficient of determination, measures how well a regression model fits the dependent variables, and AUC measures how well a classifier distinguishes between classes; neither fits the other's model.",
+              "c": "Incorrect. The last two are swapped. The silhouette coefficient is based on average distances within and between clusters, so it says nothing about predicted sales figures, and MSE needs actual values to compare predictions against, which a label-free grouping does not have.",
+              "d": "Incorrect. The silhouette coefficient is a clustering metric and does not evaluate approve or reject decisions, and precision comes from a confusion matrix, which needs actual classes to compare against; unlabelled customer segments have none."
+            }
+          },
+          "hints": [
+            "For each model, ask what kind of output it produces and whether there are actual labels or values to compare that output with."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0125",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.2",
+      "syllabusRef": "§5.2",
+      "objectives": [
+        "AI-5.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "regression",
+        "clustering",
+        "mse",
+        "silhouette-coefficient",
+        "multi"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, ev fiyatlarını tahmin eden bir regresyon modelini ve müşterileri segmentlere ayıran bir kümeleme modelini değerlendiriyor. Kullanabilecekleri metrikler hakkındaki ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "MSE'de farkların karesini almak, pozitif ve negatif hataların birbirini götürmesini önler."
+            },
+            {
+              "id": "b",
+              "text": "Küme içi metrikler, farklı kümelerdeki veri noktalarının ne kadar benzer olduğunu ölçer."
+            },
+            {
+              "id": "c",
+              "text": "+1'e yakın bir siluet katsayısı, kümelerin birbirinden iyi ayrıldığı anlamına gelir."
+            },
+            {
+              "id": "d",
+              "text": "Sıfırın çok üzerindeki bir MSE, sıfıra yakın bir MSE'den daha iyi bir regresyon modeline işaret eder."
+            },
+            {
+              "id": "e",
+              "text": "R-kare, ayrım eşiği değiştikçe modelin iki sınıfı ne kadar iyi ayırdığını gösterir."
+            }
+          ],
+          "rationale": {
+            "summary": "Regresyon metrikleri, regresyon çizgisinin gerçek veri noktalarına ne kadar iyi oturduğunu gösterir: MSE, gerçek ve tahmin edilen değerler arasındaki farkların karelerinin ortalamasıdır; böylece zıt yöndeki hatalar birbirini götüremez ve sıfıra yakın değer daha iyidir. Kümeleme metrikleri mesafeleri anlatır: küme içi metrikler bir küme içindeki, kümeler arası metrikler farklı kümeler arasındaki benzerliği ölçer; siluet katsayısı -1'den (kümeler yanlış atanmış) 0'dan (rastgele kümeleme) +1'e (kümeler iyi ayrılmış) uzanır.",
+            "byOption": {
+              "a": "Doğru. MSE, gerçek ve tahmin edilen değerler arasındaki farkların karelerinin ortalamasıdır; karesini almak her farkın işaretini ortadan kaldırır, böylece aynı büyüklükteki bir fazla tahmin ile bir eksik tahmin birbirini götüremez.",
+              "b": "Yanlış. Bu, kümeler arası metrikleri anlatır. Küme içi metrikler aynı küme içindeki veri noktalarının benzerliğini ölçer.",
+              "c": "Doğru. Siluet katsayısı -1 ile +1 arasında yer alır ve ortalama kümeler arası ve küme içi mesafelere dayanır; +1, kümelerin iyi ayrıldığı anlamına gelir.",
+              "d": "Yanlış. Bu, MSE'yi tersine çevirir. MSE bir hata ölçüsüdür: değeri her zaman pozitiftir ve sıfıra yaklaşan değer daha iyi bir regresyon modeline işaret eder.",
+              "e": "Yanlış. Bu, ROC eğrisini ve AUC değerini anlatır; bunlar ikili bir sınıflandırıcının ayrım eşiği değiştikçe gösterdiği yeteneği resmeder. Belirlilik katsayısı olan R-kare ise bir regresyon modelinin bağımlı değişkenlere ne kadar iyi uyduğunu ölçer."
+            }
+          },
+          "hints": [
+            "Her metrik için neyden hesaplandığını ve yüksek değerin mi yoksa düşük değerin mi daha iyi olduğunu sorun."
+          ]
+        },
+        "en": {
+          "stem": "A team evaluates a regression model that predicts house prices and a clustering model that segments customers. WHICH TWO statements about the metrics they can use are correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Squaring the differences in MSE stops positive and negative errors from cancelling each other out."
+            },
+            {
+              "id": "b",
+              "text": "Intra-cluster metrics measure how similar the data points in different clusters are."
+            },
+            {
+              "id": "c",
+              "text": "A silhouette coefficient close to +1 means that the clusters are well separated."
+            },
+            {
+              "id": "d",
+              "text": "An MSE far above zero indicates a better regression model than an MSE close to zero."
+            },
+            {
+              "id": "e",
+              "text": "R-squared shows how well the model separates two classes as the discrimination threshold varies."
+            }
+          ],
+          "rationale": {
+            "summary": "Regression metrics show how well the regression line fits the actual data points: MSE averages the squared differences between actual and predicted values, so errors in opposite directions cannot cancel out, and a value closer to zero is better. Clustering metrics describe distances: intra-cluster metrics measure similarity within a cluster, inter-cluster metrics similarity between clusters, and the silhouette coefficient runs from -1 (clusters wrongly assigned) through 0 (random clustering) to +1 (clusters well separated).",
+            "byOption": {
+              "a": "Correct. MSE is the average of the squared differences between actual and predicted values; squaring removes the sign of every difference, so an overestimate and an underestimate of the same size cannot cancel each other out.",
+              "b": "Incorrect. This describes inter-cluster metrics. Intra-cluster metrics measure the similarity of data points within the same cluster.",
+              "c": "Correct. The silhouette coefficient lies between -1 and +1 and is based on the average inter-cluster and intra-cluster distances; +1 means the clusters are well separated.",
+              "d": "Incorrect. This reverses MSE. MSE is an error measure: its value is always positive, and a value closer to zero suggests a better regression model.",
+              "e": "Incorrect. This describes the ROC curve and its AUC, which illustrate a binary classifier's ability as its discrimination threshold varies. R-squared, the coefficient of determination, measures how well a regression model fits the dependent variables."
+            }
+          },
+          "hints": [
+            "For each metric, ask what it is calculated from and whether a higher or a lower value is better."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0126",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.2",
+      "syllabusRef": "§5.2",
+      "objectives": [
+        "AI-5.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "roc-curve",
+        "auc",
+        "classification"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test uzmanı iki ikili sınıflandırıcıyı, X ve Y'yi, aynı test verisi üzerinde değerlendiriyor. Her biri için ayrım eşiğini değiştiriyor, ortaya çıkan noktaları bir ROC eğrisi olarak çiziyor ve eğrinin altındaki alanı hesaplıyor: X için 0,91, Y için 0,62. Bu sonucu EN İYİ yorumlayan ifade hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Eşik değiştikçe eğriler hassasiyeti hatırlamaya karşı çizer; bu yüzden Y daha iyidir: daha küçük alan daha az yanlış pozitif demektir."
+            },
+            {
+              "id": "b",
+              "text": "Eğriler doğru pozitif oranını yanlış pozitif oranına karşı çizer ve X sınıfları daha iyi ayırır."
+            },
+            {
+              "id": "c",
+              "text": "Eğriler karesi alınmış tahmin hatalarını çizer; bu yüzden alanı daha büyük olan X'in ortalama hatası daha büyüktür."
+            },
+            {
+              "id": "d",
+              "text": "Alan, her sınıftaki noktaların ne kadar benzer olduğunu gösterir; iki modeli sıralayamaz."
+            }
+          ],
+          "rationale": {
+            "summary": "ROC eğrisi, ikili bir sınıflandırıcının ayrım eşiği değiştikçe gösterdiği yeteneği resmeder; y ekseninde doğru pozitif oranı (hatırlama), x ekseninde yanlış pozitif oranı, FPR = FP / (TN + FP), yer alır. AUC bu eğrinin altındaki alandır ve sınıflandırıcının ayrıştırma derecesini temsil eder: ne kadar yüksekse modelin tahminleri o kadar iyidir. 0,91 ile X, sınıfları Y'den daha iyi ayırt eder.",
+            "byOption": {
+              "a": "Yanlış. Hassasiyet ROC eğrisinin eksenlerinden biri değildir; eğri doğru pozitif oranını ve yanlış pozitif oranını kullanır. Daha küçük bir AUC, modelin sınıfları daha az iyi ayırt ettiği anlamına gelir; Y'yi daha iyi yapmaz.",
+              "b": "Doğru. ROC eğrisi eşikler boyunca doğru pozitif oranını yanlış pozitif oranına karşı çizer ve daha yüksek bir AUC, modelin sınıfları daha iyi ayırt ettiği anlamına gelir.",
+              "c": "Yanlış. Karesi alınmış tahmin hataları, sıfıra yakın değerin daha iyi olduğu bir regresyon metriği olan MSE'ye aittir. ROC eğrisi sınıflandırma oranlarını çizer ve altındaki alanın büyük olması kötü değil, iyidir.",
+              "d": "Yanlış. Bir grup içindeki veri noktalarının benzerliği, kümelemede küme içi metriklerin ölçtüğü şeydir. AUC ise bir sınıflandırıcının sınıfları ne kadar iyi ayırt ettiğini ölçer; X'i Y'nin önüne koymayı sağlayan da tam olarak budur."
+            }
+          },
+          "hints": [
+            "ROC eğrisinin hangi iki oranı birbirine karşı çizdiğini ve altındaki alanın neyi temsil ettiğini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A tester evaluates two binary classifiers, X and Y, on the same test data. For each one she varies the discrimination threshold, plots the resulting points as a ROC curve and calculates the area under it: 0.91 for X and 0.62 for Y. Which statement BEST interprets this result?",
+          "options": [
+            {
+              "id": "a",
+              "text": "As the threshold varies, the curves plot precision against recall, so Y is better: a smaller area means fewer false positives."
+            },
+            {
+              "id": "b",
+              "text": "The curves plot the true positive rate against the false positive rate, and X separates the two classes better."
+            },
+            {
+              "id": "c",
+              "text": "The curves plot squared prediction errors, so X, with the larger area, has the larger average error."
+            },
+            {
+              "id": "d",
+              "text": "The area shows how alike the points within each class are, so it cannot rank the models."
+            }
+          ],
+          "rationale": {
+            "summary": "The ROC curve illustrates a binary classifier's ability as its discrimination threshold is varied, with the true positive rate (recall) on the y axis and the false positive rate, FPR = FP / (TN + FP), on the x axis. The AUC is the area under that curve and represents the classifier's degree of separability: the higher it is, the better the model's predictions. X, at 0.91, distinguishes between the classes better than Y.",
+            "byOption": {
+              "a": "Incorrect. Precision is not one of the ROC curve's axes; the curve uses the true positive rate and the false positive rate. A smaller AUC means the model distinguishes the classes less well, so it does not make Y better.",
+              "b": "Correct. The ROC curve plots the true positive rate against the false positive rate over the thresholds, and a higher AUC means the model distinguishes between the classes better.",
+              "c": "Incorrect. Squared prediction errors belong to MSE, a regression metric for which a value closer to zero is better. The ROC curve plots classification rates, and a larger area under it is better, not worse.",
+              "d": "Incorrect. The similarity of data points within a group is what intra-cluster metrics measure in clustering. The AUC measures how well a classifier distinguishes between classes, which is exactly what lets it rank X above Y."
+            }
+          },
+          "hints": [
+            "Recall which two rates the ROC curve plots against each other and what the area beneath it represents."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0127",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.3",
+      "syllabusRef": "§5.3",
+      "objectives": [
+        "AI-5.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "limitations",
+        "non-functional",
+        "performance-efficiency"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi puanlama modeli, temsil edici ve doğru etiketlenmiş bir test veri setinde %96 doğruluğa ve 0,94 F1 skoruna ulaşıyor. Ürün sahibi bundan, modelin bankanın sunucularında yeterince hızlı yanıt vereceği ve kararlarının müşterilere açıklanabileceği sonucunu çıkarıyor. Bu sonucu EN İYİ anlatan ifade hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Haklıdır, çünkü metriklerin adındaki 'performans' yanıt süresini ve açıklanabilirliği kapsar."
+            },
+            {
+              "id": "b",
+              "text": "Desteklenmiyor: metrikler yalnızca işlevselliği ölçer, performans verimliliğini ya da açıklanabilirliği ölçmez."
+            },
+            {
+              "id": "c",
+              "text": "Kısmen haklıdır: yüksek hassasiyet ve hatırlama kararların açıklanabildiğini gösterir, ama yanıt süresi ayrıca test edilmelidir."
+            },
+            {
+              "id": "d",
+              "text": "Haklıdır, çünkü test verisi temsil edici ve doğru etiketlenmiştir; bu da metriklerin sınırlamalarını ortadan kaldırır."
+            }
+          ],
+          "rationale": {
+            "summary": "MÖ fonksiyonel performans metrikleri, modelin işlevselliğini ölçmekle sınırlıdır. İşlevsel olmayan kalite özelliklerini ölçmezler: ne ISO 25010'da tanımlananları (örneğin performans verimliliği) ne de 2. bölümde anlatılanları (örneğin açıklanabilirlik, esneklik ve otonomi). Adındaki 'MÖ fonksiyonel' eki, tam da bu metriklerin performans verimliliği metrikleriyle hiçbir ilişkisi olmadığını göstermek için vardır.",
+            "byOption": {
+              "a": "Yanlış. Bu, 'performans' kelimesini hız olarak okur. Müfredat bu metriklerin performans verimliliği metrikleriyle ilişkisi olmadığını vurgulamak için ada 'MÖ fonksiyonel' ekini koyar; açıklanabilirlik ise 2. bölümde anlatılan ayrı bir kalite özelliğidir.",
+              "b": "Doğru. Doğruluk ve F1 skoru modelin ne kadar doğru çalıştığını ölçer. Sunuculardaki yanıt süresi performans verimliliğidir, açıklanabilirlik ise bir 2. bölüm özelliğidir; ikisi de MÖ fonksiyonel performans metrikleriyle ölçülmez.",
+              "c": "Yanlış. Hassasiyet ve hatırlama, pozitif tahminlerden ve pozitiflerin kaçırılmadığından ne kadar emin olunabileceğini ölçer; bu, bir kararın neden verildiğini açıklayabilmekle aynı şey değildir. Açıklanabilirlik, bu metriklerin ölçmediği işlevsel olmayan bir özelliktir.",
+              "d": "Yanlış. Doğru etiketler ve temsil edici veri, metrikleri işlevselliğin ölçüsü olarak güvenilir kılar. Metrikleri performans verimliliği ya da açıklanabilirlik gibi işlevsel olmayan özelliklere genişletmez."
+            }
+          },
+          "hints": [
+            "'MÖ fonksiyonel' ifadesinin hangi tür kalite özelliğini kastettiğini ve bunun neyi bu metriklerin dışında bıraktığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A credit-scoring model reaches 96% accuracy and an F1-score of 0.94 on a representative, correctly labelled test dataset. The product owner concludes that the model will also respond fast enough on the bank's servers and that its decisions can be explained to customers. Which statement BEST describes this conclusion?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is justified, because the 'performance' in the metrics' name covers response time and explainability."
+            },
+            {
+              "id": "b",
+              "text": "It is not supported: the metrics measure only functionality, not performance efficiency or explainability."
+            },
+            {
+              "id": "c",
+              "text": "It is partly justified: high precision and recall show that the decisions can be explained, but response time needs separate testing."
+            },
+            {
+              "id": "d",
+              "text": "It is justified, because the test data is representative and correctly labelled, which removes the metrics' limitations."
+            }
+          ],
+          "rationale": {
+            "summary": "ML functional performance metrics are limited to measuring the model's functionality. They do not measure non-functional quality characteristics, neither those defined in ISO 25010 (for example performance efficiency) nor those described in Chapter 2 (for example explainability, flexibility and autonomy). 'ML functional' is in the name precisely to show that these metrics have no relationship to performance efficiency metrics.",
+            "byOption": {
+              "a": "Incorrect. This reads 'performance' as speed. The syllabus adds 'ML functional' to the name to highlight that these metrics have no relationship to performance efficiency metrics, and explainability is a separate quality characteristic described in Chapter 2.",
+              "b": "Correct. Accuracy and the F1-score measure how correctly the model functions. Response time on the servers is performance efficiency, and explainability is a Chapter 2 characteristic; neither is measured by ML functional performance metrics.",
+              "c": "Incorrect. Precision and recall measure how sure one can be about positive predictions and about not missing positives; that is not the same as being able to explain why a decision was made. Explainability is a non-functional characteristic these metrics do not measure.",
+              "d": "Incorrect. Correct labels and representative data are what make the metrics trustworthy as measures of functionality. They do not extend the metrics to non-functional characteristics such as performance efficiency or explainability."
+            }
+          },
+          "hints": [
+            "Ask what kind of quality characteristic 'ML functional' refers to, and what that leaves outside these metrics."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0128",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.3",
+      "syllabusRef": "§5.3",
+      "objectives": [
+        "AI-5.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "limitations",
+        "labelling",
+        "representative-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir cilt lezyonu sınıflandırıcısı, test veri setinde %92 hatırlama gösteriyor. Daha sonra yapılan bir denetim, o veri setindeki yaklaşık her on görüntüden birinin yanlış etiketlendiğini ve görüntülerin hepsinin tek bir kliniğin hastalarından geldiğini ortaya çıkarıyor. Bu durum raporlanan %92 için ne anlama gelir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hiçbir şey, çünkü metrik modelin tahminlerinden hesaplanır ve etiketler tahminleri etkilemez."
+            },
+            {
+              "id": "b",
+              "text": "Değer, ancak hesaplandığı etiketler ve veri kadar güvenilirdir; bu yüzden yanıltıcı olabilir."
+            },
+            {
+              "id": "c",
+              "text": "Değer geçerliliğini korur, çünkü bir araçla hesaplanmıştır ve araç desteğiyle ölçülen metrikler etiket yanlışlarını düzeltir."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca eğitim etkilenir; model eğitildikten sonra ölçüm verisinin hatırlama üzerinde bir etkisi yoktur."
+            }
+          ],
+          "rationale": {
+            "summary": "Denetimli öğrenmede MÖ fonksiyonel performans metrikleri etiketli veriler üzerinden hesaplanır; dolayısıyla doğrulukları etiketlemenin doğru olmasına bağlıdır. Ayrıca ölçüm için kullanılan verilere bağlıdırlar ve bu veriler temsil edici olmayabilir, örneğin yanlı olabilir. Yanlış etiketler ve tek klinikten alınan örneklem bu yüzden raporlanan hatırlamayı birlikte zayıflatır.",
+            "byOption": {
+              "a": "Yanlış. Hatırlama her tahmini etiketiyle karşılaştırır: doğru pozitif, pozitif etiketli bir vaka için yapılan pozitif tahmindir. Etiketler yanlışsa TP ve FN sayıları da yanlış olur; bu yüzden metrik doğru etiketlemeye bağlıdır.",
+              "b": "Doğru. Metriğin doğruluğu etiketlemenin doğru olmasına bağlıdır ve metrik, burada büyük olasılıkla tek bir kliniğin hastalarına doğru yanlı olan ölçüm verisine bağlıdır. İki sınırlama da %92 için geçerlidir.",
+              "c": "Yanlış. Bu metriklerin çoğu yalnızca araç desteğiyle ölçülebilir, ama bir araç kendisine verilen etiketlerden hesap yapar; etiketleme yanlışlarını ne tespit eder ne düzeltir.",
+              "d": "Yanlış. Bu, metriği yalnızca eğitilmiş modelin bir özelliği gibi görür. Metrik ölçüm verisinden üretilir; o veri temsil edici değilse değer, modelin tüm popülasyondaki davranışını değil o veriyi yansıtır."
+            }
+          },
+          "hints": [
+            "Denetimli öğrenmede hatırlamanın neyden hesaplandığını ve bu girdi yanlış ya da temsil edici değilse değere ne olacağını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A skin lesion classifier shows a recall of 92% on its test dataset. An audit later finds that about one image in ten in that dataset was labelled incorrectly, and that all of the images came from the patients of a single clinic. What does this mean for the reported 92%?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nothing, because the metric is calculated from the model's predictions, which the labels do not affect."
+            },
+            {
+              "id": "b",
+              "text": "The figure is only as trustworthy as the labels and data it was calculated on, so it may be misleading."
+            },
+            {
+              "id": "c",
+              "text": "The figure stays valid because it was calculated with a tool, and tool-supported metrics correct label errors."
+            },
+            {
+              "id": "d",
+              "text": "Only the training is affected; once the model is trained, the measurement data has no influence on recall."
+            }
+          ],
+          "rationale": {
+            "summary": "For supervised learning, ML functional performance metrics are calculated on the basis of labelled data, so their accuracy depends on correct labelling. They also depend on the data used for measurement, which may not be representative, for example because it is biased. Wrong labels and a single-clinic sample therefore both undermine the reported recall.",
+            "byOption": {
+              "a": "Incorrect. Recall compares each prediction with its label: a true positive is a positive prediction for a case labelled positive. If the labels are wrong, the TP and FN counts are wrong too, so the metric depends on correct labelling.",
+              "b": "Correct. The metric's accuracy depends on correct labelling, and the metric depends on the measurement data, which here is likely biased toward one clinic's patients. Both limitations apply to the 92%.",
+              "c": "Incorrect. Most of these metrics can only be measured with tool support, but a tool calculates from the labels it is given; it neither detects nor corrects labelling mistakes.",
+              "d": "Incorrect. This treats the metric as a property of the trained model alone. The metric is generated from the measurement data, and if that data is not representative, the figure reflects that data rather than the model's behaviour on the whole population."
+            }
+          },
+          "hints": [
+            "Ask what recall is calculated from in supervised learning, and what happens to the figure if that input is wrong or unrepresentative."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0129",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.3",
+      "syllabusRef": "§5.3",
+      "objectives": [
+        "AI-5.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "limitations",
+        "data-pipeline",
+        "tools",
+        "multi"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi onay sistemi, başvuru verilerini toplayıp temizleyen bir veri hattından, onay kararını veren bir MÖ modelinden ve bir web arayüzünden oluşuyor. Ekip sistemi MÖ fonksiyonel performans metrikleriyle değerlendirmeyi planlıyor. Ekibin dikkate alması gereken, bu metriklerin sınırlamalarını anlatan ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yalnızca MÖ modeline uygulanırlar; bu yüzden modeli besleyen veri hattını değerlendirmezler."
+            },
+            {
+              "id": "b",
+              "text": "Yalnızca web arayüzünün ve modelin ne kadar hızlı yanıt verdiğini ölçerler, kararların doğruluğunu değil."
+            },
+            {
+              "id": "c",
+              "text": "Çoğu yalnızca araç desteğiyle ölçülebilir; bu yüzden ekip bu araçları planlamalıdır."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca regresyon modelleri için hesaplanabilirler, onay ya da ret veren bir sınıflandırıcı için hesaplanamazlar."
+            },
+            {
+              "id": "e",
+              "text": "Değerleri geliştirme çerçevesi tarafından sabitlenir; bu yüzden beklenen kullanıma göre seçilemezler."
+            }
+          ],
+          "rationale": {
+            "summary": "Yalnızca işlevselliği ölçmelerinin yanı sıra MÖ fonksiyonel performans metrikleri birkaç etkenle kısıtlıdır: doğru etiketlemeye ve temsil edici ölçüm verisine bağlıdırlar, yalnızca MÖ modeline uygulanırlar ve veri hattı gibi sistemin diğer bileşenlerini kapsamazlar, ve çoğu yalnızca araç desteğiyle ölçülebilir.",
+            "byOption": {
+              "a": "Doğru. Bir sistem birkaç bileşenden oluşabilir, ama bu metrikler yalnızca MÖ modeline uygulanır; örneğin veri hattı, model bu metriklerle değerlendirilirken dikkate alınmaz.",
+              "b": "Yanlış. Bileşenlerin ne kadar hızlı yanıt verdiği fonksiyonel doğrulukla değil, zaman davranışıyla ilgilidir; bu bölümdeki zaman ölçümleri, yani eğitim süresi ve çıkarım süresi, MÖ kıyaslama paketlerinin çerçeveleri, donanımları ve platformları karşılaştırmak için sağladığı ölçümlerdir. Doğruluk, hassasiyet ve hatırlama gibi MÖ fonksiyonel performans metrikleri modelin çıktılarının ne kadar doğru olduğunu ölçer ve yalnızca MÖ modelini kapsar, web arayüzünü değil.",
+              "c": "Doğru. Müfredat bunu kısıtlar arasında sayar: MÖ fonksiyonel performans metriklerinin çoğu yalnızca araç desteğiyle ölçülebilir; bu yüzden araçlar ekibin planında yer almalıdır.",
+              "d": "Yanlış. Doğruluk, hassasiyet, hatırlama ve F1 skoru, tam da onay ya da ret kararı gibi sınıflandırma problemleri için oluşturulan karışıklık matrisinden hesaplanır. Regresyonun kendi metrikleri vardır: MSE ve R-kare.",
+              "e": "Yanlış. Müfredat bunun tersini anlatır: bir model normalde her metrikte en yüksek skoru alamadığı için en uygun metrikler, modelin beklenen kullanımına göre kabul kriterleri olarak seçilir."
+            }
+          },
+          "hints": [
+            "Metriklerin sistemin hangi parçaları üzerinde hesaplandığını ve onları ölçmek için pratikte neye ihtiyaç duyulduğunu sorun."
+          ]
+        },
+        "en": {
+          "stem": "A loan approval system consists of a data pipeline that collects and cleans application data, an ML model that makes the approval decision, and a web interface. The team plans to evaluate it with ML functional performance metrics. WHICH TWO statements describe limitations of these metrics that the team should take into account?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They apply only to the ML model, so the data pipeline that feeds it is not evaluated by them."
+            },
+            {
+              "id": "b",
+              "text": "They measure only how fast the web interface and the model respond, not how correct the decisions are."
+            },
+            {
+              "id": "c",
+              "text": "Most of them can only be measured with support from tools, so the team must plan for that tooling."
+            },
+            {
+              "id": "d",
+              "text": "They can only be calculated for regression models, not for an approve or reject classifier."
+            },
+            {
+              "id": "e",
+              "text": "Their values are fixed by the development framework, so they cannot be chosen to suit the expected use."
+            }
+          ],
+          "rationale": {
+            "summary": "Besides measuring only functionality, ML functional performance metrics are constrained by several factors: they depend on correct labelling and on representative measurement data, they apply only to the ML model and not to other components of the system such as the data pipeline, and most of them can only be measured with support from tools.",
+            "byOption": {
+              "a": "Correct. A system may comprise several components, but these metrics apply only to the ML model; the data pipeline, for example, is not considered when they evaluate the model.",
+              "b": "Incorrect. How fast components respond is a matter of time behaviour, not of functional correctness; the time measures in this chapter, training and inference times, are what ML benchmark suites provide for comparing frameworks, hardware and platforms. ML functional performance metrics such as accuracy, precision and recall measure how correct the model's outputs are, and they cover only the ML model, not the web interface.",
+              "c": "Correct. The syllabus lists this among the constraints: most ML functional performance metrics can only be measured with tool support, so the tooling has to be part of the team's plan.",
+              "d": "Incorrect. Accuracy, precision, recall and the F1-score are calculated from a confusion matrix, which is created precisely for classification problems such as an approve or reject decision. Regression has its own metrics, MSE and R-squared.",
+              "e": "Incorrect. The syllabus describes the opposite: because a model normally cannot achieve the highest score on every metric, the most appropriate metrics are selected as acceptance criteria based on the model's expected use."
+            }
+          },
+          "hints": [
+            "Ask which parts of the system the metrics are calculated on, and what is needed in practice to measure them."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0130",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.4",
+      "syllabusRef": "§5.4",
+      "objectives": [
+        "AI-5.4.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "metric-selection",
+        "acceptance-criteria",
+        "f1-score",
+        "imbalanced-classes"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir banka, kart işlemlerini dolandırıcılık (pozitif sınıf) olarak işaretleyen bir modeli kabul etmek üzere. İşlemlerin yaklaşık %0,5'i dolandırıcılıktır. İşaretlenen bir işlem, müşteri bankayı arayana kadar bloke edilir ve banka, gereksiz blokeler yüzünden kaybettiği müşterilerin maliyetinin, durduramadığı dolandırıcılığın maliyetiyle yaklaşık aynı olduğunu tahmin ediyor. Yönetim kabul kriteri olarak doğruluğu öneriyor. EN UYGUN kabul kriteri hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "En az %99 doğruluk, çünkü modelin sınıflandırdığı her işlemi sayar."
+            },
+            {
+              "id": "b",
+              "text": "Gerçek dolandırıcılık oranlı test verisinde en az 0,80 F1 skoru."
+            },
+            {
+              "id": "c",
+              "text": "En az %95 hatırlama; hassasiyet için kriter yok."
+            },
+            {
+              "id": "d",
+              "text": "En az %95 hassasiyet; hatırlama için kriter yok."
+            }
+          ],
+          "rationale": {
+            "summary": "Kararı üç etken belirler. Problem ikili sınıflandırmadır, dolayısıyla karışıklık matrisi metrikleri uygulanır. Sınıflar ciddi biçimde dengesizdir; bu da doğruluğu kötü bir seçim yapar. İki hatanın maliyeti de yaklaşık aynıdır; yani hassasiyet ile hatırlama benzer öneme sahiptir. F1 skoru tam da beklenen sınıflar dengesiz olduğunda ve hassasiyet ile hatırlama eşit derecede önemli olduğunda en kullanışlıdır.",
+            "byOption": {
+              "a": "Yanlış. Dolandırıcılık %0,5 iken hiçbir şeyi işaretlemeyen bir model %99,5 doğruluğa ulaşır ve bu kriteri geçer. Doğruluk simetrik veri setlerine uyar; bir sınıf baskın olduğunda bunun yerine F1 skoru düşünülmelidir.",
+              "b": "Doğru. F1 skoru hassasiyet ile hatırlamanın harmonik ortalamasıdır; bu yüzden iki tür hata da onu aşağı çeker ve baskın meşru işlem sınıfı onu doğruluğu şişirdiği gibi şişiremez. Gerçek dolandırıcılık oranını taşıyan veride ölçmek değeri temsil edici tutar.",
+              "c": "Yanlış. Yalnızca hatırlamaya dayanan bir kriter, pozitifleri kaçırmanın kritik ve yanlış alarmların ucuz olduğu durumlara uyar. Burada gereksiz blokeler kaçırılan dolandırıcılık kadar pahalıdır; hassasiyeti serbest bırakmak, birçok meşru müşteriyi bloke eden bir modeli kabul etmek olur.",
+              "d": "Yanlış. Yalnızca hassasiyete dayanan bir kriter, pahalı hatanın yanlış pozitif olduğu durumlara uyar; spam filtresinde olduğu gibi. Burada kaçırılan dolandırıcılık gereksiz blokeler kadar pahalıdır; hatırlamayı serbest bırakmak, dolandırıcılığın çoğunu geçiren bir modeli kabul etmek olur."
+            }
+          },
+          "hints": [
+            "Hiçbir şeyi işaretlemeyen bir modelin hangi skoru alacağını hesaplayın, sonra her hata türünün bankaya maliyetini karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "A bank is about to accept a model that flags card transactions as fraudulent (the positive class). About 0.5% of transactions are fraudulent. A flagged transaction is blocked until the customer calls the bank, and the bank estimates that the customers it loses through needless blocks cost about as much as the fraud it fails to stop. Management proposes accuracy as the acceptance criterion. Which acceptance criterion is MOST appropriate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Accuracy of at least 99%, because it counts every transaction the model classifies."
+            },
+            {
+              "id": "b",
+              "text": "An F1-score of at least 0.80 on test data with the real fraud rate."
+            },
+            {
+              "id": "c",
+              "text": "Recall of at least 95%, with no criterion on precision."
+            },
+            {
+              "id": "d",
+              "text": "Precision of at least 95%, with no criterion on recall."
+            }
+          ],
+          "rationale": {
+            "summary": "Three factors decide it. The problem is binary classification, so confusion matrix metrics apply. The classes are heavily imbalanced, which makes accuracy a poor choice. And the two errors cost about the same, so precision and recall are of similar importance. The F1-score is most useful exactly when the expected classes are imbalanced and precision and recall matter equally.",
+            "byOption": {
+              "a": "Incorrect. With 0.5% fraud, a model that never flags anything scores 99.5% accuracy and passes this criterion. Accuracy suits symmetric datasets; when one class dominates, the F1-score should be considered instead.",
+              "b": "Correct. The F1-score is the harmonic mean of precision and recall, so both kinds of error pull it down, and the dominant class of legitimate transactions cannot inflate it the way it inflates accuracy. Measuring it on data with the real fraud rate keeps the figure representative.",
+              "c": "Incorrect. A recall-only criterion fits when missing positives is critical and false alarms are cheap. Here needless blocks cost about as much as missed fraud, so leaving precision unconstrained would accept a model that blocks many legitimate customers.",
+              "d": "Incorrect. A precision-only criterion fits when false positives are the costly error, as in a spam filter. Here missed fraud costs about as much as needless blocks, so leaving recall unconstrained would accept a model that lets most fraud through."
+            }
+          },
+          "hints": [
+            "Work out what a model that never flags anything would score, then compare how much each type of error costs the bank."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0131",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.4",
+      "syllabusRef": "§5.4",
+      "objectives": [
+        "AI-5.4.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "metric-selection",
+        "acceptance-criteria",
+        "precision",
+        "imbalanced-classes"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir sosyal medya platformu, yasaklı (pozitif sınıf) olarak sınıflandırdığı gönderileri bir insan kontrol etmeden otomatik olarak kaldıran bir model kullanıyor. Gönderilerin yaklaşık %3'ü yasaklıdır. Yanlışlıkla kaldırılan meşru gönderiler şikâyetlere ve hukuki risklere yol açarken, modelin kaçırdığı yasaklı gönderiler genellikle kullanıcılar tarafından bildirilir ve sonradan düşük maliyetle kaldırılır. Bir test uzmanı sınıfların dengesiz olduğunu belirterek F1 skorunu öneriyor. EN UYGUN kabul kriteri hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sınıflar dengesiz olduğu için en az 0,90 F1 skoru."
+            },
+            {
+              "id": "b",
+              "text": "En az %98 hassasiyet; daha düşük bir hatırlama kabul edilir."
+            },
+            {
+              "id": "c",
+              "text": "En az %98 hatırlama; daha düşük hassasiyet kabul edilir."
+            },
+            {
+              "id": "d",
+              "text": "Gönderilerin çoğu doğru sınıflandırıldığı için en az %97 doğruluk."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryo dengesizliği açıkça eşit olmayan hata maliyetleriyle birleştirir. Yanlış pozitif (kaldırılan meşru bir gönderi) pahalı hatadır; yanlış negatif (kaçırılan yasaklı bir gönderi) ise kullanıcılar bildirdiği için ucuzdur. Yanlış pozitifleri en aza indirmek yüksek hassasiyet gerektirir; bu, müfredatın pozitif sonuçlara güvenin yüksek olması gereken spam filtresi için kullandığı akıl yürütmenin aynısıdır.",
+            "byOption": {
+              "a": "Yanlış. F1 skoru, sınıflar dengesiz olduğunda ve hassasiyet ile hatırlama benzer öneme sahip olduğunda en kullanışlıdır. Burada öyle değildir: bir hata türü açıkça daha pahalıdır, bu yüzden o hatayı en aza indiren metrik öne çıkar.",
+              "b": "Doğru. Hassasiyet, yanlış pozitiflerin maliyetinin yüksek olduğu ve pozitif sonuçlara güvenin yüksek olması gereken durumlara uyar. Daha düşük bir hatırlamayı kabul etmek makuldür, çünkü kaçırılan gönderiler kullanıcı bildirimleriyle ucuza yakalanır.",
+              "c": "Yanlış. Yüksek hatırlama yanlış negatifleri en aza indirir; bu, kanser tespitinde olduğu gibi pozitifleri kaçırmanın kritik olduğu durumlara uyar. Burada kaçırılan gönderileri düzeltmek ucuzdur, pahalı hata ise yanlışlıkla kaldırmadır; hatırlamayı öne alan bir kriter yanlış hatayı hedefler.",
+              "d": "Yanlış. Yasaklı gönderiler %3 iken hiçbir şeyi kaldırmayan bir model bile %97 doğruluğa ulaşır. Doğruluk, hata sayıları ve maliyetleri benzer olan simetrik veri setlerine uyar; burada ikisi de geçerli değildir."
+            }
+          },
+          "hints": [
+            "Burada hangi hatanın pahalı, hangisinin ucuz olduğuna karar verin; sonra sınıf dengesizliğinin tek başına seçimi belirleyip belirlemediğini sorun."
+          ]
+        },
+        "en": {
+          "stem": "A social media platform uses a model that automatically removes posts it classifies as prohibited (the positive class), without human review. About 3% of posts are prohibited. Wrongly removed legitimate posts lead to complaints and legal exposure, while prohibited posts that the model misses are usually reported by users and removed later at little cost. A tester notes that the classes are imbalanced and proposes the F1-score. Which acceptance criterion is MOST appropriate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "An F1-score of at least 0.90, because the classes are imbalanced."
+            },
+            {
+              "id": "b",
+              "text": "Precision of at least 98%, accepting a lower recall."
+            },
+            {
+              "id": "c",
+              "text": "Recall of at least 98%, accepting lower precision."
+            },
+            {
+              "id": "d",
+              "text": "Accuracy of at least 97%, because most posts are classified correctly."
+            }
+          ],
+          "rationale": {
+            "summary": "The scenario combines imbalance with clearly unequal error costs. A false positive (a legitimate post removed) is the expensive error, and a false negative (a missed prohibited post) is cheap because users report it. Minimising false positives requires a high precision; it is the same reasoning the syllabus applies to a spam filter, where confidence in positive outcomes needs to be high.",
+            "byOption": {
+              "a": "Incorrect. The F1-score is most useful when the classes are imbalanced and precision and recall are of similar importance. Here they are not: one error type clearly costs more, so the metric that minimises that error comes first.",
+              "b": "Correct. Precision suits a situation where the cost of false positives is high and confidence in positive outcomes needs to be high. Accepting a lower recall is reasonable because the missed posts are caught cheaply through user reports.",
+              "c": "Incorrect. A high recall minimises false negatives, which fits when missing positives is critical, as in cancer detection. Here missed posts are cheap to fix and wrongful removals are the costly error, so a recall-first criterion targets the wrong error.",
+              "d": "Incorrect. With 3% prohibited posts, a model that removes nothing at all already reaches 97% accuracy. Accuracy suits symmetric datasets with similar error counts and costs, and neither holds here."
+            }
+          },
+          "hints": [
+            "Decide which error is expensive here and which is cheap, and then ask whether class imbalance on its own settles the choice."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0132",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.4",
+      "syllabusRef": "§5.4",
+      "objectives": [
+        "AI-5.4.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 2,
+      "tags": [
+        "metric-selection",
+        "acceptance-criteria",
+        "accuracy",
+        "balanced-classes"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir muhasebe firmasının modeli, taranan belgeleri iki kuyruktan birine, faturalara ya da makbuzlara, yönlendiriyor. Geçmiş veriler %52 fatura ve %48 makbuz gösteriyor ve yanlış kuyruğa giden bir belge, hangi yönde olursa olsun aynı bir dakikalık elle yeniden yönlendirmeye mal oluyor. EN UYGUN kabul kriteri hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Faturalar ve makbuzlar genelinde en az %95 doğruluk."
+            },
+            {
+              "id": "b",
+              "text": "Faturalar için en az 0,95 F1 skoru."
+            },
+            {
+              "id": "c",
+              "text": "Faturalar için en az %98 hatırlama; hassasiyet serbest."
+            },
+            {
+              "id": "d",
+              "text": "Faturalar için en az %98 hassasiyet; hatırlama serbest."
+            }
+          ],
+          "rationale": {
+            "summary": "Sınıflar dengeye yakındır ve iki hatanın maliyeti aynıdır; bu, doğruluğun uygulanabilir olduğu simetrik durumdur: faturalar ve makbuzlar fark etmeksizin doğru yönlendirilen her belgeyi sayar. F1 skoru sınıflar dengesiz olduğunda, hassasiyeti ya da hatırlamayı öne alan bir kriter ise bir hata türü daha pahalı olduğunda yerini bulur; burada iki koşul da yoktur.",
+            "byOption": {
+              "a": "Doğru. Burada yanlış pozitif ve yanlış negatif sayıları ve maliyetleri benzerdir; veri seti simetriktir ve doğruluk uygulanabilir. Her şeyi tek kuyruğa gönderen bir model yalnızca yaklaşık %52'ye ulaşır, bu yüzden %95 eşiği anlamlıdır.",
+              "b": "Yanlış. F1 skoru, beklenen sınıflar dengesiz olduğunda ve hassasiyet ile hatırlama benzer öneme sahip olduğunda en kullanışlıdır. Burada sınıflar neredeyse dengelidir ve faturalar için hesaplanan F1 skoru, en az onlar kadar önemli olan doğru yönlendirilmiş makbuzları dışarıda bırakır.",
+              "c": "Yanlış. Hatırlamayı öne alan bir kriter, pozitifleri kaçırmanın kritik olduğu durumlara uyar. Burada makbuz kuyruğuna giden bir fatura ters yöndeki yanlıştan daha pahalı değildir; bir hata türünü diğerinin pahasına en aza indirmek için bir neden yoktur.",
+              "d": "Yanlış. Hassasiyeti öne alan bir kriter, spam filtresinde olduğu gibi pahalı hatanın yanlış pozitif olduğu durumlara uyar. Burada iki tür yanlış yönlendirme de aynı bir dakikalık düzeltmeye mal olur; bir hatayı diğerine tercih etmek haklı değildir."
+            }
+          },
+          "hints": [
+            "İki sınıfın dengeli olup olmadığını ve iki tür yanlış yönlendirmenin aynı maliyette olup olmadığını kontrol edin."
+          ]
+        },
+        "en": {
+          "stem": "An accounting firm's model routes scanned documents to one of two queues, invoices or receipts. Historical data shows 52% invoices and 48% receipts, and a document sent to the wrong queue costs the same one-minute manual re-routing whichever way it goes. Which acceptance criterion is MOST appropriate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Accuracy of at least 95% over all documents of both types."
+            },
+            {
+              "id": "b",
+              "text": "An F1-score for invoices of at least 0.95."
+            },
+            {
+              "id": "c",
+              "text": "Recall for invoices of at least 98%, precision unconstrained."
+            },
+            {
+              "id": "d",
+              "text": "Precision for invoices of at least 98%, recall unconstrained."
+            }
+          ],
+          "rationale": {
+            "summary": "The classes are close to balanced and the two errors cost the same, which is the symmetric situation in which accuracy is likely to be applicable: it counts every correctly routed document, invoices and receipts alike. The F1-score earns its place when the classes are imbalanced, and a precision-first or recall-first criterion when one error type costs more; neither condition holds here.",
+            "byOption": {
+              "a": "Correct. False positive and false negative counts and costs are similar here, so the dataset is symmetric and accuracy is applicable. A model that sends everything to one queue would reach only about 52%, so a 95% threshold is meaningful.",
+              "b": "Incorrect. The F1-score is most useful when the expected classes are imbalanced and precision and recall are of similar importance. Here the classes are almost balanced, and an F1-score for invoices leaves out the correctly routed receipts, which matter just as much.",
+              "c": "Incorrect. A recall-first criterion fits when missing positives is critical. Here an invoice sent to the receipts queue costs no more than the opposite mistake, so there is no reason to minimise one error type at the other's expense.",
+              "d": "Incorrect. A precision-first criterion fits when false positives are the costly error, as in a spam filter. Here both kinds of misrouting cost the same one-minute fix, so favouring one error over the other is not justified."
+            }
+          },
+          "hints": [
+            "Check whether the two classes are balanced and whether the two kinds of misrouting cost the same."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0133",
+      "revision": 2,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.5",
+      "syllabusRef": "§5.5",
+      "objectives": [
+        "AI-5.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "benchmark-suites"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir şirket, MÖ modellerini eğiteceği üç bulut platformundan birini seçmek zorunda. Yeni platformlar, çerçeveler ve yapay zekâya özgü işlemciler düzenli olarak çıkıyor ve satıcıların kendi iddiaları birbirine karşı doğrulanamıyor. MÖ kıyaslama paketleri şirkete nasıl yardımcı olabilir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Platformların objektif olarak karşılaştırılmasını sağlayan endüstri standardı ölçümler sunarlar."
+            },
+            {
+              "id": "b",
+              "text": "Şirketin kendi modelinin yayımlanmadan önce karşılaması gereken kabul kriterlerini belirlerler."
+            },
+            {
+              "id": "c",
+              "text": "Etiketli eğitim verisi sağlarlar; böylece şirketin kendi verisini etiketlemesine gerek kalmaz."
+            },
+            {
+              "id": "d",
+              "text": "Her platformda eğitilen modellerin son kullanıcılar için ne kadar açıklanabilir olduğunu ölçerler."
+            }
+          ],
+          "rationale": {
+            "summary": "Yeni veri setleri, algoritmalar, modeller ve donanımlar düzenli olarak yayımlanır ve bunların göreli etkililiğini belirlemek zordur. Endüstri standardı MÖ kıyaslama paketleri objektif karşılaştırma sağlamak için vardır: geniş bir uygulama alanı yelpazesini kapsar ve yapay zekâ ile MÖ performansı açısından donanım platformlarını, yazılım çerçevelerini ve bulut platformlarını değerlendirmek için araçlar sağlarlar.",
+            "byOption": {
+              "a": "Doğru. Göreli etkililiği değerlendirmesi zor olan teknolojileri objektif olarak karşılaştırmak, MÖ kıyaslama paketlerinin amacıdır ve bulut platformları da değerlendirdikleri şeyler arasındadır.",
+              "b": "Yanlış. Bir modelin kabul kriterleri, o modelin beklenen kullanımına göre seçilen MÖ fonksiyonel performans metrikleridir. Kıyaslama paketleri teknolojileri birbiriyle karşılaştırır; şirketin kendi modelinin neye ulaşması gerektiğini belirlemez.",
+              "c": "Yanlış. Kıyaslama paketleri platformları, çerçeveleri ve donanımı değerlendirir; şirketin kendi problemi için etiketli eğitim verisi kaynağı değildir. Şirketin verisini etiketlemek, kendi veri hazırlığının bir parçası olarak kalır.",
+              "d": "Yanlış. Açıklanabilirlik, 2. bölümde anlatılan bir kalite özelliğidir. Kıyaslama paketleri, modellerin ne kadar hızlı eğitildiği ve çıkarım yaptığı gibi yapay zekâ ve MÖ performansı ölçümleri sağlar; bir modelin kararlarının ne kadar anlaşılır olduğunu ölçmez."
+            }
+          },
+          "hints": [
+            "MÖ kıyaslama paketlerinin hangi sorunu çözmek için ortaya çıktığını sorun."
+          ]
+        },
+        "en": {
+          "stem": "A company must choose one of three cloud platforms on which to train its ML models. New platforms, frameworks and AI-specific processors appear regularly, and the vendors' own claims cannot be checked against each other. How can ML benchmark suites help the company?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They offer industry-standard measures that let the three platforms be compared objectively."
+            },
+            {
+              "id": "b",
+              "text": "They set the acceptance criteria that the company's own model must meet before it is released."
+            },
+            {
+              "id": "c",
+              "text": "They supply labelled training data, so that the company does not need to label its own data."
+            },
+            {
+              "id": "d",
+              "text": "They measure how explainable the models trained on each platform are to the end users."
+            }
+          ],
+          "rationale": {
+            "summary": "New datasets, algorithms, models and hardware are released regularly, and their relative efficacy is hard to determine. Industry-standard ML benchmark suites exist to provide objective comparisons: they cover a wide range of application areas and provide tools to evaluate hardware platforms, software frameworks and cloud platforms for AI and ML performance.",
+            "byOption": {
+              "a": "Correct. Objective comparison between technologies whose relative efficacy is hard to judge is what ML benchmark suites are for, and cloud platforms are among the things they evaluate.",
+              "b": "Incorrect. A model's acceptance criteria are ML functional performance metrics selected according to that model's expected use. Benchmark suites compare technologies with each other; they do not define what the company's own model must achieve.",
+              "c": "Incorrect. Benchmark suites evaluate platforms, frameworks and hardware; they are not a source of labelled training data for the company's own problem. Labelling the company's data remains part of its own data preparation.",
+              "d": "Incorrect. Explainability is a quality characteristic described in Chapter 2. Benchmark suites provide measures of AI and ML performance, such as how fast models are trained and perform inference, not how understandable a model's decisions are."
+            }
+          },
+          "hints": [
+            "Ask what problem ML benchmark suites were created to solve."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0134",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.5",
+      "syllabusRef": "§5.5",
+      "objectives": [
+        "AI-5.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "benchmark-suites",
+        "training-time"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kıyaslama raporu, aynı tanımlı eğitim veri setiyle A çerçevesinin bir modeli %75 doğruluğa 40 dakikada, B çerçevesinin ise 55 dakikada eğittiğini belirtiyor. Bu sonuç test uzmanına ne söyler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A'nın eğitilmiş modeli, kullanıma alındığında tahminlerini B'ninkinden daha hızlı yapar."
+            },
+            {
+              "id": "b",
+              "text": "A, aynı veriyle belirlenen aynı hedef kaliteye B'den daha kısa sürede ulaştı."
+            },
+            {
+              "id": "c",
+              "text": "A'nın modeli daha hızlı öğrendiği için üretimde B'ninkinden daha doğru olur."
+            },
+            {
+              "id": "d",
+              "text": "A, modeli o ana kadar hangi doğruluğa ulaşmış olursa olsun eğitimini daha erken bitirdi."
+            }
+          ],
+          "rationale": {
+            "summary": "MÖ kıyaslama paketindeki eğitim süresi, bir çerçevenin tanımlı bir eğitim veri setiyle bir MÖ modelini %75 doğruluk gibi belirli bir hedef kalite metriğine ne kadar hızlı eğitebildiğidir. Veri seti ve hedef sabit olduğu için iki süre doğrudan karşılaştırılabilir. Eğitilmiş bir modelin çıkarımı ne kadar hızlı yaptığı, yani çıkarım süresi, ayrı bir ölçümdür.",
+            "byOption": {
+              "a": "Yanlış. Bu, çıkarım süresi olurdu: eğitilmiş bir MÖ modelinin çıkarımı ne kadar hızlı yapabildiği. Rapor eğitim sürelerini verir; bunlar eğitilmiş modellerin kullanımda ne kadar hızlı çalıştığı hakkında bir şey söylemez.",
+              "b": "Doğru. İki çerçeve de aynı tanımlı veri setiyle aynı %75 doğruluk hedefine kadar eğitti ve A oraya 15 dakika önce ulaştı. Kıyaslamadaki eğitim süresinin karşılaştırdığı şey budur.",
+              "c": "Yanlış. İki model de aynı %75 doğruluk hedefine kadar eğitildi; sonuç hangi modelin daha doğru olduğunu değil, hangi çerçevenin oraya daha hızlı ulaştığını söyler. Eğitim süresi üretimdeki doğruluğu öngörmez.",
+              "d": "Yanlış. Bu, eğitim süresini eğitimin durmasına kadar geçen ham süre olarak okur. Kıyaslamada süre, belirlenen hedef kaliteye ulaşılana kadar ölçülür; iki çerçevenin sürelerini karşılaştırılabilir kılan da budur."
+            }
+          },
+          "hints": [
+            "İki sürenin karşılaştırılabilmesi için kıyaslamada neyin sabit tutulduğunu sorun."
+          ]
+        },
+        "en": {
+          "stem": "A benchmark report states that, using the same defined training dataset, framework A trained a model to 75% accuracy in 40 minutes and framework B did so in 55 minutes. What does this result tell the tester?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A's trained model will make its predictions faster than B's once deployed."
+            },
+            {
+              "id": "b",
+              "text": "A reached the same specified target quality on the same data faster than B."
+            },
+            {
+              "id": "c",
+              "text": "A's model will be more accurate than B's in production, since it learned faster."
+            },
+            {
+              "id": "d",
+              "text": "A finished its training run sooner, whatever accuracy its model had reached by then."
+            }
+          ],
+          "rationale": {
+            "summary": "Training time in an ML benchmark suite is how fast a framework can train an ML model using a defined training dataset to a specified target quality metric, such as 75% accuracy. Because the dataset and the target are fixed, the two times are directly comparable. Inference time, how fast a trained model can perform inference, is a separate measure.",
+            "byOption": {
+              "a": "Incorrect. That would be inference time: how fast a trained ML model can perform inference. The report gives training times, which say nothing about how fast the trained models run in use.",
+              "b": "Correct. Both frameworks trained on the same defined dataset to the same target of 75% accuracy, and A got there 15 minutes sooner. That is what a benchmark training time compares.",
+              "c": "Incorrect. Both models were trained to the same target of 75% accuracy, so the result says which framework got there faster, not which model is more accurate. A training time does not predict accuracy in production.",
+              "d": "Incorrect. This reads training time as the raw time until training stops. In a benchmark the clock runs until the specified target quality is reached, which is what makes the two frameworks' times comparable."
+            }
+          },
+          "hints": [
+            "Ask what was held fixed in the benchmark so that the two times can be compared."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0135",
+      "revision": 3,
+      "syllabusVersion": "1.0",
+      "chapter": 5,
+      "section": "5.5",
+      "syllabusRef": "§5.5",
+      "objectives": [
+        "AI-5.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "benchmark-suites",
+        "embedded-inference"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Pille çalışan akıllı kameralar üreten bir firma, birkaç aday çip kartını, kameranın kendisinde çalışan küçük bir modelin görüntüleri ne kadar hızlı ve ne kadar doğru sınıflandırdığına göre karşılaştırmak istiyor. Müfredatta adı geçen MÖ kıyaslama paketlerinden hangisi bu amaç için EN İYİ biçimde tasarlanmıştır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "MLMark; gömülü çıkarımın performansını ve doğruluğunu ölçmek için tasarlanmıştır"
+            },
+            {
+              "id": "b",
+              "text": "DAWNBench; Stanford Üniversitesi'nin MÖ kıyaslama paketidir"
+            },
+            {
+              "id": "c",
+              "text": "MLCommons; yapay zekâya özgü işlemciler, yazılım çerçeveleri ve MÖ bulut platformları için kıyaslamalar sunar"
+            },
+            {
+              "id": "d",
+              "text": "ML Perf; çerçevelerin modelleri ne kadar hızlı eğittiğini ölçen ayrı bir pakettir"
+            }
+          ],
+          "rationale": {
+            "summary": "Kıyaslama paketleri birkaç farklı kuruluştan gelir ve odakları farklıdır. Gömülü Mikroişlemci Kıyaslama Konsorsiyumu'nun MLMark paketi, gömülü çıkarımın performansını ve doğruluğunu ölçmek için tasarlanmıştır. MLCommons (önceki adı ML Perf) yazılım çerçeveleri, yapay zekâya özgü işlemciler ve MÖ bulut platformları için kıyaslamalar sunar; DAWNBench ise Stanford Üniversitesi'nin bir MÖ kıyaslama paketidir.",
+            "byOption": {
+              "a": "Doğru. Kamera üreticisinin bilmek istediği, eğitilmiş bir modelin küçük, cihaz üzerindeki donanımda hız ve doğruluk bakımından nasıl çıkarım yaptığıdır. Bu gömülü çıkarımdır ve Gömülü Mikroişlemci Kıyaslama Konsorsiyumu'nun MLMark paketi, bunun performansını ve doğruluğunu ölçmek için tasarlanmıştır.",
+              "b": "Yanlış. DAWNBench, Stanford Üniversitesi'nin bir MÖ kıyaslama paketidir, ancak müfredat onu gömülü çıkarım için tasarlanmış olarak anlatmaz; onu seçmek, var olan bir paketi bu ihtiyaç için yapılmış paketle karıştırmaktır.",
+              "c": "Yanlış. MLCommons; yazılım çerçeveleri, yapay zekâya özgü işlemciler ve MÖ bulut platformları için kıyaslamalar sunar. 'İşlemciler' sözcüğü onu uygun gösterir, ama kapsamı geniştir; gömülü çıkarımın performansı ve doğruluğu için özel olarak tasarlanmış paket MLMark'tır.",
+              "d": "Yanlış. ML Perf ayrı bir paket değildir: İngilizce özgün müfredatta MLCommons'ın önceki adıdır ve ikisini aynı listede gören bir okuyucu onu ayrı bir araç sanabilir. Eğitim süresi de üreticinin ihtiyaç duyduğundan farklı bir ölçüdür; üretici, eğitilmiş bir modelin cihaz üzerinde nasıl çıkarım yaptığını bilmek ister."
+            }
+          },
+          "hints": [
+            "Cihaz üreticisinin ihtiyacını, yani gömülü çıkarımın hızını ve doğruluğunu, adı geçen her paketin ölçmek için tasarlandığı şeyle eşleştirin."
+          ]
+        },
+        "en": {
+          "stem": "A maker of battery-powered smart cameras wants to compare several candidate chip boards on how quickly and how correctly a small model running on the camera itself classifies images. Which of the ML benchmark suites named in the syllabus is designed BEST for this purpose?",
+          "options": [
+            {
+              "id": "a",
+              "text": "MLMark, designed to measure the performance and accuracy of embedded inference"
+            },
+            {
+              "id": "b",
+              "text": "DAWNBench, the ML benchmark suite from Stanford University"
+            },
+            {
+              "id": "c",
+              "text": "MLCommons, with benchmarks for AI-specific processors, software frameworks and ML cloud platforms"
+            },
+            {
+              "id": "d",
+              "text": "ML Perf, a separate suite that measures how fast frameworks train models"
+            }
+          ],
+          "rationale": {
+            "summary": "Benchmark suites come from several organisations and differ in focus. MLMark, from the Embedded Microprocessor Benchmark Consortium, is designed to measure the performance and accuracy of embedded inference. MLCommons (previously named ML Perf) provides benchmarks for software frameworks, AI-specific processors and ML cloud platforms, and DAWNBench is an ML benchmark suite from Stanford University.",
+            "byOption": {
+              "a": "Correct. The camera maker needs to know how a trained model performs inference on small on-device hardware, in speed and in correctness. That is embedded inference, and MLMark, from the Embedded Microprocessor Benchmark Consortium, is the suite designed to measure its performance and accuracy.",
+              "b": "Incorrect. DAWNBench is an ML benchmark suite from Stanford University, but the syllabus does not describe it as designed for embedded inference; picking it confuses a suite that exists with the suite built for this need.",
+              "c": "Incorrect. MLCommons provides benchmarks for software frameworks, AI-specific processors and ML cloud platforms. The word 'processors' makes it look like a fit, but its scope is broad; the suite designed specifically for the performance and accuracy of embedded inference is MLMark.",
+              "d": "Incorrect. ML Perf is not a separate suite: in the English original it is the previous name of MLCommons, which a reader of a list naming both could mistake for a distinct tool. Training time is also a different measure from what the maker needs, which is how a trained model performs inference on the device."
+            }
+          },
+          "hints": [
+            "Match the device maker's need, embedded inference speed and accuracy, to what each named suite is designed to measure."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

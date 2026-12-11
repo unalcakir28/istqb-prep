@@ -1,0 +1,435 @@
+{
+  "chunk": "ch07",
+  "chapter": 7,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-7.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemlerin spesifikasyonu testi neden zorlaştırır",
+          "paragraphs": [
+            "Sistem gereksinimleri ve tasarım spesifikasyonları, yapay zekâ tabanlı bir sistem için de geleneksel bir sistem kadar önemlidir: test uzmanı gerçek davranışın belirtilen gereksinimlerle uyumlu olup olmadığını bunlara bakarak kontrol eder. Spesifikasyon eksikse ve test edilebilir değilse test uzmanı doğru sonucun ne olduğunu bilemez; bu bir test doğrulayıcı problemidir (bkz. Bölüm 8.7). Hedef, yapay zekâ tabanlı sistemlerin neden bu tür spesifikasyonlara özellikle yatkın olduğunu sorar.",
+            "İlk nedenler projelerin yürüyüş biçiminden gelir. Geliştirme keşif niteliğindedir: proje çoğu zaman bir veri setiyle başlar ve bu veriden hangi tahminlerin elde edilebileceğini arar; bu yüzden gereksinimler yalnızca üst düzey iş hedefleri ve gerekli tahminler olarak yazılır. Geleneksel bir projede ise gerekli mantık en baştan belirlenir. Sistemin doğruluğu çoğu zaman bağımsız testin sonuçları elde edilene kadar bilinmez; istenen kabul kriterleri belirlendiğinde uygulama zaten ilerlemiş olduğundan, keşif niteliğindeki geliştirmeyle birlikte bu durum çoğu zaman yetersiz spesifikasyona yol açar. Birçok yapay zekâ tabanlı sistem olasılıksal olduğundan, tahminlerin doğruluğu gibi bazı beklenen kalite gereksinimleri için toleransların belirtilmesi gerekebilir.",
+            "Diğer nedenler sistemin amacından gelir. Hedef belirli bir işlevsellik sağlamak değil insan davranışını yeniden üretmekse, gereksinim çoğu zaman yerini aldığı insan faaliyetleri kadar ya da onlardan daha iyi olmaya dönüşür; bu zayıf tanımlanmış bir davranış gereksinimidir ve özellikle yerine geçilen insanların yetenekleri büyük ölçüde farklılık gösterdiğinde bir test doğrulayıcı tanımlamayı zorlaştırır. Yapay zekâ doğal dil tanıma, bilgisayarlı görü ya da insanlarla fiziksel etkileşim yoluyla bir kullanıcı arayüzü gerçekleştiriyorsa sistemin daha esnek olması gerekir; bu esneklik de etkileşimin gerçekleşebileceği tüm farklı yolları belirlemeyi ve belgelemeyi güçleştirir. Son olarak uyarlanabilirlik, esneklik, evrim ve otonomi gibi yapay zekâ tabanlı sistemlere özgü kalite özellikleri gereksinim spesifikasyonunun parçası olarak ele alınıp tanımlanmalıdır (bkz. Bölüm 2); bu özelliklerin yeni olması onları hem tanımlamayı hem de test etmeyi zorlaştırır.",
+            "Fark yan yana konunca belirginleşir. Geleneksel bir gereksinim belirli bir girdinin hangi çıktıyı üretmesi gerektiğini tam olarak söyleyebilir. Sesli komutları bir insan operatör kadar güvenilir biçimde tanıma gibi bir gereksinim ise hangi operatörün, hangi aksan ve ifade biçimlerinin ve hangi doğruluğun yeterli sayılacağını açık bırakır; test uzmanı tek bir test için geçti ya da kaldı diyebilmeden önce bir test doğrulayıcı ve bir tolerans üzerinde uzlaşmak zorundadır."
+          ],
+          "keyPoints": [
+            "Spesifikasyonlar yapay zekâ tabanlı sistemler için de geleneksel sistemler kadar önemlidir; eksik ya da test edilemez spesifikasyon bir test doğrulayıcı problemi yaratır.",
+            "Keşif niteliğindeki geliştirme çoğu zaman bir veri setiyle başlar; bu yüzden gereksinimler yalnızca üst düzey iş hedefleri ve gerekli tahminler olarak belirtilir.",
+            "Ulaşılabilecek doğruluk çoğu zaman bağımsız test sonuçlarına kadar bilinmez; bu yüzden kabul kriterleri çoğu zaman uygulama başladıktan sonra belirlenir.",
+            "Birçok yapay zekâ tabanlı sistemin olasılıksal doğası, tahmin doğruluğu gibi kalite gereksinimleri için tolerans belirtmeyi gerekli kılabilir.",
+            "Yerine geçilen insanlar kadar ya da onlardan iyi olma gereksinimi zayıf tanımlanmıştır ve özellikle insanların yetenekleri çok farklıysa test doğrulayıcı tanımlamayı zorlaştırır.",
+            "Yapay zekâyla gerçekleştirilen kullanıcı arayüzleri esneklik gerektirir; bu da tüm etkileşim yollarını belirlemeyi ve belgelemeyi zorlaştırır.",
+            "Uyarlanabilirlik, esneklik, evrim ve otonomi gibi yapay zekâya özgü kalite özellikleri gereksinimlerde tanımlanmalıdır, ancak yeni oldukları için tanımlanmaları ve test edilmeleri zordur."
+          ],
+          "commonMistakes": [
+            "Bir MÖ modeli davranışını veriden öğrendiği için spesifikasyonların yapay zekâ tabanlı sistemlerde daha az önemli olduğu sanılır; oysa müfredat onları eşit derecede önemli sayar, çünkü gerçek davranış onlara göre kontrol edilir ve içlerindeki boşluklar test doğrulayıcı problemine dönüşür.",
+            "Doğruluğu bir toleransla belirten bir gereksinim zayıf spesifikasyon belirtisi olarak okunur; oysa birçok yapay zekâ tabanlı sistemin olasılıksal doğası bu toleransları gerekli kılar ve onları belirtmek iyi bir spesifikasyonun parçasıdır.",
+            "Yerini aldığı insan kadar iyi olma gereksiniminin hazır bir test doğrulayıcı sağladığı düşünülür; oysa bu zayıf tanımlanmış bir davranış gereksinimidir ve insanların yetenekleri ne kadar farklıysa test doğrulayıcıyı tanımlamak o kadar zorlaşır."
+          ]
+        },
+        "en": {
+          "title": "Why specifying AI-based systems makes testing hard",
+          "paragraphs": [
+            "System requirements and design specifications matter as much for an AI-based system as for a conventional one: they are what testers use to check whether actual behaviour aligns with the specified requirements. When a specification is incomplete and lacks testability, the tester no longer knows what the right outcome is, and that is a test oracle problem (see Section 8.7). The objective asks why AI-based systems are particularly prone to such specifications.",
+            "The first reasons come from how AI projects run. Development is exploratory: a project often starts with a dataset and asks which predictions can be obtained from it, so requirements are written only as high-level business goals and required predictions, whereas a conventional project specifies the required logic from the start. The accuracy of the system is often unknown until independent testing has produced results; together with the exploratory approach, this often leads to inadequate specifications, because implementation is already in progress by the time the desired acceptance criteria are determined. Because many AI-based systems are probabilistic, it can be necessary to specify tolerances for some expected quality requirements, such as the accuracy of predictions.",
+            "Other reasons come from what the system is for. When the goal is to replicate human behaviour rather than provide specific functionality, the requirement often becomes being as good as, or better than, the human activities it aims to replace; that is a poorly specified behaviour requirement, and it makes a test oracle hard to define, especially when the humans being replaced vary widely in capability. When AI implements a user interface, through natural language recognition, computer vision or physical interaction with humans, the system needs to be more flexible, and that flexibility makes it hard to identify and document all the different ways the interaction might happen. Finally, quality characteristics specific to AI-based systems, such as adaptability, flexibility, evolution and autonomy, need to be considered and defined as part of the requirements specification (see Chapter 2), and their novelty makes them hard both to define and to test.",
+            "The contrast is clearest side by side. A conventional requirement can state exactly which output a given input must produce. A requirement such as recognising spoken commands as reliably as a human operator leaves open which operator, which accents and phrasings, and what accuracy counts as good enough, so the tester has to agree on an oracle and a tolerance before any single test can pass or fail."
+          ],
+          "keyPoints": [
+            "Specifications are as important for AI-based systems as for conventional ones; an incomplete or untestable specification creates a test oracle problem.",
+            "Exploratory development often starts from a dataset, so requirements are stated only as high-level business goals and required predictions.",
+            "Achievable accuracy is often unknown until independent test results exist, so acceptance criteria are often set after implementation has started.",
+            "The probabilistic nature of many AI-based systems can make it necessary to specify tolerances for quality requirements such as prediction accuracy.",
+            "A requirement to be as good as, or better than, the humans being replaced is poorly specified and makes a test oracle hard to define, especially when human capabilities vary widely.",
+            "AI-implemented user interfaces need flexibility, which makes all the ways of interacting hard to identify and document.",
+            "AI-specific quality characteristics such as adaptability, flexibility, evolution and autonomy must be defined in the requirements, but their novelty makes them hard to define and test."
+          ],
+          "commonMistakes": [
+            "Because an ML model learns its behaviour from data, specifications are often thought to matter less for AI-based systems; in fact the syllabus calls them equally important, because actual behaviour is checked against them and gaps in them become a test oracle problem.",
+            "A requirement that states accuracy with a tolerance is often read as a sign of a weak specification; in fact the probabilistic nature of many AI-based systems is what makes such tolerances necessary, and stating them is part of a good specification.",
+            "A requirement to perform as well as the human it replaces is often assumed to provide a ready-made test oracle; in fact it is a poorly specified behaviour requirement, and the more widely the humans' capabilities vary, the harder the test oracle is to define."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-7.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ tabanlı sistemler için test seviyeleri",
+          "paragraphs": [
+            "Yapay zekâ tabanlı sistemler genellikle hem yapay zekâ hem de yapay zekâ olmayan bileşenler içerir. Yapay zekâ olmayan bileşenler geleneksel yaklaşımlarla test edilebilir; yapay zekâ bileşenleri ve bu bileşenleri içeren sistemler ise bazı yönlerden farklı biçimde test edilmeyi gerektirebilir. Geleneksel test seviyelerinden temel fark, girdi verisini ve modelleri açıkça ele alan iki yeni uzmanlaşmış test seviyesidir: girdi verisi testi ve MÖ model testi. Yapay zekâ bileşenlerinin test edildiği her seviyede testin veri mühendisleri/veri bilimciler ve alan uzmanları tarafından yakından desteklenmesi önemlidir. Bu anlatılanların çoğu tüm yapay zekâ tabanlı sistemlere uygulanır, bazı kısımları ise özellikle makine öğrenimine yöneliktir.",
+            "Girdi verisi testinin amacı, sistemin eğitim ve tahmin için kullandığı verinin en yüksek kalitede olmasını sağlamaktır. Gözden geçirmeleri, istatistiksel teknikleri (örneğin veriyi yanlılık açısından test etmek), eğitim verisinin keşifsel veri analizini ve veri hattının statik ve dinamik testini kapsar. Veri hattı veri hazırlığı yapan birkaç bileşenden oluştuğu için testi hem bileşen testini hem de entegrasyon testini içerir. Eğitim için kullanılan veri hattı, tahmini işletimde destekleyen tamamen mühendislik ürünü ve otomatik sürüme kıyasla bir prototip sayılabilir; bu yüzden iki sürümün testi oldukça farklı olabilir, ancak ikisinin fonksiyonel eşdeğerliğinin test edilmesi de düşünülmelidir. MÖ model testinin amacı, seçilen modelin belirlenmiş performans kriterlerini karşılamasını sağlamaktır: MÖ fonksiyonel performans kriterleri ile model tek başına ele alındığında anlamlı olan fonksiyonel olmayan kabul kriterleri, örneğin eğitim hızı, tahmin hızı, kullanılan hesaplama kaynakları, uyarlanabilirlik ve şeffaflık. MÖ model testi ayrıca MÖ çerçevesi, algoritma, model, model ayarları ve hiperparametre seçiminin mümkün olduğunca en uygun düzeye yakın olduğunu belirlemeyi amaçlar ve uygun olduğunda beyaz kutu kapsam kriterlerine ulaşmak için test etmeyi de içerebilir (bkz. Bölüm 6.2). Seçilen model daha sonra diğer yapay zekâ ve yapay zekâ olmayan bileşenlerle entegre edilir.",
+            "Geleneksel seviyeler anlamlarını korur, ama yapay zekâya özgü vurgular kazanır. Bileşen testi, kullanıcı arayüzleri ve iletişim bileşenleri gibi model olmayan bileşenlere uygulanır. Bileşen entegrasyon testi, yapay zekâ ve yapay zekâ olmayan bileşenlerin doğru etkileşimde bulunduğunu kontrol eder: model veri hattından gelen girdileri beklendiği gibi alıyor mu, ürettiği tahminler kullanıcı arayüzü gibi ilgili bileşenlere iletiliyor ve onlar tarafından doğru kullanılıyor mu. Yapay zekâ hizmet olarak sağlanıyorsa (bkz. Bölüm 1.7), sağlanan hizmetin API testi normalde bileşen entegrasyon testinin bir parçasıdır. Sistem testi, entegre bileşenlerden oluşan tüm sistemin fonksiyonel ve fonksiyonel olmayan açılardan beklendiği gibi çalıştığını, işletim ortamını yakından temsil eden bir test ortamında kontrol eder; bu, beklenen işletim ortamında saha denemeleri ya da senaryolar tehlikeliyse veya işletim ortamında yeniden üretilmesi zorsa bir simülatörde test biçiminde olabilir. Bu seviyede MÖ fonksiyonel performans kriterleri yeniden test edilir; amaç, ilk MÖ model testinin sonuçlarının model tam sisteme yerleştirildiğinde olumsuz etkilenmediğini görmektir ve bu, yapay zekâ bileşeni bilerek değiştirildiğinde (örneğin boyutunu küçültmek için bir derin sinir ağının sıkıştırılması) özellikle önemlidir. Sistemin fonksiyonel olmayan gereksinimlerinin çoğu da bu seviyede test edilir: örneğin sağlamlık için karşıt test yapılabilir, açıklanabilirlik test edilebilir ve uygun olduğunda sensörler gibi donanım bileşenleriyle arayüzler test edilebilir. Kabul testi tüm sistemin müşteri için kabul edilebilir olup olmadığını belirler; yapay zekâ tabanlı sistemlerde kabul kriterlerini tanımlamak zor olabilir (bkz. Bölüm 8.8). Yapay zekâ hizmet olarak sağlanıyorsa kabul testi, hizmetin amaçlanan sisteme uygunluğunu ve örneğin MÖ fonksiyonel performans kriterlerinin yeterince karşılanıp karşılanmadığını belirlemek için gerekebilir."
+          ],
+          "keyPoints": [
+            "Yapay zekâ tabanlı sistemler için iki uzmanlaşmış test seviyesi eklenir: girdi verisi testi ve MÖ model testi.",
+            "Yapay zekâ bileşenlerini içeren her test seviyesinde test, veri mühendisleri/veri bilimciler ve alan uzmanları tarafından yakından desteklenmelidir.",
+            "Girdi verisi testi gözden geçirmeleri, yanlılık testi gibi istatistiksel teknikleri, eğitim verisinin keşifsel veri analizini ve veri hattının statik ve dinamik testini kapsar.",
+            "Eğitim ve işletim veri hatları oldukça farklı biçimlerde test edilebilir, ancak fonksiyonel eşdeğerliklerinin test edilmesi de düşünülmelidir.",
+            "MÖ model testi modeli MÖ fonksiyonel performans kriterlerine ve model düzeyindeki fonksiyonel olmayan kabul kriterlerine göre sınar; çerçeve, algoritma, model, ayar ve hiperparametre seçiminin en uygun düzeye yakınlığını da belirler.",
+            "Hizmet olarak yapay zekâda API testi normalde bileşen entegrasyon testine aittir; kabul testi ise hizmetin amaçlanan sisteme uygunluğunu değerlendirebilir.",
+            "Sistem testi, model sisteme yerleştirildikten sonra MÖ fonksiyonel performans kriterlerini yeniden test eder; bu, derin sinir ağının sıkıştırılması gibi bilinçli bir değişiklikten sonra özellikle önemlidir."
+          ],
+          "commonMistakes": [
+            "Veri hattının testi MÖ model testine yerleştirilir; oysa girdi verisi testine aittir ve veri hattı veri hazırlığı bileşenlerinden oluştuğu için hem bileşen testini hem de entegrasyon testini içerir.",
+            "Bileşen testinin modelin kendisini de kapsadığı varsayılır; oysa bileşen testi kullanıcı arayüzleri ve iletişim bileşenleri gibi model olmayan bileşenlere uygulanır, modelin ise kendi seviyesi, MÖ model testi vardır.",
+            "MÖ fonksiyonel performans kriterlerinin yalnızca bir kez, MÖ model testinde kontrol edildiği sanılır; oysa sistem testinde yeniden test edilirler, çünkü modeli tam sisteme yerleştirmek ya da bilerek değiştirmek önceki sonuçları olumsuz etkileyebilir.",
+            "Eğitim veri hattını test etmenin işletim veri hattını da güvenceye aldığı düşünülür; oysa eğitim veri hattı bir prototip, işletimdeki ise tamamen mühendislik ürünü ve otomatik bir sürüm olabilir; bu yüzden ayrı test edilirler ve fonksiyonel eşdeğerlikleri de ayrıca ele alınır."
+          ]
+        },
+        "en": {
+          "title": "Test levels for AI-based systems",
+          "paragraphs": [
+            "AI-based systems usually contain both AI and non-AI components. The non-AI components can be tested with conventional approaches; the AI components, and systems containing them, may need to be tested differently in some respects. The major difference from conventional test levels is two new specialised test levels that explicitly handle the input data and the models: input data testing and ML model testing. At every test level that includes AI components, testing should be closely supported by data engineers/scientists and domain experts. Most of this applies to all AI-based systems, though some parts focus specifically on machine learning.",
+            "Input data testing aims to ensure that the data the system uses for training and prediction is of the highest quality. It includes reviews, statistical techniques (for example testing the data for bias), exploratory data analysis of the training data, and static and dynamic testing of the data pipeline. The pipeline consists of several components performing data preparation, so testing it includes both component testing and integration testing. The training pipeline can be regarded as a prototype compared with the fully engineered, automated version used for operational prediction, so the two may be tested quite differently, but testing their functional equivalence should also be considered. ML model testing aims to ensure that the selected model meets any specified performance criteria: the ML functional performance criteria, and the non-functional acceptance criteria that make sense for the model in isolation, such as speed of training, speed of prediction, computing resources used, adaptability and transparency. It also aims to determine that the choice of ML framework, algorithm, model, model settings and hyperparameters is as close to optimal as possible, and where appropriate it can include testing to achieve white-box coverage criteria (see Section 6.2). The selected model is later integrated with the other AI and non-AI components.",
+            "The conventional levels keep their meaning but gain AI-specific emphases. Component testing applies to the non-model components, such as user interfaces and communication components. Component integration testing checks that AI and non-AI components interact correctly: that the model receives the inputs from the data pipeline as expected, and that its predictions are passed to the relevant components, such as the user interface, and used correctly by them. Where AI is provided as a service (see Section 1.7), API testing of the provided service is normally part of component integration testing. System testing checks that the complete system of integrated components performs as expected, functionally and non-functionally, in a test environment closely representative of the operational environment; this may take the form of field trials in the expected operational environment, or testing in a simulator when scenarios are hazardous or hard to replicate operationally. At this level the ML functional performance criteria are re-tested to make sure the results of the initial ML model testing are not adversely affected once the model is embedded in the complete system, which matters most when the AI component has been deliberately changed (for example, compressing a deep neural network to reduce its size). Many of the system's non-functional requirements are also tested here: adversarial testing may be performed for robustness, the system may be tested for explainability and, where appropriate, interfaces with hardware components such as sensors may be tested. Acceptance testing determines whether the complete system is acceptable to the customer; defining acceptance criteria for AI-based systems can be hard (see Section 8.8). Where AI is provided as a service, acceptance testing may be needed to determine the service's suitability for the intended system and, for example, whether the ML functional performance criteria have been sufficiently achieved."
+          ],
+          "keyPoints": [
+            "Two specialised test levels are added for AI-based systems: input data testing and ML model testing.",
+            "At every test level that includes AI components, testing should be closely supported by data engineers/scientists and domain experts.",
+            "Input data testing covers reviews, statistical techniques such as bias testing, exploratory data analysis of the training data, and static and dynamic testing of the data pipeline.",
+            "The training and operational data pipelines may be tested quite differently, but testing their functional equivalence should also be considered.",
+            "ML model testing checks the model against ML functional performance criteria and model-level non-functional acceptance criteria, and determines whether the choice of framework, algorithm, model, settings and hyperparameters is close to optimal.",
+            "For AI as a service, API testing normally belongs to component integration testing, while acceptance testing may judge the service's suitability for the intended system.",
+            "System testing re-tests the ML functional performance criteria once the model is embedded, which matters most after a deliberate change such as compressing a deep neural network."
+          ],
+          "commonMistakes": [
+            "Testing of the data pipeline is often placed under ML model testing; in fact it belongs to input data testing, and because the pipeline consists of data preparation components, it involves both component testing and integration testing.",
+            "Component testing is often assumed to cover the model itself; in fact it applies to non-model components such as user interfaces and communication components, while the model has its own level, ML model testing.",
+            "ML functional performance criteria are often believed to be checked once, in ML model testing; in fact they are re-tested in system testing, because embedding the model in the complete system, or deliberately changing it, can adversely affect the earlier results.",
+            "Testing the training data pipeline is often thought to cover the operational one as well; in fact the training pipeline may be a prototype and the operational one a fully engineered, automated version, so they are tested separately and their functional equivalence is considered too."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-7.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâ testini zorlaştıran test verisi faktörleri",
+          "paragraphs": [
+            "Duruma ve test edilen sisteme bağlı olarak, yapay zekâ tabanlı sistemler için test verisini elde etmek bile başlı başına bir zorluk olabilir. Müfredat bu konuda dört faktör sayar; bu K1 hedefi onları hatırlamanızı ister.",
+            "Büyük veri, yani yüksek hacimli, yüksek hızlı ve yüksek çeşitlilikteki veri, oluşturulması ve yönetilmesi zor olabilir; örneğin büyük miktarda görüntü ve sesi yüksek hızda tüketen bir sistem için temsil edici test verisi oluşturmak zordur. Girdi verisinin, özellikle gerçek dünyadaki olayları temsil ediyorsa, zamanla değişmesi gerekebilir: bir yüz tanıma sistemini test etmek için kaydedilen fotoğrafların, insanların gerçek hayatta birkaç yıl içinde yaşlanmasını temsil edecek biçimde yaşlandırılması gerekebilir. Kişisel ya da başka bir nedenle gizli veriler temizleme, şifreleme ya da karartma gibi özel teknikler gerektirebilir; kullanımları için yasal onay da gerekebilir. Son olarak test uzmanları veri edinimi ve veri ön işleme için veri bilimcilerle aynı uygulamayı kullanırsa bu adımlardaki hatalar maskelenebilir.",
+            "Son faktör en kolay gözden kaçandır, çünkü veri bilimcilerin kodunu yeniden kullanmak verimli görünür. Paylaşılan ön işlemedeki bir hata, test verisini de aynı biçimde işler; testler bu adımı bağımsız olarak sınamadığı için hatayı ortaya çıkaramaz."
+          ],
+          "keyPoints": [
+            "Büyük veri (yüksek hacim, hız ve çeşitlilik), temsil edici test verisi olarak oluşturulması ve yönetilmesi zor olan veridir.",
+            "Girdi verisinin, yüz tanıma için fotoğrafların yaşlandırılması gibi, gerçek dünyadaki olayları yansıtmak üzere zamanla değişmesi gerekebilir.",
+            "Kişisel ya da gizli veriler temizleme, şifreleme veya karartma gerektirebilir ve kullanımları yasal onaya bağlı olabilir.",
+            "Test uzmanları veri bilimcilerin veri edinimi ve veri ön işleme uygulamasını kullanırsa bu adımlardaki hatalar maskelenebilir."
+          ],
+          "commonMistakes": [
+            "Büyük verinin yalnızca çok miktarda veri anlamına geldiği sanılır; oysa müfredat onu yüksek hacimli, yüksek hızlı ve yüksek çeşitlilikte veri olarak tanımlar ve görüntü ile sesin gelme hızı da zorluğun parçasıdır.",
+            "Veri bilimcilerin veri edinimi ve ön işleme kodunu yeniden kullanmak test uzmanları için zararsız bir kestirme sayılır; oysa test verisi aynı hatalı işlemden geçtiği için bu adımlardaki hatalar maskelenebilir.",
+            "Bir kez oluşturulan test verisinin geçerli kalacağı varsayılır; oysa gerçek dünyadaki olayları temsil eden verinin, yaşlandırılmış fotoğraflarda olduğu gibi, zamanla değişmesi gerekebilir."
+          ]
+        },
+        "en": {
+          "title": "Test data factors that make AI testing difficult",
+          "paragraphs": [
+            "Depending on the situation and the system under test, simply acquiring test data can be a challenge for AI-based systems. The syllabus names four factors, and this K1 objective asks you to recall them.",
+            "Big data, meaning high-volume, high-velocity and high-variety data, can be difficult to create and manage; for example, it is hard to create representative test data for a system that consumes large volumes of images and audio at high speed. Input data may need to change over time, particularly if it represents real-world events: photographs recorded to test a facial recognition system may need to be aged to represent people ageing over several years in real life. Personal or otherwise confidential data may need special techniques for sanitisation, encryption or redaction, and legal approval for its use may also be required. Finally, when testers use the same implementation as the data scientists for data acquisition and data pre-processing, defects in those steps may be masked.",
+            "The last factor is the one most easily missed, because reusing the data scientists' code looks efficient. A defect in the shared pre-processing treats the test data in exactly the same way, and since the tests never exercise that step independently, they cannot expose the defect."
+          ],
+          "keyPoints": [
+            "Big data (high volume, velocity and variety) is difficult to create and manage as representative test data.",
+            "Input data may need to change over time to reflect real-world events, such as ageing photographs for facial recognition.",
+            "Personal or confidential data may need sanitisation, encryption or redaction, and its use may require legal approval.",
+            "When testers use the data scientists' own data acquisition and pre-processing implementation, defects in those steps may be masked."
+          ],
+          "commonMistakes": [
+            "Big data is often taken to mean only a large amount of data; in fact the syllabus defines it as high-volume, high-velocity and high-variety data, and the speed at which images and audio arrive is part of the difficulty.",
+            "Reusing the data scientists' data acquisition and pre-processing code is often seen as a harmless shortcut for testers; in fact it can mask defects in those steps, because the test data passes through the same faulty processing.",
+            "Test data is often assumed to stay valid once created; in fact data representing real-world events may need to change over time, as with photographs aged to match the people they show."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-7.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Otomasyon yanlılığı ve teste etkisi",
+          "paragraphs": [
+            "Yapay zekâ tabanlı sistemlerin bir kategorisi insanlara karar vermede yardım eder ve insanlar zaman zaman bu sistemlere fazla güvenir. Bu yersiz güvene otomasyon yanlılığı ya da rehavet yanlılığı denir. Bu, modelin ya da verisinin değil, sistemle çalışan insanın bir özelliğidir ve iki biçimde ortaya çıkar.",
+            "Birinci biçimde insan sistemin önerilerini kabul eder ve kendisi de dahil olmak üzere diğer kaynaklardan gelen girdileri dikkate almaz. Örnek: insanın veri girdiği bir form, makine öğrenimiyle önceden doldurularak iyileştirilir ve insan bu veriyi kontrol eder; otomasyon yanlılığının bu biçiminin kararların kalitesini tipik olarak %5 düşürdüğü gösterilmiştir, ancak bu düşüş sistemin bağlamına göre çok daha büyük olabilir. Benzer şekilde, yazılan metnin (örneğin cep telefonu mesajlarında) otomatik düzeltilmesi çoğu zaman hatalıdır ve anlamı değiştirebilir; kullanıcılar bunu çoğu zaman fark etmez ve yanlışı düzeltmez.",
+            "İkinci biçimde insan, sistemi yeterince gözetmediği için bir sistem arızasını kaçırır. Yarı otonom araçlar giderek daha fazla kendi kendine sürse de yaklaşan bir kaza anında kontrolü devralması için hâlâ bir insana dayanır; araçtaki kişi zamanla aracın kontrol yeteneğine fazla güvenir, dikkatini azaltır ve gerektiğinde uygun tepkiyi veremeyecek duruma düşebilir.",
+            "Test açısından sonuç şudur: kararın kalitesini yalnızca sistemin çıktısı belirlemez. Her iki biçimde de test uzmanları insan karar verme sürecinin nasıl zarar görebileceğini anlamalı ve hem sistemin önerilerinin kalitesini hem de temsil edici kullanıcıların verdiği karşılık gelen insan girdisinin kalitesini test etmelidir. Önerileri tek başına doğru olan bir form doldurma yardımcısı bile, onları kontrol eden insanlar kontrol etmeyi bırakırsa nihai kayıtların kalitesini düşürebilir."
+          ],
+          "keyPoints": [
+            "Otomasyon yanlılığı ya da rehavet yanlılığı, karar vermeyi destekleyen yapay zekâ tabanlı sistemlere insanların yersiz biçimde fazla güvenmesidir.",
+            "Birinci biçim: insanın, kendisi dahil diğer kaynaklardan gelen girdileri dikkate almadan sistemin önerilerini kabul etmesi.",
+            "Makine öğrenimiyle önceden doldurulan form örneğinde, otomasyon yanlılığının bu biçiminin karar kalitesini tipik olarak %5 düşürdüğü gösterilmiştir; bağlama göre düşüş çok daha büyük olabilir.",
+            "İkinci biçim: insanın sistemi yeterince gözetmediği için bir sistem arızasını kaçırması; yarı otonom araçtaki kişi buna örnektir.",
+            "Test uzmanları hem sistem önerilerinin kalitesini hem de temsil edici kullanıcıların verdiği insan girdisinin kalitesini test etmelidir."
+          ],
+          "commonMistakes": [
+            "Otomasyon yanlılığı modelde ya da eğitim verisinde bulunan bir yanlılık sanılır; oysa insanın sisteme fazla güvenme eğilimidir, bu yüzden temsil edici kullanıcıların sistemin çıktısına göre nasıl davrandığı gözlenerek bulunur.",
+            "Önerilerin doğruluğunu test etmenin yeterli olduğu düşünülür; oysa ardından gelen insan girdisinin kalitesi de test edilmelidir, çünkü insanlar kendi muhakemelerini kullanmayı bırakırsa iyi öneriler bile kötü kararlara yol açabilir.",
+            "İki biçim tek bir durum gibi ele alınır; oysa birincisi diğer kaynakları tartmadan önerileri kabul etmek, ikincisi ise çalışan bir sistemi yeterince gözetmeyip arızasını kaçırmaktır."
+          ]
+        },
+        "en": {
+          "title": "Automation bias and its effect on testing",
+          "paragraphs": [
+            "One category of AI-based systems helps humans make decisions, and people are occasionally too trusting of these systems. This misplaced trust is called automation bias or complacency bias. It is a property of the human working with the system, not of the model or its data, and it takes two forms.",
+            "In the first form, the human accepts the system's recommendations and fails to consider inputs from other sources, including themselves. Example: a procedure in which a human keys data into a form is improved by using machine learning to pre-populate the form, and the human then checks the data; this form of automation bias has been shown typically to reduce the quality of decisions by 5%, but it could be much more depending on the system context. Similarly, automatic correction of typed text (for example in mobile phone messages) is often faulty and can change the meaning, and users often do not notice it and do not override the mistake.",
+            "In the second form, the human misses a system failure because they do not adequately monitor the system. Semi-autonomous vehicles are increasingly self-driving but still rely on a human to take over when an accident is imminent; the occupant gradually becomes too trusting of the vehicle's ability to control itself, pays less attention, and may end up unable to react appropriately when needed.",
+            "For testing, the consequence is that the system's output is not the only thing that decides the quality of the outcome. In both forms, testers should understand how human decision-making may be compromised, and test both the quality of the system's recommendations and the quality of the corresponding human input provided by representative users. A form-filling assistant whose suggestions are accurate on their own can still lower the quality of the final records if the people checking them stop checking."
+          ],
+          "keyPoints": [
+            "Automation bias, also called complacency bias, is humans' misplaced over-trust in AI-based systems that support decision-making.",
+            "First form: accepting the system's recommendations without considering inputs from other sources, including oneself.",
+            "In the example of a form pre-filled by machine learning, this form of automation bias has been shown typically to reduce decision quality by 5%, possibly much more depending on the context.",
+            "Second form: missing a system failure because the human does not adequately monitor the system, as with the occupant of a semi-autonomous vehicle.",
+            "Testers should test both the quality of the system's recommendations and the quality of the human input provided by representative users."
+          ],
+          "commonMistakes": [
+            "Automation bias is often taken to be a bias in the model or its training data; in fact it is the human tendency to over-trust the system, so it is found by observing how representative users act on the system's output.",
+            "Testing the accuracy of the recommendations is often thought to be enough; in fact the quality of the human input that follows must also be tested, because good recommendations can still lead to poor decisions when people stop applying their own judgement.",
+            "The two forms are often treated as one situation; in fact the first is accepting recommendations without weighing other sources, while the second is failing to monitor a running system and so missing its failure."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-7.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Bir yapay zekâ bileşeninin belgelendirilmesi ve test uzmanına katkısı",
+          "paragraphs": [
+            "Hedefin iki yarısı vardır: bir yapay zekâ bileşeninin belgelerinin tipik olarak neleri içerdiği ve bu belgelerin teste nasıl yardım ettiği. Net belgelendirme, yapay zekâ tabanlı sistemin nasıl gerçekleştirildiği konusunda şeffaflık sağlayarak testi iyileştirir.",
+            "Tipik içerik altı grupta toplanır. Genel: tanımlayıcılar, açıklama, geliştirici bilgileri, donanım gereksinimleri, lisans ayrıntıları, sürüm, tarih ve iletişim noktası. Tasarım: varsayımlar ve teknik kararlar. Kullanım: birincil ve ikincil kullanım durumları, tipik kullanıcılar, kendi kendine öğrenme yaklaşımı, bilinen yanlılık, etik konular, emniyet konuları, şeffaflık, karar eşikleri, platform ve kavram kayması. Veri setleri: öznitelikler, toplama, erişilebilirlik, ön işleme gereksinimleri, kullanım, içerik, etiketleme, boyut, gizlilik, güvenlik, yanlılık/adillik ve kısıtlamalar. Test: test veri seti (açıklaması ve erişilebilirliği), testin bağımsızlığı, test sonuçları ile sağlamlık, açıklanabilirlik, kavram kayması ve taşınabilirlik için test yaklaşımı. Eğitim ve MÖ fonksiyonel performansı: MÖ algoritması, ağırlıklar, doğrulama veri seti, MÖ fonksiyonel performans metriklerinin seçimi, bu metrikler için eşikler ve gerçekleşen MÖ fonksiyonel performans metrikleri.",
+            "Test için önemli olan belgelendirme alanları altı tanedir. Sistemin amacı ile fonksiyonel ve fonksiyonel olmayan gereksinimlerin spesifikasyonu genellikle test esasının bir parçasını oluşturur. Yapay zekâ ve yapay zekâ olmayan bileşenlerin nasıl etkileştiğini anlatan mimari ve tasarım bilgisi, entegrasyon testi hedeflerinin belirlenmesini destekler ve sistem yapısının beyaz kutu testi için bir temel sağlayabilir. İşletim ortamının spesifikasyonu, sistemin otonomisi, esnekliği ve uyarlanabilirliği test edilirken gereklidir. İlişkili meta verileriyle birlikte tüm girdi verilerinin kaynağı; güvenilir olmayan girdilerin fonksiyonel doğruluğu, açık ya da örtük örneklem yanlılığı ve kendi kendine öğrenen sistemlerde kötü veri girdilerinden yanlış öğrenme de dahil olmak üzere esneklik test edilirken net biçimde anlaşılmalıdır. Sistemin işletim ortamındaki değişikliklere nasıl uyum sağlamasının beklendiği, uyarlanabilirlik testinde test esası olarak gereklidir. Beklenen sistem kullanıcılarının ayrıntıları ise testin temsil edici yapılabilmesi için gereklidir."
+          ],
+          "keyPoints": [
+            "Bir yapay zekâ bileşeninin belgeleri tipik olarak genel, tasarım, kullanım, veri setleri, test ile eğitim ve MÖ fonksiyonel performansı bilgilerini kapsar.",
+            "Net belgelendirme, yapay zekâ tabanlı sistemin gerçekleştirilmesine şeffaflık kazandırarak testi iyileştirir.",
+            "Sistemin amacı ile fonksiyonel ve fonksiyonel olmayan gereksinimler genellikle test esasının bir parçasını oluşturur.",
+            "Yapay zekâ ve yapay zekâ olmayan bileşenlerin etkileşimine dair bilgi entegrasyon testi hedeflerini destekler ve beyaz kutu testi için temel olabilir.",
+            "İşletim ortamının spesifikasyonu otonomi, esneklik ve uyarlanabilirlik test edilirken gereklidir.",
+            "Sistemin işletim ortamındaki değişikliklere nasıl uyum sağlamasının beklendiği, uyarlanabilirlik testinin test esasıdır.",
+            "Girdi verisinin kaynağı ve meta verileri; güvenilir olmayan girdileri, örneklem yanlılığını ve kendi kendine öğrenen sistemlerde yanlış öğrenmeyi test etmek için gereklidir.",
+            "Beklenen kullanıcıların ayrıntıları testin temsil edici olmasını sağlar."
+          ],
+          "commonMistakes": [
+            "Yapay zekâ bileşeni belgeleri test uzmanı için pek yararı olmayan geliştirici ya da lisans evrakı olarak görülür; oysa test esasını, entegrasyon testi hedeflerini, işletim ortamını ve testin dayandığı beklenen kullanıcıları sağlar.",
+            "Girdi verisinin kaynağını bilmenin yalnızca veri kalitesi için önemli olduğu sanılır; oysa güvenilir olmayan girdilerin fonksiyonel doğruluğunu, açık ya da örtük örneklem yanlılığını ve kendi kendine öğrenen sistemlerin kötü veriden yanlış öğrenmesini test etmek için de net biçimde anlaşılması gerekir.",
+            "Kavram kaymasının belgelere girmeyen, yalnızca işletim sırasında ortaya çıkan bir konu olduğu düşünülür; oysa hem Kullanım grubunda yer alır hem de kavram kayması için test yaklaşımı Test grubunda belgelenir."
+          ]
+        },
+        "en": {
+          "title": "Documenting an AI component and what it gives testers",
+          "paragraphs": [
+            "The objective has two halves: what the documentation of an AI component typically contains, and how that documentation helps testing. Clear documentation improves testing by providing transparency on how the AI-based system is implemented.",
+            "Typical content falls into six groups. General: identifiers, description, developer details, hardware requirements, licence details, version, date and point of contact. Design: assumptions and technical decisions. Usage: primary and secondary use cases, typical users, approach to self-learning, known bias, ethical issues, safety issues, transparency, decision thresholds, platform and concept drift. Datasets: features, collection, availability, pre-processing requirements, use, content, labelling, size, privacy, security, bias/fairness and restrictions/constraints. Testing: test dataset (description and availability), independence of testing, test results, and the testing approach for robustness, explainability, concept drift and portability. Training and ML functional performance: ML algorithm, weights, validation dataset, selection of ML functional performance metrics, thresholds for those metrics, and the actual ML functional performance metrics achieved.",
+            "Six areas of documentation matter most to testing. The purpose of the system and the specification of its functional and non-functional requirements typically form part of the test basis. Architectural and design information outlining how the AI and non-AI components interact supports the identification of integration testing objectives and may provide a basis for white-box testing of the system structure. The specification of the operating environment is required when testing the autonomy, flexibility and adaptability of the system. The source of all input data, including its metadata, must be clearly understood when testing the functional correctness of untrustworthy inputs, explicit or implicit sample bias, and flexibility, including mis-learning from poor data inputs in self-learning systems. The way the system is expected to adapt to changes in its operational environment is needed as a test basis for adaptability testing. Details of the expected system users are needed so that testing can be made representative."
+          ],
+          "keyPoints": [
+            "AI component documentation typically covers general, design, usage, datasets, testing, and training and ML functional performance information.",
+            "Clear documentation improves testing by making the implementation of the AI-based system transparent.",
+            "The system's purpose and its functional and non-functional requirements typically form part of the test basis.",
+            "Information on how AI and non-AI components interact supports integration testing objectives and may be a basis for white-box testing.",
+            "The specification of the operating environment is required when testing autonomy, flexibility and adaptability.",
+            "The way the system is expected to adapt to changes in its operational environment is the test basis for adaptability testing.",
+            "The source of input data and its metadata are needed to test untrustworthy inputs, sample bias and mis-learning in self-learning systems.",
+            "Details of the expected users make it possible to keep testing representative."
+          ],
+          "commonMistakes": [
+            "AI component documentation is often seen as developer or licensing paperwork of little use to testers; in fact it supplies the test basis, the integration testing objectives, the operating environment and the expected users that testing depends on.",
+            "Knowing the source of the input data is often thought to matter only for data quality; in fact it must be clearly understood to test the functional correctness of untrustworthy inputs, explicit or implicit sample bias, and mis-learning from poor data in self-learning systems.",
+            "Concept drift is often thought of as an operational issue that the documentation does not cover; in fact it is listed under Usage, and the testing approach for concept drift is documented under Testing."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-7.6.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.6",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Kavram kayması neden sık test gerektirir",
+          "paragraphs": [
+            "Kavram kayması, işletim ortamı zamanla değişirken eğitilmiş modelin buna karşılık gelecek biçimde değişmemesidir. Model öğrendiği gibi yanıt vermeye devam eder; bu yüzden çıktıları tipik olarak giderek daha az doğru ve daha az kullanışlı hale gelir. Hedef, bunun eğitilmiş modelin yalnızca yayından önce değil, düzenli aralıklarla test edilmesini neden gerekli kıldığını sorar.",
+            "Değişim sistemin dışından gelir. Örneğin pazarlama kampanyalarının etkisi zaman içinde potansiyel müşterilerin davranışını değiştirebilir. Bu değişiklikler mevsimsel olabilir ya da sistemin dışındaki kültürel, ahlaki veya toplumsal değişikliklerden kaynaklanan ani değişiklikler olabilir. Müfredatın ani değişiklik örneği COVID-19 salgınıdır: satış projeksiyonları ve borsalar için kullanılan modellerin doğruluğunu etkilemiştir.",
+            "Modelin kendisi değişmediği için sistemin içinde sorunu haber veren hiçbir şey yoktur; sorunu yalnızca dünyanın bugünkü haline karşı yapılan test ortaya çıkarır. Bu yüzden kavram kaymasına yatkın olabilecek sistemler, üzerinde uzlaşılmış MÖ fonksiyonel performans kriterlerine göre düzenli olarak test edilmelidir; böylece kayma, sorun hafifletilebilecek kadar erken tespit edilir. Tipik hafifletmeler sistemi kullanımdan kaldırmak ya da yeniden eğitmektir. Yeniden eğitim güncel eğitim verisiyle yapılır ve ardından onaylama testi, regresyon testi ve muhtemelen güncellenmiş B sisteminin özgün A sisteminden daha iyi performans göstermesi gereken bir tür A/B testi (bkz. Bölüm 9.4) gelir."
+          ],
+          "keyPoints": [
+            "Kavram kayması: işletim ortamı değişirken eğitilmiş modelin buna karşılık gelecek biçimde değişmemesi.",
+            "Kavram kayması tipik olarak model çıktılarını giderek daha az doğru ve daha az kullanışlı hale getirir.",
+            "Kayma mevsimsel olabilir ya da COVID-19 örneğindeki gibi sistem dışındaki kültürel, ahlaki veya toplumsal değişikliklerden doğan ani bir değişiklik olabilir.",
+            "Kaymaya yatkın sistemler, kaymanın zamanında tespiti için üzerinde uzlaşılmış MÖ fonksiyonel performans kriterlerine göre düzenli olarak test edilmelidir.",
+            "Tipik hafifletmeler sistemi kullanımdan kaldırmak ya da yeniden eğitmektir.",
+            "Yeniden eğitim güncel veriyle yapılır; ardından onaylama testi, regresyon testi ve muhtemelen güncellenmiş B sisteminin özgün A sisteminden iyi olması gereken A/B testi gelir."
+          ],
+          "commonMistakes": [
+            "Kavram kaymasının modelin kendisinin, örneğin kendi kendine öğrenme yoluyla, değişmesi olduğu sanılır; oysa model aynı kalır, değişen onun için eğitildiği işletim ortamıdır.",
+            "Yayından önce kapsamlı biçimde test edilen bir modelin kaymaya karşı korunduğu düşünülür; oysa kayma yayından sonra ortaya çıkar, bu yüzden kaymaya yatkın sistemler işletim sırasında üzerinde uzlaşılmış kriterlere göre düzenli olarak test edilmelidir.",
+            "Yeniden eğitim düzeltmenin son adımı sayılır; oysa yeniden eğitilen sistem onaylama testi, regresyon testi ve muhtemelen özgün sistemden daha iyi performans göstermesi gereken bir A/B testi ister."
+          ]
+        },
+        "en": {
+          "title": "Why concept drift calls for frequent testing",
+          "paragraphs": [
+            "Concept drift is when the operational environment changes over time without the trained model changing correspondingly. The model keeps answering as it learned to, so its outputs typically become increasingly less accurate and less useful. The objective asks why this makes repeated testing of the trained model necessary, not just testing before release.",
+            "The change comes from outside the system. For example, the impact of marketing campaigns may change the behaviour of potential customers over time. Such changes can be seasonal, or abrupt when they come from cultural, moral or societal changes external to the system. The syllabus's example of an abrupt change is the COVID-19 pandemic and its effect on the accuracy of models used for sales projections and stock markets.",
+            "Because the model itself has not changed, nothing inside the system signals the problem; only testing against the world as it now is reveals it. Systems that may be prone to concept drift should therefore be tested regularly against their agreed ML functional performance criteria, so that drift is detected soon enough for the problem to be mitigated. Typical mitigations are retiring the system or re-training it. Re-training uses up-to-date training data and is followed by confirmation testing, regression testing and possibly a form of A/B testing (see Section 9.4) in which the updated B-system must outperform the original A-system."
+          ],
+          "keyPoints": [
+            "Concept drift: the operational environment changes while the trained model does not change correspondingly.",
+            "Concept drift typically makes the model's outputs increasingly less accurate and less useful.",
+            "Drift can be seasonal, or an abrupt change caused by cultural, moral or societal changes external to the system, as with COVID-19.",
+            "Systems prone to drift should be tested regularly against the agreed ML functional performance criteria so that drift is detected in time.",
+            "Typical mitigations are retiring the system or re-training it.",
+            "Re-training uses up-to-date data and is followed by confirmation testing, regression testing and possibly A/B testing in which the updated B-system must outperform the original A-system."
+          ],
+          "commonMistakes": [
+            "Concept drift is often taken to mean that the model itself changes, for example through self-learning; in fact the model stays the same while the operational environment it was trained for changes.",
+            "A model tested thoroughly before release is often thought to be protected against drift; in fact drift appears after release, so systems prone to it must be tested regularly against the agreed criteria during operation.",
+            "Re-training is often treated as the last step of the fix; in fact the re-trained system needs confirmation testing, regression testing and possibly an A/B test in which it must outperform the original system."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-7.7.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§7.7",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Bir MÖ sistemi için risklerden yola çıkarak test yaklaşımı seçmek",
+          "paragraphs": [
+            "Bir yapay zekâ tabanlı sistem genellikle yapay zekâ ve yapay zekâ olmayan bileşenler içerir; bu yüzden test yaklaşımı bir risk analizine dayanır ve geleneksel testi, yapay zekâ bileşenlerine ve yapay zekâ tabanlı sistemlere özgü faktörleri ele alan daha uzmanlaşmış testlerle birleştirir. Müfredat, MÖ sistemlerine özgü tipik riskleri ve hafifletmelerini bir tabloda verir ve bunun yalnızca sınırlı bir örnek kümesi olduğunu vurgular. K4 düzeyindeki bir soru bir senaryo anlatır; yapılması gereken, belirtilerin hangi riske işaret ettiğini çıkarmak ve yalnızca yapay zekâyla ilgili görünen bir önlemi değil, o riski gerçekten ele alan hafifletmeyi seçmektir.",
+            "Modelin geliştirilmesinden doğan riskler. Veri kalitesi beklenenden düşük olabilir; bu risk birkaç farklı biçimde ortaya çıkabilir (bkz. Bölüm 4.4) ve yaygın hafifletmeler gözden geçirmeler, keşifsel veri analizi ve dinamik testtir. İşletim veri hattı hatalı olabilir; bu, tek tek veri hattı bileşenlerinin dinamik testi ve tüm veri hattının entegrasyon testiyle kısmen hafifletilebilir. Modeli geliştirmek için kullanılan MÖ iş akışı en uygun olmayabilir (bkz. Bölüm 3.2): izlenecek iş akışı üzerinde önceden uzlaşılmamış, zayıf bir iş akışı seçilmiş ya da veri mühendisleri iş akışını izlememiş olabilir; uzmanlarla gözden geçirmeler yanlış iş akışının seçilme olasılığını azaltır, daha uygulamalı yönetim ya da denetimler ise iş akışı üzerinde uzlaşma ve iş akışının uygulanması sorunlarını ele alır. MÖ çerçevesi, algoritma, model, model ayarları ve/veya hiperparametre seçimi en uygun olmayabilir; bunun nedeni karar vericilerin uzmanlık eksikliği ya da MÖ iş akışının değerlendirme ve ayarlama (veya test) adımlarının kötü uygulanması olabilir. Uzmanlarla gözden geçirmeler yanlış karar olasılığını azaltır, daha iyi yönetim ise bu adımların izlenmesini sağlar.",
+            "Sistem kullanıma girince görülen riskler. MÖ fonksiyonel performans kriterleri model tek başına test edilirken karşılanır ama işletimde sağlanamaz: eğitim ve test için kullanılan veri setleri işletimde karşılaşılan veriyi temsil etmiyordur; seçilen veri setlerinin uzmanlar (veya kullanıcılar) tarafından gözden geçirilmesi bunu hafifletir. Kriterler karşılanır ama kullanıcılar sunulan sonuçlardan memnun değildir: yanlış performans kriterleri seçilmiş olabilir (örneğin yüksek hassasiyet gerekirken yüksek hatırlama seçilmesi), bunu uzmanlarla gözden geçirmeler ya da tecrübeye dayalı test yakalayabilir; ya da kavram kayması söz konusudur ve işletimdeki sistemin daha sık test edilmesi riski hafifletir. Kriterler karşılanır ama kullanıcılar sunulan hizmetten memnun değildir: fonksiyonel olmayan gereksinimlere yeterince odaklanılmamıştır ve yapay zekâ tabanlı sistemlerin kalite özellikleri ISO/IEC 25010'dakilerin ötesine geçer; kalite özelliklerini risk bazlı bir yaklaşımla önceliklendirip ilgili fonksiyonel olmayan testleri yapmak bunu hafifletir, ya da sorun sistem testinin parçası olarak tecrübeye dayalı testle bulunabilecek bir faktörler birleşimidir. Kendi kendine öğrenen sistem beklenen hizmeti vermeyebilir: kendi kendine öğrenme için kullanılan veri uygunsuzdur (uzman gözden geçirmesi sorunlu veriyi bulur), yeni kendi kendine öğrenilmiş işlevsellik kabul edilemezdir (önceki işlevsellikle performans karşılaştırması içeren otomatik regresyon testi) ya da sistem kullanıcıların beklemediği bir biçimde öğreniyordur (tecrübeye dayalı test). Kararların nasıl verildiğini anlayamayan kullanıcıların hayal kırıklığı açıklanabilirlik, yorumlanabilirlik ve/veya şeffaflık eksikliğine işaret eder (bkz. Bölüm 8.6). Eğitim verisine benzer veride mükemmel, diğer veride kötü tahminler ise aşırı uyuma işaret eder (bkz. Bölüm 3.5.1); eğitim veri setinden tamamen bağımsız bir veri setiyle test ya da tecrübeye dayalı test bunu tespit eder.",
+            "Bir senaryoyu tartmak. Sigorta taleplerini soruşturma için işaretleyen bir modelin testte üzerinde uzlaşılan hatırlama hedefine ulaştığını, verinin gözden geçirildiğini ve veri setinin temsil edici bulunduğunu, ama soruşturmacıların ilk haftadan itibaren işaretlenen taleplerin çoğunun meşru olduğundan yakındığını düşünün. Aşırı uyum ve temsil edici olmayan veri zayıf açıklamalardır, çünkü kriterler karşılanmış ve veri kontrol edilmiştir; kavram kayması da zayıftır, çünkü şikâyetler zamanla artmamış, hemen başlamıştır. Belirti yanlış metrik riskine uyar: soruşturmacılar için hassasiyet önemliyken hatırlama seçilmiştir; uygun yaklaşım, seçilen MÖ fonksiyonel performans metriklerinin uzmanlarla gözden geçirilmesi ve bunun tecrübeye dayalı testle desteklenmesidir. Aynı şikâyetler aylarca iyi çalıştıktan sonra ortaya çıksaydı, işletimdeki sistemin kavram kaymasına karşı kriterlerine göre daha sık test edilmesi daha iyi yanıt olurdu."
+          ],
+          "keyPoints": [
+            "Bir MÖ sisteminin test yaklaşımı risk analizine dayanır ve geleneksel testi yapay zekâ bileşenlerine özgü testle birleştirir.",
+            "Müfredattaki risk tablosu tam bir liste değil, sınırlı bir örnek kümesidir.",
+            "Beklenenden düşük veri kalitesi yaygın olarak gözden geçirmeler, keşifsel veri analizi ve dinamik testle hafifletilir.",
+            "Hatalı bir işletim veri hattı, bileşenlerinin dinamik testi ve tüm veri hattının entegrasyon testiyle kısmen hafifletilir.",
+            "En uygun olmayan MÖ iş akışı, uzmanlarla gözden geçirmeler (yanlış iş akışının seçilmesine karşı) ile daha uygulamalı yönetim ya da denetimler (iş akışı üzerinde uzlaşma ve iş akışının uygulanmasına karşı) ile hafifletilir. En uygun olmayan çerçeve, algoritma, model, model ayarları veya hiperparametre seçimi ise uzmanlarla gözden geçirmeler ve iş akışının değerlendirme, ayarlama ve test adımlarının izlenmesini sağlayan daha iyi yönetimle hafifletilir.",
+            "Kriterlerin tek başına karşılanıp işletimde karşılanmaması temsil edici olmayan veri setlerine işaret eder ve veri setlerinin uzman ya da kullanıcı gözden geçirmesiyle hafifletilir.",
+            "Kriterler karşılandığı halde sonuçlardan memnuniyetsizlik, yanlış metrik seçimine (uzman gözden geçirmesi, tecrübeye dayalı test) ya da kavram kaymasına (işletimde daha sık test) işaret eder.",
+            "Kriterler karşılandığı halde hizmetten memnuniyetsizlik, ihmal edilmiş fonksiyonel olmayan gereksinimlere işaret eder ve kalite özelliklerinin risk bazlı önceliklendirilmesi ile fonksiyonel olmayan testle hafifletilir.",
+            "Yalnızca eğitim verisine benzer veride iyi sonuç aşırı uyuma işaret eder; tamamen bağımsız bir veri seti ya da tecrübeye dayalı test bunu tespit eder.",
+            "Kendi kendine öğrenme risklerinde uygunsuz veri için uzman gözden geçirmesi, kabul edilemez yeni işlevsellik için performans karşılaştırmalı otomatik regresyon testi, beklenmedik öğrenme için tecrübeye dayalı test kullanılır.",
+            "Kararların nasıl verildiğini anlamayan kullanıcıların hayal kırıklığı açıklanabilirlik, yorumlanabilirlik veya şeffaflık eksikliğine işaret eder."
+          ],
+          "commonMistakes": [
+            "Bir MÖ sisteminin test yaklaşımının yalnızca yapay zekâya özgü testlerden oluştuğu sanılır; oysa risk analizine dayanır ve sistem yapay zekâ olmayan bileşenler de içerdiği için geleneksel testi de kapsar.",
+            "Tablodaki her riskin daha fazla test koşturarak hafifletildiği varsayılır; oysa birçoğu uzmanlarla gözden geçirmeler, daha uygulamalı yönetim ya da denetimlerle ele alınır; en uygun olmayan MÖ iş akışı buna örnektir.",
+            "Kriterlerin tek başına karşılanıp işletimde karşılanmaması aşırı uyum olarak teşhis edilir; oysa müfredat bunu işletim verisini temsil etmeyen eğitim ve test veri setlerine bağlar ve veri setlerinin uzman ya da kullanıcı gözden geçirmesiyle hafifletir. Aşırı uyum ise eğitim verisine benzer veride mükemmel, diğer veride kötü sonuç olarak görünür ve tamamen bağımsız bir veri setiyle tespit edilir.",
+            "Kriterler karşılandığı halde kullanıcılar memnun değilse ilk yanıt modeli yeniden eğitmek sanılır; oysa müfredat yanlış metrik seçimine, kavram kaymasına ya da ihmal edilmiş fonksiyonel olmayan gereksinimlere işaret eder ve her birinin kendi hafifletmesi vardır. Yeniden eğitim ancak işletimde daha sık test kavram kaymasını doğruladıktan sonra uygun düşer; yanlış metrikleri ya da ihmal edilmiş fonksiyonel olmayan gereksinimleri düzeltmez."
+          ]
+        },
+        "en": {
+          "title": "Choosing a test approach for an ML system from its risks",
+          "paragraphs": [
+            "An AI-based system typically contains both AI and non-AI components, so its test approach is based on a risk analysis and combines conventional testing with more specialised testing for the factors specific to AI components and AI-based systems. The syllabus gives a table of typical ML-specific risks and their mitigations, stressing that it is only a limited set of examples. A K4 question describes a scenario; the task is to work out which risk the symptoms point to and choose the mitigation that actually addresses that risk, not merely one that sounds AI-related.",
+            "Risks arising while the model is built. Data quality may be lower than expected; this can happen in several ways (see Section 4.4), and common mitigations are reviews, exploratory data analysis and dynamic testing. The operational data pipeline may be faulty; dynamic testing of the individual pipeline components and integration testing of the complete pipeline partly mitigate this. The ML workflow used to develop the model may be sub-optimal (see Section 3.2) because there was no up-front agreement on the workflow, a poor workflow was chosen, or data engineers did not follow it; reviews with experts reduce the chance of choosing the wrong workflow, while more hands-on management or audits address agreement on the workflow and its implementation. The choice of ML framework, algorithm, model, model settings and/or hyperparameters may be sub-optimal because decision-makers lack expertise or the evaluation and tuning (or test) steps of the ML workflow were poorly implemented; reviews with experts reduce wrong decisions, and better management can ensure those steps are followed.",
+            "Risks seen once the system is in use. The ML functional performance criteria are met in isolation but not delivered operationally: the datasets used to train and test the model were not representative of operational data, and reviews of the selected datasets by experts (or users) mitigate this. The criteria are met but users are unhappy with the delivered results: the wrong criteria may have been selected (for example high recall when high precision was needed), which reviews with experts or experience-based testing can catch; or concept drift is at work, and more frequent testing of the operational system mitigates it. The criteria are met but users are unhappy with the delivered service: the system's non-functional requirements were neglected, and the quality characteristics of AI-based systems extend beyond those in ISO/IEC 25010; prioritising the quality characteristics with a risk-based approach and running the relevant non-functional testing mitigates this, or the problem is a combination of factors that experience-based testing can identify as part of system testing. A self-learning system may not provide the expected service: its self-learning data is inappropriate (expert reviews find the problematic data), its new self-learnt functionality is unacceptable (automated regression testing including a performance comparison with the previous functionality), or it learns in a way users do not expect (experience-based testing). Users frustrated because they cannot see how the system determines its decisions point to a lack of explainability, interpretability and/or transparency (see Section 8.6). Excellent predictions on data similar to the training data but poor results otherwise point to overfitting (see Section 3.5.1), detected by testing with a dataset completely independent of the training dataset or by experience-based testing.",
+            "Weighing a scenario. Suppose a model that flags insurance claims for investigation reached its agreed recall target in testing, the data was reviewed and the dataset judged representative, yet investigators complain from the first week that most flagged claims are legitimate. Overfitting and unrepresentative data are weaker explanations, because the criteria were met and the data was checked; concept drift is weaker too, because the complaints began at once rather than growing over time. The symptom matches the wrong-metric risk: recall was chosen when precision mattered to the investigators, so the fitting approach is a review of the selected ML functional performance metrics with experts, backed by experience-based testing. Had the same complaints appeared only after months of good service, more frequent testing of the operational system against its criteria, aimed at concept drift, would be the better answer."
+          ],
+          "keyPoints": [
+            "The test approach for an ML system is based on risk analysis and combines conventional testing with testing specific to AI components.",
+            "The syllabus risk table is a limited set of examples, not a complete list.",
+            "Lower-than-expected data quality is commonly mitigated by reviews, exploratory data analysis and dynamic testing.",
+            "A faulty operational data pipeline is partly mitigated by dynamic testing of its components and integration testing of the complete pipeline.",
+            "A sub-optimal ML workflow is mitigated by reviews with experts (against choosing the wrong workflow) and by more hands-on management or audits (for agreement on and implementation of the workflow). A sub-optimal choice of framework, algorithm, model, model settings or hyperparameters is mitigated by reviews with experts and by better management that ensures the evaluation, tuning and test steps of the workflow are followed.",
+            "Criteria met in isolation but not operationally point to unrepresentative datasets, mitigated by expert or user reviews of the datasets.",
+            "Criteria met but users unhappy with the results point to a wrong choice of metrics (expert reviews, experience-based testing) or to concept drift (more frequent operational testing).",
+            "Criteria met but users unhappy with the service point to neglected non-functional requirements, mitigated by risk-based prioritisation of quality characteristics and non-functional testing.",
+            "Good results only on data similar to the training data point to overfitting, detected with a completely independent dataset or experience-based testing.",
+            "Self-learning risks are met with expert reviews for inappropriate learning data, automated regression testing with performance comparison for unacceptable new functionality, and experience-based testing for unexpected learning.",
+            "Users frustrated at not understanding the system's decisions point to a lack of explainability, interpretability or transparency."
+          ],
+          "commonMistakes": [
+            "The test approach for an ML system is often thought to consist only of AI-specific testing; in fact it is based on risk analysis and also includes conventional testing, because the system contains non-AI components as well.",
+            "Every risk in the table is often assumed to be mitigated by running more tests; in fact several are addressed by reviews with experts, more hands-on management or audits, a sub-optimal ML workflow being one example.",
+            "Criteria met in isolation but missed in operation is often diagnosed as overfitting; in fact the syllabus attributes it to training and test datasets that do not represent operational data, mitigated by expert or user reviews of the datasets. Overfitting instead shows as excellent results on data similar to the training data and poor results otherwise, detected with a completely independent dataset.",
+            "When users are unhappy although the criteria are met, re-training the model is often the first answer; in fact the syllabus points to a wrong choice of metrics, to concept drift or to neglected non-functional requirements, each with its own mitigation. Re-training only fits once more frequent operational testing has confirmed concept drift, and it does not fix wrong metrics or neglected non-functional requirements."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

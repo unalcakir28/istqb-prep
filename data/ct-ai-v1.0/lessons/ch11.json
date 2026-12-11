@@ -1,0 +1,363 @@
+{
+  "chunk": "ch11",
+  "chapter": 11,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-11.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§11.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Testte kullanılan yapay zekâ teknolojilerinin sınıflandırılması",
+          "paragraphs": [
+            "Bölüm 1.4'te sayılan yapay zekâ teknolojilerinin her biri yazılım testinin belirli bir yönünü destekleyebilir. Müfredat, Harman'a dayanarak yazılım mühendisliği topluluğunun bu teknolojileri üç geniş alanda kullandığını söyler: bulanık mantık ve olasılıksal yöntemler; sınıflandırma, öğrenme ve tahmin; hesaplamalı arama ve optimizasyon teknikleri.",
+            "Bulanık mantık ve olasılıksal yöntemler, kendisi olasılıksal olan gerçek dünya problemlerini ele alır. Örneğin Bayes teknikleriyle olası sistem arızaları analiz edilip tahmin edilebilir: bileşenlerin ya da fonksiyonların arızalanma olasılığı kestirilebilir veya insanların sistemle etkileşiminin rastgele olabilen doğası yansıtılabilir. Sınıflandırma, öğrenme ve tahmin alanı, makine öğreniminin (MÖ) somutlaştırdığı alandır; proje planlamasında maliyet tahmini ya da hata tahmini gibi kullanım durumlarına hizmet eder ve hata yönetiminde (11.2), hata tahmininde (11.5) ve kullanıcı arayüzü testinde (11.6) kullanılır. Hesaplamalı arama ve optimizasyon teknikleri ise büyük ve karmaşık olabilen arama uzaylarını, örneğin arama algoritmalarıyla tarayarak optimizasyon problemlerini çözer: test senaryosu üretimi (11.3), belirli bir kapsam kriterini sağlayan en az sayıda test senaryosunu bulmak ve regresyon test senaryolarını optimize etmek (11.4) bu alanın örnekleridir.",
+            "Bu sınıflandırma bilerek geniştir, çünkü yapay zekânın üstlenebildiği test görevleri ile farklı teknolojiler arasında ciddi bir örtüşme vardır. Ayrıca yalnızca bir sınıflandırmadır; eşit derecede geçerli başka sınıflandırmalar da yapılabilir.",
+            "Bölümün uygulamalı alıştırması tersini sorar: hangi test etkinlikleri bugün yapay zekâ ile gerçekleştirmeye elverişli değildir? Müfredatın örnekleri test doğrulayıcıları belirlemek, belirsizlikleri gidermek ve eksik bilgiyi almak için paydaşlarla iletişim kurmak, kullanıcı deneyimine iyileştirme önermek, paydaş varsayımlarını sorgulayıp rahatsız edici sorular sormak ve kullanıcı ihtiyaçlarını anlamaktır. Buradaki ayrım, bazı sınırlı görevlerde kullanılabilen zayıf (dar) yapay zekâ ile şu anda mevcut olmayan genel yapay zekâ arasındadır."
+          ],
+          "keyPoints": [
+            "Yazılım mühendisliğinde kullanılan yapay zekâ teknolojileri üç geniş alanda toplanır: bulanık mantık ve olasılıksal yöntemler; sınıflandırma, öğrenme ve tahmin; hesaplamalı arama ve optimizasyon.",
+            "Bayes teknikleriyle olası sistem arızalarını analiz edip tahmin etmek, bulanık mantık ve olasılıksal yöntemler alanına girer.",
+            "Hata yönetimi, hata tahmini ve kullanıcı arayüzü testi, MÖ'nün somutlaştırdığı sınıflandırma, öğrenme ve tahmin alanının örnekleridir.",
+            "Test senaryosu üretimi, bir kapsam kriterini sağlayan en küçük test senaryosu kümesini bulmak ve regresyon testlerini optimize etmek, hesaplamalı arama ve optimizasyon alanının örnekleridir.",
+            "Bu sınıflandırma geniştir, alanlar örtüşür ve eşit derecede geçerli başka sınıflandırmalar da olabilir.",
+            "Test doğrulayıcıları belirlemek, paydaşlarla belirsizlikleri gidermek ve kullanıcı ihtiyaçlarını anlamak gibi etkinlikler bugün yapay zekâ ile gerçekleştirmeye elverişli değildir; müfredat, sınırlı görevler için kullanılabilen zayıf (dar) yapay zekâyı şu anda mevcut olmayan genel yapay zekâdan ayırır."
+          ],
+          "commonMistakes": [
+            "Test senaryosu üretimi ve regresyon paketi optimizasyonu, yapay zekâ denince akla ilk MÖ geldiği için sınıflandırma, öğrenme ve tahmin alanına yerleştirilir; oysa müfredat bunları hesaplamalı arama ve optimizasyon tekniklerinin örnekleri olarak verir. MÖ alanının örnekleri hata yönetimi, hata tahmini ve kullanıcı arayüzü testidir.",
+            "Üç alanın birbirini dışlayan kesin kategoriler olduğu ve her test görevinin tam olarak birine ait olduğu sanılır; oysa müfredat bu sınıflandırmanın görevler ile teknolojiler arasındaki örtüşme nedeniyle geniş tutulduğunu ve başka geçerli sınıflandırmaların da yapılabileceğini açıkça söyler.",
+            "Bugünkü yapay zekânın her test etkinliğini üstlenebileceği düşünülür; oysa müfredat test doğrulayıcı belirlemek, paydaş varsayımlarını sorgulamak ya da kullanıcı ihtiyaçlarını anlamak gibi işleri bugün yapay zekâ için elverişsiz sayar. Mevcut olan, sınırlı görevlerde kullanılabilen zayıf (dar) yapay zekâdır; genel yapay zekâ şu anda mevcut değildir."
+          ]
+        },
+        "en": {
+          "title": "Categorizing the AI technologies used in testing",
+          "paragraphs": [
+            "Each of the AI technologies listed in Section 1.4 can support some specific aspect of software testing. Citing Harman, the syllabus says the software engineering community uses them in three broad areas: fuzzy logic and probabilistic methods; classification, learning and prediction; and computational search and optimization techniques.",
+            "Fuzzy logic and probabilistic methods handle real-world problems that are themselves probabilistic. For example, Bayesian techniques can be used to analyze and predict possible system failures: they may estimate the likelihood of components or functions failing, or reflect the potentially random nature of human interaction with the system. Classification, learning and prediction is the area embodied by machine learning (ML); it serves use cases such as predicting costs in project planning or predicting defects, and is used in defect management (11.2), defect prediction (11.5) and user interface testing (11.6). Computational search and optimization techniques solve optimization problems by a computational search of potentially large and complex search spaces, for example with search algorithms: generating test cases (11.3), identifying the smallest number of test cases that achieves a given coverage criterion, and optimizing regression test cases (11.4) are examples.",
+            "The categorization is deliberately broad, because there is considerable overlap between the testing tasks AI can implement and the different AI technologies. It is also just one categorization; others could be created that are equally valid.",
+            "The section's hands-on exercise asks the opposite question: which testing activities are currently impractical to implement with AI? The syllabus examples are specifying test oracles, communicating with stakeholders to clarify ambiguities and retrieve missing information, suggesting improvements to the user experience, challenging stakeholder assumptions and asking uncomfortable questions, and understanding user needs. The distinction drawn is between weak (narrow) AI, which could be used for some limited tasks, and general AI, which is not currently available."
+          ],
+          "keyPoints": [
+            "The AI technologies used in software engineering fall into three broad areas: fuzzy logic and probabilistic methods; classification, learning and prediction; and computational search and optimization.",
+            "Using Bayesian techniques to analyze and predict possible system failures belongs to fuzzy logic and probabilistic methods.",
+            "Defect management, defect prediction and user interface testing are examples of classification, learning and prediction, the area embodied by ML.",
+            "Generating test cases, finding the smallest set of test cases that meets a coverage criterion and optimizing regression tests are examples of computational search and optimization.",
+            "The categorization is broad, the areas overlap, and other equally valid categorizations could be created.",
+            "Activities such as specifying test oracles, clarifying ambiguities with stakeholders and understanding user needs are currently impractical for AI; the syllabus contrasts the weak (narrow) AI available for limited tasks with general AI, which is not currently available."
+          ],
+          "commonMistakes": [
+            "Test case generation and regression suite optimization are often placed under classification, learning and prediction, because ML is the first thing AI brings to mind; in fact the syllabus gives them as examples of computational search and optimization techniques. The ML area's examples are defect management, defect prediction and user interface testing.",
+            "The three areas are often taken to be exclusive categories, with every testing task belonging to exactly one; in fact the syllabus says the categorization is kept broad because tasks and technologies overlap, and that other valid categorizations could be created.",
+            "It is often assumed that today's AI can take over any testing activity; in fact the syllabus calls work such as specifying test oracles, challenging stakeholder assumptions or understanding user needs currently impractical for AI. What exists is weak (narrow) AI, usable for some limited tasks; general AI is not currently available."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-11.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§11.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Raporlanan hataların analizinde yapay zekâ",
+          "paragraphs": [
+            "Raporlanan hatalar genellikle kategorilere ayrılır, önceliklendirilir ve mükerrer kayıtları belirlenir. Hata triyajı ya da hata analizi denen bu etkinliğin amacı, hata çözümünde geçen süreyi optimize etmektir. Yapay zekâ bu etkinliği üç yolla destekleyebilir: kategorilendirme, kritiklik ve atama.",
+            "Kategorilendirmede doğal dil işleme (NLP), hata raporlarındaki metni analiz ederek etkilenen fonksiyonellik alanı gibi konuları çıkarır. Bu konular diğer meta verilerle birlikte k-en yakın komşu ya da destek vektör makinesi gibi algoritmalara verilir (müfredat bunları kümeleme algoritmaları olarak anar). Algoritmalar uygun hata kategorilerini belirleyebilir ve benzer ya da mükerrer hataları öne çıkarabilir. Yapay zekâ tabanlı kategorilendirme özellikle otomatik hata raporlama sistemlerinde (örneğin Microsoft Windows ve Firefox için olanlar) ve çok sayıda yazılım mühendisinin çalıştığı büyük projelerde yararlıdır.",
+            "Kritiklikte, en kritik hataların özniteliklerine göre eğitilmiş MÖ modelleri, raporlanan hataların büyük bir yüzdesini oluşturan sistem arızalarına yol açma olasılığı en yüksek hataları belirlemek için kullanılabilir. Atamada ise MÖ modelleri, hatanın içeriğine ve geçmişteki geliştirici atamalarına bakarak belirli bir hatayı düzeltmeye en uygun geliştiricileri önerebilir.",
+            "Üçünde de yapay zekâ triyaj işini destekler: algoritmalar kategorileri belirler ve mükerrer kayıtları öne çıkarır, kritiklik modeli kritik olması muhtemel hataları belirler, atama modeli uygun geliştiricileri önerir."
+          ],
+          "keyPoints": [
+            "Hata triyajı (analizi), raporlanan hataları kategorilere ayırmayı, önceliklendirmeyi ve mükerrer kayıtları belirlemeyi kapsar; amacı hata çözümünde geçen süreyi optimize etmektir.",
+            "Kategorilendirmede NLP, hata raporu metninden etkilenen fonksiyonellik alanı gibi konuları çıkarır; bu konular meta verilerle birlikte k-en yakın komşu veya destek vektör makinesi gibi algoritmalara verilir.",
+            "Bu algoritmalar uygun hata kategorilerini belirleyebilir ve benzer veya mükerrer hataları öne çıkarabilir.",
+            "Yapay zekâ tabanlı kategorilendirme, otomatik hata raporlama sistemlerinde ve çok sayıda yazılım mühendisinin çalıştığı büyük projelerde özellikle yararlıdır.",
+            "En kritik hataların öznitelikleriyle eğitilmiş MÖ modelleri, raporlanan hataların büyük yüzdesini oluşturan arızalara yol açma olasılığı en yüksek hataları belirleyebilir.",
+            "MÖ modelleri, hatanın içeriğine ve geçmiş geliştirici atamalarına dayanarak hatayı düzeltmeye en uygun geliştiricileri önerebilir."
+          ],
+          "commonMistakes": [
+            "Hata raporlarını kategorilere ayıranın doğrudan NLP olduğu sanılır; oysa NLP metinden konuları çıkarır, kategoriyi ve benzer ya da mükerrer hataları ise bu konuları meta verilerle birlikte alan algoritmalar belirler.",
+            "Atama desteğinde yapay zekânın hatayı kendisinin düzelttiği ya da geliştiriciyi kesin olarak atadığı sanılır; oysa MÖ modeli yalnızca hatanın içeriğine ve geçmiş atamalara bakarak en uygun geliştiricileri önerir.",
+            "Kritiklik modelinin hataları raporlanma sırasına veya rapordaki önem alanına göre sıraladığı düşünülür; oysa model en kritik hataların öznitelikleriyle eğitilir ve yeni bir hatanın, raporlanan hataların büyük kısmını oluşturan arızalara yol açma olasılığını değerlendirir."
+          ]
+        },
+        "en": {
+          "title": "AI in the analysis of reported defects",
+          "paragraphs": [
+            "Reported defects are usually categorized and prioritized, and any duplicates are identified. This activity, often called defect triage or analysis, is intended to optimize the elapsed time spent on defect resolution. AI can support it in three ways: categorization, criticality and assignment.",
+            "In categorization, natural language processing (NLP) analyzes the text of defect reports and extracts topics such as the area of affected functionality. These topics are provided, together with other metadata, to algorithms such as k-nearest neighbors or support vector machines (the syllabus calls them clustering algorithms). The algorithms can identify suitable defect categories and highlight similar or duplicate defects. AI-based categorization is particularly useful for automated defect reporting systems (for example those for Microsoft Windows and Firefox) and on large projects with many software engineers.",
+            "In criticality, ML models trained on the features of the most critical defects can be used to identify the defects most likely to cause the system failures that account for a large percentage of reported defects. In assignment, ML models can suggest which developers are best suited to fix particular defects, based on the defect content and previous developer assignments.",
+            "In all three, AI supports the triage work: the algorithms identify categories and highlight duplicates, the criticality model identifies likely critical defects, and the assignment model suggests suitable developers."
+          ],
+          "keyPoints": [
+            "Defect triage (analysis) covers categorizing and prioritizing reported defects and identifying duplicates; its aim is to optimize the elapsed time spent on defect resolution.",
+            "In categorization, NLP extracts topics such as the affected functionality from defect report text; these topics are fed, with metadata, to algorithms such as k-nearest neighbors or support vector machines.",
+            "These algorithms can identify suitable defect categories and highlight similar or duplicate defects.",
+            "AI-based categorization is particularly useful for automated defect reporting systems and on large projects with many software engineers.",
+            "ML models trained on the features of the most critical defects can identify the defects most likely to cause the failures that account for a large percentage of reported defects.",
+            "ML models can suggest the developers best suited to fix a defect, based on the defect content and previous developer assignments."
+          ],
+          "commonMistakes": [
+            "It is often assumed that NLP itself categorizes defect reports; in fact NLP extracts topics from the text, while the category and any similar or duplicate defects are identified by the algorithms that take those topics together with metadata.",
+            "In assignment support, the AI is often taken to fix the defect itself or to assign the developer definitively; in fact the ML model only suggests the best-suited developers, based on the defect content and previous assignments.",
+            "The criticality model is often thought to rank defects by reporting order or by the severity field in the report; in fact it is trained on the features of the most critical defects and judges how likely a new defect is to cause the failures that make up a large share of reported defects."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-11.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§11.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Test senaryosu üretiminde yapay zekâ",
+          "paragraphs": [
+            "Testleri yapay zekâ ile üretmek, test varlıklarını hızla oluşturmak ve kapsamı (örneğin kod ya da gereksinim kapsamını) en üst düzeye çıkarmak için çok etkili bir teknik olabilir. Üretimin dayanağı kaynak kod, kullanıcı arayüzü ve makine tarafından okunabilir bir test modelidir. Bazı araçlar testleri, sistemin düşük seviyeli davranışını enstrümantasyon (koda yerleştirilen izleme noktaları) ya da günlük dosyaları aracılığıyla gözlemleyerek de oluşturur.",
+            "Bu üretimin bilinen zayıf noktası test doğrulayıcı problemidir: testlerin dayanağı olarak gerekli davranışları tanımlayan bir test modeli kullanılmadıkça, yapay zekâ tabanlı araç belirli bir test verisi için beklenen sonucun ne olması gerektiğini bilmez. Bir çözüm, uygun bir sistem varsa onu sözde test doğrulayıcı olarak kullanıp sırt sırta test yapmaktır (bkz. 9.3). Alternatif olarak testler, beklenen sonuç olarak yalnızca uygulamanın yanıt vermez duruma düşmemesi ya da sistemin çökmemesi gibi basit arıza göstergeleri alınarak çalıştırılabilir.",
+            "Yapay zekâ tabanlı test üretim araçlarını benzer, yapay zekâ kullanmayan fuzz testi araçlarıyla karşılaştıran araştırmalar, yapay zekâ tabanlı araçların eşdeğer kapsam düzeyine ulaşabildiğini ve daha fazla hata bulduğunu gösterir. Üstelik bir arızaya yol açmak için gereken ortalama adım dizisi yaklaşık 15.000 adımdan yaklaşık 100 adıma iner; bu da hata ayıklamayı çok kolaylaştırır."
+          ],
+          "keyPoints": [
+            "Yapay zekâ ile test üretimi, test varlıklarını hızla oluşturmak ve kod ya da gereksinim kapsamını en üst düzeye çıkarmak için çok etkili olabilir.",
+            "Üretimin dayanağı kaynak kod, kullanıcı arayüzü ve makine tarafından okunabilir bir test modelidir; bazı araçlar düşük seviyeli davranışı enstrümantasyon veya günlük dosyalarıyla gözlemleyerek de test üretir.",
+            "Gerekli davranışı tanımlayan bir test modeli kullanılmadıkça, üretilen testler test doğrulayıcı probleminden muzdariptir: araç beklenen sonucu bilmez.",
+            "Bir çözüm, uygun bir sistemi sözde test doğrulayıcı olarak kullanan sırt sırta testtir.",
+            "Diğer çözüm, beklenen sonucu uygulamanın yanıt vermez duruma düşmemesi veya sistemin çökmemesi gibi basit arıza göstergeleriyle sınırlamaktır.",
+            "Araştırmalara göre yapay zekâ tabanlı araçlar, yapay zekâ kullanmayan fuzz testi araçlarıyla eşdeğer düzeyde kapsam sağlar, daha fazla hata bulur ve arızaya giden ortalama adım sayısını yaklaşık 15.000'den yaklaşık 100'e indirir."
+          ],
+          "commonMistakes": [
+            "Yapay zekâ tabanlı test üretim aracının, ürettiği her test için beklenen sonucu da kendiliğinden bildiği sanılır; oysa gerekli davranışı tanımlayan bir test modeli yoksa araç beklenen sonucu bilmez ve bu test doğrulayıcı problemidir. Çözüm olarak sözde test doğrulayıcıyla sırt sırta test ya da çökme ve yanıt vermeme gibi basit arıza göstergeleri kullanılır.",
+            "Adım sayısının yaklaşık 15.000'den 100'e inmesinin kapsamı artırdığı düşünülür; oysa araştırmada kapsam, fuzz testi araçlarıyla eşdeğerdir. Kısa adım dizisinin kazancı, hata ayıklamayı çok kolaylaştırmasıdır."
+          ]
+        },
+        "en": {
+          "title": "AI in test case generation",
+          "paragraphs": [
+            "Using AI to generate tests can be a very effective technique for quickly creating testing assets and maximizing coverage (for example code or requirements coverage). The basis for generating these tests includes the source code, the user interface and a machine-readable test model. Some tools also base tests on observing the low-level behavior of the system through instrumentation or through log files.",
+            "The known weakness of this generation is the test oracle problem: unless a test model that defines the required behaviors is used as the basis of the tests, the AI-based tool does not know what the expected result should be for a given set of test data. One solution is back-to-back testing, using a suitable system, if one is available, as a pseudo-oracle (see 9.3). Alternatively, tests can be run with the expected result that neither an \"application not responding\" condition nor a system crash occurs, or with other similar simple failure indicators.",
+            "Research comparing AI-based test generation tools with similar non-AI fuzz testing tools shows that the AI-based tools can achieve equivalent levels of coverage and find more defects. They also reduce the average sequence of steps needed to cause a failure from around 15,000 steps to around 100, which makes debugging far easier."
+          ],
+          "keyPoints": [
+            "AI-based test generation can be very effective for quickly creating testing assets and maximizing code or requirements coverage.",
+            "The basis for generation includes the source code, the user interface and a machine-readable test model; some tools also generate tests by observing low-level behavior through instrumentation or log files.",
+            "Unless a test model defining the required behavior is used, the generated tests suffer from the test oracle problem: the tool does not know the expected result.",
+            "One solution is back-to-back testing that uses a suitable system as a pseudo-oracle.",
+            "Another solution is to limit the expected result to simple failure indicators, such as the application not becoming unresponsive and the system not crashing.",
+            "Research shows AI-based tools reach coverage equivalent to non-AI fuzz testing tools, find more defects, and cut the average steps to a failure from around 15,000 to around 100."
+          ],
+          "commonMistakes": [
+            "An AI-based test generation tool is often assumed to know the expected result of every test it generates; in fact, without a test model that defines the required behavior, it does not, and that is the test oracle problem. The remedies are back-to-back testing with a pseudo-oracle, or simple failure indicators such as a crash or an unresponsive application.",
+            "The drop from around 15,000 steps to around 100 is often thought to raise coverage; in fact the research found coverage equivalent to the fuzz testing tools. The gain from the short step sequence is that debugging is far easier."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-11.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§11.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Regresyon test paketlerinin optimizasyonunda yapay zekâ",
+          "paragraphs": [
+            "Sistemde değişiklik yapıldıkça yeni testler oluşturulur, koşturulur ve regresyon test paketine aday olur. Paketin aşırı büyümesini önlemek için sık sık optimize edilmesi gerekir: test senaryoları seçilir, önceliklendirilir, hatta paket yeni testlerle artırılır. Hedef daha etkili ve daha verimli bir regresyon test paketidir.",
+            "Yapay zekâ tabanlı bir araç bu optimizasyonu, örneğin önceki test sonuçlarından gelen bilgiyi, bu sonuçlarla ilişkili hataları ve sisteme yapılan son değişiklikleri analiz ederek yapabilir. Daha sık bozulan özellikler ve son değişikliklerden etkilenen kodu çalıştıran testler bu analizin öne çıkardığı bilgilerdir.",
+            "Araştırmalar iki rakam verir: regresyon test paketinin boyutunda yüzde 50 azalma sağlanırken hataların çoğu yine tespit edilebilmektedir; sürekli entegrasyon testlerinde ise test yürütme süresinde yüzde 40 azalma, hata tespitinde önemli bir düşüş olmadan elde edilebilmektedir. İlk rakam paketin boyutuyla, ikincisi sürekli entegrasyondaki yürütme süresiyle ilgilidir."
+          ],
+          "keyPoints": [
+            "Değişikliklerle birlikte yeni testler regresyon test paketine aday olur; paketin aşırı büyümemesi için sık sık optimize edilmesi gerekir.",
+            "Optimizasyon test senaryolarını seçmeyi, önceliklendirmeyi ve hatta paketi artırmayı kapsar; amaç daha etkili ve verimli bir pakettir.",
+            "Yapay zekâ tabanlı araç önceki test sonuçlarını, ilişkili hataları ve son değişiklikleri analiz eder; örneğin daha sık bozulan özellikleri ve son değişikliklerden etkilenen kodu çalıştıran testleri belirler.",
+            "Araştırmalara göre regresyon test paketinin boyutu yüzde 50 azaltılırken hataların çoğu yine tespit edilebilir.",
+            "Sürekli entegrasyon testlerinde test yürütme süresi, hata tespitinde önemli bir düşüş olmadan yüzde 40 azaltılabilir."
+          ],
+          "commonMistakes": [
+            "Regresyon paketi optimizasyonunun yalnızca test silmek olduğu sanılır; oysa müfredat seçmeyi, önceliklendirmeyi ve paketi artırmayı birlikte sayar. Amaç sadece küçültmek değil, daha etkili ve verimli bir paket elde etmektir.",
+            "Araştırma rakamları karıştırılır ve yüzde 40'ın paket boyutundaki azalma olduğu sanılır; oysa yüzde 50 paket boyutundaki azalmadır (hataların çoğu yine tespit edilirken), yüzde 40 ise sürekli entegrasyon testlerinde test yürütme süresindeki azalmadır (hata tespitinde önemli düşüş olmadan).",
+            "Yapay zekâ tabanlı aracın yalnızca kaynak koda bakarak test seçtiği düşünülür; oysa araç önceki test sonuçlarını, ilişkili hataları ve son değişiklikleri birlikte analiz eder."
+          ]
+        },
+        "en": {
+          "title": "AI in optimizing regression test suites",
+          "paragraphs": [
+            "As changes are made to a system, new tests are created, executed and become candidates for the regression test suite. To stop the suite from growing too large, it should be optimized frequently: test cases are selected, prioritized and even augmented. The goal is a more effective and more efficient regression test suite.",
+            "An AI-based tool can perform this optimization by analyzing, for example, information from previous test results, the associated defects and the latest changes made to the system. Features that break more frequently, and tests that exercise code impacted by recent changes, are the kind of information this analysis brings out.",
+            "Research gives two figures: reductions of 50% in the size of a regression test suite can be achieved while still detecting most defects, and for continuous integration testing, reductions of 40% in test execution duration can be reached without a significant reduction in fault detection. The first figure is about suite size, the second about execution time in continuous integration."
+          ],
+          "keyPoints": [
+            "With each change, new tests become candidates for the regression test suite; the suite should be optimized frequently to stop it growing too large.",
+            "Optimization covers selecting, prioritizing and even augmenting test cases; the aim is a more effective and efficient suite.",
+            "An AI-based tool analyzes previous test results, associated defects and the latest changes, for example identifying features that break more often and tests that exercise code impacted by recent changes.",
+            "Research shows regression test suite size can be reduced by 50% while still detecting most defects.",
+            "For continuous integration testing, test execution duration can be reduced by 40% without a significant reduction in fault detection."
+          ],
+          "commonMistakes": [
+            "Regression suite optimization is often taken to mean only deleting tests; in fact the syllabus lists selecting, prioritizing and augmenting together. The aim is not merely a smaller suite but a more effective and efficient one.",
+            "The research figures are often mixed up, with 40% taken as the reduction in suite size; in fact 50% is the reduction in suite size (while still detecting most defects), while 40% is the reduction in test execution duration for continuous integration testing (without a significant drop in fault detection).",
+            "The AI-based tool is often thought to select tests by looking at the source code alone; in fact it analyzes previous test results, associated defects and the latest changes together."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-11.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§11.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Hata tahmininde yapay zekâ",
+          "paragraphs": [
+            "Hata tahmini, bir hatanın var olup olmadığını, kaç hata bulunduğunu ya da hataların bulunup bulunamayacağını tahmin etmek için kullanılabilir; bunlardan hangisinin yapılabildiği kullanılan aracın gelişmişliğine bağlıdır. Sonuçlar normalde testi önceliklendirmek için kullanılır: örneğin daha fazla hata tahmin edilen bileşenlere daha fazla test ayrılır.",
+            "Hata tahmini tipik olarak kaynak kod metriklerine, süreç metriklerine ve/veya insan ve organizasyon metriklerine dayanır. Göz önüne alınacak olası faktör o kadar çoktur ki bu faktörlerle hata olasılığı arasındaki ilişkiyi belirlemek insan yeteneklerinin ötesindedir. Bu nedenle tipik olarak MÖ kullanan yapay zekâ tabanlı bir yaklaşım bir zorunluluktur. Hata tahmini, benzer bir durumdaki geçmiş deneyime, örneğin aynı kod tabanına ve/veya aynı geliştiricilere dayandığında en etkilidir.",
+            "MÖ ile hata tahmini birçok farklı durumda başarıyla kullanılmıştır. Dikkat çekici bulgu şudur: en iyi tahmin ediciler, daha yaygın kullanılan kod satırı sayısı ve döngüsel karmaşıklık gibi kaynak kod metrikleri değil, insan ve organizasyon ölçümleridir.",
+            "Bölümün uygulamalı alıştırmasında, kaynak kod ölçümleri ve bunlara karşılık gelen hata verilerini içeren bir veri setiyle basit bir hata tahmin modeli kurulur ve benzer koddan alınan ölçümlerle hata olasılığı tahmin edilir. Model veri setinden en az dört öznitelik kullanır; farklı öznitelik seçimleriyle sonuçların nasıl değiştiği incelenir."
+          ],
+          "keyPoints": [
+            "Hata tahmini bir hatanın var olup olmadığını, kaç hata olduğunu veya hataların bulunup bulunamayacağını tahmin edebilir; hangisinin yapılabileceği aracın gelişmişliğine bağlıdır.",
+            "Hata tahmininin sonuçları normalde testi önceliklendirmek için kullanılır; daha fazla hata tahmin edilen bileşenlere daha fazla test ayrılır.",
+            "Hata tahmini tipik olarak kaynak kod metriklerine, süreç metriklerine ve/veya insan ve organizasyon metriklerine dayanır.",
+            "Faktörler ile hata olasılığı arasındaki ilişkiyi belirlemek insan yeteneklerinin ötesinde olduğundan, tipik olarak MÖ kullanan bir yapay zekâ yaklaşımı zorunludur.",
+            "Hata tahmini, aynı kod tabanı ve/veya aynı geliştiriciler gibi benzer bir durumdaki geçmiş deneyime dayandığında en etkilidir.",
+            "En iyi tahmin ediciler, kod satırı sayısı ve döngüsel karmaşıklık gibi yaygın kaynak kod metrikleri değil, insan ve organizasyon ölçümleridir."
+          ],
+          "commonMistakes": [
+            "Kod satırı sayısı ve döngüsel karmaşıklık en yaygın kullanılan metrikler olduğu için en iyi tahmin ediciler sanılır; oysa araştırmalara göre en iyi tahmin ediciler insan ve organizasyon ölçümleridir.",
+            "Hata tahmininin hataları bulduğu ya da testin yerine geçtiği düşünülür; oysa tahmin hataların nerede ve ne ölçüde olabileceğini kestirir ve sonuçları testi önceliklendirmek, örneğin daha fazla hata beklenen bileşenlere daha fazla test ayırmak için kullanılır.",
+            "Başka bir kurumun ya da projenin verisiyle eğitilmiş bir modelin her ortamda aynı başarıyı göstereceği varsayılır; oysa hata tahmini en çok benzer bir durumdaki, örneğin aynı kod tabanı veya aynı geliştiricilerle edinilmiş geçmiş deneyime dayandığında etkilidir."
+          ]
+        },
+        "en": {
+          "title": "AI in defect prediction",
+          "paragraphs": [
+            "Defect prediction can be used to predict whether a defect is present, how many defects are present, or whether defects can be found; which of these is possible depends on the sophistication of the tool used. The results are normally used to prioritize testing: for example, more tests for the components where more defects are predicted.",
+            "Defect prediction is typically based on source code metrics, process metrics and/or people and organizational metrics. There are so many potential factors that determining the relationship between them and the likelihood of defects is beyond human capabilities, so an AI-based approach, typically using ML, is a necessity. Defect prediction is most effective when it is based on prior experience in a similar situation, for example with the same code base and/or the same developers.",
+            "Defect prediction using ML has been used successfully in several different situations. The notable finding is that the best predictors are people and organizational measures, rather than the more widely used source code metrics such as lines of code and cyclomatic complexity.",
+            "In the section's hands-on exercise, a simple defect prediction model is built from a dataset containing source code measures and the corresponding defect data, and is used to predict the likelihood of defects from source code measures of similar code. The model uses at least four features from the dataset, and the results are explored with different feature selections to show how they change."
+          ],
+          "keyPoints": [
+            "Defect prediction can predict whether a defect is present, how many defects are present, or whether defects can be found; which is possible depends on the tool's sophistication.",
+            "Defect prediction results are normally used to prioritize testing, with more tests for components where more defects are predicted.",
+            "Defect prediction is typically based on source code metrics, process metrics and/or people and organizational metrics.",
+            "Because determining the relationship between the factors and the likelihood of defects is beyond human capabilities, an AI-based approach, typically using ML, is a necessity.",
+            "Defect prediction is most effective when based on prior experience in a similar situation, such as the same code base and/or the same developers.",
+            "The best predictors are people and organizational measures, not widely used source code metrics such as lines of code and cyclomatic complexity."
+          ],
+          "commonMistakes": [
+            "Lines of code and cyclomatic complexity are often assumed to be the best predictors because they are the most widely used metrics; in fact research found the best predictors to be people and organizational measures.",
+            "Defect prediction is often thought to find defects or to replace testing; in fact it estimates where and to what extent defects are likely, and its results are used to prioritize testing, for example by giving more tests to components where more defects are predicted.",
+            "A model trained on another organization's or project's data is often assumed to perform equally well anywhere; in fact defect prediction is most effective when based on prior experience in a similar situation, such as the same code base or the same developers."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-11.6.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§11.6",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Kullanıcı arayüzlerinin testinde yapay zekâ",
+          "paragraphs": [
+            "Bu konu iki ayrı kullanımı ayırır: grafik kullanıcı arayüzü (GUI) üzerinden test etmek, yani GUI'yi sistemi sürmenin aracı olarak kullanmak; ve GUI'nin kendisini test etmek, yani ekranların görünüşünü ve kabul edilebilirliğini sınamak. Yapay zekâ ikisinde de farklı bir sorunu çözer.",
+            "GUI üzerinden test, manuel testin (bileşen testi dışında) tipik yaklaşımıdır ve çoğu zaman test otomasyonunun başlangıç noktasıdır; testler insanın test nesnesiyle etkileşimini taklit eder. Betik tabanlı test otomasyonu, kaydet/oynat yaklaşımıyla ya arayüz öğelerinin gerçek koordinatlarını ya da arayüzün yazılımda tanımlı nesnelerini/bileşenlerini kullanır. Bu yaklaşımın nesne tanımlamayla ilgili zayıflıkları vardır: arayüz, kod ve platform değişikliklerine duyarlıdır. Yapay zekâ bu kırılganlığı azaltabilir: yapay zekâ tabanlı araç doğru nesneyi XPath, etiket, id, sınıf ve X/Y koordinatları gibi çeşitli kriterlerle tanır ve tarihsel olarak en kararlı tanımlama kriterlerini seçer. Örneğin bir butonun id'si her sürümde değişiyorsa araç zamanla bu id'ye daha az önem verir ve diğer kriterlere daha çok güvenir. Bu yaklaşım arayüzdeki nesneleri testle eşleşen veya eşleşmeyen olarak sınıflandırır.",
+            "Alternatif olarak görsel test etme, GUI nesneleriyle gerçek bir kullanıcının kullandığı arayüzün aynısı üzerinden etkileşmek için görüntü tanımayı kullanır; alttaki koda ve arayüz tanımlarına erişmesi gerekmez. Bu, onu tamamen müdahalesiz ve altta yatan teknolojiden bağımsız kılar; betikler yalnızca görünür arayüz üzerinden çalışır ve ekrandaki görüntülerle, butonlarla, metin alanlarıyla bir insan gibi etkileşir, genel ekran yerleşiminden etkilenmez. Görüntü tanıma gereken bilgi işlem kaynakları nedeniyle sınırlanabilir; ancak gelişmiş görüntü tanımayı destekleyen uygun fiyatlı yapay zekâ bu yaklaşımı artık yaygın kullanım için mümkün kılmaktadır.",
+            "GUI'nin kendisini test etmede MÖ modelleri, örneğin sezgisel yöntemler ve denetimli öğrenme ile ekranların kabul edilebilirliğini belirleyebilir: yanlış çizilmiş öğeleri, erişilemeyen ya da zor fark edilen nesneleri ve diğer görsel sorunları bulur. Görüntü tanıma dışındaki bilgisayarlı görü yöntemleri de görüntüleri, örneğin ekran görüntülerini karşılaştırarak nesnelerin yerleşimi, boyutu, konumu, rengi, yazı tipi veya diğer görünür özelliklerindeki istenmeyen değişiklikleri bulur ve regresyon testini destekler. Kabul edilebilirlik kontrolü bu karşılaştırma araçlarıyla birleştirilince, tespit edilen değişikliğin kullanıcılar için muhtemelen kabul edilebilir olup olmadığını öneren ya da onu insan kontrolü için işaretleyen daha gelişmiş regresyon test araçları ortaya çıkar. Bu araçlar, aynı uygulamanın arayüzünün farklı tarayıcı, cihaz ve platformlarda doğru çalıştığını kontrol eden uyumluluk testini de destekleyebilir."
+          ],
+          "keyPoints": [
+            "GUI üzerinden test, manuel testin (bileşen testi dışında) tipik yaklaşımıdır ve çoğu zaman test otomasyonunun başlangıç noktasıdır.",
+            "Koordinat veya yazılımda tanımlı nesnelerle çalışan kaydet/oynat otomasyonu, nesne tanımlamada arayüz, kod ve platform değişikliklerine duyarlıdır.",
+            "Yapay zekâ tabanlı araç nesneleri XPath, etiket, id, sınıf ve X/Y koordinatları gibi birden çok kriterle tanır ve tarihsel olarak en kararlı kriterlere daha çok ağırlık verir.",
+            "Görsel test etme görüntü tanımayla görünür arayüz üzerinden çalışır; koda ve arayüz tanımlarına erişmez, bu yüzden müdahalesiz ve teknolojiden bağımsızdır.",
+            "Görüntü tanıma bilgi işlem kaynaklarıyla sınırlanabilir, ancak uygun fiyatlı yapay zekâ onu yaygın kullanım için mümkün kılmıştır.",
+            "MÖ modelleri sezgisel yöntemler ve denetimli öğrenmeyle ekranların kabul edilebilirliğini belirleyebilir; yanlış çizilmiş öğeleri ve erişilemeyen nesneleri bulur.",
+            "Bilgisayarlı görü ile ekran görüntülerini karşılaştırmak, yerleşim, boyut, konum, renk ve yazı tipindeki istenmeyen değişiklikleri bularak regresyon testini destekler.",
+            "Kabul edilebilirlik kontrolü ile karşılaştırma birleşince araç bir değişikliğin kullanıcılar için kabul edilebilir olup olmadığını önerebilir veya onu insan kontrolüne işaretleyebilir; bu araçlar uyumluluk testini de destekler."
+          ],
+          "commonMistakes": [
+            "GUI üzerinden test etmek ile GUI'yi test etmek aynı şey sanılır; oysa ilkinde GUI sistemi sürmenin aracıdır ve yapay zekâ nesne tanımlamanın kırılganlığını azaltır, ikincisinde GUI'nin kendisi test nesnesidir ve yapay zekâ ekranın kabul edilebilirliğini ve görsel değişiklikleri değerlendirir.",
+            "Görsel test etmenin arayüzün nesne tanımlarına veya alttaki koda erişmesi gerektiği sanılır; oysa görüntü tanımayla yalnızca görünür arayüz üzerinden, bir insan kullanıcı gibi çalışır ve bu yüzden müdahalesiz ve teknolojiden bağımsızdır.",
+            "Yapay zekâ tabanlı nesne tanımlamanın tek bir en iyi tanımlayıcıyı (örneğin id'yi) seçip ona bağlı kaldığı düşünülür; oysa araç birden çok kriteri birlikte kullanır ve sürümden sürüme değişen bir kritere zamanla daha az önem vererek tarihsel olarak en kararlı olanlara güvenir."
+          ]
+        },
+        "en": {
+          "title": "AI in testing user interfaces",
+          "paragraphs": [
+            "This topic separates two uses: testing through the graphical user interface (GUI), where the GUI is the means of driving the system; and testing the GUI itself, where the appearance and acceptability of the screens are what is checked. AI solves a different problem in each.",
+            "Testing through the GUI is the typical approach for manual testing (other than for component testing) and is often the starting point for test automation; the tests emulate human interaction with the test object. Scripted test automation applies a capture/playback approach, using either the actual coordinates of the user interface elements or the software-defined objects/widgets of the interface. This approach has drawbacks with object identification: it is sensitive to interface changes, code changes and platform changes. AI can reduce this brittleness: an AI-based tool identifies the correct object using various criteria such as XPath, label, id, class and X/Y coordinates, and chooses the historically most stable identification criteria. For example, if the id of a button changes with each release, the tool may give that id lower importance over time and rely more on other criteria. This approach classifies the objects in the user interface as matching the test or not matching it.",
+            "Alternatively, visual testing uses image recognition to interact with GUI objects through the same interface as an actual user, so it does not need access to the underlying code and interface definitions. This makes it completely non-intrusive and independent of the underlying technology: the scripts work only through the visible user interface and interact with the images, buttons and text fields on the screen as a human would, without being affected by the overall screen layout. Image recognition can be restricted by the computing resources it needs; however, affordable AI that supports sophisticated image recognition now makes this approach possible for mainstream use.",
+            "In testing the GUI itself, ML models can determine the acceptability of user interface screens, for example by using heuristics and supervised learning: they identify incorrectly rendered elements, objects that are inaccessible or hard to detect, and other visual issues. Forms of computer vision other than image recognition can compare images, such as screenshots, to identify unintended changes to the layout, size, position, color, font or other visible attributes of objects, which supports regression testing. Combining acceptability checking with these comparison tools gives more sophisticated regression testing tools that advise whether a detected change is likely to be acceptable to users or should be flagged for a human to check. Such tools can also support compatibility testing, checking that the same application's user interface works correctly on various browsers, devices and platforms."
+          ],
+          "keyPoints": [
+            "Testing through the GUI is the typical approach for manual testing (other than component testing) and is often the starting point for test automation.",
+            "Capture/playback automation using coordinates or software-defined objects is sensitive to interface, code and platform changes in object identification.",
+            "An AI-based tool identifies objects with several criteria such as XPath, label, id, class and X/Y coordinates, and puts more weight on the historically most stable criteria.",
+            "Visual testing works through the visible interface with image recognition; it does not access the code or interface definitions, so it is non-intrusive and technology-independent.",
+            "Image recognition can be restricted by the computing resources it needs, but affordable AI has made it possible for mainstream use.",
+            "ML models can determine the acceptability of screens using heuristics and supervised learning, finding incorrectly rendered elements and inaccessible objects.",
+            "Comparing screenshots with computer vision finds unintended changes to layout, size, position, color and font, which supports regression testing.",
+            "Combining acceptability checking with comparison lets a tool advise whether a change is likely acceptable to users or flag it for a human to check; such tools also support compatibility testing."
+          ],
+          "commonMistakes": [
+            "Testing through the GUI and testing the GUI are often taken to be the same thing; in fact in the first the GUI is the means of driving the system and AI reduces the brittleness of object identification, while in the second the GUI itself is the test object and AI judges screen acceptability and visual changes.",
+            "Visual testing is often assumed to need access to the interface's object definitions or the underlying code; in fact it uses image recognition to work only through the visible interface, as a human user would, which is why it is non-intrusive and technology-independent.",
+            "AI-based object identification is often thought to pick one best locator (such as the id) and stick to it; in fact the tool uses several criteria together and, by giving less importance over time to a criterion that changes between releases, relies on the historically most stable ones."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

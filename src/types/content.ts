@@ -4,7 +4,12 @@
  */
 
 export type Lang = "tr" | "en";
-export type KLevel = "K1" | "K2" | "K3";
+export type KLevel = "K1" | "K2" | "K3" | "K4";
+/**
+ * A count per K-level. K4 is optional: only CT-AI v1.0 examines it, and the
+ * CTFL and CT-AI v2.0 files leave it out (absent = 0).
+ */
+export type KDistribution = Record<Exclude<KLevel, "K4">, number> & { K4?: number };
 export type QuestionType = "single" | "multi";
 export type QuestionStatus = "draft" | "review" | "published" | "retired";
 
@@ -63,16 +68,18 @@ export interface CertMeta {
     pointsPerQuestion: number;
     /** Absent from every official document — writing `false` would be a claim of its own. */
     negativeMarking: boolean | null;
-    questionKLevelDistribution: Record<KLevel, number>;
+    questionKLevelDistribution: KDistribution;
   };
   /** Which ISTQB Glossary terms `yarn fetch:glossary` copies for this syllabus. */
   glossaryUsedIn?: { syllabus: string; version: string };
   /**
-   * F4-09 — set only while TTB still examines an earlier syllabus version.
-   * `replacedOn` is the first TTB exam day on this version (docs/03 §8); the
-   * notice it drives disappears on that day without a content change.
+   * F4-09 — set only while the version TTB examines changes on a known day.
+   * Either TTB still examines an earlier version (`syllabusVersion` differs
+   * from this one's) until `replacedOn`, or it examines this one until
+   * `replacedOn` and then `replacedBy` (docs/03 §8). The notice it drives
+   * disappears on that day without a content change.
    */
-  ttbPaper?: { syllabusVersion: string; replacedOn: string; source: string };
+  ttbPaper?: { syllabusVersion: string; replacedOn: string; replacedBy?: string; source: string };
   sources: Record<string, string>;
   /**
    * Where the official sample exams live on the member board's own site.
@@ -91,10 +98,10 @@ export interface Chapter {
   title: Record<Lang, string>;
   trainingMinutes: number;
   objectiveCount: number;
-  objectiveKDistribution: Record<KLevel, number>;
+  objectiveKDistribution: KDistribution;
   examQuestions: number;
   examPoints: number;
-  examKDistribution: Record<KLevel, number>;
+  examKDistribution: KDistribution;
 }
 
 export interface Syllabus {
@@ -104,10 +111,10 @@ export interface Syllabus {
   totals: {
     trainingMinutes: number;
     objectives: number;
-    objectiveKDistribution: Record<KLevel, number>;
+    objectiveKDistribution: KDistribution;
     examQuestions: number;
     examPoints: number;
-    examKDistribution: Record<KLevel, number>;
+    examKDistribution: KDistribution;
   };
 }
 
@@ -140,7 +147,7 @@ export interface ExamBlueprint {
   totals: {
     questions: number;
     byChapter: Record<string, number>;
-    byKLevel: Record<KLevel, number>;
+    byKLevel: KDistribution;
   };
   groups: BlueprintGroup[];
 }

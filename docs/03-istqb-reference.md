@@ -1,7 +1,7 @@
 # 03 — ISTQB Reference Page
 
 > This document is the **verified factual foundation** the product is built on. Every line has been confirmed by reading the official PDFs. Constants are read from here when writing code.
-> **Last verified:** 19.09.2026 (CTFL) · 02.10.2026 (CT-AI v2.0, §8)
+> **Last verified:** 19.09.2026 (CTFL) · 02.10.2026 (CT-AI v2.0, §8) · 11.12.2026 (CT-AI v1.0, §8)
 
 ---
 
@@ -258,7 +258,7 @@ The following items must **not be asserted** in the product:
 
 ---
 
-## 8. CT-AI v2.0 (Certified Tester AI Testing) — the second certification
+## 8. CT-AI (Certified Tester AI Testing) — v2.0, and v1.0 beside it
 
 > **Last verified:** 02.10.2026. Read from the syllabus PDF and the *Exam Structures & Rules tables* v1.19, sheet "CT-AI v2.0". Neither is redistributed; local reading copies live in the git-ignored `.sources/`.
 
@@ -308,6 +308,39 @@ F4-01 named CTFL-AT. ISTQB's CTFL-AT page (read 02.10.2026) says the certificati
 **Copyright:** the same notice as CTFL — *"Extracts, for non-commercial use, from this document may be copied if the source is acknowledged."* The LO texts are copied as extracts with the source named, as for CTFL.
 
 
+### CT-AI v1.0 — the version TTB examines today
+
+> **Last verified:** 11.12.2026. Read from the English v1.0 syllabus PDF (2021-10-01, 99 pages, ISTQB's own copy), the TTB Turkish v1.0 syllabus, and the *Exam Structures & Rules tables* v1.19, sheet "CT-AI v1.0". None is redistributed; reading copies live in the git-ignored `.sources/`.
+
+**Why it is on the site too:** through TTB the CT-AI exam is the v1.0 paper until 21.10.2027 (table above), so a candidate in Turkey who sits it before that day studies v1.0. The site teaches both; the candidate picks one on the home screen.
+
+| Item | Value | Source |
+|---|---|---|
+| Syllabus | **v1.0**, released 2021-10-01 | EN syllabus p.3 (Revision History) |
+| Turkish syllabus | **Yes** — TTB's official translation of v1.0. Its LO codes are written `YZ-x.y.z`; the content uses the English `AI-x.y.z`. | TTB v1.0 TR syllabus |
+| Retirement | EN 21.04.2027 · other languages 21.10.2027 | ISTQB CT-AI page |
+
+**Exam:** 40 questions · **47 points** · pass **31** (65% of 47 is 30.55) · **60 min** (75 with +25%) · K1 = 4, K2 = 29, K3 = 3, K4 = 4 questions · **K1 and K2 are worth 1 point, K3 and K4 2 points**.
+
+| Chapter | Title | Training | LOs | Questions | Points |
+|---|---|---|---|---|---|
+| 1 | Introduction to AI | 105 min | 9 (K1 2, K2 7) | 4 (K1 1, K2 3) | 4 |
+| 2 | Quality Characteristics for AI-Based Systems | 105 min | 8 (K1 1, K2 7) | 4 (K1 1, K2 3) | 4 |
+| 3 | Machine Learning (ML) – Overview | 145 min | 7 (K2 6, K3 1) | 4 (K2 3, K3 1) | 5 |
+| 4 | ML – Data | 230 min | 6 (K1 2, K2 4) | 4 (K1 1, K2 3) | 4 |
+| 5 | ML Functional Performance Metrics | 120 min | 5 (K2 3, K3 1, K4 1) | 3 (K2 1, K3 1, K4 1) | 5 |
+| 6 | ML – Neural Networks and Testing | 65 min | 2 (K2) | 2 (K2) | 2 |
+| 7 | Testing AI-Based Systems Overview | 115 min | 7 (K1 1, K2 5, K4 1) | 4 (K1 1, K2 2, K4 1) | 5 |
+| 8 | Testing AI-Specific Quality Characteristics | 150 min | 8 (K2 7, K4 1) | 4 (K2 3, K4 1) | 5 |
+| 9 | Methods and Techniques for the Testing of AI-Based Systems | 245 min | 7 (K2 5, K3 1, K4 1) | 6 (K2 4, K3 1, K4 1) | 8 |
+| 10 | Test Environments for AI-Based Systems | 30 min | 2 (K2) | 1 (K2) | 1 |
+| 11 | Using AI for Testing | 195 min | 6 (K2) | 4 (K2) | 4 |
+| **Total** | | **1505 min** | **67** (K1 6, K2 54, K3 3, K4 4) | **40** | **47** |
+
+**LO codes** collide with v2.0's: both use `AI-x.y.z`, and codes such as `AI-1.1.1` exist in both with different texts. Every data file lives under its own certification directory and every progress row carries `certId`, so nothing is mixed up; the only effect is that `/calisma/lo/:loCode` opens a shared code in the certification the candidate has picked (ADR-0006, amendment). Question ids are `ctai1-NNNN`.
+
+**Where the two v1.0 texts differ:** the Turkish syllabus is a translation and follows the English one, with a few errors: 7.1's title reads *Özellikleri* (characteristics) for *Specification*; 2.8 and AI-2.8.1 write *güvenlik* for safety, which this project writes *emniyet*; AI-5.2.1 repeats its verb; AI-8.4.1 drops its subject and *non-deterministic*; AI-2.5.1, AI-2.7.1 and the chapter 9 objectives carry no K-level. `data/ct-ai-v1.0/objectives.json` and `syllabus.json` record each correction in their `source`. The lesson cards and questions are written from both texts, and anything either one adds is carried into both languages.
+
 ---
 
 ## 9. Taking the exam through TTB (F4-07)
@@ -331,7 +364,7 @@ Read on **05.10.2026** from TTB's own pages (Turkish and English) and istqb.org;
 | Postpone | Once, by e-mail at least 7 days before; later costs 50% of the fee. | TTB FAQ |
 | Cancel | By e-mail at least 7 days before: full refund. Later: 50% refund. | TTB FAQ |
 | Appeal | Within 15 days of the result; answered within one month. | TTB FAQ |
-| CT-AI at TTB | The paper is **v1.0 (2021)**: 47 points, pass mark 31, until 21 October 2027 (§8). This site teaches v2.0. | TTB CT-AI registration |
+| CT-AI at TTB | The paper is **v1.0 (2021)**: 47 points, pass mark 31, until 21 October 2027 (§8). This site teaches both v1.0 and v2.0. | TTB CT-AI registration |
 
 **Contact for open questions:** certification@turkishtestingboard.org (TTB FAQ: *"Sınava kayıt olmadan önce certification@turkishtestingboard.org adresine e-mail göndererek program hakkında bilgi alabilirsiniz."*).
 

@@ -1,0 +1,747 @@
+{
+  "syllabusVersion": "1.0",
+  "source": "ISTQB® Certified Tester AI Testing Syllabus v1.0 (2021-10-01) for chapters, sections, training minutes and objectives + Exam Structures & Rules tables v1.19 (2026-08-19), sheet 'CT-AI v1.0', for questions and points. Turkish titles are the TTB v1.0 Turkish syllabus's, except 2.8 (emniyet for safety), 7.1 (TTB writes 'Özellikleri', characteristics, for Specification) and 8.7 (test doğrulayıcı for test oracle, as in terms.json).",
+  "chapters": [
+    {
+      "number": 1,
+      "title": {
+        "en": "Introduction to AI",
+        "tr": "Yapay Zekâya Giriş"
+      },
+      "trainingMinutes": 105,
+      "objectiveCount": 9,
+      "objectiveKDistribution": {
+        "K1": 2,
+        "K2": 7,
+        "K3": 0,
+        "K4": 0
+      },
+      "examQuestions": 4,
+      "examPoints": 4,
+      "examKDistribution": {
+        "K1": 1,
+        "K2": 3,
+        "K3": 0,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "1.1",
+          "title": {
+            "en": "Definition of AI and AI Effect",
+            "tr": "Yapay Zekâ Tanımı ve Etkisi"
+          }
+        },
+        {
+          "id": "1.2",
+          "title": {
+            "en": "Narrow, General and Super AI",
+            "tr": "Dar, Genel ve Süper Yapay Zekâ"
+          }
+        },
+        {
+          "id": "1.3",
+          "title": {
+            "en": "AI-Based and Conventional Systems",
+            "tr": "YZ Tabanlı ve Geleneksel Sistemler"
+          }
+        },
+        {
+          "id": "1.4",
+          "title": {
+            "en": "AI Technologies",
+            "tr": "YZ Teknolojileri"
+          }
+        },
+        {
+          "id": "1.5",
+          "title": {
+            "en": "AI Development Frameworks",
+            "tr": "YZ Geliştirme Çerçeveleri"
+          }
+        },
+        {
+          "id": "1.6",
+          "title": {
+            "en": "Hardware for AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemler için Donanım"
+          }
+        },
+        {
+          "id": "1.7",
+          "title": {
+            "en": "AI as a Service (AIaaS)",
+            "tr": "Servis olarak Yapay Zekâ (AIaaS)"
+          }
+        },
+        {
+          "id": "1.8",
+          "title": {
+            "en": "Pre-Trained Models",
+            "tr": "Önceden Eğitilmiş Modeller"
+          }
+        },
+        {
+          "id": "1.9",
+          "title": {
+            "en": "Standards, Regulations and AI",
+            "tr": "Standartlar, Yönetmelikler ve YZ"
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": {
+        "en": "Quality Characteristics for AI-Based Systems",
+        "tr": "YZ Tabanlı Sistemler için Kalite Özellikleri"
+      },
+      "trainingMinutes": 105,
+      "objectiveCount": 8,
+      "objectiveKDistribution": {
+        "K1": 1,
+        "K2": 7,
+        "K3": 0,
+        "K4": 0
+      },
+      "examQuestions": 4,
+      "examPoints": 4,
+      "examKDistribution": {
+        "K1": 1,
+        "K2": 3,
+        "K3": 0,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "2.1",
+          "title": {
+            "en": "Flexibility and Adaptability",
+            "tr": "Esneklik ve Uyarlanabilirlik"
+          }
+        },
+        {
+          "id": "2.2",
+          "title": {
+            "en": "Autonomy",
+            "tr": "Otonomi"
+          }
+        },
+        {
+          "id": "2.3",
+          "title": {
+            "en": "Evolution",
+            "tr": "Evrim"
+          }
+        },
+        {
+          "id": "2.4",
+          "title": {
+            "en": "Bias",
+            "tr": "Yanlılık"
+          }
+        },
+        {
+          "id": "2.5",
+          "title": {
+            "en": "Ethics",
+            "tr": "Etik"
+          }
+        },
+        {
+          "id": "2.6",
+          "title": {
+            "en": "Side Effects and Reward Hacking",
+            "tr": "Yan Etkiler ve Ödül Hileciliği"
+          }
+        },
+        {
+          "id": "2.7",
+          "title": {
+            "en": "Transparency, Interpretability and Explainability",
+            "tr": "Şeffaflık, Yorumlanabilirlik ve Açıklanabilirlik"
+          }
+        },
+        {
+          "id": "2.8",
+          "title": {
+            "en": "Safety and AI",
+            "tr": "Emniyet ve YZ"
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": {
+        "en": "Machine Learning (ML) – Overview",
+        "tr": "Makine Öğrenimi (MÖ) – Genel Bakış"
+      },
+      "trainingMinutes": 145,
+      "objectiveCount": 7,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 6,
+        "K3": 1,
+        "K4": 0
+      },
+      "examQuestions": 4,
+      "examPoints": 5,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 3,
+        "K3": 1,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "3.1",
+          "title": {
+            "en": "Forms of ML",
+            "tr": "MÖ Çeşitleri"
+          }
+        },
+        {
+          "id": "3.2",
+          "title": {
+            "en": "ML Workflow",
+            "tr": "MÖ İş Akışı"
+          }
+        },
+        {
+          "id": "3.3",
+          "title": {
+            "en": "Selecting a Form of ML",
+            "tr": "MÖ Türünü Seçme"
+          }
+        },
+        {
+          "id": "3.4",
+          "title": {
+            "en": "Factors Involved in ML Algorithm Selection",
+            "tr": "MÖ Algoritması Seçiminde Yer Alan Faktörler"
+          }
+        },
+        {
+          "id": "3.5",
+          "title": {
+            "en": "Overfitting and Underfitting",
+            "tr": "Aşırı Uyum ve Yetersiz Uyum"
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": {
+        "en": "ML – Data",
+        "tr": "MÖ – Veri"
+      },
+      "trainingMinutes": 230,
+      "objectiveCount": 6,
+      "objectiveKDistribution": {
+        "K1": 2,
+        "K2": 4,
+        "K3": 0,
+        "K4": 0
+      },
+      "examQuestions": 4,
+      "examPoints": 4,
+      "examKDistribution": {
+        "K1": 1,
+        "K2": 3,
+        "K3": 0,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "4.1",
+          "title": {
+            "en": "Data Preparation as Part of the ML Workflow",
+            "tr": "MÖ İş Akışının Bir Parçası Olarak Veri Hazırlama"
+          }
+        },
+        {
+          "id": "4.2",
+          "title": {
+            "en": "Training, Validation and Test Datasets in the ML Workflow",
+            "tr": "MÖ İş Akışında Eğitim, Doğrulama ve Test Veri Setleri"
+          }
+        },
+        {
+          "id": "4.3",
+          "title": {
+            "en": "Dataset Quality Issues",
+            "tr": "Veri Seti Kalite Sorunları"
+          }
+        },
+        {
+          "id": "4.4",
+          "title": {
+            "en": "Data Quality and its Effect on the ML Model",
+            "tr": "Veri Kalitesi ve MÖ Modeli Üzerindeki Etkisi"
+          }
+        },
+        {
+          "id": "4.5",
+          "title": {
+            "en": "Data Labelling for Supervised Learning",
+            "tr": "Denetimli Öğrenme için Veri Etiketleme"
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": {
+        "en": "ML Functional Performance Metrics",
+        "tr": "MÖ Fonksiyonel Performans Metrikleri"
+      },
+      "trainingMinutes": 120,
+      "objectiveCount": 5,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 3,
+        "K3": 1,
+        "K4": 1
+      },
+      "examQuestions": 3,
+      "examPoints": 5,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 1,
+        "K3": 1,
+        "K4": 1
+      },
+      "sections": [
+        {
+          "id": "5.1",
+          "title": {
+            "en": "Confusion Matrix",
+            "tr": "Karışıklık Matrisi"
+          }
+        },
+        {
+          "id": "5.2",
+          "title": {
+            "en": "Additional ML Functional Performance Metrics for Classification, Regression and Clustering",
+            "tr": "Sınıflandırma, Regresyon ve Kümeleme için Ek MÖ Fonksiyonel Performans Metrikleri"
+          }
+        },
+        {
+          "id": "5.3",
+          "title": {
+            "en": "Limitations of ML Functional Performance Metrics",
+            "tr": "MÖ Fonksiyonel Performans Metriklerinin Sınırlamaları"
+          }
+        },
+        {
+          "id": "5.4",
+          "title": {
+            "en": "Selecting ML Functional Performance Metrics",
+            "tr": "MÖ Fonksiyonel Performans Metriklerinin Seçimi"
+          }
+        },
+        {
+          "id": "5.5",
+          "title": {
+            "en": "Benchmark Suites for ML",
+            "tr": "MÖ için Kıyaslama Paketleri"
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": {
+        "en": "ML – Neural Networks and Testing",
+        "tr": "MÖ – Yapay Sinir Ağları ve Test Edilmesi"
+      },
+      "trainingMinutes": 65,
+      "objectiveCount": 2,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 2,
+        "K3": 0,
+        "K4": 0
+      },
+      "examQuestions": 2,
+      "examPoints": 2,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 2,
+        "K3": 0,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "6.1",
+          "title": {
+            "en": "Neural Networks",
+            "tr": "Yapay Sinir Ağları"
+          }
+        },
+        {
+          "id": "6.2",
+          "title": {
+            "en": "Coverage Measures for Neural Networks",
+            "tr": "Sinir Ağları için Kapsama Ölçüleri"
+          }
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": {
+        "en": "Testing AI-Based Systems Overview",
+        "tr": "YZ Tabanlı Sistemlerin Test Edilmesine Genel Bakış"
+      },
+      "trainingMinutes": 115,
+      "objectiveCount": 7,
+      "objectiveKDistribution": {
+        "K1": 1,
+        "K2": 5,
+        "K3": 0,
+        "K4": 1
+      },
+      "examQuestions": 4,
+      "examPoints": 5,
+      "examKDistribution": {
+        "K1": 1,
+        "K2": 2,
+        "K3": 0,
+        "K4": 1
+      },
+      "sections": [
+        {
+          "id": "7.1",
+          "title": {
+            "en": "Specification of AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemlerin Spesifikasyonu"
+          }
+        },
+        {
+          "id": "7.2",
+          "title": {
+            "en": "Test Levels for AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemler için Test Seviyeleri"
+          }
+        },
+        {
+          "id": "7.3",
+          "title": {
+            "en": "Test Data for Testing AI-based Systems",
+            "tr": "YZ Tabanlı Sistemlerin Test Edilmesi için Test Verileri"
+          }
+        },
+        {
+          "id": "7.4",
+          "title": {
+            "en": "Testing for Automation Bias in AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemlerde Otomasyon Yanlılığının Test Edilmesi"
+          }
+        },
+        {
+          "id": "7.5",
+          "title": {
+            "en": "Documenting an AI Component",
+            "tr": "YZ Bileşenlerinin Belgelendirilmesi"
+          }
+        },
+        {
+          "id": "7.6",
+          "title": {
+            "en": "Testing for Concept Drift",
+            "tr": "Kavram Kayması İçin Test Etme"
+          }
+        },
+        {
+          "id": "7.7",
+          "title": {
+            "en": "Selecting a Test Approach for an ML System",
+            "tr": "MÖ Sistemi için Bir Test Yaklaşımı Seçme"
+          }
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": {
+        "en": "Testing AI-Specific Quality Characteristics",
+        "tr": "Yapay Zekâya Özgü Kalite Özelliklerini Test Etme"
+      },
+      "trainingMinutes": 150,
+      "objectiveCount": 8,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 7,
+        "K3": 0,
+        "K4": 1
+      },
+      "examQuestions": 4,
+      "examPoints": 5,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 3,
+        "K3": 0,
+        "K4": 1
+      },
+      "sections": [
+        {
+          "id": "8.1",
+          "title": {
+            "en": "Challenges Testing Self-Learning Systems",
+            "tr": "Kendi Kendine Öğrenen Sistemleri Test Etmenin Zorlukları"
+          }
+        },
+        {
+          "id": "8.2",
+          "title": {
+            "en": "Testing Autonomous AI-Based Systems",
+            "tr": "Otonom YZ Tabanlı Sistemlerin Test Edilmesi"
+          }
+        },
+        {
+          "id": "8.3",
+          "title": {
+            "en": "Testing for Algorithmic, Sample and Inappropriate Bias",
+            "tr": "Algoritmik, Örneklem ve Uygunsuz Yanlılık Testi"
+          }
+        },
+        {
+          "id": "8.4",
+          "title": {
+            "en": "Challenges Testing Probabilistic and Non-Deterministic AI-Based Systems",
+            "tr": "Olasılıksal ve Deterministik Olmayan YZ Tabanlı Sistemlerin Test Edilmesinde Karşılaşılan Zorluklar"
+          }
+        },
+        {
+          "id": "8.5",
+          "title": {
+            "en": "Challenges Testing Complex AI-Based Systems",
+            "tr": "Karmaşık YZ Tabanlı Sistemlerin Test Edilmesindeki Zorluklar"
+          }
+        },
+        {
+          "id": "8.6",
+          "title": {
+            "en": "Testing the Transparency, Interpretability and Explainability of AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemlerin Şeffaflığının, Yorumlanabilirliğinin ve Açıklanabilirliğinin Test Edilmesi"
+          }
+        },
+        {
+          "id": "8.7",
+          "title": {
+            "en": "Test Oracles for AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemler için Test Doğrulayıcıları"
+          }
+        },
+        {
+          "id": "8.8",
+          "title": {
+            "en": "Test Objectives and Acceptance Criteria",
+            "tr": "Test Amaçları ve Kabul Kriterleri"
+          }
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": {
+        "en": "Methods and Techniques for the Testing of AI-Based Systems",
+        "tr": "YZ Tabanlı Sistemlerin Test Edilmesi için Yöntem ve Teknikler"
+      },
+      "trainingMinutes": 245,
+      "objectiveCount": 7,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 5,
+        "K3": 1,
+        "K4": 1
+      },
+      "examQuestions": 6,
+      "examPoints": 8,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 4,
+        "K3": 1,
+        "K4": 1
+      },
+      "sections": [
+        {
+          "id": "9.1",
+          "title": {
+            "en": "Adversarial Attacks and Data Poisoning",
+            "tr": "Karşıt Saldırılar ve Veri Zehirlenmesi"
+          }
+        },
+        {
+          "id": "9.2",
+          "title": {
+            "en": "Pairwise Testing",
+            "tr": "İkili Test"
+          }
+        },
+        {
+          "id": "9.3",
+          "title": {
+            "en": "Back-to-Back Testing",
+            "tr": "Sırt Sırta Test"
+          }
+        },
+        {
+          "id": "9.4",
+          "title": {
+            "en": "A/B Testing",
+            "tr": "A/B Testi"
+          }
+        },
+        {
+          "id": "9.5",
+          "title": {
+            "en": "Metamorphic Testing (MT)",
+            "tr": "Metamorfik Test (MT)"
+          }
+        },
+        {
+          "id": "9.6",
+          "title": {
+            "en": "Experience-Based Testing of AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemlerin Tecrübeye Dayalı Testi"
+          }
+        },
+        {
+          "id": "9.7",
+          "title": {
+            "en": "Selecting Test Techniques for AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemler için Test Tekniklerinin Seçilmesi"
+          }
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": {
+        "en": "Test Environments for AI-Based Systems",
+        "tr": "YZ Tabanlı Sistemler için Test Ortamları"
+      },
+      "trainingMinutes": 30,
+      "objectiveCount": 2,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 2,
+        "K3": 0,
+        "K4": 0
+      },
+      "examQuestions": 1,
+      "examPoints": 1,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 1,
+        "K3": 0,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "10.1",
+          "title": {
+            "en": "Test Environments for AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemler için Test Ortamları"
+          }
+        },
+        {
+          "id": "10.2",
+          "title": {
+            "en": "Virtual Test Environments for Testing AI-Based Systems",
+            "tr": "YZ Tabanlı Sistemleri Test Etmek için Sanal Test Ortamları"
+          }
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": {
+        "en": "Using AI for Testing",
+        "tr": "YZ ile Test Etme"
+      },
+      "trainingMinutes": 195,
+      "objectiveCount": 6,
+      "objectiveKDistribution": {
+        "K1": 0,
+        "K2": 6,
+        "K3": 0,
+        "K4": 0
+      },
+      "examQuestions": 4,
+      "examPoints": 4,
+      "examKDistribution": {
+        "K1": 0,
+        "K2": 4,
+        "K3": 0,
+        "K4": 0
+      },
+      "sections": [
+        {
+          "id": "11.1",
+          "title": {
+            "en": "AI Technologies for Testing",
+            "tr": "Yazılım Testi için YZ Teknolojileri"
+          }
+        },
+        {
+          "id": "11.2",
+          "title": {
+            "en": "Using AI to Analyze Reported Defects",
+            "tr": "Raporlanan Hataları Analiz Etmek için YZ Kullanımı"
+          }
+        },
+        {
+          "id": "11.3",
+          "title": {
+            "en": "Using AI for Test Case Generation",
+            "tr": "Test Durumu Oluşturma için YZ Kullanımı"
+          }
+        },
+        {
+          "id": "11.4",
+          "title": {
+            "en": "Using AI for the Optimization of Regression Test Suites",
+            "tr": "Regresyon Test Gruplarının Optimizasyonu için YZ Kullanımı"
+          }
+        },
+        {
+          "id": "11.5",
+          "title": {
+            "en": "Using AI for Defect Prediction",
+            "tr": "Hata Tahmini için YZ Kullanımı"
+          }
+        },
+        {
+          "id": "11.6",
+          "title": {
+            "en": "Using AI for Testing User Interfaces",
+            "tr": "Kullanıcı Arayüzlerini Test Etmek için YZ Kullanımı"
+          }
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "trainingMinutes": 1505,
+    "objectives": 67,
+    "objectiveKDistribution": {
+      "K1": 6,
+      "K2": 54,
+      "K3": 3,
+      "K4": 4
+    },
+    "examQuestions": 40,
+    "examPoints": 47,
+    "examKDistribution": {
+      "K1": 4,
+      "K2": 29,
+      "K3": 3,
+      "K4": 4
+    }
+  }
+}

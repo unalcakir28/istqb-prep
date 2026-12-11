@@ -1,0 +1,135 @@
+{
+  "chunk": "ch06",
+  "chapter": 6,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-6.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§6.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Sinir ağının yapısı ve işlevi",
+          "paragraphs": [
+            "Yapay sinir ağları başlangıçta, birbirine bağlı çok sayıda biyolojik nöron olarak düşünülebilecek insan beyninin işleyişini taklit etmek için tasarlandı. İlk uygulamalardan biri tek katmanlı perseptrondur: yalnızca tek katmana, yani tek bir nörona sahip bir ağdır ve bir girdinin belirli bir sınıfa ait olup olmadığına karar veren sınıflandırıcıların denetimli öğrenmesinde kullanılabilir. Günümüzdeki sinir ağlarının çoğu ise derin sinir ağıdır (DNN): birden çok katmanları vardır ve çok katmanlı perseptron olarak düşünülebilirler.",
+            "Bir derin sinir ağında üç tür katman bulunur. Girdi katmanı girdileri alır, örneğin bir kameradan gelen piksel değerlerini. Çıktı katmanı sonucu dış dünyaya verir, örneğin girdi görüntüsünün bir kedi olma olasılığını gösteren bir değeri. İkisinin arasında, düğüm olarak da adlandırılan yapay nöronlardan oluşan gizli katmanlar yer alır. Bir katmandaki her nöron bir sonraki katmandaki her nörona bağlıdır, ardışık katmanlardaki nöron sayısı farklı olabilir ve nöronlar hesaplama yaparak bilgiyi ağ boyunca girdi nöronlarından çıktı nöronlarına iletir.",
+            "Girdi katmanındakiler dışındaki her nöron bir aktivasyon değeri hesaplar. Bunun için aktivasyon fonksiyonu denen bir formülü çalıştırır; formülün girdileri önceki katmandaki tüm nöronların aktivasyon değerleri, nöronlar arasındaki bağlantılara atanmış ağırlıklar ve nöronun kendi yanlılık değeridir. Bu yanlılık değeri önceden belirlenmiş sabit bir değerdir; §2.4'teki, sistem çıktılarının adil çıktılardan uzaklığını anlatan yanlılıkla ilgisi yoktur. Farklı aktivasyon fonksiyonları farklı aktivasyon değerleri üretebilir; bu değerler genellikle sıfır etrafında toplanır ve -1 (nöron 'ilgisiz') ile +1 (nöron 'çok ilgili') arasında değişir.",
+            "Ağırlıklar eğitimle belirlenir. Her nörona önceden bir yanlılık değeri atanır ve eğitim verisi ağdan geçirilir; her nöron aktivasyon fonksiyonunu çalıştırır ve sonunda bir çıktı oluşur. Bu denetimli öğrenme örneğinde veri etiketli olduğundan çıktı bilinen doğru sonuçla karşılaştırılır; ikisi arasındaki fark, bu farkı en aza indirmek üzere bağlantıların ağırlıklarını değiştirmek için ağa geri beslenir. Daha fazla eğitim verisi geçtikçe ağırlıklar kademeli olarak ayarlanır ve üretilen çıktılar yeterince iyi kabul edildiğinde eğitim sona erer. Müfredattaki uygulamalı egzersiz aynı döngüyü en küçük ağda gösterir: bir perseptron, AND gibi basit bir işlevi, ağırlıklarını birkaç dönem (epoch) boyunca değiştirerek çıktısı ile doğru sonuç arasındaki fark sıfıra inene kadar öğrenir."
+          ],
+          "keyPoints": [
+            "Tek katmanlı perseptron, tek bir nörondan oluşan bir sinir ağıdır ve bir girdinin belirli bir sınıfa ait olup olmadığına karar veren sınıflandırıcıların denetimli öğrenmesinde kullanılabilir.",
+            "Derin sinir ağı birden çok katmana sahiptir ve çok katmanlı perseptron olarak düşünülebilir.",
+            "Derin sinir ağı bir girdi katmanından, nöronlardan (düğümlerden) oluşan gizli katmanlardan ve bir çıktı katmanından oluşur.",
+            "Bir katmandaki her nöron sonraki katmandaki her nörona bağlıdır ve katmanlardaki nöron sayıları farklı olabilir.",
+            "Girdi katmanındakiler dışındaki her nöron, aktivasyon fonksiyonunu önceki katmanın aktivasyon değerleri, bağlantı ağırlıkları ve kendi yanlılık değeri üzerinde çalıştırarak bir aktivasyon değeri hesaplar.",
+            "Aktivasyon değerleri genellikle sıfır etrafında toplanır ve -1 ('ilgisiz') ile +1 ('çok ilgili') arasında değişir.",
+            "Eğitimde gerçek çıktı ile bilinen doğru sonuç arasındaki fark ağa geri beslenir ve çıktılar yeterince iyi kabul edilene kadar bağlantı ağırlıkları ayarlanır."
+          ],
+          "commonMistakes": [
+            "Nöron hesaplamasındaki yanlılık, §2.4'te anlatılan ve adil olmayan çıktılara işaret eden yanlılık sanılır; oysa nöronun yanlılık değeri, aktivasyon fonksiyonuna girdi olarak verilen, önceden belirlenmiş sabit bir değerdir ve o yanlılıkla ilgisi yoktur.",
+            "Derin sinir ağı perseptrondan tümüyle farklı bir yapı sanılır; oysa tek katmanlı perseptron tek bir nörondan oluşur, derin sinir ağı ise birden çok katmana sahiptir ve çok katmanlı perseptron olarak düşünülebilir.",
+            "Girdi katmanının da diğer katmanlar gibi aktivasyon değeri hesapladığı sanılır; oysa girdi katmanı yalnızca piksel değerleri gibi girdileri alır, aktivasyon değerini girdi katmanındakiler dışındaki her nöron hesaplar."
+          ]
+        },
+        "en": {
+          "title": "Structure and function of a neural network",
+          "paragraphs": [
+            "Artificial neural networks were originally meant to imitate the human brain, which can be pictured as many connected biological neurons. One of the first implementations is the single-layer perceptron: a network with just one layer, that is a single neuron, which can be used for supervised learning of classifiers that decide whether an input belongs to a specific class or not. Most current neural networks are deep neural networks (DNNs): they have several layers and can be considered multi-layer perceptrons.",
+            "A deep neural network has three types of layer. The input layer receives the inputs, for example pixel values from a camera. The output layer gives the result to the outside world, for example a value expressing how likely it is that the input image shows a cat. Between them sit hidden layers made up of artificial neurons, also known as nodes. Each neuron in one layer is connected to every neuron in the next layer, successive layers may hold different numbers of neurons, and the neurons perform computations that pass information through the network from the input neurons to the output neurons.",
+            "Every neuron outside the input layer computes an activation value. It runs a formula, the activation function, whose inputs are the activation values of all neurons in the previous layer, the weights assigned to the connections between the neurons, and the neuron's own bias. That bias is a preset constant value and is unrelated to the bias of §2.4, the distance between a system's outputs and fair outputs. Different activation functions can produce different activation values; these are typically centred around zero and range from -1 (the neuron is 'disinterested') to +1 (the neuron is 'very interested').",
+            "The weights come from training. With each neuron preset to a bias value, training data is passed through the network, each neuron running its activation function, until an output is produced. In this supervised-learning case the data is labelled, so the output is compared with the known correct result, and the difference is fed back through the network to modify the connection weights so that the difference shrinks. As more training data passes through, the weights are gradually adjusted, and training ends when the outputs are considered good enough. The syllabus's hands-on exercise shows the same loop on the smallest network: a perceptron learns a simple function such as AND by modifying its weights over a number of epochs until the difference between its output and the correct result is zero."
+          ],
+          "keyPoints": [
+            "A single-layer perceptron is a neural network of a single neuron and can be used for supervised learning of classifiers that decide whether an input belongs to a specific class.",
+            "A deep neural network has several layers and can be considered a multi-layer perceptron.",
+            "A deep neural network consists of an input layer, hidden layers of neurons (nodes) and an output layer.",
+            "Each neuron in one layer is connected to every neuron in the next layer, and layers may hold different numbers of neurons.",
+            "Each neuron except those in the input layer calculates an activation value by running its activation function over the previous layer's activation values, the connection weights and its own bias.",
+            "Activation values are typically centred around zero and range from -1 ('disinterested') to +1 ('very interested').",
+            "In training, the difference between the actual output and the known correct result is fed back to adjust the connection weights until the outputs are considered good enough."
+          ],
+          "commonMistakes": [
+            "The bias in a neuron's computation is often read as the bias of §2.4, a sign of unfair outputs. In fact a neuron's bias is a preset constant value fed into its activation function and is unrelated to that kind of bias.",
+            "A deep neural network is often seen as something entirely different from a perceptron. In fact a single-layer perceptron is one neuron, while a deep neural network has several layers and can be considered a multi-layer perceptron.",
+            "The input layer is often thought to compute activation values like the other layers. In fact it only receives the inputs, such as pixel values; the activation value is computed by every neuron except those in the input layer."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-6.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§6.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Sinir ağları için kapsam ölçüleri",
+          "paragraphs": [
+            "Geleneksel imperatif (yordamsal) kaynak kodda komut kapsama yüzdesi, dal kapsamı ve değiştirilmiş koşul/karar kapsamı (MC/DC) gibi beyaz kutu kapsam kriterlerine ulaşmak, emniyetle ilgili bazı standartlara uyum için zorunludur ve birçok test uzmanı diğer kritik uygulamalar için de bunu önerir; kapsamın izlenmesi ve iyileştirilmesi yeni test senaryolarının tasarımını destekler ve test nesnesine duyulan güveni artırır. Bu kod ölçüleri bir sinir ağına uygulandığında az değer sağlar, çünkü ağ her çalıştırıldığında genellikle aynı kod çalışır. Önerilen alternatifler kapsamı ağın kendi yapısı, daha belirgin olarak içindeki nöronlar üzerinden ölçer ve çoğu nöronların aktivasyon değerlerine dayanır.",
+            "Araştırmacılar beş kriter önermiş ve çeşitli uygulamalarda kullanmıştır. Nöron kapsamı: her nöron sıfırdan büyük bir aktivasyon değerine ulaşır. Eşik kapsamı: her nöron belirlenmiş bir eşik değerinden büyük bir aktivasyon değerine ulaşır. İşaret değişimi kapsamı: test senaryoları her nöronun hem pozitif hem negatif aktivasyon değeri almasını sağlar. Değer değişimi kapsamı: test senaryoları her nöronun, aralarındaki fark seçilen bir değeri aşan iki aktivasyon değeri almasını sağlar. İşaret-işaret kapsamı: bitişik katmanlardaki nöron çiftlerine bakar; bir çift, birinci katmandaki nöronun işaretini değiştirmenin ikinci katmandaki nöronun işaretini değiştirdiğini, ikinci katmandaki diğer tüm nöronların işaretlerinin ise değişmeden kaldığını gösteren bir test senaryosuyla kapsanır. Bu, imperatif kod için MC/DC'ye benzer bir kavramdır.",
+            "Ölçüler, karşılanmalarının ne kadar zor olduğu bakımından ayrışır. Tam nöron kapsamına ulaşmak çok kolaydır: araştırmalar çeşitli derin sinir ağlarında çok az test senaryosuyla neredeyse %100 kapsam elde edildiğini göstermiştir; bu yüzden bu ölçü en çok, sağlanamadığında bir uyarı sinyali olarak işe yarar. DeepXplore çerçevesini geliştiren araştırmacılar aslında nöron kapsamının, duruma göre değişen bir eşiği aşan aktivasyon değerine göre ölçülmesini önermiş; 0,75 eşikle yürüttükleri araştırmada bu beyaz kutu yaklaşımıyla binlerce yanlış köşe durum (corner case) davranışını verimli biçimde bulduklarını bildirmiştir. Bazı araştırmacılar 'nöron kapsamı' terimini sıfır eşikli biçim için kullandığından, müfredat bu türe sıfır eşikli nöron kapsamından kolayca ayırt edilsin diye eşik kapsamı adını verir. Bu beşin ötesinde araştırmacılar, işaret-işaret kapsamından daha basit olan katman tabanlı başka ölçüler de bildirmiştir; TensorFuzz aracı ise komşu nöron kümelerindeki anlamlı değişimi belirlemek için en yakın komşu algoritmalarını kullanan başarılı bir yaklaşımı uygular.",
+            "İki uyarı bu ölçüleri doğru yere koyar. Sinir ağları için kapsam yeni bir araştırma alanıdır; akademik makaleler ancak 2017'den beri yayımlanmaktadır ve ölçülerin etkili olduğunu gösteren nesnel kanıt (örneğin tekrarlanmış araştırma sonuçları) azdır. Öte yandan komut kapsama yüzdesi ve karar kapsamı 50 yılı aşkın süredir kullanıldığı ve tıbbi cihazlar, aviyonik sistemler gibi emniyetle ilgili uygulamalardaki yazılım için zorunlu tutulduğu hâlde, onların göreceli etkinliğine dair nesnel kanıt da azdır. Bir örnek: iki test senaryosu bir nörona 0,2 ve 0,6 aktivasyon değerlerini verirse o nöron nöron kapsamını sağlar; 0,75 eşikli eşik kapsamını sağlamaz; hiçbir değer negatif olmadığından işaret değişimi kapsamını da sağlamaz; değer değişimi kapsamını ise ancak seçilen fark 0,4'ün altındaysa sağlar."
+          ],
+          "keyPoints": [
+            "Komut kapsama yüzdesi, dal kapsamı ve MC/DC gibi kod kapsam ölçüleri sinir ağı için az değer sağlar, çünkü ağ her çalıştırıldığında genellikle aynı kod çalışır.",
+            "Sinir ağları için önerilen kapsam ölçülerinin çoğu nöronların aktivasyon değerlerine dayanır.",
+            "Tam nöron kapsamı, her nöronun sıfırdan büyük bir aktivasyon değerine ulaşmasını gerektirir.",
+            "Tam eşik kapsamı, her nöronun belirlenmiş bir eşik değerinden büyük bir aktivasyon değerine ulaşmasını gerektirir.",
+            "Tam işaret değişimi kapsamı, her nörona hem pozitif hem negatif aktivasyon değeri aldıran test senaryoları gerektirir.",
+            "Tam değer değişimi kapsamı, her nörona aralarındaki fark seçilen bir değeri aşan iki aktivasyon değeri aldıran test senaryoları gerektirir.",
+            "İşaret-işaret kapsamında bitişik katmanlardaki bir nöron çifti, birincinin işaret değişimi ikinci katmanın diğer nöronlarını değiştirmeden ikincinin işaretini değiştirdiğinde kapsanmış olur; kavram MC/DC'ye benzer.",
+            "Sinir ağları için kapsam yeni bir araştırma alanıdır ve ölçülerin etkili olduğuna dair nesnel kanıt henüz azdır."
+          ],
+          "commonMistakes": [
+            "Yüksek nöron kapsamı kapsamlı bir testin göstergesi sanılır; oysa ona ulaşmak çok kolaydır, çok az test senaryosuyla neredeyse %100 elde edilir, bu yüzden en çok sağlanamadığında bir uyarı sinyali olarak işe yarar.",
+            "Eşik kapsamı nöron kapsamıyla aynı şey sanılır; oysa nöron kapsamı sıfırdan büyük her aktivasyon değerini sayar, eşik kapsamı ise DeepXplore araştırmasındaki 0,75 gibi belirlenmiş bir eşiği aşan değer ister.",
+            "İşaret değişimi kapsamı işaret-işaret kapsamıyla karıştırılır; oysa işaret değişimi kapsamı her nörona tek başına bakar ve onun hem pozitif hem negatif değer almasını ister, işaret-işaret kapsamı ise bitişik katmanlardaki nöron çiftlerine bakar ve birincideki işaret değişiminin, ikinci katmanın geri kalanı değişmeden, ikinciyi çevirmesini ister.",
+            "Değer değişimi kapsamının bir işaret değişimi gerektirdiği sanılır; oysa aynı nöronun, aralarındaki fark seçilen bir değeri aşan iki aktivasyon değeri alması yeterlidir, işaretleri aynı olabilir."
+          ]
+        },
+        "en": {
+          "title": "Coverage measures for neural networks",
+          "paragraphs": [
+            "For traditional imperative source code, achieving white-box coverage criteria such as statement, branch and modified condition/decision coverage (MC/DC) is mandatory for compliance with some safety-related standards and is recommended by many test practitioners for other critical applications; monitoring and improving coverage supports the design of new test cases and increases confidence in the test object. Applied to a neural network these code measures give little value, because the same code tends to run every time the network is executed. The proposed alternatives measure coverage of the network's own structure, more specifically its neurons, and most of them are based on the neurons' activation values.",
+            "Researchers have proposed five criteria and applied them to a variety of applications. Neuron coverage: every neuron reaches an activation value greater than zero. Threshold coverage: every neuron reaches an activation value greater than a specified threshold. Sign-change coverage: test cases make every neuron take both a positive and a negative activation value. Value-change coverage: test cases make every neuron take two activation values whose difference exceeds some chosen value. Sign-sign coverage: looks at pairs of neurons in adjacent layers; a pair is covered by a test case showing that changing the sign of the neuron in the first layer changes the sign of the neuron in the second layer while the signs of all other neurons in the second layer stay unchanged. This is a concept similar to MC/DC for imperative code.",
+            "The measures differ in how hard they are to satisfy. Full neuron coverage is very easy to achieve: research has shown almost 100% coverage with very few test cases on a variety of deep neural networks, so the measure is most useful as an alarm signal when it is not achieved. The researchers who created the DeepXplore framework actually suggested measuring neuron coverage against a threshold that changes with the situation; working with a threshold of 0.75, they reported efficiently finding thousands of incorrect corner case behaviours with this white-box approach. Because some researchers use 'neuron coverage' for the zero-threshold form, the syllabus names this variant threshold coverage to keep the two easy to tell apart. Beyond the five, researchers report further layer-based measures, simpler than sign-sign coverage, and the TensorFuzz tool implements a successful approach that uses nearest neighbour algorithms to identify meaningful change in neighbouring sets of neurons.",
+            "Two cautions keep these measures in proportion. Neural network coverage is a new research area, with academic papers only since 2017, so there is little objective evidence, such as duplicated research results, that the measures are effective. Then again, statement and decision coverage have been used for over 50 years with little objective evidence of their relative effectiveness either, even though they are mandated for software in safety-related applications such as medical devices and avionics systems. An illustration: if two test cases give one neuron the activation values 0.2 and 0.6, that neuron satisfies neuron coverage; it does not satisfy threshold coverage at 0.75; it does not satisfy sign-change coverage, since neither value is negative; and it satisfies value-change coverage only if the chosen difference is below 0.4."
+          ],
+          "keyPoints": [
+            "Code coverage measures such as statement, branch and MC/DC give little value for a neural network, because the same code tends to run every time the network is executed.",
+            "Most coverage measures proposed for neural networks are based on the activation values of the neurons.",
+            "Full neuron coverage requires every neuron to reach an activation value greater than zero.",
+            "Full threshold coverage requires every neuron to reach an activation value greater than a specified threshold.",
+            "Full sign-change coverage requires test cases that make every neuron take both a positive and a negative activation value.",
+            "Full value-change coverage requires test cases that make every neuron take two activation values whose difference exceeds a chosen value.",
+            "In sign-sign coverage a pair of neurons in adjacent layers is covered when a sign change in the first flips the second without changing the other neurons of the second layer; the concept resembles MC/DC.",
+            "Neural network coverage is a new research area with little objective evidence yet that its measures are effective."
+          ],
+          "commonMistakes": [
+            "High neuron coverage is often taken as a sign of thorough testing. In fact it is very easy to achieve, almost 100% with very few test cases, so it is most useful as an alarm signal when it is not reached.",
+            "Threshold coverage is often treated as the same thing as neuron coverage. In fact neuron coverage counts any activation value greater than zero, while threshold coverage needs a value above a specified threshold, such as the 0.75 used in the DeepXplore research.",
+            "Sign-change coverage is often confused with sign-sign coverage. In fact sign-change coverage looks at each neuron on its own and needs it to take both a positive and a negative value, while sign-sign coverage looks at pairs of neurons in adjacent layers and needs a sign change in the first to flip the second while the rest of the second layer keeps its signs.",
+            "Value-change coverage is often read as requiring a change of sign. In fact it only needs the same neuron to take two activation values whose difference exceeds a chosen value; both values may have the same sign."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

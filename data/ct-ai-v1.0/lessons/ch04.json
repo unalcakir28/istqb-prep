@@ -1,0 +1,409 @@
+{
+  "chunk": "ch04",
+  "chapter": 4,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-4.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§4.1, §4.1.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Veri hazırlığı: faaliyetler ve zorluklar",
+          "paragraphs": [
+            "Veri hazırlığı, ham veriyi alıp hem bir makine öğrenimi (MÖ) modelini eğitmek hem de eğitilmiş modelin tahmin yapması için kullanılabilecek biçimde veri üreten veri hattının bir parçasıdır. MÖ iş akışı eforunun ortalama %43'ünü alır, model seçimi ve oluşturma ise yalnızca %17'sini; bu yüzden muhtemelen iş akışının en çok kaynak tüketen faaliyetidir. Müfredat faaliyetleri üç grupta toplar. İlki veri edinimidir: tanımlama, eğitim ve tahmin için kullanılacak veri türlerini belirler (bir otonom araç için radar, video ve LiDAR verisi gerektiğini belirlemek gibi); toplama, verinin kaynağını ve toplanma yolunu belirler (finansal veri kaynağı olarak Uluslararası Para Fonu'nu ve verinin yapay zekâ tabanlı sisteme aktarılacağı kanalları belirlemek gibi); etiketleme ise §4.5'te ele alınır. Edinilen veri sayısal, kategorik, görüntü, tablo, metin, zaman serisi, sensör, coğrafi, video ya da ses biçiminde olabilir.",
+            "İkinci grup veri ön işlemedir. Temizleme, yanlış veriyi, yinelenen veriyi ve aykırı değerleri kaldırır ya da düzeltir; eksik değerleri ortalama, medyan veya mod gibi tahmini değerlerle doldurabilir (eksik değer atama, data imputation) ve kişisel bilgileri kaldırabilir ya da anonimleştirebilir. Dönüşüm, verinin biçimini değiştirir: bir dize olarak tutulan adresi parçalarına ayırmak, rastgele bir tanımlayıcı tutan alanı atmak, kategorik veriyi sayısal veriye çevirmek, görüntü biçimini değiştirmek gibi. Sayısal veride dönüşüm, aynı aralığın kullanılması için ölçeklemeyi de içerir: standartlaştırma veriyi ortalaması sıfır, standart sapması bir olacak şekilde yeniden ölçekler, normalleştirme ise verinin sıfır ile bir arasında kalmasını sağlar. Artırma, veri setindeki örnek sayısını çoğaltır ve eğitim verisine karşıt örnekler ekleyerek karşıt saldırılara karşı sağlamlık kazandırmak için de kullanılabilir (§9.1). Örnekleme, büyük veri setindeki örüntüler gözlemlenebilecek şekilde mevcut verinin bir kısmını seçer; genellikle modeli oluşturmanın maliyetini ve süresini azaltmak için yapılır. Her ön işleme adımı, yararlı geçerli veriyi değiştirme ya da geçersiz veri ekleme riski taşır.",
+            "Üçüncü grup öznitelik mühendisliğidir; öznitelik, veride yansıyan bir nitelik ya da özelliktir. Öznitelik seçimi, model eğitimine ve tahmine en çok katkı sağlaması muhtemel öznitelikleri seçer; pratikte çoğu zaman modele etkisi beklenmeyen ya da istenmeyen öznitelikleri çıkarmak demektir. Gereksiz bilgiyi (gürültüyü) attığı için toplam eğitim süresini kısaltabilir, aşırı uyumu önleyebilir (§3.5.1), doğruluğu artırabilir ve modeli daha genellenebilir kılabilir. Öznitelik çıkarımı ise mevcut özniteliklerden bilgilendirici ve tekrarsız öznitelikler türetir; ortaya çıkan veri seti genellikle daha küçüktür ve eşdeğer doğrulukta bir modeli daha ucuza ve daha hızlı üretmeye yarar. Bu faaliyetlere paralel olarak genellikle keşifsel veri analizi de yürütülür: veri analiziyle verideki eğilimler keşfedilir, veri görselleştirmeyle bu eğilimler grafiğe dökülür. Sıra mantıksaldır, zorunlu değildir; projeler faaliyetlerin sırasını değiştirebilir ya da yalnızca bir alt kümesini kullanabilir. Veri kaynağının belirlenmesi gibi bazı adımlar bir kez yapılır ve elle yürütülebilir; operasyonel veri hattının parçası olan adımlar ise genellikle canlı veri üzerinde çalışır ve otomatikleştirilmelidir.",
+            "Zorluklar bu eforun neden bu kadar büyük olduğunu açıklar: uygulama alanı, verinin kendisi ve özellikleri ile veri hazırlama teknikleri hakkında bilgi gereksinimi; birden çok kaynaktan yüksek kaliteli veri elde etmenin güçlüğü; veri hattını otomatikleştirmenin ve üretim veri hattını hem ölçeklenebilir hem de makul performans verimliliğine sahip kılmanın (örneğin bir veri öğesinin işlenmesini tamamlama süresi) güçlüğü; veri hazırlığının maliyeti; veri hazırlığı sırasında veri hattına giren hataların kontrolüne yeterli öncelik verilmemesi; ve örneklem yanlılığının araya girmesi (§2.4)."
+          ],
+          "keyPoints": [
+            "Veri hazırlığı MÖ iş akışı eforunun ortalama %43'ünü alır; model seçimi ve oluşturma %17'sini.",
+            "Veri edinimi tanımlama, toplama ve etiketlemeden oluşur.",
+            "Veri ön işleme temizleme, dönüşüm, artırma ve örneklemeden oluşur.",
+            "Öznitelik mühendisliği öznitelik seçimi ve öznitelik çıkarımından oluşur.",
+            "Her ön işleme adımı yararlı geçerli veriyi değiştirme ya da geçersiz veri ekleme riski taşır.",
+            "Keşifsel veri analizi, veri hazırlığına paralel olarak veri analizi ve veri görselleştirmeyle verideki eğilimleri ortaya çıkarır.",
+            "Veri kaynağını belirlemek gibi tek seferlik adımlar elle yapılabilir; canlı veri üzerinde çalışan operasyonel veri hattı adımları otomatikleştirilmelidir.",
+            "Veri hazırlığının zorlukları: alan, veri ve teknik bilgisi gereksinimi, çok kaynaktan kaliteli veri, ölçeklenebilir ve verimli bir veri hattını otomatikleştirmek, maliyet, veri hattındaki hataların kontrolüne düşük öncelik ve örneklem yanlılığı."
+          ],
+          "commonMistakes": [
+            "Artırma çoğu zaman veriyi temizleme ya da düzeltme yolu sanılır; oysa artırma veri setindeki örnek sayısını çoğaltır ve karşıt örnekler ekleyerek sağlamlığı artırabilir, yanlış, yinelenen ya da aykırı veriyi kaldırıp düzelten ise temizlemedir.",
+            "Örnekleme çoğu zaman ek örnek üretmek sanılır; oysa örnekleme, örüntüler hâlâ gözlemlenebilecek şekilde mevcut verinin bir kısmını seçer ve maliyeti ve süreyi azaltmayı amaçlar, ek örnek üretmek ise artırmadır.",
+            "Öznitelik seçimi ile öznitelik çıkarımı çoğu zaman aynı iş sanılır; oysa seçim mevcut özniteliklerin en yararlılarını tutup gerisini çıkarır, çıkarım ise mevcut özniteliklerden bilgilendirici ve tekrarsız yeni öznitelikler türetir.",
+            "Eksik değer atama (data imputation) çoğu zaman eksik değerli kayıtları silmek sanılır; oysa eksik değerlerin yerine ortalama, medyan veya mod gibi tahmini ya da öngörülen değerler koymaktır.",
+            "Veri hazırlığı çoğu zaman eğitimden önce bir kez koşulan sabit bir adım dizisi sanılır; oysa projeler sırayı değiştirebilir ya da bir alt kümeyi kullanabilir ve operasyonel veri hattındaki adımlar canlı veri üzerinde çalışıp otomatikleştirilmelidir."
+          ]
+        },
+        "en": {
+          "title": "Data preparation: activities and challenges",
+          "paragraphs": [
+            "Data preparation is the part of the data pipeline that takes in raw data and outputs data in a form that can be used both to train a machine learning (ML) model and for prediction by the trained model. It takes on average 43% of the ML workflow effort, against only 17% for model selection and building, which makes it probably the most resource-intensive activity in the workflow. The syllabus groups its activities in three. The first is data acquisition: identification determines the types of data to be used for training and prediction (for a self-driving car, identifying the need for radar, video and LiDAR data); gathering identifies the source of the data and the means of collecting it (for example the International Monetary Fund as a source of financial data, and the channels that will submit the data into the AI-based system); labelling is covered in §4.5. The acquired data can be numerical, categorical, image, tabular, text, time-series, sensor, geospatial, video or audio.",
+            "The second group is data pre-processing. Cleaning removes or corrects incorrect data, duplicate data and outliers; it may replace missing values with estimated or guessed values such as the mean, median or mode (data imputation), and may remove or anonymize personal information. Transformation changes the format of the data: breaking an address held as a string into its parts, dropping a field holding a random identifier, converting categorical data into numerical data, changing image formats. For numerical data it includes scaling so that the same range is used: standardization rescales the data to a mean of zero and a standard deviation of one, while normalization ensures the data has a range between zero and one. Augmentation increases the number of samples in a dataset, and can also add adversarial examples to the training data to provide robustness against adversarial attacks (§9.1). Sampling selects part of the available dataset in a way that still lets the patterns of the larger dataset be observed, typically to reduce the cost and time of creating the model. Every pre-processing step carries the risk of changing useful valid data or adding invalid data.",
+            "The third group is feature engineering; a feature is an attribute or property reflected in the data. Feature selection picks the features most likely to contribute to model training and prediction; in practice it often means removing features that are not expected, or not wanted, to affect the model. Because it removes irrelevant information (noise), it can reduce overall training time, prevent overfitting (§3.5.1), increase accuracy and make the model more generalizable. Feature extraction derives informative and non-redundant features from the existing ones; the resulting dataset is typically smaller and can produce a model of equivalent accuracy more cheaply and quickly. In parallel with these activities, exploratory data analysis is typically carried out: data analysis discovers the trends in the data and data visualization plots them. The order is logical, not mandatory; projects may reorder the activities or use only a subset of them. Some steps, such as identifying the data source, are performed once and can be manual; steps that are part of the operational data pipeline normally work on live data and should be automated.",
+            "The challenges explain why the effort is so large: the need for knowledge of the application domain, of the data and its properties, and of the data preparation techniques; the difficulty of getting high-quality data from multiple sources; the difficulty of automating the data pipeline and making the production pipeline both scalable and reasonably performance-efficient (for example in the time needed to complete the processing of one data item); the costs of data preparation; not giving sufficient priority to checking for defects introduced into the data pipeline during data preparation; and the introduction of sample bias (§2.4)."
+          ],
+          "keyPoints": [
+            "Data preparation takes on average 43% of the ML workflow effort; model selection and building takes 17%.",
+            "Data acquisition comprises identification, gathering and labelling.",
+            "Data pre-processing comprises cleaning, transformation, augmentation and sampling.",
+            "Feature engineering comprises feature selection and feature extraction.",
+            "Every pre-processing step risks changing useful valid data or adding invalid data.",
+            "Exploratory data analysis runs in parallel with data preparation, using data analysis and data visualization to reveal trends in the data.",
+            "One-off steps such as identifying the data source can be manual; operational data pipeline steps that work on live data should be automated.",
+            "The challenges of data preparation are: the knowledge needed of domain, data and techniques, high-quality data from multiple sources, automating a scalable and efficient data pipeline, cost, low priority given to checking pipeline defects, and sample bias."
+          ],
+          "commonMistakes": [
+            "Augmentation is often taken to be a way of cleaning or correcting data; in fact augmentation increases the number of samples in a dataset and can add adversarial examples to improve robustness, while removing or correcting wrong, duplicate or outlier data is cleaning.",
+            "Sampling is often taken to mean producing extra samples; in fact sampling selects part of the available data so that its patterns can still be observed, to reduce cost and time, while producing extra samples is augmentation.",
+            "Feature selection and feature extraction are often taken to be the same activity; in fact selection keeps the most useful existing features and removes the rest, while extraction derives new informative, non-redundant features from the existing ones.",
+            "Data imputation is often taken to mean deleting records with missing values; in fact it replaces missing values with estimated or guessed values such as the mean, median or mode.",
+            "Data preparation is often taken to be a fixed sequence run once before training; in fact projects may reorder the activities or use a subset, and steps in the operational data pipeline work on live data and should be automated."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-4.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§4.2",
+      "revision": 2,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Eğitim, doğrulama ve test veri setleri",
+          "paragraphs": [
+            "Bir MÖ modeli geliştirmek için mantıksal olarak üç eşdeğer veri seti, yani tek bir başlangıç veri setinden rastgele seçilmiş üç veri seti gerekir: modeli eğitmek için eğitim veri seti, modeli değerlendirmek ve ardından ayarlamak için doğrulama veri seti, ayarlanmış modeli test etmek için test veri seti (dışarıda tutulan veri seti, holdout dataset olarak da bilinir). Öğrenme hedefinin istediği karşıtlık buradadır: doğrulama veri seti geliştirme sırasındaki değerlendirme ve ayarlamayı besler, test veri seti ise yalnızca ayarlanmış, bitmiş modelin testinde kullanılır.",
+            "Sınırsız uygun veri olsaydı eğitim, değerlendirme ve test için kullanılan veri miktarı genellikle modeli eğitmek için kullanılan algoritmaya ve RAM, disk alanı, hesaplama gücü, ağ bant genişliği ve mevcut süre gibi kaynaklara bağlı olurdu. Pratikte yeterli uygun veri elde etmek zor olduğundan eğitim ve doğrulama veri setleri çoğu zaman tek bir birleşik veri setinden türetilir; test veri seti ayrı tutulur ve eğitim sırasında kullanılmaz. Bu ayrım, geliştirilen modelin test verisinden etkilenmemesini ve test sonuçlarının modelin kalitesini gerçekten yansıtmasını sağlar.",
+            "Birleşik veri setini üçe bölmenin optimal bir oranı yoktur; kılavuz olarak kullanılan tipik oranlar (eğitim:doğrulama:test) 60:20:20 ile 80:10:10 arasındadır. Bölme çoğu zaman rastgele yapılır; veri seti küçükse ya da ortaya çıkan veri setlerinin beklenen işletim verisini temsil etmeme riski varsa rastgele yapılmaz. Veri sınırlıysa üç ayrı veri seti, etkili eğitim için yetersiz veri bırakabilir. O zaman eğitim ve doğrulama verisi birleştirilir (test veri seti yine ayrı tutulur) ve bu veri birçok kez bölünür, örneğin %80 eğitim ve %20 doğrulama; veri her seferinde eğitim ve doğrulama setlerine rastgele atanır. Her bölmede eğitim, doğrulama ve ayarlama yapılarak birden çok ayarlanmış model elde edilir ve genel model performansı tüm çalıştırmaların ortalaması olarak hesaplanabilir. Bu bölme kombinasyonlarını oluşturan yöntemler arasında bölme testi (split-test), bootstrap, K-katlı çapraz doğrulama ve birini dışarıda bırakan çapraz doğrulama (leave-one-out cross validation) vardır.",
+            "Rolleri ayrı tutmanın nedeni ayarlamanın işleyişindedir. Doğrulama sonuçlarına göre yapılan her ayar modeli doğrulama veri setine biraz daha uydurur; bu yüzden o veri seti bitmiş modelin bağımsız kontrolü olarak da kullanılamaz. Bağımsızlık yalnızca ayrı tutulan ve eğitim sırasında kullanılmayan veriden gelir; bu da test veri setinin rolüdür. Müfredatın uygulamalı egzersizi, doğrulama ve test veri setleriyle elde edilen doğruluğu karşılaştırarak değerlendirme/ayarlama ile test arasındaki farkı açıklamayı ister."
+          ],
+          "keyPoints": [
+            "Üç veri seti eşdeğerdir: tek bir başlangıç veri setinden rastgele seçilir.",
+            "Eğitim veri seti modeli eğitmek için kullanılır.",
+            "Doğrulama veri seti modeli değerlendirmek ve ardından ayarlamak için kullanılır.",
+            "Test veri seti (dışarıda tutulan veri seti) ayarlanmış modeli test etmek için kullanılır ve eğitim sırasında kullanılmaz.",
+            "Test veri setini ayrı tutmak, test sonuçlarının modelin kalitesini gerçekten yansıtmasını sağlar.",
+            "Sınırsız veri olsaydı veri miktarı eğitim algoritmasına ve kaynaklara (RAM, disk, hesaplama gücü, bant genişliği, süre) bağlı olurdu.",
+            "Optimal bölme oranı yoktur; tipik oranlar 60:20:20 ile 80:10:10 (eğitim:doğrulama:test) arasındadır.",
+            "Bölme çoğu zaman rastgeledir; veri seti küçükse ya da temsil etmeme riski varsa rastgele yapılmaz.",
+            "Veri sınırlıysa eğitim ve doğrulama verisi birleştirilip birçok kez bölünür (bölme testi, bootstrap, K-katlı çapraz doğrulama, birini dışarıda bırakan çapraz doğrulama) ve performans çalıştırmaların ortalaması alınarak hesaplanabilir."
+          ],
+          "commonMistakes": [
+            "Doğrulama veri seti ile test veri seti çoğu zaman modeli kontrol eden veri için iki farklı ad sanılır; oysa doğrulama veri seti geliştirme sırasında modeli değerlendirmek ve ayarlamak için kullanılır, test veri seti ise ayrı tutulur ve yalnızca ayarlanmış modeli test etmek için kullanılır.",
+            "Çapraz doğrulamada test verisinin de tekrarlı bölmelere katıldığı sanılır; oysa yalnızca eğitim ve doğrulama verisi birleştirilip yeniden bölünür, test veri seti ayrı kalır.",
+            "80:10:10 çoğu zaman zorunlu bölme oranı sanılır; oysa optimal bir oran yoktur ve 60:20:20 ile 80:10:10 arası yalnızca kılavuz niteliğindeki tipik aralıktır.",
+            "Bölmenin her zaman rastgele yapıldığı sanılır; oysa çoğu zaman rastgele yapılır ama veri seti küçükse ya da rastgele bölme beklenen işletim verisini temsil etmeyen veri setleri üretme riski taşıyorsa rastgele yapılmaz."
+          ]
+        },
+        "en": {
+          "title": "Training, validation and test datasets",
+          "paragraphs": [
+            "Developing an ML model logically needs three equivalent datasets, that is, three sets randomly selected from a single initial dataset: a training dataset to train the model, a validation dataset to evaluate and then tune it, and a test dataset (also known as the holdout dataset) to test the tuned model. That is the contrast the objective asks for: the validation dataset feeds evaluation and tuning during development, while the test dataset is used only to test the tuned, finished model.",
+            "If unlimited suitable data were available, the amount used for training, evaluation and testing would typically depend on the algorithm used to train the model and on the available resources, such as RAM, disk space, computing power, network bandwidth and time. In practice, because sufficient suitable data is hard to acquire, the training and validation datasets are often derived from a single combined dataset; the test dataset is kept separate and is not used during training. That separation ensures the developed model is not influenced by the test data, so that test results give a true reflection of the model's quality.",
+            "There is no optimal ratio for splitting the combined dataset into three; typical guideline ratios (training:validation:test) range from 60:20:20 to 80:10:10. The split is often random, but not when the dataset is small or when there is a risk that the resulting datasets will not represent the expected operational data. With limited data, three separate datasets may leave too little for effective training. The training and validation data are then combined (the test dataset still kept separate) and split many times, for example 80% training and 20% validation, with data randomly assigned to the two each time. Training, validation and tuning on each split produce multiple tuned models, and the overall model performance may be calculated as the average across all runs. Methods for creating these split combinations include split-test, bootstrap, K-fold cross validation and leave-one-out cross validation.",
+            "The reason for keeping the roles apart lies in how tuning works. Each adjustment made in response to validation results shapes the model a little more towards the validation dataset, so that dataset cannot also serve as an independent check of the finished model. Independence comes only from data that is kept separate and not used during training, which is the role of the test dataset. The syllabus's hands-on exercise asks learners to explain the difference between evaluating/tuning and testing by comparing the accuracy achieved with the validation and test datasets."
+          ],
+          "keyPoints": [
+            "The three datasets are equivalent: they are randomly selected from a single initial dataset.",
+            "The training dataset is used to train the model.",
+            "The validation dataset is used to evaluate and then tune the model.",
+            "The test dataset (holdout dataset) is used to test the tuned model and is not used during training.",
+            "Keeping the test dataset separate ensures test results give a true reflection of the model's quality.",
+            "With unlimited data, the amounts would depend on the training algorithm and the resources available (RAM, disk, computing power, bandwidth, time).",
+            "There is no optimal split ratio; typical ratios range from 60:20:20 to 80:10:10 (training:validation:test).",
+            "The split is often random, but not when the dataset is small or there is a risk of unrepresentative datasets.",
+            "With limited data, training and validation data are combined and split many times (split-test, bootstrap, K-fold cross validation, leave-one-out cross validation), and performance may be calculated as the average across runs."
+          ],
+          "commonMistakes": [
+            "The validation and test datasets are often taken to be two names for the data that checks the model; in fact the validation dataset is used to evaluate and tune the model during development, while the test dataset is held out and used only to test the tuned model.",
+            "Cross validation is often thought to fold the test data into the repeated splits; in fact only the training and validation data are combined and re-split, and the test dataset stays separate.",
+            "80:10:10 is often taken to be the required split; in fact there is no optimal ratio, and 60:20:20 to 80:10:10 is only the typical guideline range.",
+            "The split is often assumed to be always random; in fact it is often random, but not when the dataset is small or when random splitting risks datasets that do not represent the expected operational data."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-4.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§4.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Tipik veri seti kalite sorunları",
+          "paragraphs": [
+            "Bir veri setindeki veri pek çok açıdan sorunlu olabilir; müfredat tipik kalite sorunlarını sıralar ve listenin bunlarla sınırlı olmadığını vurgular. Bir kısmı değerlerin kendisiyle ilgilidir. Yanlış veri, yanlış yakalanmış (örneğin arızalı bir sensör yüzünden) ya da yanlış girilmiş (örneğin kopyala-yapıştır sırasında yapılan yanlışlarla) veridir. Eksik veride değerler eksiktir: bir kayıttaki alan boş olabilir ya da belirli bir zaman aralığının verisi atlanmış olabilir; nedenleri arasında güvenlik sorunları, donanım sorunları ve insan hatası vardır. Yanlış etiketlenmiş veri, §4.5.2'deki nedenlerle yanlış etiket taşır. Ön işlenmemiş veri, temiz, tutarlı biçimde ve istenmeyen aykırı değerlerden arınmış olsun diye ön işlemden geçirilmemiş veridir (§4.1).",
+            "Bir kısmı miktar, güncellik ve ilgiyle ilgilidir. Yetersiz veride, kullanılan öğrenme algoritmasının örüntüleri tanıyabileceği kadar veri yoktur; gereken en az veri miktarı algoritmadan algoritmaya değişir. Eskimiş veride sorun güncelliktir: hem öğrenme hem tahmin için kullanılan veri mümkün olduğunca güncel olmalıdır, birkaç yıl önceki finansal verilerle çalışmak büyük olasılıkla yanlış sonuçlara yol açar. Yinelenen veride tekrarlanan kayıtlar ortaya çıkan MÖ modelini gereğinden fazla etkileyebilir. Alakasız veri, ele alınan problemle ilgisi olmayan veridir; sonuçları olumsuz etkileyebilir ve kaynak israfına yol açabilir.",
+            "Kalanlar koruma ve temsil ile ilgilidir. Gizlilik sorunları, veri kullanımının ilgili veri gizliliği yasalarına (örneğin Avrupa Birliği'nde bireylerin kişisel bilgileri için Genel Veri Koruma Yönetmeliği, GDPR) uymamasıdır. Güvenlik sorunları ise eğitim verisine kasıtlı olarak yerleştirilmiş sahte ya da yanıltıcı veridir ve eğitilmiş modelin yanlış sonuç vermesine yol açabilir. Dengesiz veri; uygunsuz yanlılıktan (örneğin ırk, cinsiyet ya da etnik kökene dayalı), sensörlerin kötü yerleştirilmesinden (örneğin tavan yüksekliğine konmuş yüz tanıma kameraları), veri setlerinin bulunabilirliğindeki değişkenlikten ve veri tedarikçilerinin farklı motivasyonlarından kaynaklanabilir. Adillik öznel bir kalite özelliğidir ama çoğu zaman saptanabilir; adil olmayan veri ile dengesiz veri arasındaki ayrım tam burada belirir: çeşitliliği ya da cinsiyet dengesini desteklemek için seçilen veri, azınlıklar ya da dezavantajlı gruplar lehine bilinçli olarak yanlı olabilir ve böyle bir veri adil sayılabilir ama dengeli olmayabilir."
+          ],
+          "keyPoints": [
+            "Müfredattaki veri seti kalite sorunları listesi tipik sorunları verir, bunlarla sınırlı değildir.",
+            "Yanlış veri yanlış yakalanmış (arızalı sensör) ya da yanlış girilmiş (kopyala-yapıştır) veridir.",
+            "Eksik veride değerler eksiktir; nedenleri arasında güvenlik sorunları, donanım sorunları ve insan hatası vardır.",
+            "Yanlış etiketlenmiş veri §4.5.2'deki nedenlerle ortaya çıkar.",
+            "Yetersiz veri, algoritmanın örüntüleri tanıması için yeterli değildir; gereken en az miktar algoritmaya göre değişir.",
+            "Ön işlenmemiş veri temiz, tutarlı biçimde ve istenmeyen aykırı değerlerden arınmış değildir.",
+            "Eskimiş veri güncel değildir; öğrenme ve tahmin verisi mümkün olduğunca güncel olmalıdır.",
+            "Dengesiz veri uygunsuz yanlılık, kötü sensör yerleşimi, veri seti bulunabilirliğindeki değişkenlik ve tedarikçilerin farklı motivasyonlarından kaynaklanabilir.",
+            "Adillik öznel bir kalite özelliğidir ama çoğu zaman saptanabilir; azınlıklar lehine bilinçli olarak yanlı veri adil olup dengeli olmayabilir.",
+            "Yinelenen kayıtlar ortaya çıkan MÖ modelini gereğinden fazla etkileyebilir.",
+            "Alakasız veri sonuçları olumsuz etkileyebilir ve kaynak israfına yol açabilir.",
+            "Gizlilik sorunları, veri kullanımının Genel Veri Koruma Yönetmeliği (GDPR) gibi veri gizliliği yasalarına uymamasıdır.",
+            "Güvenlik sorunları, eğitim verisine kasıtlı olarak yerleştirilmiş sahte ya da yanıltıcı veridir."
+          ],
+          "commonMistakes": [
+            "Dengesiz veri ile adil olmayan veri çoğu zaman aynı sorun sanılır; oysa dengesiz veri yanlılık, sensör yerleşimi, veri bulunabilirliği ya da tedarikçi motivasyonları yüzünden oluşan eşit olmayan temsildir, adillik ise öznel bir değerlendirmedir ve çeşitliliği desteklemek için azınlıklar lehine bilinçli olarak yanlı veri adil olup dengeli olmayabilir.",
+            "Eksik veri ile yetersiz veri çoğu zaman karıştırılır; oysa eksik veride kayıtlarda ya da zaman aralıklarında değerler eksiktir, yetersiz veride ise algoritmanın örüntüleri tanıması için toplam veri miktarı azdır.",
+            "Veri setindeki güvenlik sorunları çoğu zaman kişisel bilgilerin sızması sanılır; oysa müfredat bu başlıkla eğitim verisine kasıtlı olarak yerleştirilmiş sahte ya da yanıltıcı veriyi kasteder, kişisel bilgilerin yasalara uygun kullanımı ise gizlilik sorunları başlığındadır.",
+            "Yanlış verinin yalnızca elle veri girişinden geldiği sanılır; oysa veri, örneğin arızalı bir sensör yüzünden, daha yakalanırken de yanlış olabilir."
+          ]
+        },
+        "en": {
+          "title": "Typical dataset quality issues",
+          "paragraphs": [
+            "The data in a dataset can fall short in many ways; the syllabus lists typical quality issues and stresses that the list is not exhaustive. Some concern the values themselves. Wrong data was captured incorrectly (for example through a faulty sensor) or entered incorrectly (for example through copy-paste errors). Incomplete data has missing values: a field in a record may be empty, or the data for a particular time interval may have been omitted; the reasons include security issues, hardware issues and human error. Mislabeled data carries wrong labels, for the reasons given in §4.5.2. Data not pre-processed has not been through the pre-processing that makes it clean, consistently formatted and free of unwanted outliers (§4.1).",
+            "Some concern quantity, currency and relevance. With insufficient data, there is not enough for the learning algorithm in use to recognise patterns; the minimum quantity required varies between algorithms. With obsolete data the problem is age: data used for both learning and prediction should be as current as possible, and using financial data from several years ago may well lead to inaccurate results. With duplicate data, repeated records may unduly influence the resultant ML model. Irrelevant data has nothing to do with the problem being addressed; it may adversely influence the results and may waste resources.",
+            "The rest concern protection and representation. Privacy issues arise where data use does not respect the relevant data privacy laws (for example the General Data Protection Regulation, GDPR, for individuals' personal information in the European Union). Security issues are fraudulent or misleading data deliberately inserted into the training data, which may make the trained model inaccurate. Unbalanced data may result from inappropriate bias (for example based on race, gender or ethnicity), poor placement of sensors (for example facial recognition cameras placed at ceiling height), variability in the availability of datasets, and differing motivations of data suppliers. Fairness is a subjective quality characteristic but can often be identified, and this is where unfair data and unbalanced data part ways: data selected to support diversity or gender balancing may be deliberately biased in favour of minorities or disadvantaged groups, and such data may be considered fair while not being balanced."
+          ],
+          "keyPoints": [
+            "The syllabus's list of dataset quality issues gives typical issues and is not exhaustive.",
+            "Wrong data was captured incorrectly (faulty sensor) or entered incorrectly (copy-paste).",
+            "Incomplete data has missing values, for reasons including security issues, hardware issues and human error.",
+            "Mislabeled data arises for the reasons given in §4.5.2.",
+            "Insufficient data is too little for the algorithm to recognise patterns; the minimum quantity varies by algorithm.",
+            "Data not pre-processed is not clean, consistently formatted and free of unwanted outliers.",
+            "Obsolete data is out of date; data for learning and prediction should be as current as possible.",
+            "Unbalanced data may result from inappropriate bias, poor sensor placement, variability in dataset availability and differing supplier motivations.",
+            "Fairness is a subjective quality characteristic but can often be identified; data deliberately biased in favour of minorities may be fair but not balanced.",
+            "Duplicate records may unduly influence the resultant ML model.",
+            "Irrelevant data may adversely influence the results and waste resources.",
+            "Privacy issues arise where data use does not respect data privacy laws such as the GDPR.",
+            "Security issues are fraudulent or misleading data deliberately inserted into the training data."
+          ],
+          "commonMistakes": [
+            "Unbalanced data and unfair data are often taken to be the same issue; in fact unbalanced data is uneven representation caused by bias, sensor placement, dataset availability or supplier motivations, while fairness is a subjective judgement, and data deliberately biased in favour of minorities to support diversity may be fair but not balanced.",
+            "Incomplete data and insufficient data are often confused; in fact incomplete data has values missing from records or time intervals, while insufficient data is too little data overall for the algorithm to recognise patterns.",
+            "Security issues in a dataset are often taken to mean leaked personal information; in fact the syllabus uses the heading for fraudulent or misleading data deliberately inserted into the training data, while lawful use of personal information falls under privacy issues.",
+            "Wrong data is often assumed to come only from manual data entry; in fact data can already be wrong when it is captured, for example through a faulty sensor."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-4.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§4.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Düşük veri kalitesinin MÖ modeline etkisi",
+          "paragraphs": [
+            "Bir MÖ modelinin kalitesi, oluşturulduğu veri setinin kalitesine büyük ölçüde bağlıdır: düşük kaliteli veri hem hatalı modellere hem de hatalı tahminlere yol açabilir. Müfredat, veri kalitesi sorunlarından doğan hataları üç kategoriye ayırır; öğrenme hedefi, hangi veri sorununun hangi kategoriye yol açtığını tanımayı ister.",
+            "Azalmış doğruluk; yanlış, eksik, yanlış etiketlenmiş, yetersiz, eskimiş, alakasız ve ön işlenmemiş veriden kaynaklanır. Örneğin beklenen ev fiyatlarını tahmin eden bir model, kış bahçeli müstakil evler hakkında çok az veri ya da hiç veri içermeyen eğitim verisiyle oluşturulmuşsa, bu ev tipi için tahmin ettiği fiyatlar büyük olasılıkla yanlış olur.",
+            "Yanlı model; eksik, dengesiz, adil olmayan, çeşitlilikten yoksun ya da yinelenen veriden kaynaklanır. Örneğin belirli bir özniteliğin verisi eksikse, diyelim ki hastalık tahmini için toplanan tüm tıbbi veri tek bir cinsiyetten kişilerden geliyorsa, bu durum ortaya çıkan modeli büyük olasılıkla olumsuz etkiler; model işletimde yalnızca o cinsiyet için tahmin yapmakta kullanılacaksa durum farklıdır.",
+            "Güvenliği ihlal edilmiş model, veri gizliliği ve güvenlik kısıtlamalarından kaynaklanır. Örneğin verideki gizlilik sorunları, saldırganların modellerden bilgiyi tersine mühendislikle çıkarmasına olanak veren güvenlik açıklarına yol açabilir ve bu da sonradan kişisel bilgilerin sızmasına neden olabilir. Eksik verinin iki kategoride birden yer aldığına dikkat edin: azalmış doğruluğun da yanlı modelin de nedenleri arasındadır."
+          ],
+          "keyPoints": [
+            "Bir MÖ modelinin kalitesi, oluşturulduğu veri setinin kalitesine büyük ölçüde bağlıdır.",
+            "Düşük kaliteli veri hem hatalı modellere hem de hatalı tahminlere yol açabilir.",
+            "Azalmış doğruluğa yanlış, eksik, yanlış etiketlenmiş, yetersiz, eskimiş, alakasız ve ön işlenmemiş veri yol açar.",
+            "Yanlı modele eksik, dengesiz, adil olmayan, çeşitlilikten yoksun ve yinelenen veri yol açar.",
+            "Güvenliği ihlal edilmiş modele veri gizliliği ve güvenlik kısıtlamaları yol açar.",
+            "Eksik veri hem azalmış doğruluğun hem de yanlı modelin nedenleri arasındadır."
+          ],
+          "commonMistakes": [
+            "Yinelenen verinin yalnızca depolama ya da eğitim süresi israfına yol açtığı sanılır; oysa müfredat yinelenen veriyi yanlı modelin nedenleri arasında sayar, çünkü tekrarlanan kayıtlar modeli gereğinden fazla etkileyebilir.",
+            "Yalnızca tek bir gruptan toplanan veriyle eğitilen modelin her durumda hatalı olduğu sanılır; oysa model büyük olasılıkla olumsuz etkilenir, ancak işletimde yalnızca o grup için tahmin yapmakta kullanılacaksa bu sorun olmayabilir.",
+            "Güvenliği ihlal edilmiş model çoğu zaman doğruluğu düşük model sanılır; oysa bu kategori veri gizliliği ve güvenlik sorunlarıyla açığa çıkan modeldir, örneğin saldırganların bilgiyi tersine mühendislikle çıkarıp kişisel verileri sızdırabildiği bir model; düşük doğruluk ise azalmış doğruluk kategorisidir.",
+            "Eskimiş ya da alakasız verinin modeli yanlı yaptığı sanılır; oysa müfredat ikisini de yanlı model değil, azalmış doğruluk kategorisinin nedenleri arasında sayar."
+          ]
+        },
+        "en": {
+          "title": "How poor data quality affects the ML model",
+          "paragraphs": [
+            "The quality of an ML model is highly dependent on the quality of the dataset it is created from: poor-quality data can result in both flawed models and flawed predictions. The syllabus sorts the defects that result from data quality issues into three categories, and the objective asks the candidate to recognise which data problems lead to which category.",
+            "Reduced accuracy is caused by data that is wrong, incomplete, mislabeled, insufficient, obsolete, irrelevant or not pre-processed. For example, if a model of expected house prices is built from training data containing little or no data on detached houses with conservatories, its predicted prices for that house type will probably be inaccurate.",
+            "A biased model is caused by data that is incomplete, unbalanced, unfair, lacking diversity or duplicated. For example, if the data for a particular feature is missing, say all the medical data for disease prediction has been gathered from subjects of one gender, this is likely to have an adverse effect on the resultant model, unless the model is only to be used operationally to make predictions for that gender.",
+            "A compromised model results from data privacy and security restrictions. For example, privacy issues in the data can lead to security vulnerabilities that let attackers reverse engineer information from the models, which might then cause leakage of personal information. Note that incomplete data sits in two categories at once: it is among the causes of both reduced accuracy and a biased model."
+          ],
+          "keyPoints": [
+            "The quality of an ML model is highly dependent on the quality of the dataset it is created from.",
+            "Poor-quality data can result in both flawed models and flawed predictions.",
+            "Reduced accuracy is caused by wrong, incomplete, mislabeled, insufficient, obsolete, irrelevant and not pre-processed data.",
+            "A biased model is caused by incomplete, unbalanced, unfair, duplicated data and data lacking diversity.",
+            "A compromised model is caused by data privacy and security restrictions.",
+            "Incomplete data is among the causes of both reduced accuracy and a biased model."
+          ],
+          "commonMistakes": [
+            "Duplicate data is often thought only to waste storage or training time; in fact the syllabus lists it among the causes of a biased model, because repeated records can unduly influence the model.",
+            "A model trained only on data from one group is often assumed to be defective in every case; in fact it is likely to be adversely affected, but not if it is only to be used operationally to make predictions for that group.",
+            "A compromised model is often taken to mean a model with low accuracy; in fact it is a model exposed through data privacy and security problems, for example one from which attackers can reverse engineer information and leak personal data, while low accuracy is the reduced accuracy category.",
+            "Obsolete or irrelevant data is often thought to make a model biased; in fact the syllabus lists both among the causes of reduced accuracy, not of a biased model."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-4.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§4.5, §4.5.1",
+      "revision": 2,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Veri etiketleme yaklaşımları",
+          "paragraphs": [
+            "Veri etiketleme, etiketsiz (ya da kötü etiketlenmiş) veriyi etiket ekleyerek zenginleştirmek ve böylece denetimli öğrenmede kullanılabilir hale getirmektir. Çok kaynak tüketen bir faaliyettir: MÖ projelerinde zamanın ortalama %25'ini aldığı bildirilmiştir. En basit haliyle görüntü ya da metin dosyalarını sınıflarına göre klasörlere koymaktır; örneğin olumlu ürün yorumlarının tüm metin dosyalarını bir klasöre, olumsuzları başka bir klasöre koymak. Görüntüdeki nesnelerin etrafına dikdörtgen çizmek de yaygın bir tekniktir ve çoğu zaman etiketleme (annotation) olarak anılır; 3B nesneleri etiketlemek ya da düzensiz nesnelerin etrafına sınırlayıcı kutular çizmek daha karmaşık etiketleme gerektirebilir. Veri etiketleme ve etiketleme (annotation) teknikleri genellikle araçlarla desteklenir.",
+            "Müfredat beş yaklaşım sayar. Dahili: etiketlemeyi geliştiriciler, test uzmanları ya da kurum içinde etiketleme için kurulmuş bir ekip yapar. Dış kaynaklı: etiketlemeyi harici, uzman bir kuruluş yapar. Kitle kaynaklı: etiketlemeyi geniş bir birey grubu yapar; etiketleme kalitesini yönetmek zor olduğundan aynı veriyi birkaç etiketleyiciye etiketletip ardından hangi etiketin kullanılacağına karar verilebilir. Yapay zekâ destekli: yapay zekâ tabanlı araçlar veriyi tanır ve etiketler ya da benzer verileri kümeler; sonuçları iki adımlı bir sürecin parçası olarak bir insan onaylar ya da gerekirse tamamlar (örneğin sınırlayıcı kutuyu düzelterek). Hibrit: bu yaklaşımların bir birleşimidir; örneğin kitle kaynaklı etiketleme genellikle uzmanlaşmış, yapay zekâ tabanlı kitle yönetimi araçlarına erişimi olan harici bir kuruluş tarafından yönetilir.",
+            "Bazen etiketlemeye hiç gerek kalmaz: uygun olduğunda önceden etiketlenmiş bir veri seti yeniden kullanılabilir ve bu tür veri setlerinin birçoğu, örneğin Kaggle üzerinde, kamuya açıktır. Yaklaşımları birbirinden ayıran şey etiketi kimin koyduğudur: kurumun kendi ekibi, uzman bir dış kuruluş, büyük bir kalabalık ya da insan onayıyla çalışan bir yapay zekâ aracı."
+          ],
+          "keyPoints": [
+            "Veri etiketleme, etiketsiz ya da kötü etiketlenmiş veriye etiket ekleyerek onu denetimli öğrenmeye uygun hale getirir.",
+            "Veri etiketlemenin MÖ projelerinde zamanın ortalama %25'ini aldığı bildirilmiştir.",
+            "Görüntüdeki nesnelerin etrafına dikdörtgen çizmek yaygın bir tekniktir ve çoğu zaman etiketleme (annotation) olarak anılır.",
+            "Dahili etiketlemeyi geliştiriciler, test uzmanları ya da kurum içindeki özel bir ekip yapar.",
+            "Dış kaynaklı etiketlemeyi harici, uzman bir kuruluş yapar.",
+            "Kitle kaynaklı etiketlemeyi geniş bir birey grubu yapar; aynı verinin birkaç etiketleyiciye etiketletilmesi istenebilir.",
+            "Yapay zekâ destekli etiketleme iki adımlıdır: araç etiketler ya da kümeler, insan onaylar ya da tamamlar.",
+            "Hibrit etiketleme yaklaşımları birleştirir.",
+            "Kamuya açık, önceden etiketlenmiş bir veri setini yeniden kullanmak etiketleme ihtiyacını tamamen ortadan kaldırabilir."
+          ],
+          "commonMistakes": [
+            "Yapay zekâ destekli etiketleme çoğu zaman etiketleri bir yapay zekâ aracının tek başına koyması sanılır; oysa iki adımlı bir süreçtir ve aracın sonuçlarını bir insan onaylar ya da tamamlar.",
+            "Kitle kaynaklı ve dış kaynaklı etiketleme çoğu zaman aynı şey sanılır; oysa dış kaynaklı etiketlemeyi harici uzman bir kuruluş yapar, kitle kaynaklı etiketlemeyi ise geniş bir birey grubu yapar; ikisi hibrit bir yaklaşımda bir arada kullanılabilir.",
+            "Aynı verinin birkaç etiketleyiciye etiketletilmesi çoğu zaman boşa harcanan efor sanılır; oysa kitle kaynaklı etiketlemede kaliteyi yönetmenin zorluğuna karşı kullanılan yoldur ve ardından hangi etiketin kullanılacağına karar verilir."
+          ]
+        },
+        "en": {
+          "title": "Approaches to data labelling",
+          "paragraphs": [
+            "Data labelling is the enrichment of unlabeled (or poorly labeled) data by adding labels, so that it becomes suitable for use in supervised learning. It is resource-intensive: it has been reported to take, on average, 25% of the time on ML projects. In its simplest form it means putting images or text files into folders by class, for example all text files of positive product reviews in one folder and all negative reviews in another. Drawing rectangles around objects in images is another common labelling technique, often known as annotation; labelling 3D objects or drawing bounding boxes around irregular objects may need more complex annotation. Data labelling and annotation are typically supported by tools.",
+            "The syllabus names five approaches. Internal: the labelling is done by developers, testers or a team within the organization set up for labelling. Outsourced: the labelling is done by an external specialist organization. Crowdsourced: the labelling is done by a large group of individuals; because the quality of the labelling is hard to manage, several annotators may be asked to label the same data, and a decision is then taken on which label to use. AI-assisted: AI-based tools recognise and annotate data or cluster similar data, and a human then confirms or perhaps supplements the results (for example by modifying a bounding box), as part of a two-step process. Hybrid: a combination of these approaches; for example, crowdsourced labelling is typically managed by an external organization that has access to specialized AI-based crowd-management tools.",
+            "Sometimes labelling can be avoided altogether: where applicable, a pre-labeled dataset can be reused, and many such datasets are publicly available, for example from Kaggle. What tells the approaches apart is who applies the label: the organization's own team, an external specialist, a large crowd, or an AI-based tool working under human confirmation."
+          ],
+          "keyPoints": [
+            "Data labelling adds labels to unlabeled or poorly labeled data so that it is suitable for supervised learning.",
+            "Data labelling has been reported to take, on average, 25% of the time on ML projects.",
+            "Labelling objects in images by drawing rectangles around them is often known as annotation.",
+            "Internal labelling is done by developers, testers or a dedicated team within the organization.",
+            "Outsourced labelling is done by an external specialist organization.",
+            "Crowdsourced labelling is done by a large group of individuals; several annotators may be asked to label the same data.",
+            "AI-assisted labelling is a two-step process: the tool annotates or clusters, a human confirms or supplements.",
+            "Hybrid labelling combines approaches.",
+            "Reusing a publicly available pre-labeled dataset can remove the need for labelling altogether."
+          ],
+          "commonMistakes": [
+            "AI-assisted labelling is often taken to mean that an AI-based tool applies the labels on its own; in fact it is a two-step process in which a human confirms or supplements the tool's results.",
+            "Crowdsourced and outsourced labelling are often taken to be the same; in fact outsourced labelling is done by an external specialist organization, while crowdsourced labelling is done by a large group of individuals; the two can be combined in a hybrid approach.",
+            "Having several annotators label the same data is often seen as wasted effort; in fact it is how crowdsourced labelling copes with the difficulty of managing label quality, with a decision then taken on which label to use."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-4.5.2",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§4.5.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Verinin yanlış etiketlenme nedenleri",
+          "paragraphs": [
+            "Denetimli öğrenme, verinin veri etiketleyicileri tarafından doğru etiketlendiğini varsayar; oysa pratikte bir veri setindeki tüm öğelerin doğru etiketlenmiş olması nadirdir. Müfredat yanlış etiketlenmenin dokuz nedenini sayar.",
+            "Bir kısmı etiketleyen kişilerden kaynaklanır: etiketleyicilerin rastgele insan hataları (örneğin yanlış düğmeye basmak); etiketleyicilere yanlış talimat ya da yetersiz eğitim verildiğinde ortaya çıkan sistematik insan hataları; kötü niyetli etiketleyicilerin kasıtlı olarak koyduğu yanlış etiketler; ve gerekli alan bilgisinin eksikliği. Bir kısmı işin doğasından gelir: çeviri, bir dilde doğru etiketlenmiş veriyi başka bir dilde yanlış etiketlenmiş hale getirebilir; seçimin yoruma açık olduğu yerlerde etiketleyicilerin öznel değerlendirmeleri farklı etiketleyiciler arasında çelişen etiketlere yol açabilir; karmaşık sınıflandırma görevleri de daha fazla yanlışa neden olabilir. Son ikisi araçlardan gelir: veri etiketlemeyi destekleyen araçlarda yanlış etiketlere yol açan hatalar olabilir ve MÖ tabanlı etiketleme yaklaşımları olasılıksal olduğundan bazı etiketleri yanlış koyabilir.",
+            "İki çift kolayca karıştırılır. Rastgele insan hatası tek seferlik bir dikkatsizliktir; sistematik insan hatası ise etiketleyicilerin nasıl yönlendirildiğinden ya da eğitildiğinden gelir. Kasıtlı yanlış etiket kötü niyetli bir etiketleyicinin işidir; öznel değerlendirmeden doğan çelişen etiketler ise kimsenin kötü niyeti olmadan, seçim yoruma açık olduğu için ortaya çıkar."
+          ],
+          "keyPoints": [
+            "Denetimli öğrenme etiketlerin doğru olduğunu varsayar, ama pratikte tüm öğelerin doğru etiketlenmesi nadirdir.",
+            "Etiketleyiciler rastgele insan hataları yapabilir (örneğin yanlış düğmeye basmak).",
+            "Yanlış talimat ya da yetersiz eğitim sistematik insan hatalarına yol açar.",
+            "Kötü niyetli etiketleyiciler kasıtlı olarak yanlış etiket koyabilir.",
+            "Çeviri, bir dilde doğru etiketlenmiş veriyi başka bir dilde yanlış etiketleyebilir.",
+            "Yoruma açık seçimlerde öznel değerlendirmeler, etiketleyiciler arasında çelişen etiketlere yol açabilir.",
+            "Gerekli alan bilgisinin eksikliği yanlış etiketlemeye yol açabilir.",
+            "Karmaşık sınıflandırma görevleri daha fazla yanlışa neden olabilir.",
+            "Etiketleme araçlarındaki hatalar yanlış etiketlere yol açabilir.",
+            "MÖ tabanlı etiketleme yaklaşımları olasılıksaldır ve bazı yanlış etiketler üretebilir."
+          ],
+          "commonMistakes": [
+            "Sistematik insan hataları çoğu zaman çok kez tekrarlanan rastgele dikkatsizlikler sanılır; oysa yanlış talimat ya da yetersiz eğitim gibi etiketleme düzeninden kaynaklanırlar, rastgele insan hataları ise yanlış düğmeye basmak gibi tek tek dikkatsizliklerdir.",
+            "Etiketleyiciler arasında çelişen etiketlerin birinin yanıldığını ya da kötü niyetli olduğunu gösterdiği sanılır; oysa seçim yoruma açık olduğunda dürüst öznel değerlendirmeler farklılaşabilir, kasıtlı yanlış etiketler ise kötü niyetli etiketleyicilerden gelir.",
+            "Araçların ya da MÖ tabanlı etiketlemenin ürettiği etiketlerin, insan dikkatsizliği olmadığı için güvenilir olduğu sanılır; oysa MÖ tabanlı yaklaşımlar olasılıksaldır ve etiketleme araçlarında hatalar olabilir; ikisi de yanlış etiketlere yol açar."
+          ]
+        },
+        "en": {
+          "title": "Why data gets mislabeled",
+          "paragraphs": [
+            "Supervised learning assumes that the data has been labeled correctly by the data annotators; in practice, however, it is rare for every item in a dataset to be labeled correctly. The syllabus gives nine reasons for mislabeled data.",
+            "Some lie with the people doing the labelling: random errors by annotators (for example pressing the wrong button); systemic errors, where the labellers are given the wrong instructions or poor training; deliberate errors by malicious data annotators; and a lack of the required domain knowledge. Some come from the nature of the task: translation can take correctly labeled data in one language and mislabel it in another; where the choice is open to interpretation, the subjective judgements of annotators can produce conflicting labels from different annotators; and complex classification tasks can result in more errors. The last two come from tooling: the tools used to support data labelling can have defects that lead to incorrect labels, and ML-based approaches to labelling are probabilistic, so they can produce some incorrect labels.",
+            "Two pairs are easy to mix up. A random error is a one-off slip; a systemic error comes from how the labellers were instructed or trained. A deliberate error is the work of a malicious annotator; conflicting labels from subjective judgement arise with no ill intent at all, simply because the choice is open to interpretation."
+          ],
+          "keyPoints": [
+            "Supervised learning assumes correct labels, but in practice it is rare for every item to be labeled correctly.",
+            "Annotators can make random errors (for example pressing the wrong button).",
+            "Wrong instructions or poor training lead to systemic errors.",
+            "Malicious annotators can make deliberate errors.",
+            "Translation can mislabel in one language data that was correctly labeled in another.",
+            "Where the choice is open to interpretation, subjective judgements can lead to conflicting labels between annotators.",
+            "A lack of the required domain knowledge can lead to incorrect labelling.",
+            "Complex classification tasks can result in more errors.",
+            "Defects in labelling tools can lead to incorrect labels.",
+            "ML-based approaches to labelling are probabilistic and can produce some incorrect labels."
+          ],
+          "commonMistakes": [
+            "Systemic errors are often taken to be random slips repeated many times; in fact they come from the labelling setup, such as wrong instructions or poor training, while random errors are individual slips such as pressing the wrong button.",
+            "Conflicting labels between annotators are often taken as a sign that someone is wrong or malicious; in fact, where the choice is open to interpretation, honest subjective judgements can differ, while deliberate errors come from malicious annotators.",
+            "Labels produced by tools or by ML-based labelling are often assumed to be reliable because no human slipped; in fact ML-based approaches are probabilistic and labelling tools can have defects, and both lead to incorrect labels."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

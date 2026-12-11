@@ -415,7 +415,7 @@
     "retake3": "Sınavını bir kez, en geç 7 gün önce e-postayla erteleyebilirsin; daha geç ertelersen ücretin %50'sini ödeyerek girersin.",
     "retake4": "En geç 7 gün önce e-postayla iptal edersen ücretin tamamı iade edilir; daha geç iptalde yarısı.",
     "ctaiTitle": "CT-AI: TTB hâlâ v1.0 ile sınav yapıyor",
-    "ctai1": "Bu site CT-AI v2.0'ı öğretir. TTB üzerinden girilen sınav, 21 Ekim 2027'ye kadar hâlâ v1.0 (2021) sürümüne göre yapılır ve puanlaması v2.0'dan farklıdır. Çalışmaya başlamadan önce sınav tarihinin hangi sürüme denk geldiğine bak.",
+    "ctai1": "Bu site hem CT-AI v1.0'ı hem v2.0'ı öğretir; ana ekrandan birini seç. TTB üzerinden girilen sınav, 21 Ekim 2027'ye kadar hâlâ v1.0 (2021) sürümüne göre yapılır: 40 soru, 47 puan, geçme notu 31; K3 ve K4 soruları 2'şer puandır. O günden itibaren sınav v2.0'dır: 44 puan, geçme notu 29. Çalışmaya başlamadan önce sınav tarihinin hangi sürüme denk geldiğine bak.",
     "notFoundTitle": "Doğrulayamadıklarımız",
     "notFound1": "Okuduğumuz TTB sayfaları basılı sertifika olup olmadığını, iki katılım arasında beklemek gerekip gerekmediğini ve CT-AI tekrar sınavının ücretini söylemiyor. Tahmin yürütmüyoruz: certification@turkishtestingboard.org adresinden TTB'ye sor.",
     "page": {
@@ -448,7 +448,9 @@
   },
   "ttbPaper": {
     "title": "TTB hâlâ {{acronym}} v{{examined}} ile sınav yapıyor",
-    "body": "Bu site {{acronym}} v{{taught}} sürümünü öğretir. TTB üzerinden {{date}} tarihinden önce girilen sınavlar v{{examined}} sürümüne göre yapılır ve puanlaması farklıdır. Çalışmaya başlamadan önce sınav tarihinin hangi sürüme denk geldiğine bak.",
+    "body": "Bu site {{acronym}} v{{taught}} sürümünü öğretir. TTB üzerinden {{date}} tarihinden önce girilen sınavlar v{{examined}} sürümüne göre yapılır ve puanlaması farklıdır. Sınavın bu tarihten önceyse ana ekrandan {{acronym}} v{{examined}} sürümünü seç.",
+    "retiringTitle": "TTB {{date}} tarihine kadar {{acronym}} v{{taught}} ile sınav yapıyor",
+    "retiringBody": "TTB üzerinden {{date}} tarihinden önce girilen sınavlar bu v{{taught}} sürümüne göre yapılır. O günden itibaren sınav v{{next}} sürümünü izler; bu site onu da öğretir. Çalışmaya başlamadan önce sınav tarihinin hangi sürüme denk geldiğine bak.",
     "link": "Türkiye'de sınav süreci"
   }
 }

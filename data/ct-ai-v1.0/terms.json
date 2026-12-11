@@ -1,0 +1,1544 @@
+{
+  "syllabusVersion": "1.0",
+  "source": {
+    "en": "ISTQB® Certified Tester AI Testing (CT-AI) Syllabus v1.0 (GA 2021-10-01), the per-chapter 'Keywords' and 'AI-Specific Keywords' lists of chapters 1-11",
+    "tr": "TTB Certified Tester AI Testing (CT-AI) Syllabus v1.0, official Turkish translation of the same syllabus: chapter keyword lists ('Anahtar Kelimeler', 'YZ-Spesifik Anahtar Kelimeleri'), the Appendix B term list ('Ek B - Yapay Zekâ Özellikleri ve Diğer Terimler') and body text; plus data/ctfl-v4.0.1/terms.json (TTB CTFL v4.0.1 Turkish syllabus) for general testing terms",
+    "method": "Every entry of the v1.0 Keywords and AI-Specific Keywords lists of chapters 1-11 was collected and deduplicated; 'chapters' lists every chapter whose lists name the term. Abbreviations in parentheses were dropped and plural entries made singular, as in the v2.0 file. Unlike v2.0, v1.0 has an official TTB Turkish syllabus, so each Turkish term was taken from it: matched by position in the same chapter's Turkish keyword list and checked against Appendix B and the body text (trSource 'ttb-ct-ai-v1.0'). Where the TTB text uses more than one word for a term, the one the body uses most was taken and the other is kept in trVariants when it is also correct. General testing terms reuse data/ctfl-v4.0.1/terms.json exactly, including its trForbidden (trSource 'ttb-syllabus-v4.0.1'). Terms shared with data/ct-ai-v2.0/terms.json carry the same Turkish there and here. A term is 'editorial' only where this project deliberately departs from the TTB v1.0 wording."
+  },
+  "trSource": "mixed",
+  "note": "trSource on each term records where its Turkish comes from. The settled decisions of the CT-AI v2.0 file hold here, so both CT-AI certifications write the same Turkish: 'safety' is 'emniyet' (the TTB v1.0 syllabus writes 'güvenlik' for both safety and security; 'güvenlik' stays the word for security); error/defect/failure are 'insan hatası'/'hata'/'arıza' and 'kusur' is forbidden; precision/recall are 'hassasiyet'/'hatırlama'; test oracle is 'test doğrulayıcı'; the ML functional performance family uses 'fonksiyonel' (TTB v1.0 also writes 'işlevsel' in the body); 'feature' is 'öznitelik', not the TTB 'özellik'. Because v1.0 writers read the TTB v1.0 text directly, trForbidden here also lists the TTB v1.0 wording wherever this project departs from it: 'sözde sonucu bilen' for pseudo-oracle and 'test sonucunu bilen' for test oracle (the TTB keyword lists and chapter 9 use them; chapter 8 and the body of 9.x use 'test doğrulayıcı'); 'belirsiz sistem' for non-deterministic system ('belirsiz' means uncertain, and Appendix B gives it for deterministic system as well); 'eğitim öncesi model' for pre-trained model (Appendix B; the body writes 'önceden eğitilmiş model'). Other TTB v1.0 departures, with no ban because the TTB word is not misleading: 'neural network' is 'sinir ağı' (the chapter 1 keyword list writes 'nöral ağ', kept as a variant; Appendix B's 'doğal ağ' is a misprint); 'multi-layer perceptron' is 'çok katmanlı perseptron', matching 'perseptron', with the TTB 'çok katmanlı algılayıcı' as a variant; 'AI as a Service' is 'hizmet olarak yapay zekâ' (Appendix B and body) rather than the keyword list's 'servis olarak'; 'data pipeline' is 'veri hattı' (body) rather than the keyword list's and Appendix B's 'veri akışı'; 'association' is 'ilişkilendirme' (keyword list) rather than Appendix B's 'çağrışım'; 'augmentation' is 'artırma', the TDK spelling of the TTB 'arttırma'; 'sample bias' is 'örneklem yanlılığı', the body's grammatical form of the keyword list's 'örneklem yanlılık'; 'self-learning system' is 'kendi kendine öğrenen sistem', the body form the three keyword lists vary around. 'defect prediction' is 'hata tahmini' (chapter 11 keyword list) and must not be confused with 'error guessing', 'hata tahminleme' (CTFL); Appendix B writes 'hata tahminleme' for both.",
+  "termCount": 119,
+  "terms": [
+    {
+      "en": "A/B testing",
+      "tr": "A/B testi",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "accuracy",
+      "tr": "doğruluk",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "activation value",
+      "tr": "aktivasyon değeri",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "adaptability",
+      "tr": "uyarlanabilirlik",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "adversarial attack",
+      "tr": "karşıt saldırı",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "adversarial example",
+      "tr": "karşıt örnek",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "çekişmeli örnek"
+      ]
+    },
+    {
+      "en": "adversarial testing",
+      "tr": "karşıt test",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "AI as a Service",
+      "tr": "hizmet olarak yapay zekâ",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trVariants": [
+        "servis olarak yapay zekâ"
+      ]
+    },
+    {
+      "en": "AI component",
+      "tr": "yapay zekâ bileşeni",
+      "chapters": [
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "AI development framework",
+      "tr": "yapay zekâ geliştirme çerçevesi",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "AI effect",
+      "tr": "yapay zekâ etkisi",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "AI-based system",
+      "tr": "yapay zekâ tabanlı sistem",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "AI-specific processor",
+      "tr": "yapay zekâya özgü işlemci",
+      "chapters": [
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "algorithmic bias",
+      "tr": "algoritmik yanlılık",
+      "chapters": [
+        2,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "annotation",
+      "tr": "etiketleme",
+      "chapters": [
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "ek açıklama"
+      ]
+    },
+    {
+      "en": "area under curve",
+      "tr": "eğri altındaki alan",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "artificial intelligence",
+      "tr": "yapay zekâ",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "association",
+      "tr": "ilişkilendirme",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "augmentation",
+      "tr": "artırma",
+      "chapters": [
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "automation bias",
+      "tr": "otomasyon yanlılığı",
+      "chapters": [
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "autonomous system",
+      "tr": "otonom sistem",
+      "chapters": [
+        8,
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "autonomy",
+      "tr": "otonomi",
+      "chapters": [
+        2,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "back-to-back testing",
+      "tr": "sırt sırta test",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "Bayesian technique",
+      "tr": "Bayes tekniği",
+      "chapters": [
+        11
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "bias",
+      "tr": "yanlılık",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "big data",
+      "tr": "büyük veri",
+      "chapters": [
+        7,
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "classification",
+      "tr": "sınıflandırma",
+      "chapters": [
+        3,
+        11
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "classification model",
+      "tr": "sınıflandırma modeli",
+      "chapters": [
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "clustering",
+      "tr": "kümeleme",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "clustering algorithm",
+      "tr": "kümeleme algoritması",
+      "chapters": [
+        11
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "concept drift",
+      "tr": "kavram kayması",
+      "chapters": [
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "confusion matrix",
+      "tr": "karışıklık matrisi",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data labelling",
+      "tr": "veri etiketleme",
+      "chapters": [
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data pipeline",
+      "tr": "veri hattı",
+      "chapters": [
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data poisoning",
+      "tr": "veri zehirlenmesi",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data preparation",
+      "tr": "veri hazırlığı",
+      "chapters": [
+        3,
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "deep learning",
+      "tr": "derin öğrenme",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "deep neural network",
+      "tr": "derin sinir ağı",
+      "chapters": [
+        1,
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trVariants": [
+        "derin nöral ağ"
+      ]
+    },
+    {
+      "en": "defect prediction",
+      "tr": "hata tahmini",
+      "chapters": [
+        11
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "error guessing",
+      "tr": "hata tahminleme",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "evolution",
+      "tr": "evrim",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "experience-based testing",
+      "tr": "tecrübeye dayalı test",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "expert system",
+      "tr": "uzman sistem",
+      "chapters": [
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "explainability",
+      "tr": "açıklanabilirlik",
+      "chapters": [
+        2,
+        8,
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "explainable AI",
+      "tr": "açıklanabilir yapay zekâ",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "exploratory testing",
+      "tr": "keşif testi",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "keşifsel test",
+        "araştırmacı test"
+      ]
+    },
+    {
+      "en": "F1-score",
+      "tr": "F1 skoru",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "flexibility",
+      "tr": "esneklik",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "general AI",
+      "tr": "genel yapay zekâ",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "General Data Protection Regulation",
+      "tr": "Genel Veri Koruma Yönetmeliği",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "graphical user interface",
+      "tr": "grafik kullanıcı arayüzü",
+      "chapters": [
+        11
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "inappropriate bias",
+      "tr": "uygunsuz yanlılık",
+      "chapters": [
+        2,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "input data testing",
+      "tr": "girdi verisi testi",
+      "chapters": [
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "inter-cluster metric",
+      "tr": "kümeler arası metrik",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "interpretability",
+      "tr": "yorumlanabilirlik",
+      "chapters": [
+        2,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "intra-cluster metric",
+      "tr": "küme içi metrik",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "LIME method",
+      "tr": "LIME metodu",
+      "chapters": [
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "machine learning",
+      "tr": "makine öğrenimi",
+      "chapters": [
+        1,
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "mean square error",
+      "tr": "ortalama kare hatası",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "metamorphic relation",
+      "tr": "metamorfik ilişki",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "metamorphic testing",
+      "tr": "metamorfik test",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML algorithm",
+      "tr": "MÖ algoritması",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML benchmark suite",
+      "tr": "MÖ kıyaslama paketi",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML framework",
+      "tr": "MÖ çerçevesi",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML functional performance criteria",
+      "tr": "MÖ fonksiyonel performans kriterleri",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML functional performance metric",
+      "tr": "MÖ fonksiyonel performans metriği",
+      "chapters": [
+        5,
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML model",
+      "tr": "MÖ modeli",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML model testing",
+      "tr": "MÖ model testi",
+      "chapters": [
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML system",
+      "tr": "MÖ sistemi",
+      "chapters": [
+        2,
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML training data",
+      "tr": "MÖ eğitim verisi",
+      "chapters": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ML workflow",
+      "tr": "MÖ iş akışı",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "model evaluation",
+      "tr": "model değerlendirmesi",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "model tuning",
+      "tr": "model ayarlama",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "multi-agent system",
+      "tr": "çoklu ajan sistemi",
+      "chapters": [
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "multi-layer perceptron",
+      "tr": "çok katmanlı perseptron",
+      "chapters": [
+        6
+      ],
+      "trSource": "editorial",
+      "trVariants": [
+        "çok katmanlı algılayıcı"
+      ]
+    },
+    {
+      "en": "narrow AI",
+      "tr": "dar yapay zekâ",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "neural network",
+      "tr": "sinir ağı",
+      "chapters": [
+        1,
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trVariants": [
+        "nöral ağ"
+      ]
+    },
+    {
+      "en": "neuron coverage",
+      "tr": "nöron kapsamı",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "non-deterministic system",
+      "tr": "deterministik olmayan sistem",
+      "chapters": [
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "belirsiz sistem"
+      ]
+    },
+    {
+      "en": "outlier",
+      "tr": "aykırı değer",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "overfitting",
+      "tr": "aşırı uyum",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "pairwise testing",
+      "tr": "ikili test",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "perceptron",
+      "tr": "perseptron",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "pre-trained model",
+      "tr": "önceden eğitilmiş model",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "eğitim öncesi model"
+      ]
+    },
+    {
+      "en": "precision",
+      "tr": "hassasiyet",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "probabilistic system",
+      "tr": "olasılıksal sistem",
+      "chapters": [
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "pseudo-oracle",
+      "tr": "sözde test doğrulayıcı",
+      "chapters": [
+        9
+      ],
+      "trSource": "editorial",
+      "trForbidden": [
+        "sözde sonucu bilen"
+      ]
+    },
+    {
+      "en": "R-squared",
+      "tr": "R-kare",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "recall",
+      "tr": "hatırlama",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "receiver operating characteristic curve",
+      "tr": "alıcı işletim karakteristiği eğrisi",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "regression",
+      "tr": "regresyon",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "regression model",
+      "tr": "regresyon modeli",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "reinforcement learning",
+      "tr": "takviyeli öğrenme",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "reward hacking",
+      "tr": "ödül hileciliği",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "robustness",
+      "tr": "sağlamlık",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "sample bias",
+      "tr": "örneklem yanlılığı",
+      "chapters": [
+        2,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "self-learning system",
+      "tr": "kendi kendine öğrenen sistem",
+      "chapters": [
+        2,
+        8,
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "side effects",
+      "tr": "yan etkiler",
+      "chapters": [
+        2
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "sign change coverage",
+      "tr": "işaret değişimi kapsamı",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "sign-sign coverage",
+      "tr": "işaret-işaret kapsamı",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "silhouette coefficient",
+      "tr": "siluet katsayısı",
+      "chapters": [
+        5
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "super AI",
+      "tr": "süper yapay zekâ",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "supervised learning",
+      "tr": "denetimli öğrenme",
+      "chapters": [
+        3,
+        4,
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "technological singularity",
+      "tr": "teknolojik tekillik",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "test dataset",
+      "tr": "test veri seti",
+      "chapters": [
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "test oracle",
+      "tr": "test doğrulayıcı",
+      "chapters": [
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "test sonucunu bilen"
+      ]
+    },
+    {
+      "en": "test oracle problem",
+      "tr": "test doğrulayıcı problemi",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "threshold coverage",
+      "tr": "eşik kapsamı",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "tours",
+      "tr": "turlar",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "trained model",
+      "tr": "eğitilmiş model",
+      "chapters": [
+        9
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "training data",
+      "tr": "eğitim verisi",
+      "chapters": [
+        6,
+        7
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "transfer learning",
+      "tr": "transfer öğrenme",
+      "chapters": [
+        1
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "transparency",
+      "tr": "şeffaflık",
+      "chapters": [
+        2,
+        8
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "underfitting",
+      "tr": "yetersiz uyum",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "unsupervised learning",
+      "tr": "denetimsiz öğrenme",
+      "chapters": [
+        3
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "validation dataset",
+      "tr": "doğrulama veri seti",
+      "chapters": [
+        4
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "value change coverage",
+      "tr": "değer değişimi kapsamı",
+      "chapters": [
+        6
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "virtual test environment",
+      "tr": "sanal test ortamı",
+      "chapters": [
+        10
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "visual testing",
+      "tr": "görsel test etme",
+      "chapters": [
+        11
+      ],
+      "trSource": "ttb-ct-ai-v1.0"
+    }
+  ],
+  "contentTerms": [
+    {
+      "en": "acceptance testing",
+      "tr": "kabul testi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "activation function",
+      "tr": "aktivasyon fonksiyonu",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "agent",
+      "tr": "ajan",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "etmen"
+      ]
+    },
+    {
+      "en": "attack",
+      "tr": "saldırı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "attacker",
+      "tr": "saldırgan",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "benchmark suite",
+      "tr": "kıyaslama paketi",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "bias (neural network parameter)",
+      "tr": "yanlılık değeri",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "black-box testing",
+      "tr": "kara kutu testi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "chatbot",
+      "tr": "sohbet robotu",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "checklist-based testing",
+      "tr": "kontrol listesine dayalı test etme",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "chip",
+      "tr": "çip",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "yonga"
+      ]
+    },
+    {
+      "en": "combinatorial testing",
+      "tr": "kombinasyonlu test",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "complacency bias",
+      "tr": "rehavet yanlılığı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "component testing",
+      "tr": "bileşen testi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "confirmation testing",
+      "tr": "onaylama testi",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "doğrulama testi"
+      ]
+    },
+    {
+      "en": "coverage",
+      "tr": "kapsam",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "kapsama"
+      ]
+    },
+    {
+      "en": "data acquisition",
+      "tr": "veri edinimi",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data pre-processing",
+      "tr": "veri ön işleme",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data privacy",
+      "tr": "veri gizliliği",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "data visualization",
+      "tr": "veri görselleştirme",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "dataset",
+      "tr": "veri seti",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "debugging",
+      "tr": "hata ayıklama",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "decision tree",
+      "tr": "karar ağacı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "defect",
+      "tr": "hata",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "kusur"
+      ]
+    },
+    {
+      "en": "deployment",
+      "tr": "dağıtım",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "deterministic",
+      "tr": "deterministik",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "belirlenimci"
+      ]
+    },
+    {
+      "en": "edge computing",
+      "tr": "uç bilişim",
+      "trSource": "editorial"
+    },
+    {
+      "en": "error",
+      "tr": "insan hatası",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "hata"
+      ]
+    },
+    {
+      "en": "exploratory data analysis",
+      "tr": "keşifsel veri analizi",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "keşifçi veri analizi"
+      ]
+    },
+    {
+      "en": "failure",
+      "tr": "arıza",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "hata",
+        "başarısızlık"
+      ]
+    },
+    {
+      "en": "fairness",
+      "tr": "adillik",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "false negative",
+      "tr": "yanlış negatif",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "false positive",
+      "tr": "yanlış pozitif",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "feature",
+      "tr": "öznitelik",
+      "trSource": "editorial"
+    },
+    {
+      "en": "feature engineering",
+      "tr": "öznitelik mühendisliği",
+      "trSource": "editorial"
+    },
+    {
+      "en": "follow-up test case",
+      "tr": "takip test senaryosu",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "izleyen test senaryosu"
+      ]
+    },
+    {
+      "en": "functional suitability",
+      "tr": "fonksiyonel uygunluk",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "fuzz testing",
+      "tr": "fuzz testi",
+      "trSource": "editorial"
+    },
+    {
+      "en": "fuzzy logic",
+      "tr": "bulanık mantık",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "graphical processing unit",
+      "tr": "grafik işlem birimi",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "ground truth",
+      "tr": "gerçek değer",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "GUI testing",
+      "tr": "grafik kullanıcı arayüzü testi",
+      "trSource": "editorial"
+    },
+    {
+      "en": "hybrid",
+      "tr": "hibrit",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "melez"
+      ]
+    },
+    {
+      "en": "hyperparameter",
+      "tr": "hiperparametre",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "hyperparameter tuning",
+      "tr": "hiperparametre ayarlaması",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "image recognition",
+      "tr": "görüntü tanıma",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "inference",
+      "tr": "çıkarım",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "integration testing",
+      "tr": "entegrasyon testi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "label",
+      "tr": "etiket",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "labelling",
+      "tr": "etiketleme",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "loss",
+      "tr": "kayıp",
+      "trSource": "editorial"
+    },
+    {
+      "en": "maintainability",
+      "tr": "bakım yapılabilirlik",
+      "trSource": "editorial"
+    },
+    {
+      "en": "ML functional performance",
+      "tr": "MÖ fonksiyonel performansı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "natural language processing",
+      "tr": "doğal dil işleme",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "neural network Trojan",
+      "tr": "sinir ağı truva atı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "neuromorphic processor",
+      "tr": "nöromorfik işlemci",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "non-determinism",
+      "tr": "deterministik olmama",
+      "trSource": "editorial"
+    },
+    {
+      "en": "operational efficiency",
+      "tr": "işletim verimliliği",
+      "trSource": "editorial"
+    },
+    {
+      "en": "operational environment",
+      "tr": "işletim ortamı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "poisoning attack",
+      "tr": "zehirleme saldırısı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "random forest",
+      "tr": "rastgele orman",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "regression testing",
+      "tr": "regresyon testi",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "gerileme testi"
+      ]
+    },
+    {
+      "en": "reliability",
+      "tr": "güvenilirlik",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "review",
+      "tr": "gözden geçirme",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "inceleme"
+      ]
+    },
+    {
+      "en": "reward function",
+      "tr": "ödül fonksiyonu",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "safety",
+      "tr": "emniyet",
+      "trSource": "editorial"
+    },
+    {
+      "en": "security",
+      "tr": "güvenlik",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "self-driving car",
+      "tr": "otonom araç",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "sensitivity (recall)",
+      "tr": "duyarlılık",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "simulator",
+      "tr": "simülatör",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "source test case",
+      "tr": "kaynak test senaryosu",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "specification",
+      "tr": "spesifikasyon",
+      "trSource": "editorial"
+    },
+    {
+      "en": "support vector machine",
+      "tr": "destek vektör makinesi",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "syllabus",
+      "tr": "müfredat",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "system testing",
+      "tr": "sistem testi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "System-on-a-Chip",
+      "tr": "tümleşik sistem çipi",
+      "trSource": "editorial"
+    },
+    {
+      "en": "test automation",
+      "tr": "test otomasyonu",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "test case",
+      "tr": "test senaryosu",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "test durumu"
+      ]
+    },
+    {
+      "en": "test case generation",
+      "tr": "test senaryosu üretimi",
+      "trSource": "editorial"
+    },
+    {
+      "en": "test data",
+      "tr": "test verisi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "test environment",
+      "tr": "test ortamı",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "test level",
+      "tr": "test seviyesi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "test suite",
+      "tr": "test paketi",
+      "trSource": "editorial",
+      "trForbidden": [
+        "test takımı"
+      ]
+    },
+    {
+      "en": "tester",
+      "tr": "test uzmanı",
+      "trSource": "editorial"
+    },
+    {
+      "en": "training dataset",
+      "tr": "eğitim veri seti",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "true negative",
+      "tr": "doğru negatif",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "true positive",
+      "tr": "doğru pozitif",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "usability testing",
+      "tr": "kullanılabilirlik testi",
+      "trSource": "editorial"
+    },
+    {
+      "en": "validation",
+      "tr": "sağlama",
+      "trSource": "ttb-syllabus-v4.0.1",
+      "trForbidden": [
+        "geçerleme"
+      ]
+    },
+    {
+      "en": "verification",
+      "tr": "doğrulama",
+      "trSource": "ttb-syllabus-v4.0.1"
+    },
+    {
+      "en": "vulnerability",
+      "tr": "güvenlik açığı",
+      "trSource": "ttb-ct-ai-v1.0",
+      "trForbidden": [
+        "zafiyet"
+      ]
+    },
+    {
+      "en": "weight (neural network parameter)",
+      "tr": "ağırlık",
+      "trSource": "ttb-ct-ai-v1.0"
+    },
+    {
+      "en": "white-box testing",
+      "tr": "beyaz kutu testi",
+      "trSource": "ttb-syllabus-v4.0.1"
+    }
+  ],
+  "contentTermsNote": "contentTerms are not in the v1.0 keyword lists, so they are not part of 'terms', 'termCount' or /sozluk. They are terms the v1.0 syllabus body names, settled before any v1.0 question or lesson is written so every writer uses the same word, and recorded so checks #13 and #21 guard them as they guard 'terms'. General testing terms come from data/ctfl-v4.0.1/terms.json; terms the v2.0 file already settled keep its Turkish and trSource; the rest take the TTB v1.0 wording where the Turkish syllabus attests it, and are 'editorial' only where it does not."
+}

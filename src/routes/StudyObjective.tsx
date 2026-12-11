@@ -51,8 +51,10 @@ interface ObjectiveData {
  * The certification an objective belongs to. Normally the one picked; but a
  * link to another one's objective — a bookmark, a URL someone shared — would
  * otherwise say "not found" for an objective that exists, so the pick follows
- * the link. LO codes carry their certification's prefix (`FL-`, `AI-`), so
- * no two certifications share one.
+ * the link. LO codes carry their certification's prefix (`FL-`, `AI-`), but
+ * CT-AI v1.0 and v2.0 share `AI-`, and some codes exist in both (AI-1.1.1 is
+ * a different objective in each). The picked certification is asked first,
+ * so a code both have opens in the one the candidate is studying.
  */
 async function certificationFor(
   loCode: string,

@@ -1,0 +1,632 @@
+{
+  "chunk": "ch06-a",
+  "chapter": 6,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0151",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 6,
+      "section": "6.1",
+      "syllabusRef": "§6.1",
+      "objectives": [
+        "AI-6.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "neural-networks",
+        "dnn-structure"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, bir kameradan piksel değerlerini alan ve görüntünün bir kedi olma olasılığını bildiren bir derin sinir ağı geliştiriyor. Bu ağın yapısıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yalnızca bir görüntünün tek bir sınıfa ait olup olmadığına karar verdiği için tek bir katman yeterlidir; gizli katmanı yoktur."
+            },
+            {
+              "id": "b",
+              "text": "Girdi ve çıktı katmanları arasında nöronlardan oluşan gizli katmanlar bulunur; her nöron sonraki katmandaki her nörona bağlıdır."
+            },
+            {
+              "id": "c",
+              "text": "Girdi katmanı piksellerden aktivasyon değerleri hesaplar, çıktı katmanı ise bulduğu sonucu işlenmek üzere gizli katmanlara geri iletir."
+            },
+            {
+              "id": "d",
+              "text": "Her gizli katman, girdi katmanına gelen piksel değerlerinin sayısı kadar nöron içermek zorundadır."
+            }
+          ],
+          "rationale": {
+            "summary": "Derin sinir ağında üç tür katman vardır: piksel değerleri gibi girdileri alan girdi katmanı, nöronlardan (düğümlerden) oluşan gizli katmanlar ve sonucu dış dünyaya veren çıktı katmanı. Bir katmandaki nöronlar sonraki katmandaki her nörona bağlıdır, ardışık katmanlardaki nöron sayıları farklı olabilir ve bilgi girdi nöronlarından çıktı nöronlarına doğru iletilir.",
+            "byOption": {
+              "a": "Yanlış. Bu, tek katmanlı perseptronu anlatır: tek bir nörondan oluşan ve bir girdinin belirli bir sınıfa ait olup olmadığına karar veren sınıflandırıcıların denetimli öğrenmesinde kullanılabilen bir ağ. Derin sinir ağı ise birden çok katmana sahiptir ve girdi ile çıktı katmanı arasında gizli katmanlar barındırır.",
+              "b": "Doğru. Müfredat, yapay nöronlardan (düğümlerden) oluşan gizli katmanları girdi katmanı ile çıktı katmanı arasına yerleştirir ve bir katmandaki nöronların sonraki katmandaki her nörona bağlı olduğunu söyler.",
+              "c": "Yanlış. Girdi katmanı yalnızca piksel değerleri gibi girdileri alır; aktivasyon değerini girdi katmanındakiler dışındaki nöronlar hesaplar. Ayrıca bilgi girdi nöronlarından çıktı nöronlarına doğru ilerler ve çıktı katmanı sonucu dış dünyaya verir, gizli katmanlara geri göndermez.",
+              "d": "Yanlış. Müfredat bunun tersini söyler: ardışık katmanlarda farklı sayıda nöron olabilir. Bir gizli katmanın büyüklüğünü girdi değerlerinin sayısına bağlayan bir kural yoktur."
+            }
+          },
+          "hints": [
+            "Hangi katmanın yalnızca veri aldığını, hangilerinin hesaplama yaptığını ve ağ bir sonuç üretirken bilginin hangi yönde ilerlediğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A team builds a deep neural network that receives pixel values from a camera and reports how likely it is that the image shows a cat. Which statement about the structure of this network is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Because it only decides whether an image belongs to one class, a single layer is enough and it has no hidden layers."
+            },
+            {
+              "id": "b",
+              "text": "Hidden layers of neurons sit between the input and output layers, and each neuron links to every neuron in the next layer."
+            },
+            {
+              "id": "c",
+              "text": "Its input layer computes activation values from the pixels, and its output layer sends its result back to the hidden layers for processing."
+            },
+            {
+              "id": "d",
+              "text": "Every hidden layer must hold exactly as many neurons as there are pixel values arriving at the input layer."
+            }
+          ],
+          "rationale": {
+            "summary": "A deep neural network has three types of layer: an input layer that receives inputs such as pixel values, hidden layers made up of neurons (nodes), and an output layer that gives the result to the outside world. Neurons in one layer connect to every neuron in the next, successive layers may hold different numbers of neurons, and information passes from the input neurons to the output neurons.",
+            "byOption": {
+              "a": "Incorrect. This describes a single-layer perceptron: a network of one neuron that can be used for supervised learning of classifiers deciding whether an input belongs to a specific class. A deep neural network has several layers, with hidden layers between the input and output layers.",
+              "b": "Correct. The syllabus places hidden layers of artificial neurons (nodes) between the input layer and the output layer, and connects the neurons in one layer to each of the neurons in the next layer.",
+              "c": "Incorrect. The input layer only receives the inputs, such as pixel values; activation values are computed by the neurons outside the input layer. Information also travels from the input neurons to the output neurons, and the output layer gives the result to the outside world rather than back to the hidden layers.",
+              "d": "Incorrect. The syllabus says the opposite: successive layers may hold different numbers of neurons. No rule ties the size of a hidden layer to the number of input values."
+            }
+          },
+          "hints": [
+            "Think about which layer only receives data, which layers compute, and in which direction information travels when the network produces a result."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0152",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 6,
+      "section": "6.1",
+      "syllabusRef": "§6.1",
+      "objectives": [
+        "AI-6.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "neural-networks",
+        "activation-function"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir derin sinir ağını inceleyen bir test uzmanı, ikinci gizli katmandaki tek bir nörona bakıyor. Bu nöronun aktivasyon fonksiyonu hangi girdileri alır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Önceki katmandaki tüm nöronların aktivasyon değerlerini, bağlantıların ağırlıklarını ve nöronun kendi yanlılık değerini"
+            },
+            {
+              "id": "b",
+              "text": "Kameradan gelen ham piksel değerlerini, o anki eğitim örneğinin etiketini ve nöronun kendi yanlılık değerini"
+            },
+            {
+              "id": "c",
+              "text": "Sonraki katmandaki nöronların aktivasyon değerlerini, bağlantıların ağırlıklarını ve çıktıların adil çıktılardan ne kadar uzak olduğunu"
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca hemen önündeki tek bir nöronun aktivasyon değerini, bir kez belirlenip bir daha hiç değişmeyen bir ağırlıkla çarpılmış olarak"
+            }
+          ],
+          "rationale": {
+            "summary": "Girdi katmanındakiler dışındaki her nöron, aktivasyon fonksiyonunu çalıştırarak bir aktivasyon değeri hesaplar. Fonksiyonun girdileri önceki katmandaki tüm nöronların aktivasyon değerleri, nöronlar arasındaki bağlantılara atanmış ve ağ öğrendikçe değişen ağırlıklar ve nöronun önceden belirlenmiş sabit yanlılık değeridir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre aktivasyon fonksiyonu önceki katmandaki tüm nöronların aktivasyon değerlerini, bağlantılara atanmış ağırlıkları ve her nöronun kendi yanlılık değerini alır.",
+              "b": "Yanlış. Piksel değerleri girdi katmanının aldığı girdilerdir; gizli katmandaki bir nöron bunların yerine önceki katmanın aktivasyon değerlerini alır. Etiketli veri başka bir noktada kullanılır: denetimli eğitimde ağın ürettiği çıktı, bilinen doğru sonuçla karşılaştırılır.",
+              "c": "Yanlış. İki karışıklık var. Bilgi girdiden çıktıya doğru ilerlediği için nöron değerleri sonraki katmandan değil önceki katmandan alır. Nöron hesaplamasındaki yanlılık da önceden belirlenmiş sabit bir değerdir; çıktıların adil çıktılardan uzaklığını anlatan §2.4'teki yanlılıkla ilgisi yoktur.",
+              "d": "Yanlış. Nöron önceki katmandaki her nörona bağlıdır ve onların tümünün aktivasyon değerlerini alır, yalnızca birini değil. Ağırlıklar da sabit değildir; ağ öğrendikçe değişir. Önceden belirlenmiş sabit olan, nöronun yanlılık değeridir."
+            }
+          },
+          "hints": [
+            "Bilginin ağ içinde hangi yönde ilerlediğini ve eğitim sırasında hangi değerlerin değişip hangisinin sabit kaldığını düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A tester studying a deep neural network looks at a single neuron in its second hidden layer. Which inputs does the activation function of this neuron receive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The activation values of all neurons in the previous layer, the weights of the connections and the neuron's own bias"
+            },
+            {
+              "id": "b",
+              "text": "The raw pixel values from the camera, the label of the current training example and the neuron's own bias"
+            },
+            {
+              "id": "c",
+              "text": "The activation values of the neurons in the next layer, the weights of the connections and how far the outputs are from fair outputs"
+            },
+            {
+              "id": "d",
+              "text": "Only the activation value of the one neuron directly before it, multiplied by a weight that is set once and never changes"
+            }
+          ],
+          "rationale": {
+            "summary": "Every neuron outside the input layer calculates an activation value by running the activation function. Its inputs are the activation values of all neurons in the previous layer, the weights assigned to the connections between the neurons, which change as the network learns, and the neuron's own bias, a preset constant value.",
+            "byOption": {
+              "a": "Correct. Per the syllabus, the activation function receives the activation values from all the neurons in the previous layer, the weights assigned to the connections, and the individual bias of each neuron.",
+              "b": "Incorrect. Pixel values are what the input layer receives; a neuron in a hidden layer gets the activation values of the previous layer instead. Labelled data is used at a different point: in supervised training the output the network generates is compared with the known correct result.",
+              "c": "Incorrect. Two confusions. Information passes from input to output, so the neuron takes values from the previous layer, not the next. And the bias in a neuron's computation is a preset constant value, unrelated to the bias of §2.4, which concerns how far a system's outputs are from fair outputs.",
+              "d": "Incorrect. The neuron is connected to every neuron in the previous layer and receives all of their activation values, not just one. Nor are the weights fixed: they change as the network learns. The preset constant is the neuron's bias."
+            }
+          },
+          "hints": [
+            "Think about the direction in which information flows through the network, and which values change during training and which one stays constant."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0153",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 6,
+      "section": "6.1",
+      "syllabusRef": "§6.1",
+      "objectives": [
+        "AI-6.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "neural-networks",
+        "training",
+        "supervised-learning"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, bir derin sinir ağını etiketli veriyle (denetimli öğrenme) eğitiyor. Bu eğitimle ilgili aşağıdaki ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Çıktı ile bilinen doğru sonuç arasındaki fark, bağlantı ağırlıklarını değiştirmek için ağa geri beslenir."
+            },
+            {
+              "id": "b",
+              "text": "Ağdan daha fazla eğitim verisi geçtikçe, ağ öğrenirken ağırlıklar kademeli olarak ayarlanır."
+            },
+            {
+              "id": "c",
+              "text": "Eğitim nöronların yanlılık değerini ayarlar; bağlantı ağırlıkları ise hep sabit kalır."
+            },
+            {
+              "id": "d",
+              "text": "Eğitim, her nöron +1 aktivasyon değerine, yani girdisiyle 'çok ilgili' olduğunu gösteren değere ulaştığında sona erer."
+            },
+            {
+              "id": "e",
+              "text": "Etiketlere gerek yoktur, çünkü ağ her çıktısını bir önceki dönemde (epoch) kendi ürettiği çıktıyla karşılaştırır."
+            }
+          ],
+          "rationale": {
+            "summary": "Eğitimde her nörona önceden bir yanlılık değeri atanır ve eğitim verisi ağdan geçirilerek bir çıktı üretilir. Denetimli öğrenmede veri etiketli olduğundan çıktı bilinen doğru sonuçla karşılaştırılır; aradaki fark, bu farkı en aza indirmek üzere bağlantı ağırlıklarını değiştirmek için ağa geri beslenir. Daha fazla veri geçtikçe ağırlıklar kademeli olarak ayarlanır ve çıktılar yeterince iyi kabul edildiğinde eğitim sona erer.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre gerçek çıktı ile bilinen doğru sonuç arasındaki fark, bu farkı en aza indirmek üzere nöronlar arasındaki bağlantıların ağırlıklarını değiştirmek için ağa geri beslenir.",
+              "b": "Doğru. Müfredat, ağdan daha fazla eğitim verisi geçtikçe ağ öğrenirken ağırlıkların kademeli olarak ayarlandığını söyler.",
+              "c": "Yanlış. Roller tersine çevrilmiş. Yanlılık değeri eğitimden önce her nörona atanan, önceden belirlenmiş sabit bir değerdir; ağ öğrendikçe değişen ise bağlantıların ağırlıklarıdır.",
+              "d": "Yanlış. Bu, aktivasyon değerlerinin aralığını eğitimin bitiş koşulu sanır. -1 ile +1 arasındaki değerler tek bir nöronun ne kadar 'ilgili' olduğunu gösterir ve genellikle sıfır etrafında toplanır. Eğitim, ağın ürettiği çıktılar yeterince iyi kabul edildiğinde sona erer.",
+              "e": "Yanlış. Denetimli öğrenmede çıktı, etiketli veriden gelen bilinen doğru sonuçla karşılaştırılır. Müfredattaki perseptron egzersizinde de ağırlıklar dönemler boyunca, çıktı ile doğru sonuç arasındaki fark sıfıra inene kadar değiştirilir; karşılaştırma ağın önceki çıktısıyla yapılmaz."
+            }
+          },
+          "hints": [
+            "Ağın çıktısının neyle karşılaştırıldığını, eğitimde hangi değerin değiştiğini ve eğitimin ne zaman bittiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A team trains a deep neural network with labelled data (supervised learning). WHICH TWO of the following statements about this training are correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The difference between the output and the known correct result is fed back to modify the connection weights."
+            },
+            {
+              "id": "b",
+              "text": "As more training data passes through the network, the weights are gradually adjusted while it learns."
+            },
+            {
+              "id": "c",
+              "text": "Training adjusts each neuron's bias, while the connection weights stay preset constants."
+            },
+            {
+              "id": "d",
+              "text": "Training ends once every neuron reaches an activation value of +1, showing it is 'very interested' in its input."
+            },
+            {
+              "id": "e",
+              "text": "Labels are not needed, because the network compares each output with the output it produced itself in the previous epoch."
+            }
+          ],
+          "rationale": {
+            "summary": "In training, each neuron is preset to a bias value and training data is passed through the network to generate an output. In supervised learning the data is labelled, so the output is compared with the known correct result, and the difference is fed back to modify the connection weights so as to minimise it. As more data passes through, the weights are gradually adjusted, and training ends when the outputs are considered good enough.",
+            "byOption": {
+              "a": "Correct. Per the syllabus, the difference between the actual output and the known correct result is fed back through the network to modify the weights on the connections between the neurons, in order to minimise this difference.",
+              "b": "Correct. The syllabus states that as more training data is fed through the network, the weights are gradually adjusted as the network learns.",
+              "c": "Incorrect. The roles are reversed. The bias is a preset constant value assigned to each neuron before training; it is the connection weights that change as the network learns.",
+              "d": "Incorrect. This mistakes the range of activation values for a stopping condition. Values between -1 and +1 show how 'interested' a single neuron is and are typically centred around zero. Training ends when the outputs the network produces are considered good enough.",
+              "e": "Incorrect. In supervised learning the output is compared with the known correct result taken from labelled data. In the syllabus's perceptron exercise, too, the weights are modified across epochs until the difference between the output and the correct result is zero; the comparison is not with the network's own earlier output."
+            }
+          },
+          "hints": [
+            "Think about what the network's output is compared with, which values change during training, and when training stops."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0154",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 6,
+      "section": "6.2",
+      "syllabusRef": "§6.2",
+      "objectives": [
+        "AI-6.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "neural-networks",
+        "coverage",
+        "white-box"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Emniyetle ilgili bir standart, bir ekibin ürünündeki imperatif kod için MC/DC'ye ulaşmasını zorunlu kılıyor. Ürünün yeni bileşeni bir derin sinir ağıdır. Komut kapsama yüzdesi, dal kapsamı ve MC/DC, bu ağın ne kadar iyi test edildiğini ölçmek için neden az değer sağlar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ağ her çalıştırıldığında genellikle aynı kod çalışır; bu yüzden testler arasındaki farkı göstermez."
+            },
+            {
+              "id": "b",
+              "text": "Sinir ağının hiç kaynak kodu yoktur; bu nedenle komut kapsama yüzdesi ve dal kapsamı onun üzerinde ölçülemez bile."
+            },
+            {
+              "id": "c",
+              "text": "Nöronların aktivasyon değerleri çalışan kod yollarını değiştirir; bu yüzden %100 komut kapsama yüzdesine hiçbir zaman ulaşılamaz."
+            },
+            {
+              "id": "d",
+              "text": "Sinir ağı yalnızca kara kutu olarak test edilir; ona hiçbir beyaz kutu kapsam ölçüsü uygulanamaz."
+            }
+          ],
+          "rationale": {
+            "summary": "Komut, dal ve MC/DC gibi beyaz kutu kapsam kriterleri imperatif kod için bazı emniyetle ilgili standartlarda zorunludur. Sinir ağına uygulandıklarında az değer sağlarlar, çünkü ağ her çalıştırıldığında genellikle aynı kod çalışır. Bu nedenle ağın kendi yapısını, daha belirgin olarak nöronlarını ölçen ve çoğu aktivasyon değerlerine dayanan kapsam ölçüleri önerilmiştir.",
+            "byOption": {
+              "a": "Doğru. Müfredatın gösterdiği neden budur: sinir ağı her çalıştırıldığında genellikle aynı kod çalıştığı için bu ölçüler az değer sağlar ve bunun yerine ağın yapısına, nöronlarına dayalı ölçüler önerilmiştir.",
+              "b": "Yanlış. Müfredatın gerekçesi kodun yokluğu değildir; tersine, ağ çalıştırıldığında çalışan bir kod vardır. Sorun, bu kodun her çalıştırmada genellikle aynı olması ve dolayısıyla kod kapsamının testler arasındaki farkı göstermemesidir.",
+              "c": "Yanlış. Bu, müfredattaki gerekçenin tersidir. Müfredata göre ağ her çalıştırıldığında genellikle aynı kod çalışır; girdiler arasındaki fark kod yollarında değil nöronlarda ortaya çıktığı için önerilen alternatifler nöronların aktivasyon değerlerine bakar.",
+              "d": "Yanlış. Önerilen alternatiflerin kendisi beyaz kutu ölçüleridir: kapsamı ağın yapısı, daha belirgin olarak içindeki nöronlar üzerinden ölçerler. DeepXplore araştırmacıları da eşik tabanlı yaklaşımlarını beyaz kutu yaklaşımı olarak bildirmiştir."
+            }
+          },
+          "hints": [
+            "Farklı test girdileri verildiğinde bir sinir ağında neyin değiştiğini, neyin aynı kaldığını düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A safety-related standard requires a team to achieve MC/DC for the imperative code in its product. The product's new component is a deep neural network. Why do statement, branch and MC/DC coverage give little value for measuring how well this network has been tested?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The same code tends to run each time the network is executed, so it does not show what differs between tests."
+            },
+            {
+              "id": "b",
+              "text": "A neural network has no source code at all, so statement and branch coverage cannot even be measured on it."
+            },
+            {
+              "id": "c",
+              "text": "The neurons' activation values switch the code paths that execute, so 100% statement coverage can never be reached."
+            },
+            {
+              "id": "d",
+              "text": "A neural network can only be tested as a black box, so no white-box coverage measure can be applied to it."
+            }
+          ],
+          "rationale": {
+            "summary": "White-box coverage criteria such as statement, branch and MC/DC are mandatory under some safety-related standards for imperative code. Applied to a neural network they give little value, because the same code tends to be run each time the network is executed. Coverage measures have therefore been proposed for the network's own structure, specifically its neurons, and most of them are based on activation values.",
+            "byOption": {
+              "a": "Correct. This is the reason the syllabus gives: the same code tends to be run each time the neural network is executed, so these measures provide little value, and measures based on the network's structure and its neurons have been proposed instead.",
+              "b": "Incorrect. The syllabus's reason is not that code is missing; on the contrary, code runs whenever the network is executed. The problem is that this code tends to be the same every time, so code coverage does not reveal what differs between tests.",
+              "c": "Incorrect. This inverts the syllabus's reasoning. The syllabus says the same code tends to be run each time the network is executed; what differs between inputs shows up in the neurons rather than in code paths, which is why the proposed alternatives look at the neurons' activation values.",
+              "d": "Incorrect. The proposed alternatives are themselves white-box measures: they measure coverage of the network's structure, specifically the neurons within it. The DeepXplore researchers also described their threshold-based approach as white-box."
+            }
+          },
+          "hints": [
+            "Think about what changes and what stays the same inside a neural network when it is given different test inputs."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0155",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 6,
+      "section": "6.2",
+      "syllabusRef": "§6.2",
+      "objectives": [
+        "AI-6.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "neural-networks",
+        "coverage",
+        "activation-value"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "İki test senaryosu boyunca bir derin sinir ağının bir nöronu -0,3 ve 0,5 aktivasyon değerlerini alıyor. Ekip, eşik kapsamı için eşik değeri olarak 0,75'i, değer değişimi kapsamı için seçilmiş fark olarak 0,5'i kullanıyor. Yalnızca bu nöron dikkate alındığında aşağıdaki ifadelerden hangisi doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nöron işaret değişimi kapsamını sağlar, ancak 0,75 eşik değeriyle eşik kapsamını sağlamaz."
+            },
+            {
+              "id": "b",
+              "text": "Nöron eşik kapsamını sağlar, çünkü iki değeri arasındaki 0,8'lik fark 0,75'i aşar."
+            },
+            {
+              "id": "c",
+              "text": "Nöron, nöron kapsamını sağlamaz, çünkü iki aktivasyon değerinden biri sıfırın altındadır."
+            },
+            {
+              "id": "d",
+              "text": "Nöron değer değişimi kapsamını sağlamaz, çünkü bu ölçü iki değerin de aynı işarette olmasını gerektirir."
+            }
+          ],
+          "rationale": {
+            "summary": "Nöron kapsamı sıfırdan büyük bir aktivasyon değeri, eşik kapsamı belirlenmiş eşikten büyük bir aktivasyon değeri, işaret değişimi kapsamı hem pozitif hem negatif değer, değer değişimi kapsamı ise farkı seçilen değeri aşan iki değer ister. Burada 0,5 > 0 olduğundan nöron kapsamı, -0,3 ve 0,5 olduğundan işaret değişimi kapsamı, 0,5 - (-0,3) = 0,8 > 0,5 olduğundan değer değişimi kapsamı sağlanır; hiçbir değer 0,75'i aşmadığından eşik kapsamı sağlanmaz.",
+            "byOption": {
+              "a": "Doğru. Nöron bir negatif (-0,3) ve bir pozitif (0,5) aktivasyon değeri aldığı için işaret değişimi kapsamını sağlar. En yüksek değeri 0,5 olduğu ve 0,75 eşik değerini aşmadığı için eşik kapsamını sağlamaz.",
+              "b": "Yanlış. Bu, eşik kapsamını değer değişimi kapsamıyla karıştırır. İki değer arasındaki farka değer değişimi kapsamı bakar; eşik kapsamı ise nöronun tek bir aktivasyon değerinin belirlenmiş eşikten büyük olmasını ister ve burada en yüksek değer olan 0,5, 0,75'in altındadır.",
+              "c": "Yanlış. Nöron kapsamı, nöronun sıfırdan büyük bir aktivasyon değerine ulaşmasını ister; 0,5 değeri bunu sağlar. Negatif bir değerin de görülmesi nöron kapsamını bozmaz; aksine işaret değişimi kapsamının gerektirdiği şeydir.",
+              "d": "Yanlış. Değer değişimi kapsamı işaretle ilgili bir koşul koymaz; aynı nöronun, aralarındaki fark seçilen değeri aşan iki aktivasyon değeri almasını ister. Burada fark 0,5 - (-0,3) = 0,8'dir ve 0,5'i aşar, dolayısıyla bu ölçü sağlanır."
+            }
+          },
+          "hints": [
+            "Her ölçünün tek bir değere mi, değerlerin işaretine mi, yoksa iki değer arasındaki farka mı baktığını ayırın; sonra her birini bu iki sayıyla sınayın."
+          ]
+        },
+        "en": {
+          "stem": "Across two test cases, one neuron of a deep neural network takes the activation values -0.3 and 0.5. The team uses a threshold of 0.75 for threshold coverage and a chosen difference of 0.5 for value-change coverage. Considering this neuron only, which statement is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The neuron satisfies sign-change coverage, but not threshold coverage at a threshold of 0.75."
+            },
+            {
+              "id": "b",
+              "text": "The neuron satisfies threshold coverage, because the gap of 0.8 between its two values exceeds 0.75."
+            },
+            {
+              "id": "c",
+              "text": "The neuron fails neuron coverage, because one of its two activation values is below zero."
+            },
+            {
+              "id": "d",
+              "text": "The neuron fails value-change coverage, because that measure requires both values to have the same sign."
+            }
+          ],
+          "rationale": {
+            "summary": "Neuron coverage needs an activation value greater than zero, threshold coverage one greater than the specified threshold, sign-change coverage both a positive and a negative value, and value-change coverage two values whose difference exceeds the chosen value. Here 0.5 > 0 satisfies neuron coverage, -0.3 and 0.5 satisfy sign-change coverage, and 0.5 - (-0.3) = 0.8 > 0.5 satisfies value-change coverage; neither value exceeds 0.75, so threshold coverage is not satisfied.",
+            "byOption": {
+              "a": "Correct. The neuron takes one negative (-0.3) and one positive (0.5) activation value, so it satisfies sign-change coverage. Its highest value, 0.5, does not exceed the threshold of 0.75, so it does not satisfy threshold coverage.",
+              "b": "Incorrect. This confuses threshold coverage with value-change coverage. It is value-change coverage that looks at the difference between two values; threshold coverage needs a single activation value greater than the specified threshold, and the highest value here, 0.5, is below 0.75.",
+              "c": "Incorrect. Neuron coverage needs the neuron to reach an activation value greater than zero, which the value 0.5 does. Seeing a negative value as well does not undo neuron coverage; it is exactly what sign-change coverage asks for.",
+              "d": "Incorrect. Value-change coverage sets no condition on sign; it needs the same neuron to take two activation values whose difference exceeds the chosen value. Here the difference is 0.5 - (-0.3) = 0.8, which exceeds 0.5, so the measure is satisfied."
+            }
+          },
+          "hints": [
+            "Separate the measures that look at a single value, at the sign of the values, and at the difference between two values; then test each one against the two numbers."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0156",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 6,
+      "section": "6.2",
+      "syllabusRef": "§6.2",
+      "objectives": [
+        "AI-6.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "neural-networks",
+        "coverage"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Sinir ağları için önerilen kapsam ölçüleriyle ilgili aşağıdaki ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tam nöron kapsamına ulaşmak çok kolaydır; bu yüzden ölçü en çok, sağlanamadığında bir uyarı sinyali olarak işe yarar."
+            },
+            {
+              "id": "b",
+              "text": "İşaret-işaret kapsamı bitişik katmanlardaki nöron çiftlerinin aktivasyon işaretlerine bakar; MC/DC'ye benzer bir kavramdır."
+            },
+            {
+              "id": "c",
+              "text": "MC/DC'nin karşılığı işaret değişimi kapsamıdır; her nöron, diğer tüm nöronlar işaretini korurken kendi işaretini değiştirmelidir."
+            },
+            {
+              "id": "d",
+              "text": "Tekrarlanmış araştırma sonuçları, nöron tabanlı ölçülerin komut ve karar kapsamından daha etkili olduğunu göstermiştir."
+            },
+            {
+              "id": "e",
+              "text": "DeepXplore araştırmacıları nöron kapsamı için her durumda aynı kalan, sıfır değerinde sabit bir eşik önermiştir."
+            }
+          ],
+          "rationale": {
+            "summary": "Araştırmacıların önerdiği ölçüler ayrışır: nöron kapsamına çok az test senaryosuyla neredeyse %100 ulaşılır ve en çok bir uyarı sinyali olarak işe yarar; eşik kapsamı DeepXplore'un duruma göre değişen eşik önerisinden gelir; işaret değişimi ve değer değişimi kapsamı tek tek nöronlara, işaret-işaret kapsamı ise bitişik katmanlardaki nöron çiftlerine bakar ve MC/DC'ye benzer. Alan yenidir ve ölçülerin etkinliğine dair nesnel kanıt azdır.",
+            "byOption": {
+              "a": "Doğru. Araştırmalar çeşitli derin sinir ağlarında çok az test senaryosuyla neredeyse %100 nöron kapsamı elde edildiğini göstermiştir; müfredat bu yüzden ölçünün en çok, sağlanamadığında bir uyarı sinyali olarak yararlı olabileceğini söyler.",
+              "b": "Doğru. İşaret-işaret kapsamı bitişik katmanlardaki nöron çiftlerini ve aktivasyon değerlerinin işaretini dikkate alır; müfredat bunu imperatif kod için MC/DC'ye benzer bir kavram olarak tanımlar.",
+              "c": "Yanlış. Bu, işaret değişimi kapsamını işaret-işaret kapsamıyla karıştırır. İşaret değişimi kapsamı her nörona tek başına bakar ve onun hem pozitif hem negatif değer almasını ister. Bir işaret değişiminin, diğerleri değişmeden tek bir nöronu çevirmesi koşulu ise bitişik katmanlardaki nöron çiftlerine bakan işaret-işaret kapsamına aittir; MC/DC'ye benzeyen odur.",
+              "d": "Yanlış. Sinir ağları için kapsam yeni bir araştırma alanıdır; makaleler ancak 2017'den beri yayımlanmaktadır ve önerilen ölçülerin etkili olduğunu gösteren, tekrarlanmış araştırma sonuçları gibi nesnel kanıt azdır. Komut ve karar kapsamının göreceli etkinliğine dair nesnel kanıt da azdır, dolayısıyla böyle bir karşılaştırma kanıtlanmış değildir.",
+              "e": "Yanlış. DeepXplore araştırmacıları nöron kapsamının duruma göre değişen bir eşiği aşan aktivasyon değerine göre ölçülmesini önermiş ve araştırmalarını 0,75 eşikle yürütmüştür. Sıfır eşikli biçim, bazı başka araştırmacıların 'nöron kapsamı' dediği ölçüdür; müfredat DeepXplore'un yaklaşımını bundan ayırmak için eşik kapsamı adını kullanır."
+            }
+          },
+          "hints": [
+            "Her ölçünün tek bir nörona mı yoksa nöron çiftlerine mi baktığını ve bu alandaki araştırmanın ne kadar yeni olduğunu düşünün."
+          ]
+        },
+        "en": {
+          "stem": "WHICH TWO of the following statements about the coverage measures proposed for neural networks are correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Full neuron coverage is very easy to achieve, so the measure is most useful as an alarm signal when it is not achieved."
+            },
+            {
+              "id": "b",
+              "text": "Sign-sign coverage looks at the activation signs of pairs of neurons in adjacent layers, a concept similar to MC/DC."
+            },
+            {
+              "id": "c",
+              "text": "Sign-change coverage is the analogue of MC/DC: each neuron must flip its sign while all other neurons keep their signs."
+            },
+            {
+              "id": "d",
+              "text": "Duplicated research results have shown neuron-based measures to be more effective than statement and decision coverage."
+            },
+            {
+              "id": "e",
+              "text": "The DeepXplore researchers recommended a fixed threshold of zero for neuron coverage, the same in every situation."
+            }
+          ],
+          "rationale": {
+            "summary": "The measures researchers have proposed differ: neuron coverage reaches almost 100% with very few test cases and is most useful as an alarm signal; threshold coverage comes from DeepXplore's suggestion of a threshold that changes with the situation; sign-change and value-change coverage look at individual neurons, while sign-sign coverage looks at pairs of neurons in adjacent layers and resembles MC/DC. The field is new, and there is little objective evidence that the measures are effective.",
+            "byOption": {
+              "a": "Correct. Research has shown almost 100% neuron coverage with very few test cases on a variety of deep neural networks, which is why the syllabus says the measure may be most useful as an alarm signal when it is not achieved.",
+              "b": "Correct. Sign-sign coverage considers pairs of neurons in adjacent layers and the sign taken by their activation values; the syllabus describes it as a concept similar to MC/DC for imperative source code.",
+              "c": "Incorrect. This confuses sign-change coverage with sign-sign coverage. Sign-change coverage looks at each neuron on its own and needs it to take both a positive and a negative value. The condition that one sign change flips a single neuron while the others stay unchanged belongs to sign-sign coverage, which looks at pairs of neurons in adjacent layers and is the one that resembles MC/DC.",
+              "d": "Incorrect. Coverage for neural networks is a new research area, with papers only since 2017, and there is little objective evidence, such as duplicated research results, that the proposed measures are effective. There is also little objective evidence of the relative effectiveness of statement and decision coverage, so no such comparison has been established.",
+              "e": "Incorrect. The DeepXplore researchers suggested measuring neuron coverage against a threshold that changes with the situation, and ran their research with a threshold of 0.75. The zero-threshold form is what some other researchers call 'neuron coverage'; the syllabus uses the name threshold coverage to tell DeepXplore's approach apart from it."
+            }
+          },
+          "hints": [
+            "Think about whether each measure looks at a single neuron or at pairs of neurons, and about how new the research in this area is."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

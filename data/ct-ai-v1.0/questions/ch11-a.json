@@ -1,0 +1,1873 @@
+{
+  "chunk": "ch11-a",
+  "chapter": 11,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0301",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.1",
+      "syllabusRef": "§11.1",
+      "objectives": [
+        "AI-11.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-technologies-for-testing",
+        "computational-search",
+        "multi-answer"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test ekibi kullandığı yapay zekâ desteğini, müfredatın Harman'a dayanarak tanımladığı üç geniş yapay zekâ teknolojisi alanına yerleştiriyor. Aşağıdaki görevlerden HANGİ İKİSİ hesaplamalı arama ve optimizasyon tekniklerinin örnekleridir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test edilen sistem için test senaryoları üretmek"
+            },
+            {
+              "id": "b",
+              "text": "Bileşenlerden hangilerinin en çok hata içermesinin muhtemel olduğunu tahmin etmek"
+            },
+            {
+              "id": "c",
+              "text": "Bir kapsam kriterini karşılayan en küçük test senaryosu kümesini belirlemek"
+            },
+            {
+              "id": "d",
+              "text": "Proje planlamasının parçası olarak test çalışmasının maliyetlerini tahmin etmek"
+            },
+            {
+              "id": "e",
+              "text": "Sistemin kullanıcılarının ondan gerçekte neye ihtiyaç duyduğunu anlamak"
+            }
+          ],
+          "rationale": {
+            "summary": "Harman'ın üç alanı bulanık mantık ve olasılıksal yöntemler; sınıflandırma, öğrenme ve tahmin; hesaplamalı arama ve optimizasyon teknikleridir. Müfredatın son alan için verdiği örnekler test senaryosu üretimi, bir kapsam kriterini sağlayan en az sayıda test senaryosunu belirlemek ve regresyon test senaryolarını optimize etmektir. Hata ve maliyet tahmini MÖ'nün somutlaştırdığı alana aittir; kullanıcı ihtiyaçlarını anlamak ise bugün yapay zekâ için elverişli değildir.",
+            "byOption": {
+              "a": "Doğru. Müfredat test senaryosu üretimini (Bölüm 11.3) hesaplamalı arama ve optimizasyonun örneği olarak verir: problem, büyük ve karmaşık olabilen bir arama uzayının örneğin arama algoritmalarıyla hesaplamalı olarak taranmasıyla çözülür.",
+              "b": "Yanlış. Hata tahmini, makine öğreniminin (MÖ) somutlaştırdığı sınıflandırma, öğrenme ve tahmin alanının bir kullanımıdır. Müfredat hata tahminini (Bölüm 11.5) arama ve optimizasyona değil bu alana yerleştirir.",
+              "c": "Doğru. Belirli bir kapsam kriterini sağlayan en az sayıda test senaryosunu belirlemek, müfredatın hesaplamalı aramayla çözülen optimizasyon problemlerine verdiği örneklerden biridir.",
+              "d": "Yanlış. Proje planlamasında maliyet tahmini, müfredatın hesaplamalı arama ve optimizasyon için değil, sınıflandırma, öğrenme ve tahmin alanı için andığı bir kullanım durumudur.",
+              "e": "Yanlış. Kullanıcı ihtiyaçlarını anlamak, müfredatın bugün yapay zekâ ile gerçekleştirmeye elverişli olmadığını söylediği etkinliklerden biridir. Müfredat, sınırlı görevler için kullanılabilen zayıf (dar) yapay zekâyı şu anda mevcut olmayan genel yapay zekâdan ayırır; bu etkinlik üç alanın hiçbirinin örneği değildir."
+            }
+          },
+          "hints": [
+            "Hangi görevlerin geçmiş veriden bir tahmin öğrenmek değil, büyük bir aday uzayında iyi bir çözüm aramak olduğunu düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A test team is mapping the AI support it uses to the three broad areas of AI technologies that the syllabus describes, following Harman. Which TWO of the following tasks are examples of computational search and optimization techniques?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Generating test cases for the system under test"
+            },
+            {
+              "id": "b",
+              "text": "Predicting which of the components are likely to contain the most defects"
+            },
+            {
+              "id": "c",
+              "text": "Identifying the smallest set of tests that meets a coverage criterion"
+            },
+            {
+              "id": "d",
+              "text": "Predicting the costs of the testing work as part of project planning"
+            },
+            {
+              "id": "e",
+              "text": "Understanding what the users of the system actually need from it"
+            }
+          ],
+          "rationale": {
+            "summary": "Harman's three areas are fuzzy logic and probabilistic methods; classification, learning and prediction; and computational search and optimization techniques. The syllabus's examples for the last area are generating test cases, identifying the smallest number of test cases that achieves a coverage criterion, and optimizing regression test cases. Defect and cost prediction belong to the ML-embodied area, and understanding user needs is currently impractical for AI.",
+            "byOption": {
+              "a": "Correct. The syllabus gives generating test cases (Section 11.3) as an example of computational search and optimization: the problem is solved by a computational search of a potentially large and complex search space, for example with search algorithms.",
+              "b": "Incorrect. Predicting defects is a use of classification, learning and prediction, the area embodied by ML. The syllabus places defect prediction (Section 11.5) there, not under search and optimization.",
+              "c": "Correct. Identifying the smallest number of test cases that achieves a given coverage criterion is one of the syllabus's own examples of an optimization problem solved by computational search.",
+              "d": "Incorrect. Predicting costs as part of project planning is a use case the syllabus names for classification, learning and prediction, not for computational search and optimization.",
+              "e": "Incorrect. Understanding user needs is one of the activities the syllabus calls currently impractical to implement with AI. The syllabus contrasts the weak (narrow) AI available for limited tasks with general AI, which is not currently available; this activity is not an example of any of the three areas."
+            }
+          },
+          "hints": [
+            "Ask which tasks amount to searching a large space of candidates for a good solution, rather than learning a prediction from past data."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0302",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.1",
+      "syllabusRef": "§11.1",
+      "objectives": [
+        "AI-11.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-technologies-for-testing",
+        "probabilistic-methods"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Self servis bir bilet makinesini test eden bir ekip, yolcuların makineyle büyük ölçüde rastgele biçimde etkileştiğini hesaba katarak tek tek fonksiyonların sahada arızalanma olasılığını kestirmek istiyor. Bunun için Bayes tekniklerini kullanmayı planlıyor. Bu kullanım, müfredattaki geniş yapay zekâ teknolojisi alanlarından hangisine aittir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bulanık mantık ve olasılıksal yöntemler"
+            },
+            {
+              "id": "b",
+              "text": "Sınıflandırma, öğrenme ve tahmin"
+            },
+            {
+              "id": "c",
+              "text": "Hesaplamalı arama ve optimizasyon"
+            },
+            {
+              "id": "d",
+              "text": "İnsan davranışını modelleyen genel yapay zekâ"
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat, Harman'a dayanarak yazılım mühendisliğinde kullanılan yapay zekâ teknolojilerini bulanık mantık ve olasılıksal yöntemler; sınıflandırma, öğrenme ve tahmin; hesaplamalı arama ve optimizasyon olarak gruplar. Bileşenlerin ya da fonksiyonların arızalanma olasılığını, insan etkileşiminin rastgele doğası da dahil olmak üzere Bayes teknikleriyle kestirmek, olasılıksal alanın örneğidir.",
+            "byOption": {
+              "a": "Doğru. Arızalanma olasılığı, kendisi olasılıksal olan bir gerçek dünya problemidir. Müfredatın bu alan için verdiği örnek tam da budur: bileşenlerin ya da fonksiyonların arızalanma olasılığını kestiren veya insanların sistemle etkileşiminin rastgele olabilen doğasını yansıtan Bayes teknikleri.",
+              "b": "Yanlış. Bu, MÖ'nün somutlaştırdığı alandır; hata yönetimi, hata tahmini ve kullanıcı arayüzü testi gibi görevlerde kullanılır. Fonksiyonların arızalanma olasılığını Bayes teknikleriyle kestirmek ise müfredatın olasılıksal alan için verdiği örnektir.",
+              "c": "Yanlış. Bu alan, test senaryosu üretimi ya da regresyon testlerinin optimizasyonunda olduğu gibi, büyük ve karmaşık olabilen arama uzaylarını tarayarak optimizasyon problemlerini çözer. Burada aranan bir şey yoktur; bir arıza olasılığı kestirilmektedir.",
+              "d": "Yanlış. Genel yapay zekâ üç alandan biri değildir ve müfredat onun şu anda mevcut olmadığını söyler. Arıza olasılığını Bayes teknikleriyle kestirmek, bugünün zayıf (dar) yapay zekâsının yapabildiği türden sınırlı bir görevdir."
+            }
+          },
+          "hints": [
+            "Problemin doğasına bakın: örneklerden kategori öğrenmek mi, bir optimum aramak mı, yoksa gerçek dünyanın parçası olan belirsizliği ele almak mı?"
+          ]
+        },
+        "en": {
+          "stem": "A team testing a self-service ticket machine wants to estimate how likely individual functions are to fail in the field, taking into account that passengers interact with the machine in a largely random way. It plans to use Bayesian techniques. To which of the syllabus's broad areas of AI technologies does this use belong?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Fuzzy logic and probabilistic methods"
+            },
+            {
+              "id": "b",
+              "text": "Classification, learning and prediction"
+            },
+            {
+              "id": "c",
+              "text": "Computational search and optimization"
+            },
+            {
+              "id": "d",
+              "text": "General AI that models human behavior"
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus, following Harman, groups AI technologies used in software engineering into fuzzy logic and probabilistic methods; classification, learning and prediction; and computational search and optimization. Using Bayesian techniques to estimate how likely components or functions are to fail, including the random nature of human interaction, is its example of the probabilistic area.",
+            "byOption": {
+              "a": "Correct. Failure likelihood is a real-world problem that is itself probabilistic. The syllabus's example for this area is exactly this use: Bayesian techniques that estimate the likelihood of components or functions failing, or reflect the potentially random nature of human interaction with the system.",
+              "b": "Incorrect. This is the area embodied by ML, used for tasks such as defect management, defect prediction and user interface testing. Estimating how likely functions are to fail by Bayesian techniques is the syllabus's example of the probabilistic area instead.",
+              "c": "Incorrect. This area solves optimization problems by searching potentially large and complex search spaces, as in generating test cases or optimizing regression tests. Here nothing is being searched for; a probability of failure is being estimated.",
+              "d": "Incorrect. General AI is not one of the three areas, and the syllabus says it is currently not available. Estimating failure likelihood with Bayesian techniques is a limited task of the kind that today's weak (narrow) AI can perform."
+            }
+          },
+          "hints": [
+            "Look at the nature of the problem: learning categories from examples, searching for an optimum, or handling uncertainty that is part of the real world."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0303",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.1",
+      "syllabusRef": "§11.1",
+      "objectives": [
+        "AI-11.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-technologies-for-testing",
+        "categorization"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test ekibi yapay zekâ tabanlı araçlarını Harman'ın üç yapay zekâ teknolojisi alanı altında grupluyor. Bazı araçlar makul biçimde birden fazla alana yerleştirilebiliyor ve bir ekip arkadaşı aynı araçlar için farklı bir gruplama öneriyor. Aşağıdaki ifadelerden hangisi müfredatın bu duruma bakışını EN İYİ yansıtır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Beklenen bir durumdur: test görevleri ile teknolojiler ciddi biçimde örtüşür ve bu, geçerli gruplamalardan yalnızca biridir."
+            },
+            {
+              "id": "b",
+              "text": "Her test görevi tam olarak bir alana ait olduğundan her araç, ana algoritmasına uyan tek bir alana taşınmalıdır."
+            },
+            {
+              "id": "c",
+              "text": "Birden fazla alana yayılan bir araç, bu teknolojileri birleştirebilen tek yapay zekâ türü olan genel yapay zekâyı kullanıyor olmalıdır."
+            },
+            {
+              "id": "d",
+              "text": "Müfredat Harman'ın üç alanını tek geçerli sınıflandırma olarak gördüğünden ekip arkadaşının gruplaması reddedilmelidir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat Harman'ın üç alanını saydıktan sonra onları sınırlar: test görevleri ile yapay zekâ teknolojileri ciddi biçimde örtüştüğü için sınıflandırma zorunlu olarak geniştir ve eşit derecede geçerli olabilecek başkalarının yanında yalnızca bir sınıflandırmadır. Bu nedenle birden fazla alana uyan bir araç ya da farklı bir gruplama çelişki oluşturmaz.",
+            "byOption": {
+              "a": "Doğru. Müfredat bu sınıflandırmanın zorunlu olarak geniş olduğunu, çünkü yapay zekânın üstlenebildiği test görevleri ile farklı yapay zekâ teknolojileri arasında ciddi bir örtüşme bulunduğunu söyler. Ayrıca bunun yalnızca bir sınıflandırma olduğunu, eşit derecede geçerli başkalarının da oluşturulabileceğini belirtir.",
+              "b": "Yanlış. Bu, üç alanı birbirini dışlayan kategoriler gibi ele alır. Müfredat tersini söyler: sınıflandırma, test görevleri ile yapay zekâ teknolojileri örtüştüğü için bilerek geniş tutulmuştur.",
+              "c": "Yanlış. Müfredata göre genel yapay zekâ şu anda mevcut değildir; testte kullanılan yapay zekâ, sınırlı görevlerde kullanılabilen zayıf (dar) yapay zekâdır. Örtüşme, sınıflandırmanın bir özelliğidir; aracın genel yapay zekâ kullandığının işareti değildir.",
+              "d": "Yanlış. Müfredat Harman'ın sınıflandırmasının yalnızca bir sınıflandırma olduğunu ve eşit derecede geçerli başkalarının oluşturulabileceğini açıkça söyler; bu yüzden farklı bir gruplama kendi başına yanlış değildir."
+            }
+          },
+          "hints": [
+            "Müfredatın üç alanı saydıktan hemen sonra bu sınıflandırmayı nasıl nitelediğini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A test team groups its AI-based tools under Harman's three areas of AI technologies. Several tools could reasonably be placed under more than one area, and a colleague proposes a different grouping of the same tools. Which statement BEST reflects the syllabus's view of this situation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "This is expected: testing tasks and AI technologies overlap considerably, and this grouping is only one of several valid ones."
+            },
+            {
+              "id": "b",
+              "text": "Each tool must be moved to the single area that matches its main algorithm, because every testing task belongs to exactly one area."
+            },
+            {
+              "id": "c",
+              "text": "A tool that spans several areas must be using general AI, the only kind of AI that is able to combine these technologies."
+            },
+            {
+              "id": "d",
+              "text": "The colleague's grouping should be rejected, because the syllabus treats Harman's three areas as the only valid categorization."
+            }
+          ],
+          "rationale": {
+            "summary": "After listing Harman's three areas, the syllabus qualifies them: the categorization is necessarily broad because testing tasks and AI technologies overlap considerably, and it is just one categorization among others that may be equally valid. A tool fitting more than one area, or an alternative grouping, is therefore no contradiction.",
+            "byOption": {
+              "a": "Correct. The syllabus calls the categorization necessarily broad because there is considerable overlap between the testing tasks that AI can implement and the different AI technologies. It also says this is just one categorization, and that others could be created that may be equally valid.",
+              "b": "Incorrect. This treats the three areas as exclusive categories. The syllabus says the opposite: the categorization is kept broad precisely because testing tasks and AI technologies overlap.",
+              "c": "Incorrect. The syllabus says general AI is currently not available; the AI used for testing is weak (narrow) AI, usable for limited tasks. Overlap is a property of the categorization, not a sign that a tool uses general AI.",
+              "d": "Incorrect. The syllabus explicitly says Harman's categorization is just one categorization and that others could be created that may be equally valid, so a different grouping is not wrong in itself."
+            }
+          },
+          "hints": [
+            "Recall how the syllabus itself qualifies the three-area categorization right after listing the areas."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0304",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.2",
+      "syllabusRef": "§11.2",
+      "objectives": [
+        "AI-11.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "defect-analysis",
+        "nlp",
+        "defect-categorization"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ürün ekibi haftada birkaç yüz hata raporu alıyor ve bunları kategorilere ayırmak için yapay zekâ desteği getiriyor. Bu destekte doğal dil işlemenin (NLP) rolü nedir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Metinden etkilenen fonksiyonellik gibi konuları çıkarır; bunlar diğer meta verilerle birlikte k-en yakın komşu gibi algoritmalara verilir."
+            },
+            {
+              "id": "b",
+              "text": "Nihai kategoriyi kendisi belirler ve mükerrer raporları da tek başına kapatır; metin okunduktan sonra başka hiçbir algoritma devreye girmez."
+            },
+            {
+              "id": "c",
+              "text": "Her hata raporunu, raporlanan arızayı düzelten geliştirici için yeniden üreten çalıştırılabilir bir test senaryosuna dönüştürür."
+            },
+            {
+              "id": "d",
+              "text": "Sürüm ve bileşen gibi rapor meta verilerini tümüyle atar; böylece kategoriler yalnızca raporun serbest metninden türetilmiş olur."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ ile kategorilendirme iki adımda işler. Doğal dil işleme hata raporlarının metnini analiz eder ve etkilenen fonksiyonellik alanı gibi konuları çıkarır; bu konular diğer meta verilerle birlikte k-en yakın komşu veya destek vektör makinesi gibi algoritmalara verilir ve bu algoritmalar uygun hata kategorilerini belirleyip benzer ya da mükerrer hataları öne çıkarır.",
+            "byOption": {
+              "a": "Doğru. Müfredatta doğal dil işleme, hata raporlarının metnini analiz edip etkilenen fonksiyonellik alanı gibi konuları çıkarır. Bu konular diğer meta verilerle birlikte k-en yakın komşu veya destek vektör makinesi gibi algoritmalara verilir; uygun kategorileri belirleyen ve benzer ya da mükerrer hataları öne çıkaran bu algoritmalardır.",
+              "b": "Yanlış. Bu, sonraki algoritmaların işini doğal dil işlemeye yükler. Müfredatta kategorileri belirleyen ve benzer ya da mükerrer hataları öne çıkaran, k-en yakın komşu veya destek vektör makinesi gibi algoritmalardır (müfredat bunlara kümeleme algoritmaları der); bunlar mükerrer kayıtları kapatmaz, öne çıkarır.",
+              "c": "Yanlış. Bu, hata analizini değil test üretimini anlatır. Müfredat yapay zekâ ile test üretiminin dayanağı olarak kaynak kodu, kullanıcı arayüzünü ve makine tarafından okunabilir bir test modelini sayar; hata triyajında doğal dil işleme rapor metninden konu çıkarmak için kullanılır.",
+              "d": "Yanlış. Müfredatta çıkarılan konular diğer meta verilerin yerine değil, onlarla birlikte verilir. Kategorileri ve mükerrer kayıtları belirleyen algoritmaların girdisi ikisinin birleşimidir."
+            }
+          },
+          "hints": [
+            "İki adımı ayırın: raporun serbest metnini okumak ve raporun hangi kategoriye ya da hangi mükerrer kayda ait olduğuna karar vermek."
+          ]
+        },
+        "en": {
+          "stem": "A product team receives several hundred defect reports a week and introduces AI support for categorizing them. In this support, what role does natural language processing (NLP) play?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It extracts topics such as the affected functionality from the text, which go with other metadata to algorithms like k-nearest neighbors."
+            },
+            {
+              "id": "b",
+              "text": "It decides the final category and closes duplicate reports entirely by itself, so that no other algorithm is involved once the text has been read."
+            },
+            {
+              "id": "c",
+              "text": "It turns each defect report into an executable test case that reproduces the reported failure for the developer who is fixing it."
+            },
+            {
+              "id": "d",
+              "text": "It discards the report metadata, such as version and component, so that categories are derived from the free text of the report alone."
+            }
+          ],
+          "rationale": {
+            "summary": "AI-based categorization works in two steps. NLP analyzes the text of the defect reports and extracts topics such as the area of affected functionality; these topics, together with other metadata, are given to algorithms such as k-nearest neighbors or support vector machines, which identify suitable defect categories and highlight similar or duplicate defects.",
+            "byOption": {
+              "a": "Correct. In the syllabus, NLP analyzes the text of defect reports and extracts topics such as the area of affected functionality. These are provided with other metadata to algorithms such as k-nearest neighbors or support vector machines, which identify suitable categories and highlight similar or duplicate defects.",
+              "b": "Incorrect. This credits NLP with the work of the downstream algorithms. In the syllabus, algorithms such as k-nearest neighbors or support vector machines (which it calls clustering algorithms) identify the categories and highlight similar or duplicate defects; they highlight duplicates rather than close them.",
+              "c": "Incorrect. This describes test generation, not defect analysis. The syllabus names the source code, the user interface and a machine-readable test model as bases for AI-based test generation; in defect triage, NLP is used to extract topics from report text.",
+              "d": "Incorrect. The syllabus has the extracted topics provided alongside other metadata, not instead of it. Both together are the input to the algorithms that identify categories and duplicates."
+            }
+          },
+          "hints": [
+            "Separate two steps: reading the free text of a report, and deciding which category or duplicate the report belongs to."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0305",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.2",
+      "syllabusRef": "§11.2",
+      "objectives": [
+        "AI-11.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "defect-analysis",
+        "defect-assignment"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Büyük bir projede hata triyajından sorumlu kişi, her yeni hatayı hangi geliştiricinin alacağına karar vermek için her hafta saatler harcıyor. Müfredat, hata analizinin bu kısmı için hangi yapay zekâ desteğini anlatır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bir MÖ modeli, hatanın içeriğine ve geçmişteki geliştirici atamalarına dayanarak hatayı düzeltmeye en uygun geliştiricileri önerir."
+            },
+            {
+              "id": "b",
+              "text": "Bir MÖ modeli, hatanın içeriğine bakmadan yalnızca geliştiricilerin mevcut iş yüküne ve kıdemine göre geliştirici önerir."
+            },
+            {
+              "id": "c",
+              "text": "Yapay zekâ tabanlı bir araç, yeni raporları kategorilere ayırır ve önceki raporlardan onların mükerrer kaydı olması muhtemel olanları öne çıkarır."
+            },
+            {
+              "id": "d",
+              "text": "Yapay zekâ tabanlı bir araç hatayı kendisi onarır; böylece rutin hatalar için hiçbir geliştirici seçilmesi gerekmez."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat hata triyajı için üç yapay zekâ desteği sayar: kategorilendirme, kritiklik ve atama. Atamada MÖ modelleri, hatanın içeriğine ve geçmişteki geliştirici atamalarına dayanarak belirli hataları düzeltmeye en uygun geliştiricileri önerir.",
+            "byOption": {
+              "a": "Doğru. Müfredattaki atama desteği budur: MÖ modelleri, hatanın içeriğine ve geçmişteki geliştirici atamalarına dayanarak belirli hataları düzeltmeye en uygun geliştiricileri önerir.",
+              "b": "Yanlış. Müfredat öneriyi hatanın içeriğine ve geçmişteki geliştirici atamalarına dayandırır. Hatanın neyle ilgili olduğunu hesaba katmayan bir öneri, onu düzeltmeye kimin uygun olduğunu söyleyemez.",
+              "c": "Yanlış. Bu, kategorilendirme desteğidir. Raporları gruplamaya ve mükerrer kayıtları fark etmeye yardım eder, ama hatayı kimin düzeltmesi gerektiğini önermez; bu ayrı bir destek olan atamadır.",
+              "d": "Yanlış. Müfredattaki hata analizi desteklerinin hiçbiri hatayı düzeltmez. Yapay zekâ triyajı kategori, kritik olabilecek hata ve uygun geliştirici önererek destekler; düzeltme geliştiricinin işi olarak kalır."
+            }
+          },
+          "hints": [
+            "Benzer hataları geçmişte kimin başarıyla ele aldığını hangi verinin gösterebileceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "In a large project, the defect triage lead spends hours every week deciding which developer should take each new defect. Which AI support does the syllabus describe for this part of defect analysis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "An ML model suggests the developers best suited to fix the defect, based on its content and on previous developer assignments."
+            },
+            {
+              "id": "b",
+              "text": "An ML model suggests developers based only on their current workload and seniority, without looking at the content of the defect."
+            },
+            {
+              "id": "c",
+              "text": "An AI-based tool sorts the new reports into categories and highlights the earlier reports that are likely duplicates of them."
+            },
+            {
+              "id": "d",
+              "text": "An AI-based tool repairs the defect by itself, so that no developer needs to be chosen at all for the routine defects."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus names three AI supports for defect triage: categorization, criticality and assignment. For assignment, ML models suggest which developers are best suited to fix particular defects, based on the defect content and on previous developer assignments.",
+            "byOption": {
+              "a": "Correct. This is the assignment support in the syllabus: ML models suggest which developers are best suited to fix particular defects, based on the defect content and previous developer assignments.",
+              "b": "Incorrect. The syllabus bases the suggestion on the defect content and on previous developer assignments. A suggestion that ignores what the defect is about cannot tell who is suited to fix it.",
+              "c": "Incorrect. This is the categorization support. It helps to group reports and spot duplicates, but it does not propose who should fix a defect; that is the separate assignment support.",
+              "d": "Incorrect. None of the syllabus's defect analysis supports fixes defects. AI supports triage by suggesting categories, likely critical defects and suitable developers; fixing remains developer work."
+            }
+          },
+          "hints": [
+            "Think about what data would show who has successfully handled similar defects before."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0306",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.2",
+      "syllabusRef": "§11.2",
+      "objectives": [
+        "AI-11.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "defect-analysis",
+        "defect-criticality"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir triyaj ekibi yeni gelen hata raporlarının hepsini aynı anda ele alamıyor. Yöneticisi, raporlanan tüm hataların büyük bir kısmını oluşturan türden arızalara yol açma olasılığı en yüksek olan hatalarla önce ilgilenmek istiyor. Bu hedefe EN İYİ uyan yapay zekâ desteği hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "En kritik hataların özniteliklerine göre eğitilmiş ve her yeni hataya uygulanan bir MÖ modeli"
+            },
+            {
+              "id": "b",
+              "text": "Yeni raporları, hiçbir model kullanmadan her raporlayanın girdiği önem derecesi değerine göre sıralamak"
+            },
+            {
+              "id": "c",
+              "text": "Yeni raporları kategorilere ayıran ve olası mükerrer hataları öne çıkaran yapay zekâ tabanlı bir araç"
+            },
+            {
+              "id": "d",
+              "text": "Hangi bileşenlerin en çok hata içerdiğini kod metrikleriyle kestiren bir hata tahmini modeli"
+            }
+          ],
+          "rationale": {
+            "summary": "Kritiklik, hata triyajı için sayılan üç yapay zekâ desteğinden biridir. En kritik hataların özniteliklerine göre eğitilmiş MÖ modelleri, raporlanan hataların büyük bir yüzdesini oluşturan sistem arızalarına yol açma olasılığı en yüksek yeni hataları belirleyebilir; bu da ekibin işini sıralamasını sağlar.",
+            "byOption": {
+              "a": "Doğru. Müfredattaki kritiklik desteği budur: en kritik hataların özniteliklerine göre eğitilmiş MÖ modelleri, raporlanan hataların büyük bir yüzdesini oluşturan sistem arızalarına yol açma olasılığı en yüksek hataları belirler.",
+              "b": "Yanlış. Bu, raporlayanın doldurduğu bir alana göre elle yapılan bir sıralamadır ve içinde yapay zekâ yoktur. Müfredattaki kritiklik desteği, en kritik hataların özniteliklerine göre eğitilmiş bir MÖ modeli kullanır.",
+              "c": "Yanlış. Bu, kategorilendirme desteğidir. Kategorileri ve mükerrer kayıtları bulmak işi azaltır, ama hangi hatanın raporların büyük kısmını oluşturan arızalara yol açabileceğini değerlendirmez.",
+              "d": "Yanlış. Hata tahmini (Bölüm 11.5), hataların nerede bulunmasının muhtemel olduğunu kestirir ve sonuçları testi önceliklendirmek için kullanılır. Zaten raporlanmış hataları sıralamaz."
+            }
+          },
+          "hints": [
+            "Hedef, zaten raporlanmış hataları olası etkilerine göre sıralamaktır; hangi desteğin kritik çıkmış hatalardan öğrendiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A triage team cannot handle every new defect report at once. Its manager wants to deal first with the defects that are most likely to cause the kinds of failures that make up a large share of all reported defects. Which AI support BEST fits this goal?",
+          "options": [
+            {
+              "id": "a",
+              "text": "An ML model trained on the features of the most critical defects, applied to each new defect"
+            },
+            {
+              "id": "b",
+              "text": "Sorting the new reports by the severity value that each reporter entered, without any model"
+            },
+            {
+              "id": "c",
+              "text": "An AI-based tool that groups the new reports into categories and highlights likely duplicates"
+            },
+            {
+              "id": "d",
+              "text": "A defect prediction model that uses code metrics to estimate which components hold the most defects"
+            }
+          ],
+          "rationale": {
+            "summary": "Criticality is one of the three AI supports for defect triage. ML models trained on the features of the most critical defects can identify the new defects most likely to cause the system failures that account for a large percentage of reported defects, which lets the team order its work.",
+            "byOption": {
+              "a": "Correct. This is the criticality support in the syllabus: ML models trained on the features of the most critical defects identify the defects most likely to cause those system failures that account for a large percentage of reported defects.",
+              "b": "Incorrect. This is a manual ordering by a field filled in by the reporter, and no AI is involved. The syllabus's criticality support uses an ML model trained on the features of the most critical defects.",
+              "c": "Incorrect. This is the categorization support. Finding categories and duplicates reduces the work, but it does not judge which defect is likely to cause the failures that make up a large share of reports.",
+              "d": "Incorrect. Defect prediction (Section 11.5) estimates where defects are likely to be present, and its results are used to prioritize testing. It does not rank defect reports that have already been raised."
+            }
+          },
+          "hints": [
+            "The goal is to rank already-reported defects by likely impact; ask which support learns from defects that turned out to be critical."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0307",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.3",
+      "syllabusRef": "§11.3",
+      "objectives": [
+        "AI-11.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-case-generation",
+        "test-oracle-problem",
+        "back-to-back-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, yeni bir fiyatlandırma servisinin kaynak kodundan binlerce test üretmek için yapay zekâ tabanlı bir araç kullanıyor. Gerekli davranışı tanımlayan bir test modeli yok. Yeni servisin yerini aldığı eski fiyatlandırma sistemi hâlâ çalışıyor ve aynı hesaplamaları yapıyor. Üretilen testlere sonuçlarını değerlendirecek bir dayanak kazandırmanın EN İYİ yolu hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Testleri, çıktıları yeni servisinkilerle karşılaştırılan eski sistemi sözde test doğrulayıcı yaparak sırt sırta koşturmak"
+            },
+            {
+              "id": "b",
+              "text": "Yeni servisin ilk koşuda ürettiği çıktıları, aynı testlerin bundan sonraki tüm koşuları için beklenen sonuç olarak kabul etmek"
+            },
+            {
+              "id": "c",
+              "text": "Yeni servisin her yolu en az bir kez çalıştırılsın diye üretimin kod kapsamı hedefini yükseltmek"
+            },
+            {
+              "id": "d",
+              "text": "Aracın düşük seviyeli davranışı gözlemlemesi için testleri bunun yerine yeni servisin günlük dosyalarından üretmek"
+            }
+          ],
+          "rationale": {
+            "summary": "Gerekli davranışları tanımlayan bir test modeli dayanak olarak kullanılmadıkça, yapay zekâ ile test üretimi genellikle test doğrulayıcı probleminden muzdariptir: araç üretilen test verisi için beklenen sonuçları bilmez. Bir çözüm, uygun bir mevcut sistemi sözde test doğrulayıcı olarak kullanan sırt sırta testtir; bir diğeri, testleri beklenen sonuç olarak çökme olmaması ve uygulamanın yanıt vermez duruma düşmemesi gibi basit arıza göstergeleriyle koşturmaktır.",
+            "byOption": {
+              "a": "Doğru. Test modeli olmadığında üretilen testler test doğrulayıcı probleminden muzdariptir: araç beklenen sonuçları bilmez. Müfredat, sözde test doğrulayıcı olarak kullanılabilecek uygun bir sistem varsa sırt sırta testi bir çözüm olarak sayar; aynı hesaplamaları yapan eski sistem böyle bir sistemdir.",
+              "b": "Yanlış. Bu, test nesnesini kendi test doğrulayıcısı olarak kullanır. İlk koşudaki yanlış bir fiyat beklenen sonuç hâline gelir; böylece testler davranıştaki sonraki değişiklikleri gösterebilir, ama fiyatlandırmanın baştan doğru olup olmadığını gösteremez.",
+              "c": "Yanlış. Kapsam, testlerin kodun ne kadarını çalıştırdığını ölçer; her sonucun ne olması gerektiği hakkında bir şey söylemez. Kapsamı en üst düzeye çıkarmak yapay zekâ ile üretimin bir faydasıdır, eksik beklenen sonuçların çaresi değildir.",
+              "d": "Yanlış. Düşük seviyeli davranışı enstrümantasyon ya da günlük dosyaları aracılığıyla gözlemlemek, test üretimi için bir başka dayanaktır. Servisin ne yaptığını gösterir, ne yapması gerektiğini değil; beklenen sonuçlar yine eksik kalır."
+            }
+          },
+          "hints": [
+            "Gerekli davranışın bir modeli yoksa, doğru çıktının ne olduğunu yeni servisten bağımsız bir şeyin söylemesi gerekir."
+          ]
+        },
+        "en": {
+          "stem": "A team uses an AI-based tool to generate thousands of tests from the source code of a new pricing service. No test model of the required behavior exists. The legacy pricing system that the new service replaces is still running and performs the same calculations. What is the BEST way to give the generated tests a basis for judging their results?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Run the tests back-to-back, with the legacy system as a pseudo-oracle whose outputs are compared with those of the new service"
+            },
+            {
+              "id": "b",
+              "text": "Take the outputs that the new service produces on its very first run as the expected results for all of the later runs of the tests"
+            },
+            {
+              "id": "c",
+              "text": "Raise the code coverage target of the generation so that every path of the new service is exercised at least once"
+            },
+            {
+              "id": "d",
+              "text": "Generate the tests from the log files of the new service instead, so that the tool observes its low-level behavior"
+            }
+          ],
+          "rationale": {
+            "summary": "Unless a test model that defines the required behaviors is used as the basis, AI-based test generation generally suffers from the test oracle problem: the tool does not know the expected results for the generated test data. One solution is back-to-back testing, using a suitable available system as a pseudo-oracle; another is to run the tests with simple failure indicators, such as no crash and no unresponsive application, as the expected result.",
+            "byOption": {
+              "a": "Correct. Without a test model, the generated tests suffer from the test oracle problem: the tool does not know the expected results. The syllabus names back-to-back testing as one solution when a suitable system is available as a pseudo-oracle, and the legacy system performing the same calculations is such a system.",
+              "b": "Incorrect. This uses the test object as its own oracle. Any wrong price from the first run becomes the expected result, so the tests can show later changes in behavior but not whether the pricing was correct in the first place.",
+              "c": "Incorrect. Coverage measures how much of the code the tests exercise; it says nothing about what each result should be. Maximizing coverage is a benefit of AI-based generation, not a remedy for the missing expected results.",
+              "d": "Incorrect. Observing low-level behavior through instrumentation or log files is one more basis for generating tests. It shows what the service does, not what it should do, so the expected results are still missing."
+            }
+          },
+          "hints": [
+            "Without a model of the required behavior, something independent of the new service has to say what the right output is."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0308",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.3",
+      "syllabusRef": "§11.3",
+      "objectives": [
+        "AI-11.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-case-generation",
+        "fuzz-testing",
+        "debugging"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Araştırmalar yapay zekâ tabanlı test üretim araçlarını benzer, yapay zekâ kullanmayan fuzz testi araçlarıyla karşılaştırmıştır. Bir test uzmanı, bir arızaya yol açmak için gereken ortalama adım sayısındaki düşüşün neden önemli olduğunu ekibine açıklıyor. Hangi açıklama doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Arızalara yaklaşık 15.000 yerine yaklaşık 100 adımda ulaşılır; bu da onların hata ayıklamasını çok kolaylaştırır."
+            },
+            {
+              "id": "b",
+              "text": "Kısa adım dizileri, yapay zekâ tabanlı araçların fuzz testi araçlarından çok daha yüksek bir kapsam düzeyi elde etmesini sağlar."
+            },
+            {
+              "id": "c",
+              "text": "Kısa adım dizileri test doğrulayıcı problemini ortadan kaldırır, çünkü her arıza artık elle kontrol edilebilir."
+            },
+            {
+              "id": "d",
+              "text": "Kısa adım dizileri, yapay zekâ tabanlı araçların fuzz araçlarından daha az hata bulduğunu, yalnızca daha hızlı bulduğunu gösterir."
+            }
+          ],
+          "rationale": {
+            "summary": "Benzer, yapay zekâ kullanmayan fuzz testi araçlarıyla karşılaştırıldığında yapay zekâ tabanlı test üretim araçları eşdeğer kapsam düzeyine ulaşmış, daha fazla hata bulmuş ve bir arızaya yol açmak için gereken ortalama adım dizisini yaklaşık 15.000'den yaklaşık 100'e indirmiştir. Kısa dizi önemlidir, çünkü hata ayıklamayı çok kolaylaştırır.",
+            "byOption": {
+              "a": "Doğru. Araştırma, bir arızaya yol açmak için gereken ortalama adım dizisinin yaklaşık 15.000'den yaklaşık 100'e indiğini bildirir ve müfredat bunun sonucunu çıkarır: hata ayıklama çok daha kolay hâle gelir.",
+              "b": "Yanlış. Araştırma, yapay zekâ tabanlı araçların fuzz testi araçlarıyla eşdeğer kapsam düzeyine ulaştığını bulmuştur, çok daha yükseğine değil. Kısa dizilerin faydası kapsamda değil, hata ayıklamadadır.",
+              "c": "Yanlış. Test doğrulayıcı problemi, gerekli davranışı tanımlayan bir test modeli olmadığında aracın beklenen sonuçları bilmemesinden kaynaklanır. Kısa diziler beklenen sonuç sağlamaz; müfredatın önerdiği çareler sırt sırta test ya da basit arıza göstergeleridir.",
+              "d": "Yanlış. Araştırma, yapay zekâ tabanlı araçların fuzz testi araçlarından daha az değil daha fazla hata bulduğunu; bunu eşdeğer kapsam ve çok daha kısa adım dizileriyle yaptığını göstermiştir."
+            }
+          },
+          "hints": [
+            "Arızalanması binlerce adım süren bir testle bir geliştiricinin ne yapması gerektiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "Research has compared AI-based test generation tools with similar non-AI fuzz testing tools. A tester explains to the team why the reported drop in the average number of steps needed to cause a failure matters. Which explanation is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Failures are reached in about 100 steps rather than about 15,000, which makes them far easier to debug."
+            },
+            {
+              "id": "b",
+              "text": "The shorter step sequences let the AI-based tools reach far higher coverage than the fuzz testing tools."
+            },
+            {
+              "id": "c",
+              "text": "The shorter step sequences remove the test oracle problem, because every failure can now be checked by hand."
+            },
+            {
+              "id": "d",
+              "text": "The shorter step sequences show that the AI-based tools found fewer defects than fuzz tools, only faster."
+            }
+          ],
+          "rationale": {
+            "summary": "Compared with similar non-AI fuzz testing tools, AI-based test generation tools reached equivalent coverage, found more defects, and reduced the average sequence of steps needed to cause a failure from around 15,000 to around 100. The short sequence matters because it makes debugging far easier.",
+            "byOption": {
+              "a": "Correct. The research reports the average sequence of steps needed to cause a failure falling from around 15,000 to around 100, and the syllabus draws the consequence: debugging becomes far easier.",
+              "b": "Incorrect. The research found the AI-based tools achieved equivalent levels of coverage to the fuzz testing tools, not far higher ones. The benefit of the short sequences lies in debugging, not in coverage.",
+              "c": "Incorrect. The test oracle problem comes from the tool not knowing the expected results when no test model defines the required behavior. Shorter sequences do not supply expected results; the syllabus's remedies are back-to-back testing or simple failure indicators.",
+              "d": "Incorrect. The research found that the AI-based tools found more defects than the fuzz testing tools, not fewer, while reaching equivalent coverage and much shorter step sequences."
+            }
+          },
+          "hints": [
+            "Think about what a developer has to do with a failing test that took thousands of steps to fail."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0309",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.3",
+      "syllabusRef": "§11.3",
+      "objectives": [
+        "AI-11.3.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "test-case-generation",
+        "test-oracle-problem",
+        "multi-answer"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, bir web uygulaması için yapay zekâ tabanlı bir test üretim aracını değerlendiriyor. Yapay zekâ ile test senaryosu üretimiyle ilgili aşağıdaki ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Gerekli davranışları tanımlayan bir test modeli olmadan araç, beklenen sonuçların ne olduğunu genellikle bilmez."
+            },
+            {
+              "id": "b",
+              "text": "Testler, beklenen sonuç uygulamanın yanıt vermez duruma düşmemesi ve sistemin çökmemesi olacak şekilde koşturulabilir."
+            },
+            {
+              "id": "c",
+              "text": "Araç testleri yalnızca makine tarafından okunabilir bir test modelinden üretebilir; kaynak koddan veya kullanıcı arayüzünden asla üretemez."
+            },
+            {
+              "id": "d",
+              "text": "Yapay zekâ ile test üretimi, asıl olarak daha düşük kapsamla daha az test varlığı ürettiği ve böylece test yürütmeyi ucuz tuttuğu için değerlidir."
+            },
+            {
+              "id": "e",
+              "text": "Kullanıcı arayüzünden test üreten bir araç, kullanıcının gördüğü her ekranı görebildiği için beklenen sonuçları bilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Yapay zekâ ile test üretimi, kaynak kodu, kullanıcı arayüzünü ya da makine tarafından okunabilir bir test modelini dayanak alarak test varlıklarını hızla oluşturabilir ve kapsamı en üst düzeye çıkarabilir. Gerekli davranışları tanımlayan bir test modeli kullanılmadıkça araç beklenen sonuçları bilmez. Çareler, sözde test doğrulayıcıyla sırt sırta test ya da testleri beklenen sonuç olarak çökme olmaması ve uygulamanın yanıt vermez duruma düşmemesi gibi basit arıza göstergeleriyle koşturmaktır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre gerekli davranışları tanımlayan bir test modeli dayanak olarak kullanılmadıkça bu tür test üretimi genellikle test doğrulayıcı probleminden muzdariptir: araç, belirli bir test verisi için beklenen sonuçların ne olması gerektiğini bilmez.",
+              "b": "Doğru. Müfredat bunu eksik beklenen sonuçlar için alternatif bir çare olarak sunar: testler, beklenen sonuç uygulamanın yanıt vermez duruma düşmemesi ve sistemin çökmemesi ya da benzer basit arıza göstergeleri olacak şekilde koşturulabilir.",
+              "c": "Yanlış. Müfredat test üretiminin dayanağı olarak kaynak kodu, kullanıcı arayüzünü ve makine tarafından okunabilir bir test modelini sayar; bazı araçlar ayrıca düşük seviyeli davranışı enstrümantasyon ya da günlük dosyaları aracılığıyla gözlemler.",
+              "d": "Yanlış. Bu, faydayı tersine çevirir. Müfredat yapay zekâ ile test üretimini, test varlıklarını hızla oluşturmak ve kod ya da gereksinim kapsamı gibi kapsamı en üst düzeye çıkarmak için çok etkili bir teknik olarak tanımlar.",
+              "e": "Yanlış. Kullanıcı arayüzü test üretimi için bir dayanaktır, gerekli davranışın tanımı değildir. Bir ekranı görmek araca sistemin ne gösterdiğini söyler, ne göstermesi gerektiğini değil; test modeli kullanılmadıkça test doğrulayıcı problemi sürer."
+            }
+          },
+          "hints": [
+            "Aracın test üretmek için dayanak olarak neyi kullanabileceğini, her testin doğru sonucu hakkında neyi bilebileceğinden ayırın."
+          ]
+        },
+        "en": {
+          "stem": "A team is evaluating an AI-based test generation tool for a web application. Which TWO statements about AI-based test case generation are correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Without a test model that defines the required behaviors, the tool generally does not know what the expected results should be."
+            },
+            {
+              "id": "b",
+              "text": "Tests can be run with the expected result that the application does not stop responding and the system does not crash."
+            },
+            {
+              "id": "c",
+              "text": "The tool can generate tests only from a machine-readable test model, and never from the source code or from the user interface."
+            },
+            {
+              "id": "d",
+              "text": "AI-based generation is valued mainly for producing fewer test assets at lower coverage, which keeps the test execution cheap."
+            },
+            {
+              "id": "e",
+              "text": "A tool that generates tests from the user interface knows the expected results, since it can see every screen the user sees."
+            }
+          ],
+          "rationale": {
+            "summary": "AI-based test generation can quickly create testing assets and maximize coverage, using the source code, the user interface or a machine-readable test model as the basis. Unless a test model defining required behaviors is used, the tool does not know the expected results. Remedies are back-to-back testing with a pseudo-oracle, or running the tests with simple failure indicators, such as no crash and no unresponsive application, as the expected result.",
+            "byOption": {
+              "a": "Correct. The syllabus says that unless a test model that defines required behaviors is used as the basis, this form of test generation generally suffers from the test oracle problem: the tool does not know what the expected results should be for a given set of test data.",
+              "b": "Correct. The syllabus offers this as an alternative remedy for the missing expected results: run the tests with the expected result that neither an application not responding condition nor a system crash occurs, or with other similar simple failure indicators.",
+              "c": "Incorrect. The syllabus lists the source code, the user interface and a machine-readable test model as bases for generating tests, and some tools also observe low-level behavior through instrumentation or log files.",
+              "d": "Incorrect. This reverses the benefit. The syllabus calls AI-based generation a very effective technique for quickly creating testing assets and maximizing coverage, such as code or requirements coverage.",
+              "e": "Incorrect. The user interface is a basis for generating tests, not a definition of the required behavior. Seeing a screen tells the tool what the system shows, not what it should show, so the test oracle problem remains unless a test model is used."
+            }
+          },
+          "hints": [
+            "Separate what the tool can use as a basis for generating tests from what it can know about the correct outcome of each test."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0310",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.4",
+      "syllabusRef": "§11.4",
+      "objectives": [
+        "AI-11.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "regression-optimization",
+        "test-selection"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekibin sürekli entegrasyon hattındaki regresyon test paketinin koşması artık dört saat sürüyor ve ekip paketi yapay zekâ tabanlı bir araçla optimize etmek istiyor. Hangi yaklaşım, müfredatın böyle bir aracın nasıl çalıştığına dair anlattığıyla örtüşür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Önceki test sonuçlarını, ilişkili hataları ve son değişiklikleri analiz eder; değişen kodu çalıştıran testlere öncelik verir."
+            },
+            {
+              "id": "b",
+              "text": "Her koşuda regresyon testlerinin rastgele bir yarısını seçer; böylece her test ardışık iki koşu içinde yine çalıştırılmış olur."
+            },
+            {
+              "id": "c",
+              "text": "Testleri çalıştırdıkları kodun döngüsel karmaşıklığına göre sıralar ve girdi olarak yalnızca kaynak kodu kullanır."
+            },
+            {
+              "id": "d",
+              "text": "Son koşuda geçen her testi çıkarır, çünkü az önce geçmiş bir testin bir regresyonu tespit etmesi olası değildir."
+            }
+          ],
+          "rationale": {
+            "summary": "Regresyon test paketinin aşırı büyümesini önlemek için paket, test senaryoları seçilerek, önceliklendirilerek ve hatta artırılarak optimize edilir. Yapay zekâ tabanlı bir araç bunu örneğin önceki test sonuçlarını, ilişkili hataları ve son değişiklikleri analiz ederek yapar: sistemin hangi kısımlarının daha sık bozulduğu ve hangi testlerin son değişikliklerden etkilenen kodu çalıştırdığı.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre yapay zekâ tabanlı bir araç regresyon test paketini, önceki test sonuçları, ilişkili hatalar ve son değişiklikler gibi bilgileri analiz ederek optimize eder; örneğin hangi kısımların daha sık bozulduğunu ve hangi testlerin son değişikliklerden etkilenen kodu çalıştırdığını ortaya çıkarır.",
+              "b": "Yanlış. Rastgele bölme hiçbir analiz içermez. Müfredattaki yapay zekâ tabanlı optimizasyon testleri kanıta dayanarak seçer ve önceliklendirir: test sonuçları, ilişkili hatalar ve son değişiklikler.",
+              "c": "Yanlış. Müfredat aracın yalnızca kaynak koddan çalıştığını anlatmaz. Aracın girdileri önceki test sonuçları, ilişkili hatalar ve sisteme yapılan son değişikliklerdir.",
+              "d": "Yanlış. Bu, müfredatın anlattığı analiz değil, toptan bir silme kuralıdır. Son koşuda geçen bir test son değişiklikten etkilenen kodu çalıştırıyor olabilir; ayrıca optimizasyon yalnızca test çıkarmayı değil, önceliklendirmeyi ve hatta test eklemeyi de kapsar."
+            }
+          },
+          "hints": [
+            "Bir sonraki regresyonun en büyük olasılıkla nerede ortaya çıkacağını araca hangi bilgi kaynaklarının söylediğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "The regression test suite in a team's continuous integration pipeline now takes four hours to run, and the team wants an AI-based tool to optimize it. Which approach matches how the syllabus says such a tool works?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It analyzes previous test results, associated defects and recent changes, favoring tests that exercise changed code."
+            },
+            {
+              "id": "b",
+              "text": "It selects a random half of the regression tests for each run, so that every test is still executed within two consecutive runs."
+            },
+            {
+              "id": "c",
+              "text": "It ranks the tests by the cyclomatic complexity of the code they exercise, using the source code alone as its input."
+            },
+            {
+              "id": "d",
+              "text": "It removes every test that passed in the last run, because a test that has just passed is unlikely to detect a regression."
+            }
+          ],
+          "rationale": {
+            "summary": "To stop a regression test suite growing too large, it is optimized by selecting, prioritizing and even augmenting test cases. An AI-based tool does this by analyzing, for example, previous test results, associated defects and the latest changes: which parts of the system break more frequently and which tests exercise code impacted by recent changes.",
+            "byOption": {
+              "a": "Correct. The syllabus says an AI-based tool optimizes the regression test suite by analyzing information such as previous test results, associated defects and the latest changes, for example which parts break more frequently and which tests exercise code impacted by recent changes.",
+              "b": "Incorrect. A random split involves no analysis at all. The syllabus's AI-based optimization selects and prioritizes tests from evidence: test results, associated defects and recent changes.",
+              "c": "Incorrect. The syllabus does not describe the tool working from the source code alone. Its inputs are previous test results, associated defects and the latest changes made to the system.",
+              "d": "Incorrect. This is a blanket deletion rule, not the analysis the syllabus describes. A test that passed last time may exercise code impacted by the latest change, and optimization also covers prioritizing and even augmenting tests, not only removing them."
+            }
+          },
+          "hints": [
+            "Ask which sources of information tell the tool where the next regression is most likely to appear."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0311",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.4",
+      "syllabusRef": "§11.4",
+      "objectives": [
+        "AI-11.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "regression-optimization",
+        "test-suite-maintenance",
+        "multi-answer"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi, regresyon test paketi optimizasyonunu yeni bir ekibe anlatıyor. Aşağıdaki ifadelerden HANGİ İKİSİ müfredatla tutarlıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Optimizasyon, mevcut test senaryolarını seçip önceliklendirmenin yanı sıra pakete test senaryosu da ekleyebilir."
+            },
+            {
+              "id": "b",
+              "text": "Her değişiklik pakete aday olan yeni testler getirdiği için paket sık sık optimize edilmelidir."
+            },
+            {
+              "id": "c",
+              "text": "Optimizasyon, paket projenin başında kararlaştırılan sabit bir boyuta inene kadar test silmek demektir."
+            },
+            {
+              "id": "d",
+              "text": "Paket yalnızca bir kez, sürümden hemen önce optimize edilmelidir; çünkü daha önce yapılan optimizasyonu sonraki değişiklikler bozar."
+            },
+            {
+              "id": "e",
+              "text": "Optimizasyonun amacı, öncekinden belirgin biçimde daha az hata tespit etse bile mümkün olan en küçük pakettir."
+            }
+          ],
+          "rationale": {
+            "summary": "Sistem değiştikçe yeni testler regresyon test paketine aday olur. Paketin aşırı büyümesini önlemek için paket, test senaryoları seçilerek, önceliklendirilerek ve hatta artırılarak sık sık optimize edilmelidir; amaç yalnızca daha küçük değil, daha etkili ve verimli bir pakettir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre regresyon test paketleri, test senaryoları seçilerek, önceliklendirilerek ve hatta artırılarak optimize edilmeli; böylece paket daha etkili ve verimli hâle gelmelidir. Test eklemek optimizasyonun bir parçasıdır.",
+              "b": "Doğru. Değişiklikler yapıldıkça yeni testler oluşturulur, koşturulur ve regresyon test paketine aday olur. Müfredat, paketin aşırı büyümesini önlemek için sık sık optimize edilmesi gerektiğini söyler.",
+              "c": "Yanlış. Bu, optimizasyonu sabit bir hedefe göre silmeye indirger. Müfredat test senaryolarını seçmeyi, önceliklendirmeyi ve hatta artırmayı anlatır; amaç önceden belirlenmiş bir boyut değil, daha etkili ve verimli bir pakettir.",
+              "d": "Yanlış. Müfredat tersini söyler: her değişiklik aday testler eklediği için paketin aşırı büyümesini önlemek amacıyla sık sık optimize edilmesi gerekir.",
+              "e": "Yanlış. Amaç daha etkili ve verimli bir pakettir. Müfredatın atıf yaptığı araştırma, tespit ciddi biçimde düşerek değil, hataların çoğu yine tespit edilirken sağlanan boyut azalmalarını bildirir."
+            }
+          },
+          "hints": [
+            "Müfredatın optimizasyonun test senaryolarına yaptığını söylediği üç şeyi ve bunun neden tekrarlanması gerektiğini hatırlayın."
+          ]
+        },
+        "en": {
+          "stem": "A test manager is explaining regression test suite optimization to a new team. Which TWO statements are consistent with the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Optimization can add new test cases to the suite, as well as select and prioritize the test cases that already exist in it."
+            },
+            {
+              "id": "b",
+              "text": "The suite should be optimized frequently, because each change brings new tests that become candidates for it."
+            },
+            {
+              "id": "c",
+              "text": "Optimization means deleting tests until the suite shrinks to a fixed size that was agreed at the start of the project."
+            },
+            {
+              "id": "d",
+              "text": "The suite should be optimized only once, just before release, since earlier optimization would be undone by later changes."
+            },
+            {
+              "id": "e",
+              "text": "The aim of optimization is the smallest possible suite, even if it then detects noticeably fewer defects than before."
+            }
+          ],
+          "rationale": {
+            "summary": "As a system changes, new tests become candidates for the regression test suite. To keep the suite from growing too large, it should be optimized frequently by selecting, prioritizing and even augmenting test cases, with the aim of a more effective and efficient suite rather than simply a smaller one.",
+            "byOption": {
+              "a": "Correct. The syllabus says regression test suites should be optimized to select, prioritize and even augment test cases, so that the suite becomes more effective and efficient. Adding tests is part of optimization.",
+              "b": "Correct. As changes are made, new tests are created, executed and become candidates for the regression test suite. To stop the suite from growing too large, the syllabus says it should be optimized frequently.",
+              "c": "Incorrect. This reduces optimization to deletion against a fixed target. The syllabus describes selecting, prioritizing and even augmenting test cases, with the aim of a more effective and efficient suite, not a predetermined size.",
+              "d": "Incorrect. The syllabus says the opposite: because every change adds candidate tests, the suite should be optimized frequently to stop it from growing too large.",
+              "e": "Incorrect. The aim is a more effective and efficient suite. The research the syllabus cites reports size reductions while still detecting most defects, not size reductions bought with a noticeable loss of detection."
+            }
+          },
+          "hints": [
+            "Recall the three things the syllabus says optimization does to test cases, and why it has to be repeated."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0312",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.4",
+      "syllabusRef": "§11.4",
+      "objectives": [
+        "AI-11.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "regression-optimization",
+        "continuous-integration",
+        "research-figures"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekibin asıl sorunu, sürekli entegrasyon hattındaki regresyon testlerinin yürütülmesinin çok uzun sürmesidir. Ekip, yapay zekâ ile optimizasyonun bu tür testlerde ne sağladığına dair araştırmaların ne gösterdiğini soruyor. Hangi yanıt doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test yürütme süresi, hata tespitinde önemli bir azalma olmadan %40 kısaltılmıştır."
+            },
+            {
+              "id": "b",
+              "text": "Test yürütme süresi %50 kısaltılmış ve optimizasyondan önce bulunan her hata yine tespit edilmiştir."
+            },
+            {
+              "id": "c",
+              "text": "Test sayısı %40 azaltılmış ve hataların çoğu yine tespit edilmiştir."
+            },
+            {
+              "id": "d",
+              "text": "Test yürütme süresi %50 kısaltılmış, ancak bu yalnızca hata tespitinde önemli bir düşüş kabul edilerek sağlanmıştır."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat, yapay zekâ ile regresyon testi optimizasyonu için iki araştırma rakamı verir: paket boyutunda hataların çoğu yine tespit edilirken %50 azalma ve sürekli entegrasyon testlerinde hata tespitinde önemli bir düşüş olmadan test yürütme süresinde %40 azalma. Sorunu sürekli entegrasyondaki yürütme süresi olan bir ekibin ihtiyacı ikinci rakamdır.",
+            "byOption": {
+              "a": "Doğru. Müfredatın atıf yaptığı araştırma, sürekli entegrasyon testlerinde test yürütme süresinde %40 azalmanın hata tespitinde önemli bir düşüş olmadan elde edilebildiğini gösterir. Ekibin sorunuyla ilgili rakam budur.",
+              "b": "Yanlış. Müfredattaki %50 rakamı yürütme süresine değil regresyon test paketinin boyutuna aittir; ayrıca araştırma her hatanın değil, hataların çoğunun yine tespit edildiğini bildirir.",
+              "c": "Yanlış. Bu, iki rakamı karıştırır. Araştırmanın bildirdiği boyut azalması %50'dir ve test sayısıyla ilgilidir; ekibin sorunu ise sürekli entegrasyondaki yürütme süresidir ve onun rakamı %40'tır.",
+              "d": "Yanlış. İki kısmı da yanlıştır: sürekli entegrasyon için yürütme süresi rakamı %40'tır ve araştırma buna hata tespitinde önemli bir düşüş olmadan ulaşıldığını bildirir."
+            }
+          },
+          "hints": [
+            "Müfredat iki araştırma rakamı verir; sürekli entegrasyondaki yürütme süresiyle ilgili olanı eşleştirin."
+          ]
+        },
+        "en": {
+          "stem": "A team's main problem is that the regression tests in its continuous integration pipeline take too long to execute. It asks what research says AI-based optimization has achieved for this kind of testing. Which answer is correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test execution duration was reduced by 40% without a significant reduction in fault detection."
+            },
+            {
+              "id": "b",
+              "text": "Test execution duration was reduced by 50%, and every defect found before the optimization was still detected."
+            },
+            {
+              "id": "c",
+              "text": "The number of tests was reduced by 40%, while most of the defects were still being detected."
+            },
+            {
+              "id": "d",
+              "text": "Test execution duration was reduced by 50%, but only by accepting a significant drop in fault detection."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus cites two research figures for AI-based regression test optimization: suite size reduced by 50% while still detecting most defects, and, for continuous integration testing, test execution duration reduced by 40% without a significant reduction in fault detection. A team whose problem is CI execution time needs the second figure.",
+            "byOption": {
+              "a": "Correct. The syllabus cites research showing that, for continuous integration testing, reductions of 40% in test execution duration can be reached without a significant reduction in fault detection. This is the figure that concerns the team's problem.",
+              "b": "Incorrect. The 50% figure in the syllabus refers to the size of the regression test suite, not to execution duration, and the research reports that most defects, not every defect, were still detected.",
+              "c": "Incorrect. This mixes the two figures. The size reduction the research reports is 50%, and it concerns the number of tests, while the team's problem is execution time in continuous integration, for which the figure is 40%.",
+              "d": "Incorrect. Both parts are wrong: the execution-time figure for continuous integration is 40%, and the research reports that it was reached without a significant reduction in fault detection."
+            }
+          },
+          "hints": [
+            "The syllabus gives two research figures; match the one that concerns execution time in continuous integration."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0313",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.5",
+      "syllabusRef": "§11.5",
+      "objectives": [
+        "AI-11.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "defect-prediction",
+        "predictors"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "MÖ tabanlı bir hata tahmini modeli kuran bir ekibin üç tür verisi var: her modül için kod satırı sayısı ve döngüsel karmaşıklık, her modülün değişiklik geçmişi ve geliştirici deneyimi ile ekiplerin yapısına ilişkin veriler. Müfredatta atıf yapılan araştırma, hangi verinin hataları en iyi tahmin ettiği konusunda ne söyler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "İnsan ve organizasyon ölçümlerinin, kod satırı sayısı veya döngüsel karmaşıklıktan daha iyi tahmin ettiği bulunmuştur."
+            },
+            {
+              "id": "b",
+              "text": "Kod satırı sayısı ve döngüsel karmaşıklık; çünkü en yaygın kullanılan kaynak kod metriklerinin en iyi tahmin ettiği de bulunmuştur."
+            },
+            {
+              "id": "c",
+              "text": "Değişiklik geçmişi; çünkü süreç metriklerinin diğer iki veri türünden daha iyi tahmin ediciler olduğu bulunmuştur."
+            },
+            {
+              "id": "d",
+              "text": "Üç türden herhangi biri eşit derecede; çünkü araştırma kullanılan metrik türleri arasında bir fark bulmamıştır."
+            }
+          ],
+          "rationale": {
+            "summary": "Hata tahmini tipik olarak kaynak kod metriklerine, süreç metriklerine ve/veya insan ve organizasyon metriklerine dayanır. Müfredatta atıf yapılan araştırma, en iyi tahmin edicilerin daha yaygın kullanılan kod satırı sayısı ve döngüsel karmaşıklık gibi kaynak kod metrikleri değil, insan ve organizasyon ölçümleri olduğunu bulmuştur.",
+            "byOption": {
+              "a": "Doğru. Müfredat, en iyi tahmin edicilerin daha yaygın kullanılan kod satırı sayısı ve döngüsel karmaşıklık gibi kaynak kod metrikleri değil, insan ve organizasyon ölçümleri olduğunun bulunduğunu bildirir. Geliştirici deneyimi ve ekip yapısı verisi bu gruba girer.",
+              "b": "Yanlış. Yaygın kullanılmak en iyi tahmin etmekle aynı şey değildir. Müfredat en iyi tahmin edicilerin bu yaygın kaynak kod metrikleri değil, insan ve organizasyon ölçümleri olduğunu söyler.",
+              "c": "Yanlış. Süreç metrikleri hata tahmininin tipik dayanaklarından biridir, ama müfredatta atıf yapılan araştırma en iyi tahmin ediciler olarak süreç metriklerini değil, insan ve organizasyon ölçümlerini gösterir.",
+              "d": "Yanlış. Araştırma bir fark bulmuştur: insan ve organizasyon ölçümleri, kod satırı sayısı ve döngüsel karmaşıklık gibi yaygın kullanılan kaynak kod metriklerinden daha iyi tahmin etmiştir."
+            }
+          },
+          "hints": [
+            "En yaygın kullanılan metriklerle en iyi sonuç verenler aynı olmak zorunda değildir."
+          ]
+        },
+        "en": {
+          "stem": "A team building an ML-based defect prediction model has three kinds of data: lines of code and cyclomatic complexity for each module, the change history of each module, and data about developer experience and the structure of the teams. What does the research cited in the syllabus suggest about which data predicts defects best?",
+          "options": [
+            {
+              "id": "a",
+              "text": "People and organizational measures have been found to be better predictors than lines of code or cyclomatic complexity."
+            },
+            {
+              "id": "b",
+              "text": "Lines of code and cyclomatic complexity, since the most widely used source code metrics have also been found to predict best."
+            },
+            {
+              "id": "c",
+              "text": "The change history, since process metrics have been found to be better predictors than both of the other kinds of data."
+            },
+            {
+              "id": "d",
+              "text": "Any of the three kinds equally, since the research found no difference between the kinds of metric that were used."
+            }
+          ],
+          "rationale": {
+            "summary": "Defect prediction is typically based on source code metrics, process metrics and/or people and organizational metrics. The research cited in the syllabus found the best predictors to be people and organizational measures, rather than the more widely used source code metrics such as lines of code and cyclomatic complexity.",
+            "byOption": {
+              "a": "Correct. The syllabus reports that the best predictors have been found to be people and organizational measures, rather than the more widely used source code metrics such as lines of code and cyclomatic complexity. The data on developer experience and team structure falls into this group.",
+              "b": "Incorrect. Being widely used is not the same as predicting best. The syllabus says the best predictors are people and organizational measures rather than these widely used source code metrics.",
+              "c": "Incorrect. Process metrics are one of the typical bases for defect prediction, but the research cited in the syllabus names people and organizational measures, not process metrics, as the best predictors.",
+              "d": "Incorrect. The research did find a difference: people and organizational measures predicted better than the widely used source code metrics such as lines of code and cyclomatic complexity."
+            }
+          },
+          "hints": [
+            "The most widely used metrics and the best-performing ones are not necessarily the same."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0314",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.5",
+      "syllabusRef": "§11.5",
+      "objectives": [
+        "AI-11.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "defect-prediction",
+        "test-prioritization",
+        "multi-answer"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi büyük bir sistemde yapay zekâ tabanlı hata tahmini kullanmayı öneriyor. Müfredata göre aşağıdaki ifadelerden HANGİ İKİSİ yapay zekânın hata tahminine nasıl yardımcı olduğunu açıklar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Faktörleri hata olasılığıyla ilişkilendirmek insan yeteneklerini aşar; bu yüzden tipik olarak MÖ kullanan yapay zekâ tabanlı bir yaklaşım gerekir."
+            },
+            {
+              "id": "b",
+              "text": "Sonuçları normalde testi önceliklendirmek için kullanılır; örneğin daha fazla hata tahmin edilen yerde daha fazla test yapılır."
+            },
+            {
+              "id": "c",
+              "text": "Sonuçları hangi kod satırlarının hatalı olduğunu tam olarak gösterir; bu yüzden hatasız olduğu tahmin edilen bileşenlerin hiç test edilmesi gerekmez."
+            },
+            {
+              "id": "d",
+              "text": "Her hata tahmini aracı bir bileşende kaç hata bulunduğunu tam olarak tahmin edebilir; araçlar birbirinden yalnızca hızda ayrılır."
+            },
+            {
+              "id": "e",
+              "text": "Asıl kullanımı test çalışmasını yönlendirmek değil, planlama sırasında projenin maliyetlerini tahmin etmektir."
+            }
+          ],
+          "rationale": {
+            "summary": "Hata tahmini, aracın gelişmişliğine bağlı olarak hata olup olmadığını, kaç hata bulunduğunu ya da hataların bulunup bulunamayacağını tahmin edebilir. Çok sayıdaki olası faktörle hata olasılığı arasındaki ilişkiyi belirlemek insan yeteneklerinin ötesinde olduğundan tipik olarak MÖ kullanan yapay zekâ tabanlı bir yaklaşım zorunludur; sonuçlar normalde testi önceliklendirmek için kullanılır.",
+            "byOption": {
+              "a": "Doğru. Müfredat, göz önüne alınacak çok sayıda olası faktör olduğu için bunlarla hata olasılığı arasındaki ilişkiyi belirlemenin insan yeteneklerinin ötesinde olduğunu; bu nedenle tipik olarak MÖ kullanan yapay zekâ tabanlı bir yaklaşımın zorunlu olduğunu söyler.",
+              "b": "Doğru. Müfredata göre hata tahmininin sonuçları normalde testi önceliklendirmek için kullanılır; örneğin daha fazla hata tahmin edilen bileşenlere daha fazla test ayrılır.",
+              "c": "Yanlış. Hata tahmini hata olup olmadığını, kaç hata olduğunu ya da hataların bulunup bulunamayacağını kestirir; hatalı satırları bulmaz. Sonuçları testin nasıl önceliklendirileceğini yönlendirir, testin yerini almaz.",
+              "d": "Yanlış. Müfredata göre bir aracın hata varlığını, hata sayısını ya da hataların bulunup bulunamayacağını tahmin edip edemeyeceği, kullanılan aracın gelişmişliğine bağlıdır.",
+              "e": "Yanlış. Proje planlamasında maliyet tahmini, Bölüm 11.1'de anılan ayrı bir sınıflandırma, öğrenme ve tahmin kullanım durumudur. Hata tahmininin sonuçları normalde testi önceliklendirmek için kullanılır."
+            }
+          },
+          "hints": [
+            "Bir insanın bunu neden tek başına yapamadığını ve tahminler elde edildikten sonra onlarla ne yapıldığını düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A test manager proposes using AI-based defect prediction on a large system. Which TWO statements explain how AI assists defect prediction, according to the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Relating the many factors to defect likelihood is beyond human capabilities, so an AI-based approach, typically using ML, is needed."
+            },
+            {
+              "id": "b",
+              "text": "Its results are normally used to prioritize the testing, for example with more tests where more defects are predicted."
+            },
+            {
+              "id": "c",
+              "text": "Its results show exactly which lines of code are defective, so the components that are predicted to be defect-free need no testing at all."
+            },
+            {
+              "id": "d",
+              "text": "Every defect prediction tool can predict exactly how many defects are present in a component; the tools differ from each other only in speed."
+            },
+            {
+              "id": "e",
+              "text": "Its main use is to estimate the project's costs during planning, rather than to steer the testing work."
+            }
+          ],
+          "rationale": {
+            "summary": "Defect prediction can predict whether a defect is present, how many are present, or whether defects can be found, depending on the tool's sophistication. Because the relationship between the many potential factors and defect likelihood is beyond human capabilities, an AI-based approach, typically ML, is a necessity, and the results are normally used to prioritize the testing.",
+            "byOption": {
+              "a": "Correct. The syllabus says that, with so many potential factors to consider, determining the relationship between them and the likelihood of defects is beyond human capabilities, so an AI-based approach, typically using ML, is a necessity.",
+              "b": "Correct. The syllabus says the results of defect prediction are normally used to prioritize the testing, for example more tests for those components where more defects are predicted.",
+              "c": "Incorrect. Defect prediction estimates whether defects are present, how many, or whether they can be found; it does not locate defective lines. Its results steer how testing is prioritized, they do not replace testing.",
+              "d": "Incorrect. The syllabus says that whether a tool can predict the presence of a defect, the number of defects, or whether defects can be found depends on the sophistication of the tool used.",
+              "e": "Incorrect. Predicting costs in project planning is a separate use case of classification, learning and prediction mentioned in Section 11.1. The results of defect prediction are normally used to prioritize the testing."
+            }
+          },
+          "hints": [
+            "Ask why a human cannot do this alone, and what is done with the predictions once they exist."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0315",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.5",
+      "syllabusRef": "§11.5",
+      "objectives": [
+        "AI-11.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "defect-prediction",
+        "training-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir şirket, uzun ömürlü bir ürününün bir sonraki sürümünün testini önceliklendirmek için bir hata tahmini modeli istiyor. Elinde, büyük ölçüde aynı geliştiricilerin geliştirdiği aynı kod tabanından yıllara yayılan kaynak kod ölçümleri ve hata verileri var. Modeli eğitmek için EN İYİ seçenek hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Modeli şirketin bu kod tabanından ve bu aynı geliştiricilerden yıllar içinde toplanan kendi geçmiş verisiyle eğitmek"
+            },
+            {
+              "id": "b",
+              "text": "Kaynağı ne olursa olsun daha çok veri her zaman daha iyi tahmin ettiği için ilgisiz birçok projeyle eğitilmiş bir model satın almak"
+            },
+            {
+              "id": "c",
+              "text": "Hiçbir hata geçmişi olmayan genel bir model kullanıp yalnızca yeni sürümün kod ölçümlerine dayanmak"
+            },
+            {
+              "id": "d",
+              "text": "Sürüm üretime çıkana kadar beklemek ve modeli yalnızca kullanıcıların bildirdiği arızalarla eğitmek"
+            }
+          ],
+          "rationale": {
+            "summary": "Hata tahmini, benzer bir durumdaki geçmiş deneyime, örneğin aynı kod tabanına ve/veya aynı geliştiricilere dayandığında en etkilidir. Sonuçları normalde testi önceliklendirmek için kullanıldığından model, sürüm test edilmeden önce, ölçümleri hatalarla ilişkilendiren veriyle eğitilmelidir.",
+            "byOption": {
+              "a": "Doğru. Müfredat, hata tahmininin benzer bir durumdaki geçmiş deneyime, örneğin aynı kod tabanına ve/veya aynı geliştiricilere dayandığında en etkili olduğunu söyler; şirketin elindeki veri tam olarak budur.",
+              "b": "Yanlış. İlgisiz projelerden gelen veri, benzer bir durumdaki geçmiş deneyim değildir. Müfredat hata tahmininin etkinliğini verinin miktarına değil, aynı kod tabanına ve/veya aynı geliştiricilere bağlar.",
+              "c": "Yanlış. Bir modelin ölçümlerle hatalar arasındaki ilişkiyi öğrenmesi için ikisini bağlayan veriye ihtiyacı vardır; müfredatın alıştırmasında model, kaynak kod ölçümleri ve bunlara karşılık gelen hata verileriyle kurulur. Hata geçmişi olmadan şirketin en iyi kanıtı atılmış olur.",
+              "d": "Yanlış. Tahminler sürümün testini önceliklendirmek için yapılır, yani sürüm çıkmadan gerekir. Sahadaki arızaları beklemek bu amaçtan vazgeçmek demektir ve elde zaten bulunan aynı kod tabanının geçmişini yok sayar."
+            }
+          },
+          "hints": [
+            "Müfredat hata tahmininin ne zaman en etkili olduğunu söyler; her seçeneği modelin kullanılacağı durumla karşılaştırın."
+          ]
+        },
+        "en": {
+          "stem": "A company wants a defect prediction model to prioritize the testing of the next release of a long-lived product. It holds years of source code measures and defect data from the same code base, built largely by the same developers. Which is the BEST choice for training the model?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Train it on the company's own history, gathered from this code base and from these same developers"
+            },
+            {
+              "id": "b",
+              "text": "Buy a model trained on many unrelated projects, since more data from any source always predicts better"
+            },
+            {
+              "id": "c",
+              "text": "Use a generic model with no defect history, relying only on code measures of the new release"
+            },
+            {
+              "id": "d",
+              "text": "Wait until the release is in production, and train the model only on failures that users report"
+            }
+          ],
+          "rationale": {
+            "summary": "Defect prediction is most effective when based on prior experience in a similar situation, such as the same code base and/or the same developers. Its results are normally used to prioritize testing, so the model must be trained before the release is tested, on data that links measures to defects.",
+            "byOption": {
+              "a": "Correct. The syllabus says defect prediction is most effective when it is based on prior experience in a similar situation, for example with the same code base and/or the same developers, which is exactly the data the company holds.",
+              "b": "Incorrect. Data from unrelated projects is not prior experience in a similar situation. The syllabus ties the effectiveness of defect prediction to the same code base and/or the same developers, not to the sheer amount of data.",
+              "c": "Incorrect. A model needs data that links measures to defects in order to learn their relationship; in the syllabus's exercise it is built from source code measures together with the corresponding defect data. Without the defect history, the company's best evidence is thrown away.",
+              "d": "Incorrect. The predictions are meant to prioritize the testing of the release, so they are needed before it ships. Waiting for field failures gives up the purpose and ignores the history of the same code base that is already available."
+            }
+          },
+          "hints": [
+            "The syllabus says when defect prediction is most effective; compare each option with the situation the model will be used in."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0316",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.6",
+      "syllabusRef": "§11.6.1",
+      "objectives": [
+        "AI-11.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "gui-testing",
+        "object-identification"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekibin kaydet/oynat betikleri GUI üzerinden bir Kaydet butonunu id'siyle tanıyor. Id her sürümde değiştiği için betikler her dağıtımdan sonra bozuluyor. Yapay zekâ tabanlı bir araç bu kırılganlığı nasıl azaltabilir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Butonu XPath, etiket ve sınıf gibi birkaç kriterle tanıyıp değişen id'ye zamanla daha az ağırlık vererek"
+            },
+            {
+              "id": "b",
+              "text": "Betik koda bağlı kalmasın diye butonun id'si yerine X/Y ekran koordinatlarını kaydederek"
+            },
+            {
+              "id": "c",
+              "text": "Her sürümden sonra tüm betikleri yapay zekâ tabanlı bir test üretim aracıyla sıfırdan yeniden üreterek"
+            },
+            {
+              "id": "d",
+              "text": "En kesin kriter olduğu için her zaman yalnızca id'yi tercih edip id bulunamadığında testi o anda durdurarak"
+            }
+          ],
+          "rationale": {
+            "summary": "GUI üzerinden koordinatlar ya da yazılımda tanımlı nesnelerle yapılan betik tabanlı kaydet/oynat otomasyonu arayüz, kod ve platform değişikliklerine duyarlıdır. Yapay zekâ bu kırılganlığı azaltır: araç nesneleri XPath, etiket, id, sınıf ve X/Y koordinatları gibi birkaç kriterle tanır ve tarihsel olarak en kararlı olanlara güvenir; sık değişen bir id'ye zamanla daha az önem verir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre yapay zekâ tabanlı araçlar doğru nesneleri çeşitli kriterlerle (XPath, etiket, id, sınıf, X/Y koordinatları) tanıyabilir ve tarihsel olarak en kararlı olanları seçebilir. Müfredatın kendi örneği, her sürümde değişen ve aracın zamanla daha az önem verdiği bir id'dir.",
+              "b": "Yanlış. Arayüz öğelerinin gerçek koordinatlarını kullanan kaydet/oynat, arayüz, kod ve platform değişikliklerine duyarlılıktan muzdarip olan iki biçimden biridir. Sabit bir konum belirleyiciyi bir başkasıyla değiştirmek kırılganlığı ortadan kaldırmaz.",
+              "c": "Yanlış. Bu, kaynak kod ya da kullanıcı arayüzü gibi dayanaklardan yeni testler oluşturan test üretimini anlatır. Nesnelerin tanınmasını daha sağlam hâle getirmez; üretilen testler de kendi test doğrulayıcı problemlerini getirir.",
+              "d": "Yanlış. Bu, müfredatın yaklaşımının tersidir. Yapay zekâ tabanlı araç, bu id gibi sürekli değişen bir kritere daha az, tarihsel olarak en kararlı kriterlere daha çok güvenmeyi öğrenir."
+            }
+          },
+          "hints": [
+            "Hangi tanımlayıcıların sürümler arasında aynı kaldığına dair geçmişten bir aracın ne öğrenebileceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A team's capture/playback scripts identify a Save button through the GUI by its id. Because the id changes with every release, the scripts break after each deployment. How can an AI-based tool reduce this brittleness?",
+          "options": [
+            {
+              "id": "a",
+              "text": "By identifying the button through several criteria, such as XPath, label and class, and relying less on the changing id"
+            },
+            {
+              "id": "b",
+              "text": "By recording the button's X/Y screen coordinates instead of its id, so that the script no longer depends on the code behind it"
+            },
+            {
+              "id": "c",
+              "text": "By regenerating all of the scripts from scratch with an AI-based test generation tool after every release"
+            },
+            {
+              "id": "d",
+              "text": "By always preferring the id as the most precise criterion, and stopping the test at once when the id is not found"
+            }
+          ],
+          "rationale": {
+            "summary": "Scripted capture/playback through the GUI, using coordinates or software-defined objects, is sensitive to interface, code and platform changes. AI reduces this brittleness: the tool identifies objects with several criteria, such as XPath, label, id, class and X/Y coordinates, and relies on the historically most stable ones, giving a frequently changing id less importance over time.",
+            "byOption": {
+              "a": "Correct. The syllabus says AI-based tools can identify the correct objects using various criteria (XPath, label, id, class, X/Y coordinates) and choose the historically most stable ones. Its own example is an id that changes with each release, to which the tool assigns lower importance over time.",
+              "b": "Incorrect. Capture/playback using the actual coordinates of user interface elements is one of the two forms that suffer from sensitivity to interface, code and platform changes. Swapping one fixed locator for another keeps the brittleness.",
+              "c": "Incorrect. This describes test generation, which creates new tests from bases such as the source code or the user interface. It does not make the identification of objects more robust, and generated tests bring their own test oracle problem.",
+              "d": "Incorrect. This is the opposite of the syllabus's approach. The AI-based tool learns to rely less on a criterion that keeps changing, such as this id, and more on the historically most stable criteria."
+            }
+          },
+          "hints": [
+            "Ask what a tool could learn from the history of which identifiers stayed the same between releases."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0317",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.6",
+      "syllabusRef": "§11.6.1",
+      "objectives": [
+        "AI-11.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 3,
+      "tags": [
+        "gui-testing",
+        "visual-testing",
+        "image-recognition",
+        "multi-answer"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, birkaç farklı teknolojiyle geliştirilmiş bir uygulamanın GUI'si üzerinden testleri otomatikleştirmek için görüntü tanımaya dayanan görsel test etmeyi değerlendiriyor. Bu yaklaşımla ilgili aşağıdaki ifadelerden HANGİ İKİSİ doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Görünür arayüz üzerinden bir kullanıcının yapacağı gibi etkileşir; bu yüzden koda veya arayüz tanımlarına erişmesi gerekmez."
+            },
+            {
+              "id": "b",
+              "text": "Gereken bilgi işlem kaynaklarıyla sınırlanabilir; ancak uygun fiyatlı yapay zekâ onu yaygın kullanım için mümkün kılmıştır."
+            },
+            {
+              "id": "c",
+              "text": "Buton ve alanları arayüzün yazılımda tanımlı nesneleri üzerinden bulur; bu yüzden uygulamanın altta yatan teknolojisine bağımlıdır."
+            },
+            {
+              "id": "d",
+              "text": "Öğelerin ekrandaki sabit konumlarına dayandığı için betikleri, genel ekran yerleşimi her değiştiğinde bozulur."
+            },
+            {
+              "id": "e",
+              "text": "Her bir bileşenin GUI'sinin yalıtılmış olarak kontrol edildiği bileşen testi için tipik yaklaşımdır."
+            }
+          ],
+          "rationale": {
+            "summary": "Görsel test etme, GUI nesneleriyle kullanıcının kullandığı arayüzün aynısı üzerinden etkileşmek için görüntü tanımayı kullanır; bu yüzden koda ya da arayüz tanımlarına erişmesi gerekmez, müdahalesiz ve teknolojiden bağımsızdır ve genel ekran yerleşiminden etkilenmez. Bilgi işlem ihtiyacı onu sınırlayabilir, ama uygun fiyatlı yapay zekâ onu yaygın kullanım için mümkün kılmıştır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre görsel test etme, GUI nesneleriyle gerçek bir kullanıcının kullandığı arayüzün aynısı üzerinden etkileşmek için görüntü tanımayı kullanır ve bu nedenle alttaki koda ve arayüz tanımlarına erişmesi gerekmez. Bu da onu müdahalesiz ve altta yatan teknolojiden bağımsız kılar.",
+              "b": "Doğru. Müfredat, test otomasyonunda görüntü tanıma kullanımının gereken bilgi işlem kaynaklarıyla sınırlanabileceğini, ancak gelişmiş görüntü tanımayı destekleyen uygun fiyatlı yapay zekânın bu yaklaşımı artık yaygın kullanım için mümkün kıldığını belirtir.",
+              "c": "Yanlış. Arayüzün yazılımda tanımlı nesnelerini ya da bileşenlerini kullanmak kaydet/oynat yaklaşımıdır. Görsel test etme bunun yerine ekranın görüntüleri üzerinde çalışır; altta yatan teknolojiden bağımsız olmasının nedeni budur.",
+              "d": "Yanlış. Müfredata göre görsel test etme betikleri görüntülerle, butonlarla ve metin alanlarıyla bir insan kullanıcı gibi, genel ekran yerleşiminden etkilenmeden etkileşir. Sabit konumlar koordinat tabanlı kaydet/oynatı anlatır.",
+              "e": "Yanlış. Müfredat GUI üzerinden testin, bileşen testi dışında manuel testin tipik yaklaşımı olduğunu söyler. Bileşen testi tipik kullanım değil, belirtilen istisnadır."
+            }
+          },
+          "hints": [
+            "Görüntü tanımanın neyi gördüğünü ve bu nedenle uygulamanın nasıl geliştirildiği hakkında neyi bilmesi gerekmediğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A team is considering visual testing, based on image recognition, to automate tests through the GUI of an application built with several different technologies. Which TWO statements about this approach are correct?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It interacts through the visible interface as a user would, so it needs no access to the code or to the interface definitions."
+            },
+            {
+              "id": "b",
+              "text": "Its use can be restricted by the computing resources it needs, but affordable AI has made it possible for mainstream use."
+            },
+            {
+              "id": "c",
+              "text": "It locates buttons and fields through the software-defined objects of the interface, so it depends on the underlying technology."
+            },
+            {
+              "id": "d",
+              "text": "Its scripts break whenever the overall screen layout changes, because they rely on the fixed positions of the elements on the screen."
+            },
+            {
+              "id": "e",
+              "text": "It is the typical approach for component testing, where the GUI of each single component is checked in isolation."
+            }
+          ],
+          "rationale": {
+            "summary": "Visual testing uses image recognition to interact with GUI objects through the same interface as a user, so it needs no access to the code or interface definitions, is non-intrusive and technology-independent, and is not affected by the overall screen layout. Its computing needs can restrict it, but affordable AI has made it possible for mainstream use.",
+            "byOption": {
+              "a": "Correct. The syllabus says visual testing uses image recognition to interact with GUI objects through the same interface as an actual user, and therefore does not need to access the underlying code and interface definitions. This makes it non-intrusive and independent of the underlying technology.",
+              "b": "Correct. The syllabus notes that image recognition in test automation can become restricted by the computing resources needed, and that the availability of affordable AI supporting sophisticated image recognition now makes the approach possible for mainstream use.",
+              "c": "Incorrect. Using the software-defined objects or widgets of the interface is the capture/playback approach. Visual testing works on images of the screen instead, which is why it is independent of the underlying technology.",
+              "d": "Incorrect. The syllabus says visual testing scripts interact with images, buttons and text fields as a human user would, without being affected by the overall screen layout. Fixed positions describe coordinate-based capture/playback.",
+              "e": "Incorrect. The syllabus says testing through the GUI is the typical approach for manual testing other than for component testing. Component testing is the stated exception, not the typical use."
+            }
+          },
+          "hints": [
+            "Think about what image recognition sees, and what it therefore does not need to know about how the application is built."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0318",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 11,
+      "section": "11.6",
+      "syllabusRef": "§11.6.2",
+      "objectives": [
+        "AI-11.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "gui-testing",
+        "screen-acceptability",
+        "visual-regression"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Stil çerçevesini yükselttikten sonra bir ekip; ekran öğelerinin yerleşimi, boyutu, rengi ve yazı tipindeki istenmeyen değişiklikleri bulan, tespit edilen her değişikliğin kullanıcılar için muhtemelen kabul edilebilir olup olmadığını öneren ya da onu insan kontrolü için işaretleyen ve aynı kontrolü birkaç tarayıcıda çalıştıran yapay zekâ tabanlı bir araç istiyor. Bu ihtiyaca EN İYİ uyan yaklaşım hangisidir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "MÖ ile ekran kabul edilebilirliği kontrolünü, ekran görüntülerini karşılaştıran bilgisayarlı görüyle birleştirmek"
+            },
+            {
+              "id": "b",
+              "text": "Ekrandaki her öğenin gerçek koordinatlarını kaydedip yeniden oynatan kaydet/oynat betikleri"
+            },
+            {
+              "id": "c",
+              "text": "Kapsamı en üst düzeye çıkarmak için testleri kullanıcı arayüzünden türeten yapay zekâ tabanlı bir test üretim aracı"
+            },
+            {
+              "id": "d",
+              "text": "Kullanıcıların sürümden sonra bildirdiği görsel hataları gruplayan MÖ tabanlı hata kategorilendirmesi"
+            }
+          ],
+          "rationale": {
+            "summary": "GUI'nin kendisini test etmede MÖ modelleri ekranların kabul edilebilirliğini belirleyebilir; bilgisayarlı görü de ekran görüntülerini karşılaştırarak yerleşim, boyut, konum, renk, yazı tipi ve diğer görünür özelliklerdeki istenmeyen değişiklikleri bulabilir. İkisi birleştiğinde, tespit edilen bir değişikliğin kullanıcılar için muhtemelen kabul edilebilir olup olmadığını öneren ya da onu insan kontrolü için işaretleyen ve farklı tarayıcı, cihaz ve platformlarda uyumluluk testini destekleyebilen regresyon test araçları ortaya çıkar.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre bilgisayarlı görü, ekran görüntüleri gibi görüntüleri karşılaştırarak yerleşim, boyut, konum, renk veya yazı tipindeki istenmeyen değişiklikleri bulabilir; bunu ekran kabul edilebilirliğinin MÖ tabanlı kontrolüyle birleştirmek, bir değişikliğin muhtemelen kabul edilebilir olup olmadığını öneren ya da onu insan kontrolü için işaretleyen regresyon test araçları verir. Bu araçlar farklı tarayıcılarda uyumluluk testini de destekleyebilir.",
+              "b": "Yanlış. Kaydet/oynat, sistemi GUI üzerinden sürmenin bir yoludur ve koordinat biçimi arayüz ve platform değişikliklerine duyarlıdır. İstenmeyen görsel değişiklikleri tespit etmez, kabul edilebilir olup olmadıklarını da değerlendirmez.",
+              "c": "Yanlış. Test üretimi, kullanıcı arayüzünü test oluşturmak ve kapsamı en üst düzeye çıkarmak için dayanak olarak kullanır. Ekranların görünüşünü değerlendirmez; test modeli olmadan beklenen sonuçları bile bilmez.",
+              "d": "Yanlış. Hata kategorilendirmesi zaten raporlanmış hataları analiz eder. Kullanıcılar sorunla karşılaştıktan sonra devreye girer; görsel değişiklikleri tespit etmek ya da değerlendirmek için ekranlara bakmaz."
+            }
+          },
+          "hints": [
+            "İhtiyacın iki parçası var: bir şeyin değiştiğini fark etmek ve bu değişikliğin kullanıcılar için önemli olup olmadığını değerlendirmek."
+          ]
+        },
+        "en": {
+          "stem": "After upgrading its styling framework, a team wants an AI-based tool that finds unintended changes to the layout, size, color and font of screen elements, advises whether each detected change is likely to be acceptable to users or should be flagged for a human to check, and runs the same check on several browsers. Which approach BEST fits this need?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Combining ML-based checking of screen acceptability with computer vision that compares screenshots"
+            },
+            {
+              "id": "b",
+              "text": "Capture/playback scripts that record and replay the actual coordinates of each element on the screen"
+            },
+            {
+              "id": "c",
+              "text": "An AI-based test generation tool that derives tests from the user interface in order to maximize coverage"
+            },
+            {
+              "id": "d",
+              "text": "ML-based defect categorization that groups the visual defects that users report after the release"
+            }
+          ],
+          "rationale": {
+            "summary": "In testing the GUI itself, ML models can determine the acceptability of screens, and computer vision can compare screenshots to find unintended changes to layout, size, position, color, font and other visible attributes. Combined, they give regression testing tools that advise whether a detected change is likely acceptable to users or should be flagged for a human, and can support compatibility testing on different browsers, devices and platforms.",
+            "byOption": {
+              "a": "Correct. The syllabus says computer vision can compare images such as screenshots to find unintended changes to layout, size, position, color or font, and that combining this with ML-based checking of screen acceptability gives regression testing tools that advise whether a change is likely acceptable or should be flagged for a human. Such tools can also support compatibility testing across browsers.",
+              "b": "Incorrect. Capture/playback is a way of driving the system through the GUI, and the coordinate form is sensitive to interface and platform changes. It neither detects unintended visual changes nor judges whether they are acceptable.",
+              "c": "Incorrect. Test generation uses the user interface as a basis for creating tests and maximizing coverage. It does not judge the visual appearance of screens and, without a test model, does not even know the expected results.",
+              "d": "Incorrect. Defect categorization analyzes defect reports that have already been raised. It works after users have met the problem and does not examine the screens to detect or judge visual changes."
+            }
+          },
+          "hints": [
+            "The need has two parts: spotting that something has changed, and judging whether the change matters to users."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}
