@@ -368,7 +368,7 @@ D-04 kept question PRs closed until the editorial bar had settled; F4-05 opens t
 Contributor
   1. Pick an LO            → docs/coverage.md, the fewest questions first
   2. Write from the LO     → §2–§6; never from a sample exam, a course or a dump
-  3. Fill the record       → id: next free in that certification (ctfl4-NNNN / ctai-NNNN)
+  3. Fill the record       → id: next free in that certification (ctfl4-NNNN / ctai-NNNN for CT-AI v2.0 / ctai1-NNNN for CT-AI v1.0)
                              origin: "community" · status: "review"
                              meta.author: your GitHub handle · meta.reviewedBy: ""
   4. yarn build:index && yarn validate:data   → green

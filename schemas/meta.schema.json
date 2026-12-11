@@ -133,7 +133,7 @@
     },
     "ttbPaper": {
       "type": "object",
-      "description": "Set only while TTB still examines an earlier syllabus version than this one (F4-09). The app shows a notice on the home and setup screens until replacedOn, the first exam day TTB names for this version (docs/03 §8).",
+      "description": "F4-09 — which syllabus version TTB's paper follows today, set only while that changes on a known day. Either TTB still examines an earlier version than this one (syllabusVersion differs from the certification's), or it examines this one until replacedOn and then moves to replacedBy. The app shows a notice on the home and setup screens until replacedOn (docs/03 §8).",
       "required": [
         "syllabusVersion",
         "replacedOn",
@@ -148,12 +148,16 @@
         "replacedOn": {
           "type": "string",
           "format": "date",
-          "description": "The first TTB exam day on this certification's own syllabus version."
+          "description": "The first TTB exam day on the next version: this certification's own one, or replacedBy when TTB examines this one today."
         },
         "source": {
           "type": "string",
           "format": "uri",
           "description": "The TTB page that states replacedOn."
+        },
+        "replacedBy": {
+          "type": "string",
+          "description": "The version TTB examines from replacedOn. Required when syllabusVersion is this certification's own version; omitted when TTB examines an earlier one, because then it is this certification's version."
         }
       }
     },

@@ -1,0 +1,676 @@
+{
+  "syllabusVersion": "1.0",
+  "source": "EN texts are copied from the 'Learning Objectives for Chapter N' lists of the ISTQB® Certified Tester AI Testing (CT-AI) Syllabus v1.0 (2021-10-01), with wrapped lines joined. TR texts are copied from the TTB Turkish translation of the same syllabus (Versiyon 1.0), where the codes are written YZ-x.y.z, with five exceptions: AI-1.7.1 drops the doubled 'YZ Servis olarak'; AI-2.8.1 writes 'emniyet' for safety, as in this project's terms.json, where TTB writes 'güvenlik' for both safety and security; AI-5.2.1 repairs the repeated verb 'karşılaştırın ve karşılaştırın'; AI-8.4.1 restores the subject 'Yapay Zekâ tabanlı sistemlerin' and the term 'deterministik olmayan' that the TTB text drops; AI-2.5.1, AI-2.7.1 and the chapter 9 objectives carry no K-level in the TTB text and take it from the English syllabus. Only the 67 examinable K1-K4 objectives are listed; the hands-on objectives (HO-, H0-H2) are not examined.",
+  "objectives": [
+    {
+      "code": "AI-1.1.1",
+      "chapter": 1,
+      "section": "1.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the AI effect and how it influences the definition of AI.",
+        "tr": "Yapay Zekâ etkisini ve bunun Yapay Zekânın tanımını nasıl etkilediğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-1.2.1",
+      "chapter": 1,
+      "section": "1.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Distinguish between narrow AI, general AI, and super AI.",
+        "tr": "Dar Yapay Zekâ, Genel Yapay Zekâ ve Süper Yapay Zekâ arasındaki farkları belirtin."
+      }
+    },
+    {
+      "code": "AI-1.3.1",
+      "chapter": 1,
+      "section": "1.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Differentiate between AI-based systems and conventional systems.",
+        "tr": "Yapay Zekâ tabanlı sistemler ile geleneksel sistemler arasındaki farkları belirtin."
+      }
+    },
+    {
+      "code": "AI-1.4.1",
+      "chapter": 1,
+      "section": "1.4",
+      "kLevel": "K1",
+      "text": {
+        "en": "Recognize the different technologies used to implement AI.",
+        "tr": "Yapay Zekâ'yı uygulamak için kullanılan farklı teknolojileri tanıyın."
+      }
+    },
+    {
+      "code": "AI-1.5.1",
+      "chapter": 1,
+      "section": "1.5",
+      "kLevel": "K1",
+      "text": {
+        "en": "Identify popular AI development frameworks.",
+        "tr": "Popüler Yapay Zekâ geliştirme çerçevelerini tanımlayın."
+      }
+    },
+    {
+      "code": "AI-1.6.1",
+      "chapter": 1,
+      "section": "1.6",
+      "kLevel": "K2",
+      "text": {
+        "en": "Compare the choices available for hardware to implement AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemleri uygulamak için mevcut donanım seçeneklerini karşılaştırın."
+      }
+    },
+    {
+      "code": "AI-1.7.1",
+      "chapter": 1,
+      "section": "1.7",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the concept of AI as a Service (AIaaS).",
+        "tr": "Servis olarak Yapay Zekâ (AIaaS) kavramını açıklayın."
+      }
+    },
+    {
+      "code": "AI-1.8.1",
+      "chapter": 1,
+      "section": "1.8",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the use of pre-trained AI models and the risks associated with them.",
+        "tr": "Önceden eğitilmiş Yapay Zekâ modellerinin kullanımını ve bunlarla ilişkili riskleri açıklayın."
+      }
+    },
+    {
+      "code": "AI-1.9.1",
+      "chapter": 1,
+      "section": "1.9",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe how standards apply to AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlere nasıl standartların uygulandığını açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.1.1",
+      "chapter": 2,
+      "section": "2.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the importance of flexibility and adaptability as characteristics of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin özellikleri olarak esneklik ve uyarlanabilirliğin önemini açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.2.1",
+      "chapter": 2,
+      "section": "2.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the relationship between autonomy and AI-based systems.",
+        "tr": "Otonomi ile Yapay Zekâ tabanlı sistemler arasındaki ilişkiyi açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.3.1",
+      "chapter": 2,
+      "section": "2.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the importance of managing evolution for AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemler için evrimi yönetmenin önemini açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.4.1",
+      "chapter": 2,
+      "section": "2.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the different causes and types of bias found in AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerde bulunan farklı nedenleri ve yanlılık türlerini açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.5.1",
+      "chapter": 2,
+      "section": "2.5",
+      "kLevel": "K2",
+      "text": {
+        "en": "Discuss the ethical principles that should be respected in the development, deployment and use of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin geliştirilmesi, dağıtımı ve kullanımında saygı duyulması gereken etik ilkeleri tartışın."
+      }
+    },
+    {
+      "code": "AI-2.6.1",
+      "chapter": 2,
+      "section": "2.6",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the occurrence of side effects and reward hacking in AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerde yan etkilerin ve ödül hileciliğinin ortaya çıkışını açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.7.1",
+      "chapter": 2,
+      "section": "2.7",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how transparency, interpretability and explainability apply to AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerde şeffaflığın, yorumlanabilirliğin ve açıklanabilirliğin nasıl geçerli olduğunu açıklayın."
+      }
+    },
+    {
+      "code": "AI-2.8.1",
+      "chapter": 2,
+      "section": "2.8",
+      "kLevel": "K1",
+      "text": {
+        "en": "Recall the characteristics that make it difficult to use AI-based systems in safety-related applications.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin emniyetle ilgili uygulamalarda kullanılmasını zorlaştıran özellikleri hatırlayın."
+      }
+    },
+    {
+      "code": "AI-3.1.1",
+      "chapter": 3,
+      "section": "3.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe classification and regression as part of supervised learning.",
+        "tr": "Denetimli öğrenmenin bir parçası olarak sınıflandırma ve regresyonu açıklayın."
+      }
+    },
+    {
+      "code": "AI-3.1.2",
+      "chapter": 3,
+      "section": "3.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe clustering and association as part of unsupervised learning.",
+        "tr": "Denetimsiz öğrenmenin bir parçası olarak kümelemeyi ve ilişkilendirmeyi açıklayın."
+      }
+    },
+    {
+      "code": "AI-3.1.3",
+      "chapter": 3,
+      "section": "3.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe reinforcement learning.",
+        "tr": "Takviyeli öğrenmeyi açıklayın."
+      }
+    },
+    {
+      "code": "AI-3.2.1",
+      "chapter": 3,
+      "section": "3.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Summarize the workflow used to create an ML system.",
+        "tr": "Bir MÖ sistemini oluşturmak için kullanılan iş akışını özetleyin."
+      }
+    },
+    {
+      "code": "AI-3.3.1",
+      "chapter": 3,
+      "section": "3.3",
+      "kLevel": "K3",
+      "text": {
+        "en": "Given a project scenario, identify an appropriate form of ML (from classification, regression, clustering, association, or reinforcement learning).",
+        "tr": "Bir proje senaryosu verildiğinde, uygun bir Makine Öğrenimi biçimi belirleyin (sınıflandırmadan, regresyon, kümeleme, ilişkilendirme veya takviyeli öğrenme)."
+      }
+    },
+    {
+      "code": "AI-3.4.1",
+      "chapter": 3,
+      "section": "3.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the factors involved in the selection of ML algorithms.",
+        "tr": "MÖ Algoritmalarının seçiminde rol oynayan faktörleri açıklayın."
+      }
+    },
+    {
+      "code": "AI-3.5.1",
+      "chapter": 3,
+      "section": "3.5",
+      "kLevel": "K2",
+      "text": {
+        "en": "Summarize the concepts of underfitting and overfitting.",
+        "tr": "Yetersiz uyum ve aşırı uyum kavramlarını özetleyin."
+      }
+    },
+    {
+      "code": "AI-4.1.1",
+      "chapter": 4,
+      "section": "4.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the activities and challenges related to data preparation.",
+        "tr": "Veri hazırlama ile ilgili etkinlikleri ve zorlukları açıklayın."
+      }
+    },
+    {
+      "code": "AI-4.2.1",
+      "chapter": 4,
+      "section": "4.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Contrast the use of training, validation and test datasets in the development of an ML model.",
+        "tr": "MÖ model geliştirme sürecinde eğitim, doğrulama ve test veri setlerinin kullanımını karşılaştırın."
+      }
+    },
+    {
+      "code": "AI-4.3.1",
+      "chapter": 4,
+      "section": "4.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe typical dataset quality issues.",
+        "tr": "Tipik veri seti kalite sorunlarını açıklayın."
+      }
+    },
+    {
+      "code": "AI-4.4.1",
+      "chapter": 4,
+      "section": "4.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Recognize how poor data quality can cause problems with the resultant ML model.",
+        "tr": "Düşük veri kalitesinin, ortaya çıkan MÖ modelinde nasıl sorunlara yol açabileceğini anlayın."
+      }
+    },
+    {
+      "code": "AI-4.5.1",
+      "chapter": 4,
+      "section": "4.5",
+      "kLevel": "K1",
+      "text": {
+        "en": "Recall the different approaches to the labelling of data in datasets for supervised learning.",
+        "tr": "Denetimli öğrenme için veri setlerindeki verilerin etiketlenmesi için farklı yaklaşımları hatırlayın."
+      }
+    },
+    {
+      "code": "AI-4.5.2",
+      "chapter": 4,
+      "section": "4.5",
+      "kLevel": "K1",
+      "text": {
+        "en": "Recall reasons for the data in datasets being mislabeled.",
+        "tr": "Veri setlerindeki verilerin yanlış etiketlenme nedenlerini hatırlayın."
+      }
+    },
+    {
+      "code": "AI-5.1.1",
+      "chapter": 5,
+      "section": "5.1",
+      "kLevel": "K3",
+      "text": {
+        "en": "Calculate the ML functional performance metrics from a given set of confusion matrix data.",
+        "tr": "Verilen bir karışıklık matrisi setinden MÖ fonksiyonel performans metriklerini hesaplayın."
+      }
+    },
+    {
+      "code": "AI-5.2.1",
+      "chapter": 5,
+      "section": "5.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Contrast and compare the concepts behind the ML functional performance metrics for classification, regression and clustering methods.",
+        "tr": "Sınıflandırma, regresyon ve kümeleme yöntemleri için MÖ fonksiyonel performans metriklerinin ardındaki kavramları karşılaştırın ve aralarındaki farkları belirtin."
+      }
+    },
+    {
+      "code": "AI-5.3.1",
+      "chapter": 5,
+      "section": "5.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Summarize the limitations of using ML functional performance metrics to determine the quality of the ML system.",
+        "tr": "MÖ sistemlerinin kalitesini belirlemek için MÖ fonksiyonel performans metriklerinin kullanımının sınırlamalarını özetleyin."
+      }
+    },
+    {
+      "code": "AI-5.4.1",
+      "chapter": 5,
+      "section": "5.4",
+      "kLevel": "K4",
+      "text": {
+        "en": "Select appropriate ML functional performance metrics and/or their values for a given ML model and scenario.",
+        "tr": "Belirli bir MÖ modeli ve senaryo için uygun MÖ fonksiyonel performans metriklerini ve/veya değerlerini seçin."
+      }
+    },
+    {
+      "code": "AI-5.5.1",
+      "chapter": 5,
+      "section": "5.5",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the use of benchmark suites in the context of ML",
+        "tr": "MÖ bağlamında kıyaslama paketlerinin kullanımını açıklayın"
+      }
+    },
+    {
+      "code": "AI-6.1.1",
+      "chapter": 6,
+      "section": "6.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the structure and function of a neural network including a DNN.",
+        "tr": "Bir DNN (Derin Sinir Ağı) içeren sinir ağının yapısını ve işlevini açıklayınız."
+      }
+    },
+    {
+      "code": "AI-6.2.1",
+      "chapter": 6,
+      "section": "6.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the different coverage measures for neural networks.",
+        "tr": "Sinir ağları için farklı kapsama ölçümlerini açıklayınız"
+      }
+    },
+    {
+      "code": "AI-7.1.1",
+      "chapter": 7,
+      "section": "7.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how system specifications for AI-based systems can create challenges in testing.",
+        "tr": "Yapay Zekâ tabanlı sistemler için sistem spesifikasyonlarının test etmede nasıl zorluklar yaratabileceğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-7.2.1",
+      "chapter": 7,
+      "section": "7.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe how AI-based systems are tested at each test level",
+        "tr": "Her test seviyesi için Yapay Zekâ tabanlı sistemlerin nasıl test edildiğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-7.3.1",
+      "chapter": 7,
+      "section": "7.3",
+      "kLevel": "K1",
+      "text": {
+        "en": "Recall those factors associated with test data that can make testing AI-based systems difficult.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin test edilmesini zorlaştırabilecek test verileriyle ilişkili faktörleri hatırlayın."
+      }
+    },
+    {
+      "code": "AI-7.4.1",
+      "chapter": 7,
+      "section": "7.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain automation bias and how this affects testing.",
+        "tr": "Otomasyon yanlılığını açıklayın ve bu durumun test etmeyi nasıl etkilediğini belirtin."
+      }
+    },
+    {
+      "code": "AI-7.5.1",
+      "chapter": 7,
+      "section": "7.5",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the documentation of an AI component and understand how documentation supports the testing of AI-based systems.",
+        "tr": "Bir Yapay Zekâ bileşeninin belgelenmesini açıklayın ve belgelerin Yapay Zekâ tabanlı sistemlerin test edilmesini nasıl desteklediğini anlayın."
+      }
+    },
+    {
+      "code": "AI-7.6.1",
+      "chapter": 7,
+      "section": "7.6",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the need for frequently testing the trained model to handle concept drift.",
+        "tr": "Eğitilmiş modelin kavram kaymasını ele almak için sık sık test edilme ihtiyacını açıklayın."
+      }
+    },
+    {
+      "code": "AI-7.7.1",
+      "chapter": 7,
+      "section": "7.7",
+      "kLevel": "K4",
+      "text": {
+        "en": "For a given scenario determine a test approach to be followed when developing an ML system.",
+        "tr": "Bir senaryo verildiğinde, bir Makine Öğrenimi sistemi geliştirilirken izlenecek bir test yaklaşımını belirleyin."
+      }
+    },
+    {
+      "code": "AI-8.1.1",
+      "chapter": 8,
+      "section": "8.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the challenges in testing created by the self-learning of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin kendi kendine öğrenmenin yarattığı test zorluklarını açıklayın."
+      }
+    },
+    {
+      "code": "AI-8.2.1",
+      "chapter": 8,
+      "section": "8.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe how autonomous AI-based systems are tested",
+        "tr": "Otonom Yapay Zekâ tabanlı sistemlerin nasıl test edildiğini tarif edin."
+      }
+    },
+    {
+      "code": "AI-8.3.1",
+      "chapter": 8,
+      "section": "8.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how to test for bias in an AI-based system.",
+        "tr": "Bir Yapay Zekâ tabanlı sistemdeki yanlılığın nasıl test edileceğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-8.4.1",
+      "chapter": 8,
+      "section": "8.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the challenges in testing created by the probabilistic and non-deterministic nature of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin olasılıksal ve deterministik olmayan doğasının yarattığı test zorluklarını açıklayın."
+      }
+    },
+    {
+      "code": "AI-8.5.1",
+      "chapter": 8,
+      "section": "8.5",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the challenges in testing created by the complexity of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin karmaşıklığı tarafından yaratılan test zorluklarını açıklayın."
+      }
+    },
+    {
+      "code": "AI-8.6.1",
+      "chapter": 8,
+      "section": "8.6",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe how the transparency, interpretability and explainability of AI-based systems can be tested.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin şeffaflığı, yorumlanabilirliği ve açıklanabilirliğinin nasıl test edileceğini tarif edin."
+      }
+    },
+    {
+      "code": "AI-8.7.1",
+      "chapter": 8,
+      "section": "8.7",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the challenges in creating test oracles resulting from the specific characteristics of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin özgül özelliklerinden kaynaklanan test doğrulayıcılarının oluşturulmasındaki zorlukları açıklayın."
+      }
+    },
+    {
+      "code": "AI-8.8.1",
+      "chapter": 8,
+      "section": "8.8",
+      "kLevel": "K4",
+      "text": {
+        "en": "Select appropriate test objectives and acceptance criteria for the AI-specific quality characteristics of a given AI-based system.",
+        "tr": "Verilen bir Yapay Zekâ tabanlı sistemin Yapay Zekâ'ya özgü kalite özellikleri için uygun test amaçları ve kabul kriterlerini seçin."
+      }
+    },
+    {
+      "code": "AI-9.1.1",
+      "chapter": 9,
+      "section": "9.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how the testing of ML systems can help prevent adversarial attacks and data poisoning.",
+        "tr": "Makine Öğrenimi sistemlerinin test edilmesinin karşıt saldırıları ve veri zehirlenmesini önlemeye nasıl yardımcı olabileceğini açıklar."
+      }
+    },
+    {
+      "code": "AI-9.2.1",
+      "chapter": 9,
+      "section": "9.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how pairwise testing is used for AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemler için ikili testlerin nasıl kullanıldığını açıklar."
+      }
+    },
+    {
+      "code": "AI-9.3.1",
+      "chapter": 9,
+      "section": "9.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how back-to-back testing is used for AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemler için sırt sırta testin nasıl kullanıldığını açıklar."
+      }
+    },
+    {
+      "code": "AI-9.4.1",
+      "chapter": 9,
+      "section": "9.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how A/B testing is applied to the testing of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin test edilmesinde A/B testinin nasıl uygulandığını açıklar."
+      }
+    },
+    {
+      "code": "AI-9.5.1",
+      "chapter": 9,
+      "section": "9.5",
+      "kLevel": "K3",
+      "text": {
+        "en": "Apply metamorphic testing for the testing of AI-based systems.",
+        "tr": "Yapay Zekâ tabanlı sistemlerin testi için metamorfik test uygular."
+      }
+    },
+    {
+      "code": "AI-9.6.1",
+      "chapter": 9,
+      "section": "9.6",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how experience-based testing can be applied to the testing of AI-based systems.",
+        "tr": "Tecrübeye dayalı testin Yapay Zekâ tabanlı sistemlerin testine nasıl uygulanabileceğini açıklar."
+      }
+    },
+    {
+      "code": "AI-9.7.1",
+      "chapter": 9,
+      "section": "9.7",
+      "kLevel": "K4",
+      "text": {
+        "en": "For a given scenario, select appropriate test techniques when testing an AI-based system.",
+        "tr": "Belirli bir senaryo için, Yapay Zekâ tabanlı bir sistemi test ederken uygun test tekniklerini seçer."
+      }
+    },
+    {
+      "code": "AI-10.1.1",
+      "chapter": 10,
+      "section": "10.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the main factors that differentiate the test environments for AI-based systems from those required for conventional systems.",
+        "tr": "Yapay Zekâ tabanlı sistemler için gereken test ortamlarını geleneksel sistemlerden ayıran ana faktörleri açıklar."
+      }
+    },
+    {
+      "code": "AI-10.2.1",
+      "chapter": 10,
+      "section": "10.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Describe the benefits provided by virtual test environments in the testing of AI-based systems.",
+        "tr": "Sanal test ortamlarının Yapay Zekâ tabanlı sistemlerin testinde sağladığı faydaları açıklar."
+      }
+    },
+    {
+      "code": "AI-11.1.1",
+      "chapter": 11,
+      "section": "11.1",
+      "kLevel": "K2",
+      "text": {
+        "en": "Categorize the AI technologies used in software testing.",
+        "tr": "Yazılım testinde kullanılan Yapay Zekâ teknolojilerini sınıflandırır."
+      }
+    },
+    {
+      "code": "AI-11.2.1",
+      "chapter": 11,
+      "section": "11.2",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how AI can assist in supporting the analysis of new defects.",
+        "tr": "Yapay Zekânın yeni hataların analizine nasıl destek verebileceğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-11.3.1",
+      "chapter": 11,
+      "section": "11.3",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how AI can assist in test case generation.",
+        "tr": "Yapay Zekânın test senaryosu oluşturmada nasıl yardımcı olabileceğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-11.4.1",
+      "chapter": 11,
+      "section": "11.4",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how AI can assist in optimization of regression test suites",
+        "tr": "Yapay Zekânın regresyon test gruplarının optimizasyonunda nasıl yardımcı olabileceğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-11.5.1",
+      "chapter": 11,
+      "section": "11.5",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain how AI can assist in defect prediction.",
+        "tr": "Yapay Zekânın hata tahmininde nasıl yardımcı olabileceğini açıklayın."
+      }
+    },
+    {
+      "code": "AI-11.6.1",
+      "chapter": 11,
+      "section": "11.6",
+      "kLevel": "K2",
+      "text": {
+        "en": "Explain the use of AI in testing user interfaces",
+        "tr": "Yapay Zekânın kullanıcı arayüzlerini test etmede nasıl kullanıldığını açıklayın."
+      }
+    }
+  ]
+}

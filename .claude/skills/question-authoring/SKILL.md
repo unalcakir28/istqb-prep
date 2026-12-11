@@ -42,7 +42,7 @@ never deleted.
 Emphasis words go uppercase in the stem: `EN İYİ`, `HARİÇ`, `DEĞİLDİR`,
 `HANGİ İKİSİ`.
 
-Question ids follow `ctfl4-NNNN` for CTFL and `ctai-NNNN` for CT-AI, are unique across certifications (check #25) and are never reused. At most 40 questions per
+Question ids follow `ctfl4-NNNN` for CTFL, `ctai-NNNN` for CT-AI v2.0 and `ctai1-NNNN` for CT-AI v1.0, are unique across certifications (check #25) and are never reused. At most 40 questions per
 chunk file, and a chunk's filename never changes — CDN and PWA caches key on it.
 
 ## Turkish terminology
@@ -52,7 +52,7 @@ chunk file, and a chunk's filename never changes — CDN and PWA caches key on i
 These three are not all "hata". The distinction is examined directly. The word
 `kusur` is not used for _defect_; it appears only inside official phrases such
 as "kusur ortaya çıkarmaya yönelik saldırılar". the certification's own `terms.json` is the only source
-of truth (97 CTFL terms, aligned from the official keyword lists · 156 CT-AI). Check it rather
+of truth (97 CTFL terms, aligned from the official keyword lists · 156 CT-AI v2.0 · 119 CT-AI v1.0). Check it rather
 than translating freshly.
 
 After a list containing both `insan hataları` and `hatalar`, a bare "bu hataları"

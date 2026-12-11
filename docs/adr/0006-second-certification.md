@@ -36,3 +36,12 @@ CT-AI v2.0 showed three gaps the data model had not been tested against:
 - localStorage is the place for it for the same reason as the theme: it must be known before anything async resolves, and it is a view of this browser, not progress. It is not in the progress file (F3-08).
 - `yarn publish:questions` refuses to run without `--cert` once there are two certifications, because chunk names repeat.
 - A shared URL does not carry the certification, except an objective's. That is the price of keeping every existing bookmark working.
+
+## Amendment — 11.12.2026: CT-AI v1.0 beside v2.0
+
+TTB examines CT-AI v1.0 until 21.10.2027, so v1.0 was added as a third certification (`data/ct-ai-v1.0/`), active beside v2.0. Two assumptions above no longer hold:
+
+- **"The LO prefix makes the owner unambiguous."** v1.0 and v2.0 both use `AI-`, and some codes (`AI-1.1.1`) exist in both with different meanings. The official codes were kept rather than invented ones. Nothing is keyed by the code alone — lessons and questions live under their certification's directory, and progress rows carry `certId` — so the only effect is on a link: `/calisma/lo/:loCode` asks the picked certification first, so a code both have opens in the one being studied.
+- **K-levels stop at K3.** v1.0 examines K4 (analyse), worth 2 points like its K3. The schemas and `KLevel` accept `K4`; distributions carry it as an optional key (absent = 0), so the CTFL and v2.0 files did not change.
+
+`meta.ttbPaper` now has two cases: v2.0 says TTB still examines v1.0, and v1.0 says TTB examines it until `replacedOn` and then `replacedBy` (2.0).

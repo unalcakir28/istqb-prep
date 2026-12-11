@@ -96,7 +96,7 @@ istqb-prep/
 │   │   ├── Sources.tsx · NotFound.tsx
 │   │   ├── ExamProcess.tsx      # /sinav-sureci — taking the exam in Turkey, through TTB (F4-07)
 │   │   ├── MyLists.tsx          # /listelerim — wrong / flagged / never right twice
-│   │   ├── Glossary.tsx         # /sozluk — the active certification's terms (97 CTFL · 156 CT-AI)
+│   │   ├── Glossary.tsx         # /sozluk — the active certification's terms (97 CTFL · 156 CT-AI v2.0 · 119 CT-AI v1.0)
 │   │   ├── Repetition.tsx       # /tekrar — the SRS review screen
 │   │   ├── Progress.tsx         # /ilerleme — readiness, streak, mock exams, per chapter
 │   │   └── MyData.tsx           # /verilerim — download / load the progress file
@@ -303,7 +303,7 @@ jobs:
 | **Accessibility** | `@axe-core/playwright` + hand-written specs | Zero violations on every main route in both themes, **plus** the failures axe cannot see: focus destinations, accessible names, live-region behaviour |
 | **Visual** | Playwright snapshot | Not set up |
 
-Counts as of 05.10.2026: **261 unit tests in 33 files**, **92 end-to-end specs across 12 files** (`yarn e2e --list` is the count that does not go stale). Unit tests live beside the code they test.
+Counts as of 11.12.2026: **263 unit tests in 33 files**, **94 end-to-end specs across 12 files** (`yarn e2e --list` is the count that does not go stale). Unit tests live beside the code they test.
 
 > This is a **testing certification** project. Test discipline is part of the product itself here; the README will display a test-coverage badge.
 

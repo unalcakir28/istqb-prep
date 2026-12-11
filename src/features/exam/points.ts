@@ -2,14 +2,15 @@
  * F4-01 — what one question is worth, by K-level.
  *
  * CTFL v4.0.1 never needed this: every question is worth 1 point. CT-AI v2.0
- * is the first certification where they differ — a K3 question is worth 2 —
+ * is the first certification where they differ — a K3 question is worth 2,
+ * and in CT-AI v1.0 a K4 question too —
  * and the exam tables give it per LO group, so it is read from the blueprint
  * rather than written into the code.
  */
 
 import type { BlueprintGroup, ExamBlueprint, KLevel } from "@/types/content";
 
-const K_ORDER: readonly KLevel[] = ["K1", "K2", "K3"];
+const K_ORDER: readonly KLevel[] = ["K1", "K2", "K3", "K4"];
 
 export function groupPoints(group: BlueprintGroup): number {
   return group.pointsPerQuestion ?? 1;

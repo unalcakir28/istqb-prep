@@ -1,0 +1,632 @@
+{
+  "chunk": "ch10-a",
+  "chapter": 10,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0271",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 10,
+      "section": "10.1",
+      "syllabusRef": "§10.1",
+      "objectives": [
+        "AI-10.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-environment",
+        "multi-agent-system"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir lojistik şirketi, depo robotları için yapay zekâ tabanlı bir rota belirleme ajanını test ediyor. Ajan işletimde koridor geçişlerini iki farklı tedarikçinin yapay zekâ tabanlı robotlarıyla gerçek zamanlı olarak paylaşacak; bu robotların kararları aynı koşullarda bile bir çalıştırmadan diğerine değişebiliyor. Müfredat bu durumla hangi test ortamı özelliğini ilişkilendirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her tedarikçinin robotu yerine, her test koşumu tekrarlanabilir olsun diye hep aynı beklenen yanıtı veren sabit bir yer tutucu bileşen."
+            },
+            {
+              "id": "b",
+              "text": "Ortama yerleştirilmiş bir düzeyde deterministik olmama; böylece ortam diğer yapay zekâ tabanlı robotların davranışını taklit edebilir."
+            },
+            {
+              "id": "c",
+              "text": "Rota belirleme ajanının her bir kararına nasıl ulaştığını açıklayan ve test ortamının içine eklenmiş araçlar."
+            },
+            {
+              "id": "d",
+              "text": "Ajanın otonomiyi ne zaman bir insan operatöre geri devretmesi gerektiğini belirlemek için onu uç noktalara zorlayan koşullar."
+            }
+          ],
+          "rationale": {
+            "summary": "Çoklu ajan yapısında test edilen sistem (SUT) başka yapay zekâ tabanlı sistemlerle birlikte çalışır. Müfredata göre test ortamının, SUT'nin etkileşimde bulunduğu sistemlerin deterministik olmama özelliğini taklit edebilmesi için kendisinin de bir düzeyde deterministik olmama içermesi gerekebilir. Çeldiriciler ya geleneksel deterministik yaklaşımı ya da başka bir farklılaştırıcı faktörü anlatır.",
+            "byOption": {
+              "a": "Yanlış. Bu, etkileşimdeki sistemleri her seferinde aynı yanıtı veren deterministik bir bileşenle değiştiren geleneksel yaklaşımdır. Ortaktaki robotlar yapay zekâ tabanlı ve deterministik değildir; tamamen tekrarlanabilir bir yer tutucu, SUT'nin işletimde karşılaşacağı tam da bu özelliği ortadan kaldırır.",
+              "b": "Doğru. Müfredat çoklu ajan faktörü için tam olarak bunu söyler: SUT başka yapay zekâ tabanlı sistemlerle birlikte çalışacaksa, test ortamının o sistemlerin deterministik olmama özelliğini taklit edebilmesi için bir düzeyde deterministik olmama içermesi gerekebilir.",
+              "c": "Yanlış. Bu, açıklanabilirlik faktörüdür: kararların nasıl verildiğini dağıtımdan önce anlamak önemliyse test ortamına açıklama araçları eklenebilir. Senaryodaki sorun ajanın kararlarını anlamak değil, öngörülemeyen ortak sistemlerin davranışını taklit etmektir.",
+              "d": "Yanlış. Bu, otonomi faktörüdür: otonominin insan operatörlere geri devredileceği koşulları belirleyip taklit etmek, test ortamının sistemi uç noktalara zorlamasını gerektirebilir. Diğer yapay zekâ tabanlı sistemlerin davranışını taklit etme ihtiyacını karşılamaz."
+            }
+          },
+          "hints": [
+            "Ajanın birlikte çalışacağı robotların neye benzediğini düşünün: geleneksel bir sistemde ortamın bu taraftaki bileşenleri nasıl davranırdı, burada nasıl davranıyor?"
+          ]
+        },
+        "en": {
+          "stem": "A logistics company is testing an AI-based routing agent for its warehouse robots. In operation the agent will share aisle access in real time with AI-based robots from two other vendors, whose decisions can vary from one run to the next even under the same conditions. Which test environment property does the syllabus associate with this situation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A fixed stand-in for each vendor's robot that always gives the same expected reply, so that every test run is repeatable."
+            },
+            {
+              "id": "b",
+              "text": "A level of non-determinism built into the environment, so that it can mimic the behavior of the other AI-based robots."
+            },
+            {
+              "id": "c",
+              "text": "Tools added to the test environment that explain how the routing agent reached each one of its decisions."
+            },
+            {
+              "id": "d",
+              "text": "Conditions that push the agent to extremes, to identify when it should cede autonomy back to a human operator."
+            }
+          ],
+          "rationale": {
+            "summary": "Under multi-agency the system under test (SUT) works in concert with other AI-based systems. The syllabus says the test environment may then need to incorporate a level of non-determinism so that it can mimic the non-determinism of the systems the SUT interacts with. The distractors describe either the conventional deterministic approach or a different differentiating factor.",
+            "byOption": {
+              "a": "Incorrect. This is the conventional approach of replacing interacting systems with a deterministic component that answers the same way every time. The partner robots are AI-based and non-deterministic, so a fully repeatable stand-in removes exactly the property the SUT will face in operation.",
+              "b": "Correct. This is what the syllabus says about multi-agency: where the SUT is expected to work in concert with other AI-based systems, the test environment may need a level of non-determinism so that it can mimic the non-determinism of those systems.",
+              "c": "Incorrect. This is the explainability factor: where it is important to understand before deployment how decisions are made, the test environment may include tools that explain them. The problem in this scenario is mimicking unpredictable partner systems, not understanding the agent's decisions.",
+              "d": "Incorrect. This is the autonomy factor: identifying and mimicking the circumstances for ceding autonomy back to human operators may require the test environment to push the system to extremes. It does not address mimicking the behavior of other AI-based systems."
+            }
+          },
+          "hints": [
+            "Think about what the robots the agent works with are like: how would that part of the environment behave for a conventional system, and how does it behave here?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0272",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 10,
+      "section": "10.1",
+      "syllabusRef": "§10.1",
+      "objectives": [
+        "AI-10.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-environment",
+        "self-learning-system"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ofis binası için geliştirilen yapay zekâ tabanlı enerji yönetim sistemi, dağıtıldıktan sonra binanın nasıl kullanıldığından öğrenmeye devam ediyor. Gelecekteki kiracılar, ekipmanlar ve kullanım örüntüleri henüz bilinmiyor. Aşağıdakilerden hangisi, bu özelliğin sistemin test ortamını geleneksel bir sisteminkine göre nasıl etkilediğini EN İYİ açıklar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tam tanımlanmamış gelecekteki değişiklikleri taklit etmek zordur; test uzmanlarının hayal gücü ve ortama yerleştirilmiş rastgelelik gerekebilir."
+            },
+            {
+              "id": "b",
+              "text": "Her öğrenme adımı yeniden üretilebilir olmalıdır; bu yüzden test ortamı her türlü rastgeleliği dışarıda bırakacak şekilde kurulmak zorundadır."
+            },
+            {
+              "id": "c",
+              "text": "Gelecekteki kullanım bugünkü kiracıların kayıtlarından çıkarılabilir; bu yüzden geçmiş bina durumlarının kaydedilmiş bir dizisini yeniden oynatmak yeterlidir."
+            },
+            {
+              "id": "d",
+              "text": "Sistem tehlikeli bina koşullarında çalışacağı için test ortamı, temsil edici ve tehlikeli bir ortam olarak kurulmak zorundadır."
+            }
+          ],
+          "rationale": {
+            "summary": "Kendi kendine öğrenen sistemlerin, ilk dağıtımda tam tanımlanmamış olabilecek değişen işletim ortamlarına uyum sağlaması beklenir. Müfredata göre bu tanımsız değişiklikleri taklit eden bir test ortamı tanımlamak doğası gereği zordur ve test uzmanlarının hayal gücünü ve test ortamında bir düzeyde rastgeleliği gerektirebilir.",
+            "byOption": {
+              "a": "Doğru. Müfredatın kendi kendine öğrenme faktörü budur: ortamdaki değişiklikler dağıtım anında tam tanımlanmamış olabileceğinden onları taklit eden bir test ortamı tanımlamak doğası gereği zordur ve hem test uzmanlarının hayal gücünü hem de ortama yerleştirilmiş bir düzeyde rastgeleliği gerektirebilir.",
+              "b": "Yanlış. Bu, iyi bir test ortamının her zaman tamamen deterministik olması gerektiği yanılgısıdır. Müfredat kendi kendine öğrenen sistemler için tam tersini söyler: tanımsız değişiklikleri taklit edebilmek için test ortamına bir düzeyde rastgelelik eklenmesi gerekebilir.",
+              "c": "Yanlış. Bu, ortamdaki değişikliklerin önceden bilindiğini varsayan geleneksel yaklaşımdır. Senaryoda gelecekteki kiracılar ve kullanım örüntüleri bilinmiyor; müfredat da kendi kendine öğrenen sistemlerin dağıtımda tam tanımlanmamış ortam değişikliklerine uyum sağlamasının beklendiğini vurgular, bu yüzden geçmişi yeniden oynatmak bu değişiklikleri taklit etmez.",
+              "d": "Yanlış. Bu, otonomi faktörü altında anlatılan durumdur: amacı tehlikeli ortamlarda çalışmak olan bazı otonom sistemler için temsil edici, tehlikeli test ortamları kurmak zor olabilir. Senaryodaki sistemin farklılaştırıcı özelliği tehlikeli bir ortam değil, dağıtımdan sonra öğrenmeye devam etmesidir."
+            }
+          },
+          "hints": [
+            "Sistemin dağıtımdan sonra karşılaşacağı ortamın ne kadarının bugünden bilinebildiğini sorun; bilinmeyen bir şeyi taklit etmek bir test ortamından ne ister?"
+          ]
+        },
+        "en": {
+          "stem": "An AI-based energy management system for an office building keeps learning from how the building is used after it has been deployed. Future tenants, equipment and usage patterns are not yet known. Which statement BEST explains how this characteristic affects its test environment compared with that of a conventional system?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Future changes that are not fully defined are hard to mimic, and may need testers' imagination and randomness built into the environment."
+            },
+            {
+              "id": "b",
+              "text": "Every learning step must be reproducible, so the test environment has to be set up in a way that excludes any form of randomness at all."
+            },
+            {
+              "id": "c",
+              "text": "Future use can be derived from the current tenants' logs, so replaying a recorded sequence of past building states is sufficient for testing."
+            },
+            {
+              "id": "d",
+              "text": "The system will work under hazardous building conditions, so the test environment has to be set up as a representative, hazardous one."
+            }
+          ],
+          "rationale": {
+            "summary": "Self-learning systems are expected to adapt to changing operational environments that may not have been fully defined when the system was first deployed. The syllabus says that defining a test environment that mimics these undefined changes is inherently difficult and may require both imagination from the testers and a level of randomness built into the test environment.",
+            "byOption": {
+              "a": "Correct. This is the syllabus's self-learning factor: because environmental changes may not have been fully defined at deployment, defining a test environment that mimics them is inherently difficult and may require both the testers' imagination and a level of randomness built into the environment.",
+              "b": "Incorrect. This is the misconception that a good test environment must always be fully deterministic. For self-learning systems the syllabus says the opposite: a level of randomness may need to be built into the test environment to mimic undefined changes.",
+              "c": "Incorrect. This is the conventional approach, which assumes the changes in the environment are known in advance. Here the future tenants and usage patterns are unknown, and the syllabus stresses that self-learning systems are expected to adapt to changes not fully defined at deployment, so replaying the past does not mimic them.",
+              "d": "Incorrect. This is the situation described under the autonomy factor: for some autonomous systems whose purpose is to work in hazardous environments, setting up representative, hazardous test environments can be challenging. The differentiating characteristic of this system is not a hazardous environment but that it keeps learning after deployment."
+            }
+          },
+          "hints": [
+            "Ask how much of the environment the system will meet after deployment can be known today; what does mimicking something unknown demand of a test environment?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0273",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 10,
+      "section": "10.1",
+      "syllabusRef": "§10.1",
+      "objectives": [
+        "AI-10.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "test-environment",
+        "ai-specific-processor",
+        "big-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test yöneticisi, bir video yayın platformunun öneri motoru için test ortamını planlıyor. Motor üretimde sinir ağı çıkarımı için üretilmiş özel bir hızlandırıcı kart üzerinde çalışıyor ve dakikada milyonlarca, karışık biçimli izleme olayını kesintisiz olarak alıyor. Başka yapay zekâ tabanlı sistemlerle etkileşmiyor, yalnızca kullanıcılara içerik öneriyor ve paydaşlar tek tek önerilerin nasıl oluşturulduğunu anlamak istemedi. Müfredat bu test ortamı için hangi İKİ hususu gündeme getirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yapay zekâya özgü işlemcilerin test ortamına dahil edilmesi gerekip gerekmediği test planlamasında ele alınmalıdır."
+            },
+            {
+              "id": "b",
+              "text": "Test ortamı, her bir önerinin nasıl oluşturulduğunu açıklayan araçları içermelidir."
+            },
+            {
+              "id": "c",
+              "text": "Yüksek hacimli, yüksek hızlı ve yüksek çeşitlilikteki girdiyi test ortamında kurmak dikkatli planlama ve uygulama ister."
+            },
+            {
+              "id": "d",
+              "text": "Test ortamı, otonominin bir insan operatöre ne zaman geri devredilmesi gerektiğini bulmak için motoru uç noktalara zorlamalıdır."
+            },
+            {
+              "id": "e",
+              "text": "Veri hacmi yalnızca üretim ortamını ilgilendirdiği için geçmiş izleme olaylarından alınmış küçük ve sabit bir örneklem test ortamı için yeterlidir."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryoda altı farklılaştırıcı faktörden ikisi öne çıkıyor: donanım (yapay zekâya özgü işlemciler) ve büyük veri (yüksek hacim, yüksek hız, yüksek çeşitlilik). Müfredata göre böyle bir donanımın test ortamına dahil edilme ihtiyacı test planlamasında değerlendirilmeli, büyük verinin test ortamının parçası olarak kurulması da dikkatli planlama ve uygulama gerektirir. Senaryo çoklu ajan yapısını ve açıklanabilirliği dışarıda bırakıyor; motor da otonom değil.",
+            "byOption": {
+              "a": "Doğru. Bu, donanım faktörüdür: bazı yapay zekâ tabanlı sistemler yapay zekâya özgü işlemciler gibi bu amaçla tasarlanmış donanımlarda çalışır ve müfredata göre böyle bir donanımın test ortamına dahil edilmesi gerekip gerekmediği ilgili test planlamasının parçası olarak ele alınmalıdır.",
+              "b": "Yanlış. Bu, açıklanabilirlik faktörüdür ve yalnızca kararların nasıl verildiğini dağıtımdan önce anlamak önemli olduğunda geçerlidir. Senaryoda paydaşlar bunu istemediğinden açıklama araçları bu test ortamını farklılaştıran bir husus değildir.",
+              "c": "Doğru. Bu, büyük veri faktörüdür: sistem yüksek hacimli, yüksek hızlı ve/veya yüksek çeşitlilikte veri tüketecekse, müfredata göre bu verinin test ortamının parçası olarak kurulması dikkatli planlama ve uygulama gerektirir.",
+              "d": "Yanlış. Bu, otonomi faktörüdür: otonom sistemlerin otonomiyi insan operatörlere geri devredecekleri koşulları taklit etmek ortamın sistemi uç noktalara zorlamasını gerektirebilir. Bu motor otonom değildir, yalnızca kullanıcıya öneri sunar.",
+              "e": "Yanlış. Bu, büyük verinin yalnızca üretimi ilgilendirdiği yanılgısıdır. Müfredat tam tersini söyler: sistem büyük veri tüketecekse, bu verinin test ortamının parçası olarak kurulması dikkatli planlama ve uygulama gerektirir; küçük ve sabit bir örneklem bunun yerini tutmaz."
+            }
+          },
+          "hints": [
+            "Senaryoda verilen her ayrıntıyı müfredatın farklılaştırıcı faktörlerinden biriyle eşleştirin; senaryonun açıkça dışarıda bıraktığı faktörleri de not edin."
+          ]
+        },
+        "en": {
+          "stem": "A test manager is planning the test environment for the recommendation engine of a video-streaming platform. In production the engine runs on a dedicated accelerator board built for neural-network inference and continuously ingests millions of mixed-format viewing events per minute. It does not interact with other AI-based systems, it only suggests titles to users, and the stakeholders have not asked to understand how individual suggestions are made. Which TWO considerations does the syllabus raise for this test environment?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Whether the AI-specific processors need to be included in the test environment should be considered in test planning."
+            },
+            {
+              "id": "b",
+              "text": "The test environment should include tools that explain how each single recommendation was made."
+            },
+            {
+              "id": "c",
+              "text": "Setting up the high-volume, high-velocity, high-variety input in the test environment needs careful planning and implementation."
+            },
+            {
+              "id": "d",
+              "text": "The test environment should push the engine to extremes to find out when it must cede autonomy back to a human operator."
+            },
+            {
+              "id": "e",
+              "text": "A small, static sample of past viewing events is enough for the test environment, because data volume concerns only the production environment."
+            }
+          ],
+          "rationale": {
+            "summary": "Two of the six differentiating factors stand out in this scenario: hardware (AI-specific processors) and big data (high volume, high velocity, high variety). The syllabus says the need to include such hardware in the test environment should be considered in test planning, and that setting up big data as part of the test environment needs careful planning and implementation. The scenario rules out multi-agency and explainability, and the engine is not autonomous.",
+            "byOption": {
+              "a": "Correct. This is the hardware factor: some AI-based systems are hosted on hardware designed for the purpose, such as AI-specific processors, and the syllabus says the need to include such hardware in the test environment should be considered as part of the relevant test planning.",
+              "b": "Incorrect. This is the explainability factor, which applies where it is important to understand before deployment how decisions are made. The stakeholders here have not asked for that, so explanation tools are not a consideration that sets this test environment apart.",
+              "c": "Correct. This is the big data factor: where a system is expected to consume high-volume, high-velocity and/or high-variety data, the syllabus says setting this up as part of the test environment needs careful planning and implementation.",
+              "d": "Incorrect. This is the autonomy factor: mimicking the circumstances in which an autonomous system should cede autonomy back to human operators may require pushing it to extremes. This engine is not autonomous; it only offers suggestions to users.",
+              "e": "Incorrect. This is the misconception that big data concerns only production. The syllabus says the opposite: where a system is expected to consume big data, setting it up as part of the test environment needs careful planning and implementation, and a small static sample does not replace that."
+            }
+          },
+          "hints": [
+            "Match each detail the scenario gives to one of the syllabus's differentiating factors, and note which factors the scenario explicitly rules out."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0274",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 10,
+      "section": "10.2",
+      "syllabusRef": "§10.2",
+      "objectives": [
+        "AI-10.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "virtual-test-environment",
+        "unusual-scenarios"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "c"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir liman işletmesi, yapay zekâ tabanlı bir vinç planlama sistemini test ediyor. Ekip, üç büyük konteyner gemisinin aynı saat içinde aynı rıhtım bölgesine yanaşması durumunda sistemin nasıl davrandığını görmek istiyor; bu durum yılda yalnızca birkaç kez yaşanıyor. Bu senaryoyu sanal bir test ortamında çalıştırmak, sanal test ortamlarının hangi faydasını EN İYİ örnekler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Aşırı senaryolar: gerçekte kurulması pahalı ya da imkânsız olan, örneğin nükleer bir felaket gibi bir durum test edilebilir."
+            },
+            {
+              "id": "b",
+              "text": "Zaman alan senaryolar: gerçek zamanda saatler süren bir senaryo, saniyede birkaç kez çalıştırılabilecek kadar kısaltılarak test edilebilir."
+            },
+            {
+              "id": "c",
+              "text": "Sıra dışı senaryolar: gerçekte olabilen ama beklemesi ya da sahnelemesi çok zaman alan veya pahalı bir durum test edilebilir."
+            },
+            {
+              "id": "d",
+              "text": "Tehlikeli senaryolar: insanları, diğer sistemleri ya da çevreyi tehlikeye atmadan bir durum test edilebilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Üç geminin aynı anda yanaşması gerçekte olabilen ama nadir bir olaydır; gerçek işletimde onu beklemek ya da sahnelemek çok zaman alır veya pahalıdır. Müfredat bu tür nadir olayları sıra dışı senaryolar faydası altında sayar ve onları, gerçekte kurulması pahalı ya da imkânsız olan aşırı senaryolardan ayırır.",
+            "byOption": {
+              "a": "Yanlış. Bu, aşırı senaryolar faydasıdır: gerçekte kurulması pahalı ya da imkânsız olan senaryolar, örneğin nükleer bir felaket ya da derin uzay keşfi. Üç geminin aynı anda yanaşması imkânsız değildir; gerçekte yaşanır, yalnızca nadirdir. Maliyet tek başına ikisini ayırmaz; sıra dışı senaryolara işaret eden şey, olayın gerçek işletimde yaşanması ama yalnızca nadiren yaşanmasıdır. Bu, müfredatın nadir bir olayı bekleme örneğiyle örtüşür; aşırı senaryo örnekleri (nükleer felaket, derin uzay) ise pratikte hiç oluşturulamaz.",
+              "b": "Yanlış. Bu, zaman alan senaryolar faydasıdır: gerçek zamanda kurulup çalıştırılması saatler ya da günler süren bir senaryonun sanal ortamda kısaltılmış zaman ölçeğinde çalıştırılması. Buradaki güçlük senaryonun uzun sürmesi değil, olayın nadiren gerçekleşmesi ve onu beklemenin maliyetidir.",
+              "c": "Doğru. Müfredat, nadir bir olayı beklemeyi gerektirecek kadar zaman alan ya da gerçek işletimde kurulması pahalı olan senaryoları sıra dışı senaryolar olarak tanımlar. Yılda birkaç kez yaşanan üç gemili yanaşma tam olarak böyle bir olaydır.",
+              "d": "Yanlış. Bu, tehlikeli senaryolar faydasıdır: SUT'yi, insanlar dahil diğer sistemleri ya da işletim ortamını tehlikeye atmadan test etmek. Senaryodaki güçlük bir tehlike değil, olayın nadir olmasıdır."
+            }
+          },
+          "hints": [
+            "Bu durum gerçekte olabilir mi? Olabiliyorsa, onu gerçek işletimde test etmeyi zorlaştıran şey nedir?"
+          ]
+        },
+        "en": {
+          "stem": "A port operator is testing an AI-based crane scheduling system. The team wants to see how the system behaves when three large container ships arrive at the same berth area within the same hour, which happens only a few times a year. Running this scenario in a virtual test environment BEST illustrates which benefit of virtual test environments?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Extreme scenarios: a situation that would be expensive or impossible to set up in reality, such as a nuclear disaster, can be tested."
+            },
+            {
+              "id": "b",
+              "text": "Time-intensive scenarios: a scenario that takes hours in real time can be shortened so that it runs several times per second."
+            },
+            {
+              "id": "c",
+              "text": "Unusual scenarios: a situation that can occur in reality but is very time consuming or expensive to wait for or stage can be tested."
+            },
+            {
+              "id": "d",
+              "text": "Dangerous scenarios: a situation can be tested without endangering humans, other systems or the surroundings."
+            }
+          ],
+          "rationale": {
+            "summary": "Three ships berthing at once is a rare event that does happen in reality; waiting for it or staging it in real operations would be very time consuming or expensive. The syllabus lists such rare events under the benefit of unusual scenarios and separates them from extreme scenarios, which would be expensive or impossible to set up in reality.",
+            "byOption": {
+              "a": "Incorrect. This is the extreme scenarios benefit: scenarios that would be expensive or impossible to set up in reality, such as a nuclear disaster or deep space exploration. Three ships berthing at once is not impossible; it happens in reality, only rarely. Cost alone does not separate the two; what points to unusual scenarios is that the event occurs in real operations but only rarely, which matches the syllabus example of waiting for a rare event, whereas the extreme examples (nuclear disaster, deep space) cannot practically be produced at all.",
+              "b": "Incorrect. This is the time-intensive scenarios benefit: a scenario that would take hours or days to set up and run in real time is run in reduced timescales in a virtual environment. The difficulty here is not that the scenario takes long to run but that the event occurs rarely and waiting for it is costly.",
+              "c": "Correct. The syllabus describes unusual scenarios as those that would be very time consuming or expensive to set up for real operations, for example because they mean waiting for a rare event. A three-ship berthing that happens a few times a year is exactly such an event.",
+              "d": "Incorrect. This is the dangerous scenarios benefit: testing without endangering the SUT, other interacting systems including humans, or the operational environment. The difficulty in this scenario is not a hazard but the rarity of the event."
+            }
+          },
+          "hints": [
+            "Can this situation happen in reality? If it can, what makes it hard to test in real operations?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0275",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 10,
+      "section": "10.2",
+      "syllabusRef": "§10.2",
+      "objectives": [
+        "AI-10.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "virtual-test-environment",
+        "observability",
+        "controllability"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir süpermarket zincirinin yapay zekâ tabanlı stok sipariş sistemi bir kez, o sırada kayıt altına alınmış belirli bir resmî tatil, hava durumu ve kampanya birleşiminde arızalandı. Test uzmanları, kayıtlı tatil/hava durumu/kampanya koşullarını sanal bir test ortamında istedikleri anda yeniden üretmek ve daha sonra çalıştırmanın her adımında simüle edilen her girdinin durumunu incelemek istiyor. Bu ihtiyaç, sanal test ortamlarının hangi faydasına EN İYİ dayanır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mevcudiyet: henüz geliştirilmemiş ya da çok pahalı olan donanım simüle edilip ardından testte kullanılabilir."
+            },
+            {
+              "id": "b",
+              "text": "Zaman alan senaryolar: gerçek donanımın izin vereceğinden çok daha fazla çalıştırma bulutta paralel yürütülebilir."
+            },
+            {
+              "id": "c",
+              "text": "Tehlikeli senaryolar: arıza koşulları müşterileri, mağaza çalışanlarını ya da diğer sistemleri tehlikeye atmadan test edilebilir."
+            },
+            {
+              "id": "d",
+              "text": "Kontrol edilebilirlik ve gözlemlenebilirlik: koşullar aynen kurulabilir, dijital her parça izlenip kaydedilebilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Testin iki ihtiyacı var: belirli bir koşul birleşimini aynen yeniden oluşturmak ve ortamın her parçasını sürekli izleyip kaydetmek. Müfredat bunları kontrol edilebilirlik ve gözlemlenebilirlik faydası altında anlatır: sanal test ortamları ortam üzerinde çok daha fazla kontrol sağlar ve ortamın dijital olarak sağlanan tüm parçaları sürekli izlenip kaydedilebildiği için çok daha iyi gözlemlenebilirlik sunar.",
+            "byOption": {
+              "a": "Yanlış. Bu, mevcudiyet faydasıdır: sanal test ortamının donanımı simüle etmesi, henüz geliştirilmemiş ya da çok pahalı olduğu için başka türlü erişilemeyecek bileşenlerle test yapmayı mümkün kılar. Senaryoda eksik bir donanım yok; ihtiyaç koşulları aynen kurmak ve her şeyi kaydetmektir.",
+              "b": "Yanlış. Bu, zaman alan senaryolar faydasının parçası olan paralel çalıştırmadır: birden çok sanal ortam bulutta eşzamanlı çalıştırılabilir. Daha çok çalıştırma yapmak, tek bir koşul birleşimini aynen yeniden üretmeyi ya da her sinyali kaydetmeyi sağlamaz.",
+              "c": "Yanlış. Bu, tehlikeli senaryolar faydasıdır: SUT'yi, insanlar dahil diğer sistemleri ya da işletim ortamını tehlikeye atmadan test etmek. Bir stok sipariş arızası kimseyi tehlikeye atmaz; senaryonun ihtiyacı kontrol ve kayıttır.",
+              "d": "Doğru. Müfredata göre sanal test ortamları çok daha yüksek kontrol edilebilirlik sağlar, örneğin olağandışı bir koşul kümesinin aynen yeniden oluşturulmasını güvenceye alabilir; ayrıca ortamın dijital olarak sağlanan tüm parçaları sürekli izlenip kaydedilebildiği için çok daha iyi gözlemlenebilirlik sunar."
+            }
+          },
+          "hints": [
+            "Test uzmanlarının istediği iki şeyi ayrı ayrı adlandırın: biri ortamı belirlemekle, diğeri ortamda olanları görmekle ilgilidir."
+          ]
+        },
+        "en": {
+          "stem": "An AI-based stock ordering system of a supermarket chain failed once, under a specific combination of public holiday, weather and promotion that was logged at the time. The testers want to reproduce the logged holiday/weather/promotion conditions on demand in a virtual test environment and later inspect the state of every simulated input at each step of the run. Which benefit of virtual test environments does this need BEST rely on?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Availability: hardware that has not been developed yet, or is too expensive, can be simulated and then used in the test."
+            },
+            {
+              "id": "b",
+              "text": "Time-intensive scenarios: far more runs than actual hardware would allow can be executed in parallel in the cloud."
+            },
+            {
+              "id": "c",
+              "text": "Dangerous scenarios: the failure conditions can be tested without endangering customers, store staff or other systems."
+            },
+            {
+              "id": "d",
+              "text": "Controllability and observability: conditions can be replicated exactly, and every digital part monitored and recorded."
+            }
+          ],
+          "rationale": {
+            "summary": "The test has two needs: recreating a specific combination of conditions exactly, and continuously monitoring and recording every part of the environment. The syllabus covers both under observability and controllability: virtual test environments provide far greater controllability of the environment, and far better observability because all digitally provided parts of the environment can be continuously monitored and recorded.",
+            "byOption": {
+              "a": "Incorrect. This is the availability benefit: simulating hardware allows testing with components that would otherwise be unavailable because they have not been developed yet or are too expensive. Nothing is missing in this scenario; the need is to set the conditions exactly and record everything.",
+              "b": "Incorrect. This is parallel execution, part of the time-intensive scenarios benefit: multiple virtual environments can run concurrently in the cloud. Running more scenarios does not by itself replicate one specific combination of conditions or record every signal.",
+              "c": "Incorrect. This is the dangerous scenarios benefit: testing without endangering the SUT, other interacting systems including humans, or the operational environment. A stock ordering failure endangers no one; the need in this scenario is control and recording.",
+              "d": "Correct. The syllabus says virtual test environments provide far greater controllability, for example ensuring that an unusual set of conditions is replicated, and far better observability, because all digitally provided parts of the environment can be continuously monitored and recorded."
+            }
+          },
+          "hints": [
+            "Name the testers' two wishes separately: one is about setting the environment, the other about seeing what happens in it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0276",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 10,
+      "section": "10.2",
+      "syllabusRef": "§10.2",
+      "objectives": [
+        "AI-10.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "virtual-test-environment",
+        "availability",
+        "time-intensive-scenarios"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "b",
+        "d"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir ekip, bir şişeleme hattı için yapay zekâ tabanlı görsel denetim sistemi geliştiriyor. Sistem, donanım ekibinin sekiz ay daha teslim etmeyeceği özel bir yapay zekâya özgü işlemci kartı üzerinde çalışacak. Ayrıca hat üzerindeki gerçekçi her test, kurulup çalıştırılması için tam bir vardiya sürüyor. Sanal bir test ortamının hangi İKİ faydası bu iki kısıtı karşılar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Tehlikeli senaryolar: testler hat çalışanlarını, diğer sistemleri ya da çevredeki tesisi tehlikeye atmadan yapılabilir."
+            },
+            {
+              "id": "b",
+              "text": "Mevcudiyet: kart simüle edilebilir; böylece test, henüz geliştirilmemiş bir donanım bileşeniyle hemen başlayabilir."
+            },
+            {
+              "id": "c",
+              "text": "Aşırı senaryolar: gerçek bir şişeleme hattında kurulması pahalı ya da imkânsız olan durumlar test edilebilir."
+            },
+            {
+              "id": "d",
+              "text": "Zaman alan senaryolar: çalıştırmalar kısaltılmış zaman ölçeklerinde yapılabilir ve birçok ortam bulutta paralel koşabilir."
+            },
+            {
+              "id": "e",
+              "text": "Kesin güvence: sanal ortamda başarılı olan testler, gerçek kart ve gerçek hat ile daha sonra test yapmayı gereksiz kılar."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryonun iki kısıtı var: donanım henüz yok ve gerçek zamanlı her test bir vardiya sürüyor. Müfredatta birincisini mevcudiyet faydası (henüz geliştirilmemiş ya da çok pahalı donanımın simülasyonu), ikincisini zaman alan senaryolar faydası (kısaltılmış zaman ölçekleri ve bulutta paralel çalıştırma) karşılar.",
+            "byOption": {
+              "a": "Yanlış. Bu, tehlikeli senaryolar faydasıdır: SUT'yi, insanlar dahil diğer sistemleri ya da işletim ortamını tehlikeye atmadan test etmek. Müfredatta yer alan gerçek bir faydadır ama senaryodaki iki kısıttan hiçbiri bir tehlikeyle ilgili değildir.",
+              "b": "Doğru. Müfredata göre sanal test ortamlarının donanımı simüle etmesi, henüz geliştirilmemiş ya da çok pahalı olduğu için başka türlü erişilemeyecek (simüle edilmiş) donanım bileşenleriyle test yapmayı mümkün kılar. Bu, sekiz ay gecikecek kart kısıtını karşılar.",
+              "c": "Yanlış. Bu, aşırı senaryolar faydasıdır: gerçekte kurulması pahalı ya da imkânsız olan senaryolar, örneğin nükleer bir felaket ya da derin uzay keşfi. Senaryodaki testler gerçekte kurulabiliyor; sorun donanımın olmaması ve her testin uzun sürmesidir.",
+              "d": "Doğru. Müfredata göre zaman alan senaryolar sanal ortamda kısaltılmış zaman ölçeklerinde çalıştırılabilir; ayrıca birden çok sanal ortam, genellikle bulutta, paralel çalıştırılarak gerçek sistem donanımıyla mümkün olmayabilecek sayıda senaryo eşzamanlı yürütülebilir. Bu, bir vardiya süren test kısıtını karşılar.",
+              "e": "Yanlış. Bu, müfredatın saydığı faydalardan biri değildir. Mevcudiyet faydası, gerçek bileşen yokken simüle edilmiş bileşenle test yapabilmeyi anlatır; müfredat simülasyonda alınan sonuçların gerçek donanımla testin yerini tuttuğunu söylemez."
+            }
+          },
+          "hints": [
+            "İki kısıtı ayrı ayrı ele alın: biri bir bileşenin henüz var olmamasıyla, diğeri tek bir testin süresiyle ilgilidir."
+          ]
+        },
+        "en": {
+          "stem": "A team is developing an AI-based visual inspection system for a bottling line. The system will run on a custom AI-specific processor board that the hardware team will not deliver for another eight months, and each realistic test on the line takes a full shift to set up and run. Which TWO benefits of a virtual test environment address these two constraints?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dangerous scenarios: tests can run without endangering the line workers, other systems or the surrounding plant."
+            },
+            {
+              "id": "b",
+              "text": "Availability: the board can be simulated, so testing can start with a component that has not been developed yet."
+            },
+            {
+              "id": "c",
+              "text": "Extreme scenarios: situations that would be expensive or impossible to set up on a real bottling line can be tested."
+            },
+            {
+              "id": "d",
+              "text": "Time-intensive scenarios: runs can use reduced timescales, and many environments can run in parallel in the cloud."
+            },
+            {
+              "id": "e",
+              "text": "Final assurance: tests that pass in the virtual environment make later testing with the real board and real line unnecessary."
+            }
+          ],
+          "rationale": {
+            "summary": "The scenario has two constraints: the hardware does not exist yet, and every real-time test takes a shift. In the syllabus the first is addressed by the availability benefit (simulating hardware that has not been developed yet or is too expensive) and the second by the time-intensive scenarios benefit (reduced timescales and parallel runs in the cloud).",
+            "byOption": {
+              "a": "Incorrect. This is the dangerous scenarios benefit: testing without endangering the SUT, other interacting systems including humans, or the operational environment. It is a real benefit listed in the syllabus, but neither of the two constraints in the scenario concerns a hazard.",
+              "b": "Correct. The syllabus says that the simulation of hardware by virtual test environments allows systems to be tested with (simulated) hardware components that may otherwise not be available, because they have not been developed yet or are too expensive. This addresses the board that is eight months away.",
+              "c": "Incorrect. This is the extreme scenarios benefit: scenarios that would be expensive or impossible to set up in reality, such as a nuclear disaster or deep space exploration. The tests in this scenario can be set up in reality; the problems are the missing hardware and the length of each test.",
+              "d": "Correct. The syllabus says time-intensive scenarios can be run in reduced timescales in a virtual environment, and that multiple virtual environments can run in parallel, typically in the cloud, allowing many scenarios to run concurrently, which may not be possible on actual system hardware. This addresses the shift-long tests.",
+              "e": "Incorrect. This is not one of the benefits the syllabus lists. Availability means testing can proceed with a simulated component while the real one is not available; the syllabus does not say that results obtained in simulation replace testing with the real hardware."
+            }
+          },
+          "hints": [
+            "Treat the two constraints separately: one is about a component that does not exist yet, the other about how long a single test takes."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

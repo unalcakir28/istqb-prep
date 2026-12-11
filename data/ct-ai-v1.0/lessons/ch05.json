@@ -1,0 +1,309 @@
+{
+  "chunk": "ch05",
+  "chapter": 5,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-5.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§5.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Karışıklık matrisinden metrik hesaplama",
+          "paragraphs": [
+            "Bir sınıflandırma modeli nadiren her seferinde doğru tahmin yapar; bu yüzden sonuçları bir karışıklık matrisinde sayılır. Tahmin edilen sınıf gerçek sınıfla karşılaştırılır ve her vaka dört hücreden birine düşer: doğru pozitif (TP; pozitif tahmin edildi, gerçekte pozitif), yanlış pozitif (FP; pozitif tahmin edildi, gerçekte negatif), yanlış negatif (FN; negatif tahmin edildi, gerçekte pozitif) ve doğru negatif (TN; negatif tahmin edildi, gerçekte negatif). Matris farklı biçimlerde sunulabilir, örneğin gerçek sınıflar sütunlar yerine satırlarda yer alabilir; ama her zaman bu dört değeri üretir. Bu yüzden sayılardan önce eksen etiketlerini okuyun.",
+            "Bu dört değerden dört metrik hesaplanır. Doğruluk = (TP + TN) / (TP + TN + FP + FN) x %100, tüm sınıflandırmaların yüzde kaçının doğru olduğunu ölçer. Hassasiyet = TP / (TP + FP) x %100 yalnızca pozitif tahmin edilen vakalara bakar; pozitif bir tahminden ne kadar emin olunabileceğinin ölçüsüdür. Duyarlılık olarak da bilinen hatırlama = TP / (TP + FN) x %100 yalnızca gerçekte pozitif olan vakalara bakar; hiçbir pozitifin kaçırılmadığından ne kadar emin olunabileceğinin ölçüsüdür. F1 skoru = 2 x (Hassasiyet x Hatırlama) / (Hassasiyet + Hatırlama), hassasiyet ile hatırlamanın harmonik ortalamasıdır ve sıfır ile bir arasında bir değer alır. Bire yakın bir skor, yanlış sonuçların sonuç üzerinde az etkisi olduğunu gösterir; düşük bir F1 skoru ise modelin pozitifleri tespit etmede zayıf olduğuna işaret eder.",
+            "Çalışılmış örnek: bir model 200 vakayı sınıflandırıyor ve matris TP = 40, FP = 10, FN = 20, TN = 130 gösteriyor. Doğruluk = (40 + 130) / 200 = %85. Hassasiyet = 40 / (40 + 10) = %80. Hatırlama = 40 / (40 + 20) = %66,7. F1 = 2 x (0,80 x 0,667) / (0,80 + 0,667) = 1,067 / 1,467 = 0,73. Model doğruluğa bakınca güçlü görünür, ama gerçekte pozitif olan her üç vakadan birini kaçırır: 130 doğru negatif doğruluğu yükseltir, pozitifler hakkında ise hiçbir şey söylemez."
+          ],
+          "keyPoints": [
+            "Yanlış pozitif, pozitif tahmin edilen ama gerçekte negatif olan vakadır; yanlış negatif, negatif tahmin edilen ama gerçekte pozitif olan vakadır.",
+            "Doğruluk = (TP + TN) / (TP + TN + FP + FN): tüm sınıflandırmalar içinde doğru olanların payı.",
+            "Hassasiyet = TP / (TP + FP): pozitif tahmin edilen vakalardan kaçının gerçekten pozitif olduğu.",
+            "Hatırlama (duyarlılık) = TP / (TP + FN): gerçekte pozitif olan vakalardan kaçının bulunduğu.",
+            "F1 skoru = 2 x Hassasiyet x Hatırlama / (Hassasiyet + Hatırlama), ikisinin harmonik ortalamasıdır ve sıfır ile bir arasındadır.",
+            "Düşük bir F1 skoru, modelin pozitifleri tespit etmede zayıf olduğuna işaret eder."
+          ],
+          "commonMistakes": [
+            "Hassasiyet sık sık TP / (TP + FN) olarak hesaplanır; oysa bu hatırlamadır. Hassasiyet, modelin pozitif dediği her şeye (TP + FP) böler; hatırlama ise gerçekte pozitif olan her şeye (TP + FN).",
+            "F1 skoru çoğu zaman hassasiyet ile hatırlamanın basit ortalaması sanılır; oysa harmonik ortalamadır ve küçük olana doğru çekilir. Hassasiyet 0,9 ve hatırlama 0,1 iken basit ortalama 0,5'tir, ama F1 = 2 x 0,09 / 1,0 = 0,18'dir.",
+            "Matris çoğu zaman tahminler hep satırlardaymış gibi okunur; oysa yerleşim değişebilir. Gerçek ile tahmin eksenlerini karıştırmak FP ile FN'yi, dolayısıyla hassasiyet ile hatırlamayı yer değiştirir; önce eksen etiketlerine bakılmalıdır."
+          ]
+        },
+        "en": {
+          "title": "Calculating metrics from a confusion matrix",
+          "paragraphs": [
+            "A classification model rarely predicts correctly every time, so its results are tallied in a confusion matrix. The predicted class is compared with the actual class, and each case falls into one of four cells: true positive (TP; predicted positive, actually positive), false positive (FP; predicted positive, actually negative), false negative (FN; predicted negative, actually positive) and true negative (TN; predicted negative, actually negative). The matrix may be presented differently, for example with the actual classes in rows instead of columns, but it always yields these four values. So read the axis labels before the numbers.",
+            "Four metrics are calculated from those four values. Accuracy = (TP + TN) / (TP + TN + FP + FN) x 100% measures the percentage of all classifications that were correct. Precision = TP / (TP + FP) x 100% looks only at the cases predicted positive; it measures how sure one can be about a positive prediction. Recall, also known as sensitivity, = TP / (TP + FN) x 100% looks only at the cases that are actually positive; it measures how sure one can be about not missing any positives. F1-score = 2 x (Precision x Recall) / (Precision + Recall) is the harmonic mean of precision and recall and takes a value between zero and one. A score close to one indicates that the false results have little influence on the result; a low F1-score suggests that the model is poor at detecting positives.",
+            "Worked example: a model classifies 200 cases and the matrix shows TP = 40, FP = 10, FN = 20, TN = 130. Accuracy = (40 + 130) / 200 = 85%. Precision = 40 / (40 + 10) = 80%. Recall = 40 / (40 + 20) = 66.7%. F1 = 2 x (0.80 x 0.667) / (0.80 + 0.667) = 1.067 / 1.467 = 0.73. On accuracy the model looks strong, yet it misses one in three of the cases that are actually positive: the 130 true negatives lift accuracy while saying nothing about the positives."
+          ],
+          "keyPoints": [
+            "A false positive is a case predicted positive that is actually negative; a false negative is a case predicted negative that is actually positive.",
+            "Accuracy = (TP + TN) / (TP + TN + FP + FN): the share of all classifications that are correct.",
+            "Precision = TP / (TP + FP): of the cases predicted positive, how many are actually positive.",
+            "Recall (sensitivity) = TP / (TP + FN): of the cases that are actually positive, how many were found.",
+            "F1-score = 2 x Precision x Recall / (Precision + Recall) is the harmonic mean of the two and lies between zero and one.",
+            "A low F1-score suggests that the model is poor at detecting positives."
+          ],
+          "commonMistakes": [
+            "Precision is often calculated as TP / (TP + FN); that is recall. Precision divides by everything the model called positive (TP + FP), recall by everything that is actually positive (TP + FN).",
+            "The F1-score is often taken to be the simple average of precision and recall; in fact it is their harmonic mean, which is pulled toward the smaller one. With precision 0.9 and recall 0.1 the simple average is 0.5, but F1 = 2 x 0.09 / 1.0 = 0.18.",
+            "A matrix is often read as if the predictions were always the rows; in fact the layout varies. Mixing up the actual and predicted axes swaps FP and FN, and with them precision and recall, so the axis labels come first."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-5.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§5.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Sınıflandırma, regresyon ve kümeleme metrikleri",
+          "paragraphs": [
+            "Karışıklık matrisi metriklerinin ötesinde, her MÖ problem türünün yaygın kullanılan kendi metrikleri vardır ve bunlar çıktılar farklı olduğu için ayrışır: sınıflandırıcı sınıf atar, regresyon modeli sayısal değer tahmin eder, kümeleme ise veri noktalarını gruplar. Denetimli sınıflandırmaya ROC eğrisi ve AUC, denetimli regresyona MSE ve R-kare eklenir; denetimsiz kümelemede ise küme içi metrikler, kümeler arası metrikler ve siluet katsayısı kullanılır.",
+            "Alıcı işletim karakteristiği (ROC) eğrisi, ikili bir sınıflandırıcının ayrım eşiği değiştirildikçe gösterdiği yeteneği resmeden bir grafiktir; adını, yöntemin ilk olarak askeri radarlar için geliştirilmiş olmasından alır. Eğri, y ekseninde doğru pozitif oranını (TPR; hatırlama ile aynıdır), x ekseninde yanlış pozitif oranını, FPR = FP / (TN + FP), gösterir. Eğri altındaki alan (AUC), ROC eğrisinin altında kalan alandır; sınıflandırıcının ayrıştırma derecesini, yani modelin sınıfları birbirinden ne kadar iyi ayırt ettiğini temsil eder. AUC ne kadar yüksekse modelin tahminleri o kadar iyidir.",
+            "Regresyonda metrikler, regresyon çizgisinin gerçek veri noktalarına ne kadar iyi oturduğunu gösterir. Ortalama kare hatası (MSE), gerçek değer ile tahmin edilen değer arasındaki farkların karelerinin ortalamasıdır; değeri her zaman pozitiftir ve sıfıra yaklaştıkça daha iyi bir regresyon modeline işaret eder. Karesini almak, pozitif ve negatif hataların birbirini götürmesini önler: gerçek değeri 10 olana 12, gerçek değeri 12 olana 10 tahmin edilirse hatalar +2 ve -2 olur; bunların düz ortalaması 0'dır, MSE ise (4 + 4) / 2 = 4'tür. Belirlilik katsayısı olarak da bilinen R-kare, regresyon modelinin bağımlı değişkenlere ne kadar iyi uyduğunun ölçüsüdür.",
+            "Kümeleme metrikleri, kümeler arasındaki mesafeleri ve bir küme içindeki veri noktalarının yakınlığını anlatır. Küme içi metrikler bir küme içindeki veri noktalarının benzerliğini, kümeler arası metrikler farklı kümelerdeki veri noktalarının benzerliğini ölçer. Siluet katsayısı (siluet skoru), ortalama kümeler arası ve küme içi mesafelere dayanan, -1 ile +1 arasında bir ölçüdür: +1 kümelerin iyi ayrıldığını, 0 rastgele bir kümelemeyi, -1 ise kümelerin yanlış atandığını gösterir."
+          ],
+          "keyPoints": [
+            "ROC eğrisi, ayrım eşiği değiştirildikçe y ekseninde doğru pozitif oranını (hatırlama), x ekseninde FPR = FP / (TN + FP) değerini çizer.",
+            "AUC, ROC eğrisinin altındaki alandır ve modelin sınıfları ne kadar iyi ayırt ettiğini gösterir; yüksek olması daha iyidir.",
+            "MSE, gerçek ve tahmin edilen değerler arasındaki farkların karelerinin ortalamasıdır; sıfıra yakın olması daha iyidir.",
+            "MSE'de karesini almak, pozitif ve negatif hataların birbirini götürmesini önler.",
+            "R-kare (belirlilik katsayısı), regresyon modelinin bağımlı değişkenlere ne kadar iyi uyduğunu ölçer.",
+            "Küme içi metrikler aynı kümedeki, kümeler arası metrikler farklı kümelerdeki veri noktalarının benzerliğini ölçer.",
+            "Siluet katsayısı -1 ile +1 arasındadır: +1 iyi ayrılmış kümeler, 0 rastgele kümeleme, -1 yanlış atanmış kümeler demektir."
+          ],
+          "commonMistakes": [
+            "Hassasiyet ve hatırlama çoğu zaman bir kümeleme modeli için de önerilir; oysa bunlar, karşılaştırılacak gerçek sınıflar gerektiren bir karışıklık matrisinden gelir. Denetimsiz kümeleme bunun yerine küme içi metriklerle, kümeler arası metriklerle ve siluet katsayısıyla ölçülür.",
+            "0 değerindeki siluet katsayısı çoğu zaman en kötü sonuç sanılır; oysa 0 rastgele kümelemeye işaret eder, en kötüsü -1'dir ve kümelerin yanlış atandığını gösterir.",
+            "MSE çoğu zaman doğruluk gibi, yüksek olanı iyi sayılarak yorumlanır; oysa MSE bir hata ölçüsüdür ve sıfıra yaklaşan değer daha iyi bir regresyon modeline işaret eder."
+          ]
+        },
+        "en": {
+          "title": "Metrics for classification, regression and clustering",
+          "paragraphs": [
+            "Beyond the confusion matrix metrics, each type of ML problem has its own commonly used metrics, and they differ because the outputs differ: a classifier assigns classes, a regression model predicts numeric values, and clustering groups data points. Supervised classification adds the ROC curve and AUC, supervised regression adds MSE and R-squared, and unsupervised clustering uses intra-cluster metrics, inter-cluster metrics and the silhouette coefficient.",
+            "The receiver operating characteristic (ROC) curve is a graphical plot that illustrates the ability of a binary classifier as its discrimination threshold is varied; it is named after the method's original development for military radars. It plots the true positive rate (TPR, the same as recall) on the y axis against the false positive rate, FPR = FP / (TN + FP), on the x axis. The area under curve (AUC) is the area under the ROC curve; it represents the degree of separability of a classifier, that is, how well the model distinguishes between the classes. The higher the AUC, the better the model's predictions.",
+            "For regression, the metrics show how well the regression line fits the actual data points. Mean square error (MSE) is the average of the squared differences between the actual value and the predicted value; it is always positive, and a value closer to zero suggests a better regression model. Squaring stops positive and negative errors from cancelling each other out: predicting 12 where the actual value is 10 and 10 where it is 12 gives errors of +2 and -2, whose plain average is 0, while the MSE is (4 + 4) / 2 = 4. R-squared, also known as the coefficient of determination, is a measure of how well the regression model fits the dependent variables.",
+            "Clustering metrics describe the distances between clusters and the closeness of data points within a cluster. Intra-cluster metrics measure the similarity of data points within a cluster; inter-cluster metrics measure the similarity of data points in different clusters. The silhouette coefficient (silhouette score) is a measure between -1 and +1 based on the average inter-cluster and intra-cluster distances: +1 means the clusters are well separated, 0 implies random clustering, and -1 means the clusters are wrongly assigned."
+          ],
+          "keyPoints": [
+            "The ROC curve plots the true positive rate (recall) on the y axis against FPR = FP / (TN + FP) on the x axis as the discrimination threshold is varied.",
+            "AUC is the area under the ROC curve and shows how well the model distinguishes between classes; higher is better.",
+            "MSE is the average of the squared differences between actual and predicted values; closer to zero is better.",
+            "Squaring in MSE prevents positive and negative errors from cancelling each other out.",
+            "R-squared (the coefficient of determination) measures how well the regression model fits the dependent variables.",
+            "Intra-cluster metrics measure the similarity of data points in the same cluster, inter-cluster metrics that of data points in different clusters.",
+            "The silhouette coefficient lies between -1 and +1: +1 means well-separated clusters, 0 random clustering, -1 wrongly assigned clusters."
+          ],
+          "commonMistakes": [
+            "Precision and recall are often proposed for a clustering model too; in fact they come from a confusion matrix, which needs actual classes to compare against. Unsupervised clustering is measured instead with intra-cluster metrics, inter-cluster metrics and the silhouette coefficient.",
+            "A silhouette coefficient of 0 is often taken as the worst result; in fact 0 implies random clustering, and the worst is -1, which means the clusters are wrongly assigned.",
+            "MSE is often read like accuracy, as if higher were better; in fact MSE is an error measure, and a value closer to zero suggests a better regression model."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-5.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§5.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "MÖ fonksiyonel performans metriklerinin sınırları",
+          "paragraphs": [
+            "Doğruluk, hassasiyet, hatırlama, MSE, AUC ve siluet katsayısı gibi MÖ fonksiyonel performans metrikleri yalnızca modelin işlevselliğini ölçer. İşlevsel olmayan kalite özellikleri hakkında hiçbir şey söylemezler: ne ISO 25010'da tanımlananlar (örneğin performans verimliliği) ne de 2. bölümde anlatılan açıklanabilirlik, esneklik ve otonomi gibi özellikler. Bir model bu metriklerin hepsinde iyi skor alıp yine de bu özelliklerde yetersiz kalabilir; metrikler bunu göstermez.",
+            "Adlandırma bilinçlidir. 'Performans metrikleri' terimi bu işlevsel ölçüler için yaygın olarak kullanıldığından müfredat ona 'MÖ fonksiyonel' ekini koyar: bu ek, metriklerin makine öğrenimine özgü olduğunu ve performans verimliliği metrikleriyle hiçbir ilişkisi olmadığını vurgular.",
+            "İşlevselliğin ölçüsü olarak bile birkaç etkene bağlıdırlar. Denetimli öğrenmede etiketli veriler üzerinden hesaplanırlar; dolayısıyla doğrulukları etiketlemenin doğru olmasına bağlıdır (bkz. 4.5). Ölçüm için kullanılan verilere bağlıdırlar ve bu veriler temsil edici olmayabilir, örneğin yanlı olabilir (bkz. 2.4). Sistem birkaç bileşenden oluşsa bile yalnızca MÖ modeline uygulanırlar; örneğin veri hattı bu metriklerle yapılan model değerlendirmesinde dikkate alınmaz. Son olarak, çoğu yalnızca araç desteğiyle ölçülebilir."
+          ],
+          "keyPoints": [
+            "MÖ fonksiyonel performans metrikleri yalnızca modelin işlevselliğini ölçer, işlevsel olmayan kalite özelliklerini ölçmez.",
+            "Performans verimliliği gibi ISO 25010 özelliklerini ve açıklanabilirlik, esneklik, otonomi gibi 2. bölüm özelliklerini kapsamazlar.",
+            "Adındaki 'MÖ fonksiyonel' eki, bu metriklerin performans verimliliği metrikleriyle ilişkisi olmadığını vurgular.",
+            "Denetimli öğrenmede metriklerin doğruluğu, verilerin doğru etiketlenmiş olmasına bağlıdır.",
+            "Metrikler ölçüm verisine bağlıdır; bu veri temsil edici değilse (örneğin yanlıysa) metrikler de bundan etkilenir.",
+            "Metrikler yalnızca MÖ modeline uygulanır; veri hattı gibi diğer sistem bileşenlerini değerlendirmez.",
+            "Bu metriklerin çoğu yalnızca araç desteğiyle ölçülebilir."
+          ],
+          "commonMistakes": [
+            "Adındaki 'performans' çoğu zaman hız olarak okunur; oysa bu metrikler modelin ne kadar doğru çalıştığını ölçer ve performans verimliliği metrikleriyle hiçbir ilişkisi yoktur.",
+            "Yüksek bir skor çoğu zaman MÖ sisteminin kaliteli olduğunun kanıtı sayılır; oysa skor yalnızca modelin işlevselliğini kapsar, ölçüm verisindeki yanlış etiketleri ve o verinin seçilişindeki yanlılığı olduğu gibi taşır ve veri hattı gibi diğer bileşenler onun dışında kalır."
+          ]
+        },
+        "en": {
+          "title": "The limits of ML functional performance metrics",
+          "paragraphs": [
+            "ML functional performance metrics such as accuracy, precision, recall, MSE, AUC and the silhouette coefficient measure only the functionality of the model. They say nothing about non-functional quality characteristics: neither those defined in ISO 25010 (for example performance efficiency) nor those described in Chapter 2, such as explainability, flexibility and autonomy. A model can score well on all of these metrics and still fall short on those characteristics; the metrics will not show it.",
+            "The name is deliberate. Because the term 'performance metrics' is widely used for these functional measures, the syllabus adds 'ML functional': it highlights that the metrics are specific to machine learning and have no relationship to performance efficiency metrics.",
+            "Even as measures of functionality they depend on several factors. In supervised learning they are calculated from labelled data, so their accuracy depends on correct labelling (see 4.5). They depend on the data used for measurement, which may not be representative, for example because it is biased (see 2.4). They apply only to the ML model, even when the system comprises several components; the data pipeline, for example, is not considered when these metrics evaluate the model. And most of them can only be measured with support from tools."
+          ],
+          "keyPoints": [
+            "ML functional performance metrics measure only the functionality of the model, not non-functional quality characteristics.",
+            "They do not cover ISO 25010 characteristics such as performance efficiency, nor Chapter 2 characteristics such as explainability, flexibility and autonomy.",
+            "The 'ML functional' in the name highlights that these metrics have no relationship to performance efficiency metrics.",
+            "In supervised learning, the accuracy of the metrics depends on the data being correctly labelled.",
+            "The metrics depend on the measurement data; if that data is not representative (for example, biased), the metrics are affected too.",
+            "The metrics apply only to the ML model; they do not evaluate other system components such as the data pipeline.",
+            "Most of these metrics can only be measured with tool support."
+          ],
+          "commonMistakes": [
+            "The 'performance' in the name is often read as speed; in fact these metrics measure how correctly the model functions and have no relationship to performance efficiency metrics.",
+            "A high score is often taken as proof that the ML system is of good quality; in fact the score covers only the model's functionality, it carries over any wrong labels in the measurement data and any bias in how that data was selected, and other components such as the data pipeline lie outside it."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-5.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§5.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Senaryoya göre MÖ fonksiyonel performans metriği seçmek",
+          "paragraphs": [
+            "Karışıklık matrisinden üretilen metriklerin hepsinde en yüksek skoru alan bir model kurmak normalde mümkün değildir. Bu yüzden en uygun metrikler, modelin beklenen kullanımına göre kabul kriterleri olarak seçilir ve kabul kriteri metriğin yanında ulaşması gereken değeri de belirtir. Temel takas şudur: yanlış pozitifleri en aza indirmek için yüksek hassasiyet, yanlış negatifleri en aza indirmek için yüksek hatırlama gerekir.",
+            "Seçim ölçütleri şunlardır. Doğruluk, veri setleri simetrik olduğunda, yani yanlış pozitif ve yanlış negatif sayıları ve maliyetleri benzer olduğunda uygulanabilir; bir sınıf diğerlerine baskın geldiğinde kötü bir seçimdir ve o durumda F1 skoru düşünülmelidir. Hassasiyet, yanlış pozitiflerin maliyeti yüksek olduğunda ve pozitif sonuçlara güvenin yüksek olması gerektiğinde uygundur: e-postayı spam olarak sınıflandırmanın pozitif sayıldığı bir spam filtresinde, gerçekte spam olmayan çok sayıda e-postayı spam klasörüne taşımak çoğu kullanıcı için kabul edilemez. Vakaların çok büyük bir yüzdesi pozitifse tek başına hassasiyet iyi bir seçim değildir. Hatırlama, pozitiflerin kaçırılmaması kritik olduğunda önemlidir: kanser tespitinde gerçek bir kanseri negatif olarak işaretlemek büyük olasılıkla kabul edilemez. F1 skoru, beklenen sınıflar arasında dengesizlik olduğunda ve hassasiyet ile hatırlama benzer öneme sahip olduğunda en kullanışlıdır. Diğer problem türleri için ROC eğrisinin AUC değeri denetimli sınıflandırmada, MSE ve R-kare denetimli regresyonda, küme içi ve kümeler arası metrikler ile siluet katsayısı denetimsiz kümelemede kullanılabilir.",
+            "Bir senaryoyu tartmak üç soruya dayanır: problem hangi türde (sınıflandırma, regresyon ya da kümeleme), hangi hata daha pahalı (yanlış pozitif mi, yanlış negatif mi) ve sınıflar dengeli mi. İki kısa hesap dengenin neden önemli olduğunu gösterir. 100 vakadan 98'i negatifse, her seferinde negatif diyen bir model %98 doğruluğa ulaşır, ama hatırlaması 0'dır. 100 vakadan 95'i pozitifse, her seferinde pozitif diyen bir model hiçbir ayrım yapmadan %95 hassasiyete ulaşır. Bu etkenlere bakmadan seçilen bir metrik, işe yaramayan bir modeli kabul kriterlerinden geçirebilir.",
+            "Örnek: bir görüntü modeli üretim hattındaki kaynakları inceliyor ve kaynakların yaklaşık %2'si hatalı. Hatalı bir kaynağı kaçırmak pahalıysa ve yanlış alarm yalnızca parçanın elle yeniden kontrol edilmesi anlamına geliyorsa, kabul kriterine yüksek bir hatırlama değeri yazılır; hassasiyetin daha düşük kalmasına izin verilebilir. Sağlam parçaları gereksiz yere ayırmak da kaçırılan bir hata kadar pahalıysa, sınıflar dengesiz ve iki metrik benzer önemde olduğu için F1 skoru uygundur. Her iki durumda da doğruluk en zayıf seçimdir, çünkü baskın sağlam sınıf onu şişirir."
+          ],
+          "keyPoints": [
+            "Bir model normalde karışıklık matrisi metriklerinin hepsinde en yüksek skoru alamaz; metrikler beklenen kullanıma göre kabul kriterleri olarak seçilir.",
+            "Yanlış pozitifleri en aza indirmek yüksek hassasiyet, yanlış negatifleri en aza indirmek yüksek hatırlama gerektirir.",
+            "Doğruluk simetrik veri setlerine (benzer yanlış pozitif ve yanlış negatif sayıları ve maliyetleri) uyar; bir sınıf baskın olduğunda kötü bir seçimdir.",
+            "Hassasiyet, yanlış pozitiflerin maliyeti yüksek olduğunda ve pozitif sonuçlara güven yüksek olmak zorunda olduğunda uyar (spam filtresi).",
+            "Vakaların çok büyük bir yüzdesi pozitifse tek başına hassasiyet iyi bir seçim değildir.",
+            "Hatırlama, pozitiflerin kaçırılmaması kritik olduğunda uyar (kanser tespiti).",
+            "F1 skoru, sınıflar dengesiz olduğunda ve hassasiyet ile hatırlama benzer önemde olduğunda uyar.",
+            "AUC denetimli sınıflandırmada; MSE ve R-kare denetimli regresyonda; küme içi, kümeler arası metrikler ve siluet katsayısı denetimsiz kümelemede kullanılabilir."
+          ],
+          "commonMistakes": [
+            "Doğruluk, her vakayı saydığı için çoğu zaman varsayılan olarak seçilir; oysa bir sınıf baskınsa her seferinde o sınıfı tahmin etmeyi ödüllendirir ve o durumda F1 skoru düşünülmelidir.",
+            "Spam filtresi çoğu zaman hatırlama ile eşleştirilir, çünkü spam yakalanmalıdır; oysa spam pozitif sınıfken pahalı hata, gerçek bir e-postanın spam klasörüne gitmesidir, yani yanlış pozitif; bu yüzden yüksek hassasiyet gerekir.",
+            "Kanser tespiti çoğu zaman hassasiyet ile eşleştirilir, çünkü teşhis güvenilir olmalıdır; oysa kabul edilemez hata gerçek bir kanserin negatif işaretlenmesidir, yani yanlış negatif; bu yüzden yüksek hatırlama gerekir.",
+            "F1 skoru çoğu zaman her dengesizliğin cevabı sanılır; oysa hassasiyet ile hatırlama benzer önemde olduğunda uyar. Bir hata türü açıkça daha pahalıysa, o hatayı en aza indiren metrik (hassasiyet ya da hatırlama) öne çıkar."
+          ]
+        },
+        "en": {
+          "title": "Selecting ML functional performance metrics for a scenario",
+          "paragraphs": [
+            "It is not normally possible to build a model that achieves the highest score on every metric generated from a confusion matrix. The most appropriate metrics are therefore selected as acceptance criteria based on the expected use of the model, and an acceptance criterion states the value the metric must reach as well as the metric itself. The basic trade-off: minimising false positives requires a high precision, and minimising false negatives requires a high recall.",
+            "The selection criteria are these. Accuracy is likely to be applicable when the datasets are symmetric, meaning false positive and false negative counts and costs are similar; it becomes a poor choice when one class dominates the others, and then the F1-score should be considered. Precision suits cases where the cost of false positives is high and confidence in positive outcomes needs to be high: in a spam filter, where classifying an email as spam is the positive outcome, putting many emails that are not actually spam into the spam folder will not be acceptable to most users. When a very large percentage of cases are positive, precision alone is unlikely to be a good choice. Recall matters when it is critical that positives are not missed: in cancer detection, marking an actual cancer as negative is likely to be unacceptable. The F1-score is most useful when the expected classes are imbalanced and precision and recall are of similar importance. For other problem types, the AUC of the ROC curve may be used for supervised classification, MSE and R-squared for supervised regression, and intra-cluster metrics, inter-cluster metrics and the silhouette coefficient for unsupervised clustering.",
+            "Weighing a scenario comes down to three questions: what type of problem it is (classification, regression or clustering), which error costs more (a false positive or a false negative), and whether the classes are balanced. Two quick calculations show why balance matters. If 98 of 100 cases are negative, a model that always answers negative reaches 98% accuracy, yet its recall is 0. If 95 of 100 cases are positive, a model that always answers positive reaches 95% precision without distinguishing anything. A metric chosen without checking these factors can let a useless model pass its acceptance criteria.",
+            "Example: a vision model inspects welds on a production line, and about 2% of the welds are defective. If missing a defective weld is costly and a false alarm only means the part is checked again by hand, the acceptance criteria set a high value for recall, and precision may be allowed to stay lower. If scrapping sound parts needlessly is as costly as a missed defect, the classes are imbalanced and the two metrics are of similar importance, so the F1-score fits. Either way accuracy is the weakest choice, because the dominant class of sound welds inflates it."
+          ],
+          "keyPoints": [
+            "A model normally cannot achieve the top score on all confusion matrix metrics; metrics are selected as acceptance criteria based on the expected use.",
+            "Minimising false positives requires high precision; minimising false negatives requires high recall.",
+            "Accuracy fits symmetric datasets (similar false positive and false negative counts and costs) and is a poor choice when one class dominates.",
+            "Precision fits when the cost of false positives is high and confidence in positive outcomes needs to be high (spam filter).",
+            "When a very large percentage of cases are positive, precision alone is unlikely to be a good choice.",
+            "Recall fits when it is critical that positives are not missed (cancer detection).",
+            "The F1-score fits when the classes are imbalanced and precision and recall are of similar importance.",
+            "AUC may be used for supervised classification; MSE and R-squared for supervised regression; intra-cluster metrics, inter-cluster metrics and the silhouette coefficient for unsupervised clustering."
+          ],
+          "commonMistakes": [
+            "Accuracy is often chosen by default because it counts every case; in fact, when one class dominates, it rewards predicting that class every time, and the F1-score should be considered instead.",
+            "A spam filter is often matched with recall because spam has to be caught; in fact, with spam as the positive class, the costly error is a genuine email sent to the spam folder, a false positive, so high precision is required.",
+            "Cancer detection is often matched with precision because a diagnosis has to be trustworthy; in fact the unacceptable error is an actual cancer marked negative, a false negative, so high recall is required.",
+            "The F1-score is often taken as the answer to any imbalance; in fact it fits when precision and recall are of similar importance. When one type of error clearly costs more, the metric that minimises that error (precision or recall) comes first."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-5.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§5.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "MÖ kıyaslama paketleri",
+          "paragraphs": [
+            "Yeni veri setleri, algoritmalar, modeller ve donanımlar gibi yeni yapay zekâ teknolojileri düzenli olarak yayımlanır ve her birinin göreli etkililiğini belirlemek zor olabilir. Endüstri standardı MÖ kıyaslama paketleri, bu teknolojiler arasında objektif karşılaştırma yapabilmek için vardır. Geniş bir uygulama alanı yelpazesini kapsarlar ve yapay zekâ ile MÖ performansı açısından donanım platformlarını, yazılım çerçevelerini ve bulut platformlarını değerlendirmek için araçlar sağlarlar.",
+            "Sağladıkları ölçümler arasında eğitim süresi ve çıkarım süresi vardır. Eğitim süresi, örneğin bir çerçevenin tanımlı bir eğitim veri setiyle bir MÖ modelini %75 doğruluk gibi belirli bir hedef kalite metriğine ne kadar hızlı eğitebildiğidir; çıkarım süresi ise eğitilmiş bir MÖ modelinin çıkarımı ne kadar hızlı yapabildiğidir. Hedef kalitenin sabitlenmesi eğitim sürelerini karşılaştırılabilir kılar: her çerçeve aynı sonuca ulaşana kadar geçen süreyle ölçülür.",
+            "Kıyaslama paketlerini birkaç farklı kuruluş sağlar. MLCommons, 2020'de kurulmuş, daha önceki adı ML Perf olan, kâr amacı gütmeyen bir kuruluştur ve yazılım çerçeveleri, yapay zekâya özgü işlemciler ve MÖ bulut platformları için kıyaslamalar sunar. DAWNBench, Stanford Üniversitesi'nin bir MÖ kıyaslama paketidir. Gömülü Mikroişlemci Kıyaslama Konsorsiyumu'nun MLMark paketi ise gömülü çıkarımın performansını ve doğruluğunu ölçmek için tasarlanmıştır."
+          ],
+          "keyPoints": [
+            "MÖ kıyaslama paketlerinin amacı, göreli etkililiğini belirlemek zor olan yeni yapay zekâ teknolojilerini objektif olarak karşılaştırmaktır.",
+            "Yapay zekâ ve MÖ performansı açısından donanım platformlarını, yazılım çerçevelerini ve bulut platformlarını değerlendirmek için araçlar sağlarlar.",
+            "Eğitim süresi, tanımlı bir eğitim veri setiyle belirli bir hedef kalite metriğine (örneğin %75 doğruluk) ulaşana kadar geçen süredir.",
+            "Çıkarım süresi, eğitilmiş bir modelin çıkarımı ne kadar hızlı yaptığıdır.",
+            "MLCommons, 2020'de kurulmuş, eski adı ML Perf olan kâr amacı gütmeyen bir kuruluştur; yazılım çerçeveleri, yapay zekâya özgü işlemciler ve MÖ bulut platformları için kıyaslamalar sunar.",
+            "DAWNBench Stanford Üniversitesi'nindir; MLMark ise Gömülü Mikroişlemci Kıyaslama Konsorsiyumu'nun gömülü çıkarımın performansını ve doğruluğunu ölçen paketidir."
+          ],
+          "commonMistakes": [
+            "Kıyaslama paketleri çoğu zaman kendi modelini gereksinimlerine göre kabul etmenin yolu sanılır; oysa bunlar teknolojileri (donanım, çerçeveler, bulut platformları) objektif olarak karşılaştırmaya yarayan endüstri standardı paketlerdir. Bir modelin kabulü, beklenen kullanımına göre seçilen MÖ fonksiyonel performans metriklerine dayanır.",
+            "ML Perf çoğu zaman MLCommons'ın yanında ayrı bir kıyaslama sağlayıcısı olarak sayılır; oysa ML Perf, MLCommons'ın önceki adıdır.",
+            "Kıyaslamadaki eğitim süresi çoğu zaman eğitimin bitmesine kadar geçen ham süre olarak okunur; oysa tanımlı bir eğitim veri setiyle belirli bir hedef kalite metriğine ulaşma süresidir."
+          ]
+        },
+        "en": {
+          "title": "Benchmark suites for ML",
+          "paragraphs": [
+            "New AI technologies, such as new datasets, algorithms, models and hardware, are released regularly, and it can be difficult to determine the relative efficacy of each. Industry-standard ML benchmark suites exist to provide objective comparisons between these technologies. They cover a wide range of application areas and provide tools to evaluate hardware platforms, software frameworks and cloud platforms for AI and ML performance.",
+            "The measures they provide include training time and inference time. Training time is, for example, how fast a framework can train an ML model using a defined training dataset to a specified target quality metric, such as 75% accuracy; inference time is how fast a trained ML model can perform inference. Fixing the target quality is what makes training times comparable: each framework is timed until it reaches the same result.",
+            "Several organisations provide benchmark suites. MLCommons is a not-for-profit organisation formed in 2020 and previously named ML Perf, which provides benchmarks for software frameworks, AI-specific processors and ML cloud platforms. DAWNBench is an ML benchmark suite from Stanford University. MLMark, from the Embedded Microprocessor Benchmark Consortium, is designed to measure the performance and accuracy of embedded inference."
+          ],
+          "keyPoints": [
+            "The purpose of ML benchmark suites is to compare new AI technologies objectively when their relative efficacy is hard to determine.",
+            "They provide tools to evaluate hardware platforms, software frameworks and cloud platforms for AI and ML performance.",
+            "Training time is the time taken to reach a specified target quality metric (for example 75% accuracy) using a defined training dataset.",
+            "Inference time is how fast a trained model can perform inference.",
+            "MLCommons is a not-for-profit organisation formed in 2020, previously named ML Perf; it provides benchmarks for software frameworks, AI-specific processors and ML cloud platforms.",
+            "DAWNBench is from Stanford University; MLMark is the Embedded Microprocessor Benchmark Consortium's suite for measuring the performance and accuracy of embedded inference."
+          ],
+          "commonMistakes": [
+            "Benchmark suites are often taken to be the way to accept one's own model against its requirements; in fact they are industry-standard suites for comparing technologies (hardware, frameworks, cloud platforms) objectively. A model's acceptance rests on ML functional performance metrics selected from its expected use.",
+            "ML Perf is often listed as a separate benchmark provider beside MLCommons; in fact ML Perf is MLCommons' previous name.",
+            "Training time in a benchmark is often read as the raw time until training finishes; in fact it is the time to reach a specified target quality metric using a defined training dataset."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

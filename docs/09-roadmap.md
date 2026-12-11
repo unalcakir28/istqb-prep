@@ -103,6 +103,7 @@
 | F4-01 | **CT-AI v2.0 (AI Testing)** content — second certification, the real test of the architecture. Retargeted from CTFL-AT on 02.10.2026: CTFL-AT is in its sunset (`docs/03` §8). **Done 02.10.2026** — 86 questions, 43 lesson cards; F4-01b (05.10.2026) took the pool to 129, 3 per objective |
 | F4-02 | ~~CT-AI v2.0~~ — merged into F4-01 |
 | F4-03 | CT-PT (Performance Testing) |
+| F4-11 | **CT-AI v1.0** beside v2.0 — TTB's paper until 21.10.2027. **Done 11.12.2026** — 201 questions, 67 lesson cards, 3 per objective, K4 questions |
 | F4-04 | CTAL-TA v4.0 — first Advanced module (multi-point questions → scoring engine expands) |
 | F4-05 | Community question contributions: PR template, originality declaration, review flow. **Done 05.10.2026** — `CONTRIBUTING.md`, `docs/07` §9 |
 | F4-06 | Per-question discussion (ExamTopics' most-loved feature — via GitHub Discussions, serverless). **Done 05.10.2026** — a link, not an embed (rule 7); Discussions enabled on the repository the same day (`DISCUSSIONS_ENABLED`) |

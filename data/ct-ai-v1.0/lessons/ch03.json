@@ -1,0 +1,415 @@
+{
+  "chunk": "ch03",
+  "chapter": 3,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-3.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.1.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Denetimli öğrenme: sınıflandırma ve regresyon",
+          "paragraphs": [
+            "Denetimli öğrenme, MÖ modelini etiketli verilerden oluşturur. Her eğitim örneği bir girdiyi üretmesi gereken çıktıyla eşler; örneğin bir köpek görüntüsü 'köpek' etiketiyle birlikte verilir ve algoritma eğitim sırasında girdiler ile çıktı etiketleri arasındaki ilişkiyi çıkarır. Test aşamasında eğitilmiş modele daha önce görmediği yeni bir veri seti uygulanarak çıktı tahmin ettirilir; model, bu çıktının doğruluk düzeyi tatmin edici olduğunda dağıtılır.",
+            "Denetimli öğrenmeyle çözülen problemler iki kategoriye ayrılır ve onları ayıran şey çıktının türüdür. Sınıflandırma, bir girdiyi önceden tanımlanmış birkaç sınıftan birine atar: bir görüntüde yüz tanıma ve nesne algılama sınıflandırma problemleridir. Regresyon ise sayısal bir çıktı tahmin eder: bir kişinin yaşını alışkanlıklarına ilişkin verilerden tahmin etmek ya da gelecekteki hisse senedi fiyatlarını tahmin etmek regresyon problemleridir.",
+            "Regresyon sözcüğü, diğer ISTQB müfredatlarını bilen adaylar için bir tuzaktır. Orada regresyon, yazılım değişikliklerinin değişiklikle ilgili hatalara yol açması problemini anlatır ve regresyon testi bunu arar. Bir MÖ probleminde ise sayısal bir değeri tahmin etmek demektir; iki anlamın birbiriyle ilgisi yoktur. Bir fiyatı tahmin eden denetimli problem türünü soran bir soru, MÖ anlamını sorar."
+          ],
+          "keyPoints": [
+            "Denetimli öğrenme modeli etiketli verilerle, yani beklenen çıktı etiketleriyle eşlenmiş girdilerle eğitir.",
+            "Eğitilmiş model daha önce görmediği yeni verilerle test edilir ve çıktı doğruluğu tatmin edici olduğunda dağıtılır.",
+            "Sınıflandırma, yüz tanıma veya nesne algılamada olduğu gibi bir girdiyi önceden tanımlanmış birkaç sınıftan birine atar.",
+            "Regresyon, bir kişinin yaşını veya gelecekteki hisse senedi fiyatlarını tahmin etmede olduğu gibi sayısal bir çıktı tahmin eder.",
+            "MÖ'deki regresyonun, değişiklikle ilgili hataları anlatan yazılım testindeki regresyonla ilgisi yoktur."
+          ],
+          "commonMistakes": [
+            "Regresyon çoğu zaman yazılım testindeki anlamıyla, bir değişikliğin yol açtığı hatalar olarak okunur. Oysa MÖ'de regresyon, sayısal bir çıktı tahmin eden denetimli problem türüdür ve değişiklikle ilgili hatalarla bağlantısı yoktur.",
+            "Nesne algılama, model nesneleri 'kendi başına' bulduğu için bazen denetimsiz öğrenme sanılır. Oysa müfredat onu yüz tanımayla birlikte bir sınıflandırma problemi olarak sayar: model, girdileri önceden tanımlanmış sınıflara atamayı etiketli örneklerden öğrenir."
+          ]
+        },
+        "en": {
+          "title": "Supervised learning: classification and regression",
+          "paragraphs": [
+            "Supervised learning builds an ML model from labelled data. Each training example pairs an input with the output it should produce, such as an image of a dog with the label 'dog', and during training the algorithm infers the relationship between the inputs and the output labels. In the testing phase a new set of unseen data is applied to the trained model to predict the output, and the model is deployed once the accuracy level of that output is satisfactory.",
+            "Problems solved by supervised learning fall into two categories, and what separates them is the kind of output. Classification assigns an input to one of a few pre-defined classes: face recognition and object detection in an image are classification problems. Regression predicts a numeric output: estimating a person's age from data about their habits, or predicting future stock prices, are regression problems.",
+            "The word regression is a trap for candidates who know other ISTQB syllabi. There, regression describes the problem of software modifications causing change-related defects, which regression testing looks for. In an ML problem it means predicting a numeric value, and the two meanings have nothing to do with each other. A question that asks which supervised problem type estimates a price is asking about the ML sense."
+          ],
+          "keyPoints": [
+            "Supervised learning trains the model on labelled data: inputs paired with their expected output labels.",
+            "The trained model is tested with new, unseen data and is deployed once its output accuracy is satisfactory.",
+            "Classification assigns an input to one of a few pre-defined classes, as in face recognition or object detection.",
+            "Regression predicts a numeric output, as in estimating a person's age or future stock prices.",
+            "Regression in ML is unrelated to regression in software testing, where it describes change-related defects."
+          ],
+          "commonMistakes": [
+            "Regression is often read in its software testing sense, as defects introduced by a change. In ML, regression is the supervised problem type that predicts a numeric output; it has no connection to change-related defects.",
+            "Object detection is sometimes taken to be unsupervised because the model 'finds' objects on its own. The syllabus lists it, with face recognition, as a classification problem: the model learns from labelled examples to assign inputs to pre-defined classes."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-3.1.2",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.1.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Denetimsiz öğrenme: kümeleme ve ilişkilendirme",
+          "paragraphs": [
+            "Denetimli öğrenme etikete ihtiyaç duyarken denetimsiz öğrenme MÖ modelini etiketsiz verilerden oluşturur. Algoritma eğitim sırasında girdi verilerindeki örüntüleri çıkarır ve girdileri ortak yönlerine göre farklı sınıflara atar. Test aşamasında eğitilmiş model daha önce görmediği yeni bir veri setine uygulanır ve girdilerin hangi sınıflara atanması gerektiğini tahmin eder; çıktı doğruluk düzeyi tatmin edici bulunduğunda model dağıtılır.",
+            "İki denetimsiz problem türü neyi aradıklarıyla ayrılır. Kümeleme, girdi veri noktaları arasındaki benzerlikleri belirleyerek bu noktaların ortak karakteristiklerine ya da niteliklerine göre gruplanmasını sağlar; müfredattaki örnek, pazarlama amacıyla farklı müşteri türlerinin kategorilere ayrılmasıdır. İlişkilendirme, veri nitelikleri arasındaki ilginç ilişkileri veya bağımlılıkları belirler; müfredattaki örnek, müşterilerin alışveriş davranışına dayanarak ilişkiler belirleyen bir ürün öneri sistemidir.",
+            "İkisini ayırmanın en hızlı yolu, sonucun nelerden oluştuğunu sormaktır. Kümeleme, müşteri segmentleri gibi veri noktası grupları üretir. İlişkilendirme ise aynı alışverişte birlikte görünme eğiliminde olan ürünler gibi nitelikler ya da öğeler arasındaki ilişkileri üretir. İkisi de bir etiketten yola çıkmaz: algoritmaya bir müşterinin hangi segmente ait olduğu ya da hangi ürünlerin birlikte gittiği önceden söylenmez."
+          ],
+          "keyPoints": [
+            "Denetimsiz öğrenme modeli etiketsiz verilerle eğitir ve örüntüleri girdilerin kendisinden çıkarır.",
+            "Eğitilmiş model, girdilerin hangi sınıflara atanması gerektiğini tahmin etmek için daha önce görmediği verilere uygulanır.",
+            "Kümeleme, pazarlama için müşteri türlerini kategorilere ayırmada olduğu gibi veri noktalarını benzerliklerine göre gruplar.",
+            "İlişkilendirme, alışveriş davranışından ürün önerisinde olduğu gibi veri nitelikleri arasındaki ilginç ilişkileri veya bağımlılıkları bulur."
+          ],
+          "commonMistakes": [
+            "Müşteri segmentasyonu, çıktısı bir kategori kümesi olduğu için çoğu zaman sınıflandırma sanılır. Oysa sınıflandırma etiketli veri ve önceden tanımlanmış sınıflar gerektirir; gruplar etiketsiz veriden benzerliğe göre keşfediliyorsa problem kümelemedir.",
+            "İlişkilendirme bazen benzer müşterileri gruplamak olarak anlaşılır. Oysa benzer veri noktalarını gruplamak kümelemedir; ilişkilendirme ise hangi ürünlerin birlikte satın alındığı gibi nitelikler arasındaki ilişkileri veya bağımlılıkları arar."
+          ]
+        },
+        "en": {
+          "title": "Unsupervised learning: clustering and association",
+          "paragraphs": [
+            "Where supervised learning needs labels, unsupervised learning builds the ML model from unlabelled data. During training the algorithm infers patterns in the input data and assigns inputs to different classes based on what they have in common. In the testing phase the trained model is applied to a new set of unseen data to predict which classes those inputs should be assigned to, and the model is deployed once its output accuracy level is considered satisfactory.",
+            "The two unsupervised problem types differ in what they look for. Clustering identifies similarities between input data points so that the points can be grouped by common characteristics or attributes; the syllabus example is categorising different types of customers for marketing. Association identifies interesting relationships or dependencies among data attributes; the syllabus example is a product recommendation system that identifies associations based on customers' shopping behaviour.",
+            "The quickest way to tell them apart is to ask what the result is made of. Clustering produces groups of data points, such as customer segments. Association produces relationships between attributes or items, such as products that tend to appear together in the same purchase. Neither starts from a label: nobody tells the algorithm in advance which segment a customer belongs to or which products go together."
+          ],
+          "keyPoints": [
+            "Unsupervised learning trains the model on unlabelled data and infers patterns from the inputs themselves.",
+            "The trained model is applied to unseen data to predict which classes the inputs should be assigned to.",
+            "Clustering groups data points by their similarities, as in categorising customer types for marketing.",
+            "Association finds interesting relationships or dependencies among data attributes, as in product recommendation from shopping behaviour."
+          ],
+          "commonMistakes": [
+            "Customer segmentation is often taken to be classification because its output is a set of categories. Classification needs labelled data and pre-defined classes; when the groups are discovered from unlabelled data by similarity, the problem is clustering.",
+            "Association is sometimes understood as grouping similar customers. Grouping similar data points is clustering; association looks for relationships or dependencies between attributes, such as which products are bought together."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-3.1.3",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.1.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Takviyeli öğrenme",
+          "paragraphs": [
+            "Takviyeli öğrenme MÖ'nün üçüncü biçimidir ve eğitim verisi kullanmaz. Zeki ajan olarak adlandırılan sistem, çevresiyle yinelemeli biçimde etkileşime girerek öğrenir; yani deneyimden öğrenir. Ajan doğru bir karar verdiğinde ödüllendirilir, yanlış bir karar verdiğinde cezalandırılır.",
+            "Öğrenme sinyali bir veri setinden değil ödül ve cezalardan geldiği için asıl emek başka yere kayar. Müfredat, takviyeli öğrenmeyi uygularken karşılaşılan üç temel zorluğu sayar: çevrenin kurulması, ajanın istenen hedefe ulaşması için doğru stratejinin seçilmesi ve bir ödül fonksiyonunun tasarlanması. Robotik, otonom araçlar ve sohbet robotları, takviyeli öğrenmeyi kullanan uygulamalara örnektir.",
+            "Bir sınav sorusu çoğunlukla diğer iki biçimle karşıtlığa dayanır. Denetimli öğrenme etiketli veriden, denetimsiz öğrenme etiketsiz veriden öğrenir; takviyeli öğrenme ise ikisinden de değil, kendi kararlarının sonuçlarından öğrenir. Ödül fonksiyonunun temel zorluklar arasında sayılmasının nedeni budur: ajana hangi kararların doğru olduğunu söyleyen odur."
+          ],
+          "keyPoints": [
+            "Takviyeli öğrenme eğitim verisi kullanmaz; ajan deneyimden öğrenir.",
+            "Zeki ajan, çevresiyle yinelemeli biçimde etkileşime girerek öğrenir.",
+            "Ajan doğru kararlar için ödüllendirilir, yanlış kararlar için cezalandırılır.",
+            "Temel zorluklar çevrenin kurulması, ajanın stratejisinin seçilmesi ve ödül fonksiyonunun tasarlanmasıdır.",
+            "Robotik, otonom araçlar ve sohbet robotları örnek uygulamalardır."
+          ],
+          "commonMistakes": [
+            "Takviyeli öğrenmenin, denetimli öğrenmeye bir ödül eklenmiş hali gibi etiketli bir eğitim veri seti gerektirdiği sanılır. Oysa eğitim verisi hiç kullanmaz: ajan, çevreyle etkileşirken aldığı ödül ve cezalardan öğrenir.",
+            "Büyük bir veri seti toplamak bazen takviyeli öğrenmenin ana zorluğu olarak gösterilir. Oysa müfredatın saydığı zorluklar çevrenin kurulması, ajan için doğru stratejinin seçilmesi ve ödül fonksiyonunun tasarlanmasıdır."
+          ]
+        },
+        "en": {
+          "title": "Reinforcement learning",
+          "paragraphs": [
+            "Reinforcement learning is the third form of ML, and it does not use training data. The system, called an intelligent agent, learns by interacting with its environment in an iterative manner, and so learns from experience. The agent is rewarded when it makes a correct decision and penalised when it makes an incorrect one.",
+            "Because the learning signal comes from rewards and penalties rather than from a dataset, the hard work moves elsewhere. The syllabus names three key challenges when implementing reinforcement learning: setting up the environment, choosing the right strategy for the agent to meet the desired goal, and designing a reward function. Robotics, autonomous vehicles and chatbots are examples of applications that use reinforcement learning.",
+            "An exam question usually turns on the contrast with the other two forms. Supervised learning learns from labelled data and unsupervised learning from unlabelled data; reinforcement learning learns from neither, but from the consequences of its own decisions. That is why the reward function is listed among the key challenges: it is what tells the agent which decisions are correct."
+          ],
+          "keyPoints": [
+            "Reinforcement learning does not use training data; the agent learns from experience.",
+            "The intelligent agent learns by interacting iteratively with its environment.",
+            "The agent is rewarded for correct decisions and penalised for incorrect ones.",
+            "Key challenges are setting up the environment, choosing the agent's strategy and designing the reward function.",
+            "Robotics, autonomous vehicles and chatbots are example applications."
+          ],
+          "commonMistakes": [
+            "Reinforcement learning is often assumed to need a labelled training dataset, like supervised learning with a reward added. In fact it uses no training data: the agent learns from the rewards and penalties it receives while interacting with the environment.",
+            "Collecting a large dataset is sometimes named as the main challenge of reinforcement learning. The challenges the syllabus names are setting up the environment, choosing the right strategy for the agent and designing the reward function."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-3.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "MÖ iş akışı",
+          "paragraphs": [
+            "MÖ iş akışı, bir iş amacını işletimde kullanılan bir MÖ modeline dönüştüren faaliyetler dizisidir: hedefleri anlamak, bir çerçeve seçmek, algoritmayı seçmek ve oluşturmak, veriyi hazırlamak ve test etmek, modeli eğitmek, modeli değerlendirmek, modeli ayarlamak, modeli test etmek, modeli dağıtmak, modeli kullanmak ve modeli izleyip ayarlamak. Bu mantıksal bir sıradır; uygulamada adımlar yinelemeli olarak tekrarlanır ve modelin değerlendirilmesi çoğu zaman eğitim adımına, bazen de veri hazırlığına geri dönmeyi gerektirir.",
+            "İlk adımlar, geri kalan her şeyin neye göre ölçüleceğini belirler. Dağıtılacak modelin amacı, iş öncelikleriyle uyumlu olması için paydaşlarla anlaşılır ve MÖ fonksiyonel performans metrikleri dahil kabul kriterleri tanımlanır. Çerçeve hedeflere, kabul kriterlerine ve iş önceliklerine göre seçilir. Algoritma hedefler, kabul kriterleri ve mevcut veri dahil çeşitli faktörlere göre seçilir; elle kodlanabilir ama çoğunlukla önceden yazılmış kodların bulunduğu bir kütüphaneden alınır ve gerekiyorsa eğitime hazırlık için derlenir. Veri hazırlığı veri edinimi, veri ön işleme ve öznitelik mühendisliğinden oluşur; bunlarla birlikte keşifsel veri analizi yapılabilir. Kullanılan veri hedeflere dayanır; örneğin gerçek zamanlı bir alım satım sistemi için veri alım satım piyasasından gelir. Bazı durumlarda modelin ilk eğitimi için Kaggle veri setleri gibi önceden toplanmış veri setleri kullanılabilir; aksi halde ham veri tipik olarak bir miktar ön işleme ve öznitelik mühendisliği gerektirir. Modeli eğitmek, ayarlamak ve test etmek için kullanılan veri, modelin kullanacağı işletim verisini temsil etmelidir; hem veri hem de otomatik veri hazırlığı adımları test edilmelidir.",
+            "Eğitim, değerlendirme ve ayarlama birlikte model oluşturmayı meydana getirir. Sinir ağı üretenler gibi bazı algoritmalar eğitim veri setini birkaç kez okur; her eğitim turuna dönem (epoch) denir. Model hiperparametreleri, bir sinir ağının katman sayısı veya bir karar ağacının derinliği gibi model yapısını tanımlar; algoritma hiperparametreleri ise kaç dönem kullanılacağı gibi eğitimi kontrol eder. Değerlendirme, modeli doğrulama veri seti üzerinde onaylanmış MÖ fonksiyonel performans metriklerine göre ölçer ve kontrollü koşullarda, açıkça belgelenen bilimsel bir deney gibi yürütülmelidir; uygulamada farklı algoritmalarla (örneğin rastgele ormanlar, destek vektör makineleri, sinir ağları) birkaç model eğitilir ve en iyisi seçilir. Ayarlama bu sonuçlarla model ayarlarını değiştirir: ya eğitim faaliyeti değiştirilir (örneğin eğitim adımı sayısı veya eğitimde kullanılan veri miktarı) ya da modelin nitelikleri güncellenir (örneğin nöron sayısı veya ağaç derinliği).",
+            "Oluşturulan model, onaylanan kriterlerin karşılandığını göstermek için bağımsız bir test veri setiyle test edilir; buradaki performans değerlendirmedekinden önemli ölçüde düşükse farklı bir model seçmek gerekebilir. Eğitim süresi ile bir tahmin için gereken süre ve kaynak kullanımı gibi fonksiyonel olmayan testler de yapılır; bunları genellikle veri mühendisi ya da veri bilimci yürütür, ancak yeterli alan bilgisine ve kaynaklara erişime sahip test uzmanları da yürütebilir. Ayarlanmış model, veri hattı dahil ilgili kaynaklarıyla birlikte dağıtım için genellikle çerçeve aracılığıyla yeniden yapılandırılır; hedef gömülü bir sistem ya da modele bir web API üzerinden erişilen bulut olabilir. Kullanımda model belirli aralıklarla toplu tahmin yapar ya da istek üzerine gerçek zamanlı çalışır. İstenen performansından uzaklaşabileceği için kabul kriterlerine göre düzenli olarak değerlendirilir; ayarları güncellenebilir ya da yeni veriyle eğitilen bir model A/B testiyle mevcut modelle karşılaştırılabilir. İş akışı, modelin sistemin MÖ olmayan kısımlarıyla entegrasyonunu içermez; bu entegrasyon yine de gerekir (örneğin görüş uygulamalarında, veriyi MÖ modeline göndermeden önce temizleyen ve değiştiren bir veri hattı bulunur) ve entegrasyon, sistem ve kabul testi seviyeleri uygulanabilir."
+          ],
+          "keyPoints": [
+            "İş akışı hedefleri anlamaktan başlar; çerçeve, algoritma, veri, eğitim, değerlendirme, ayarlama, test ve dağıtımdan geçerek kullanım ve izlemeye uzanır.",
+            "MÖ fonksiyonel performans metrikleri dahil kabul kriterleri, hedefler paydaşlarla anlaşılırken tanımlanır.",
+            "Veri hazırlığı veri edinimi, veri ön işleme ve öznitelik mühendisliğinden oluşur.",
+            "Eğitim, ayarlama ve test için kullanılan veri işletim verisini temsil etmelidir.",
+            "Eğitim, değerlendirme ve ayarlama birlikte model oluşturmayı meydana getirir.",
+            "Model hiperparametreleri model yapısını tanımlar; algoritma hiperparametreleri eğitimi kontrol eder.",
+            "Değerlendirme doğrulama veri setini, test ise bağımsız bir test veri setini kullanır.",
+            "Dağıtılan model, performansından uzaklaşmayı fark etmek için kabul kriterlerine göre düzenli olarak değerlendirilir.",
+            "İş akışı mantıksal bir sıradır ve uygulamada yinelemeli olarak uygulanır.",
+            "Modelin MÖ olmayan kısımlarla entegrasyonu iş akışında yer almaz, ancak yine de gereklidir."
+          ],
+          "commonMistakes": [
+            "Modeli değerlendirmek ile modeli test etmek çoğu zaman aynı adım sanılır. Oysa değerlendirme, model oluşturma sırasında ayarlamaya yön vermek için doğrulama veri setini kullanır; test ise sonra gelir ve onaylanan kriterlerin karşılandığını bağımsız bir test veri setiyle gösterir.",
+            "Dönem sayısı çoğu zaman bir model hiperparametresi sanılır. Oysa eğitimi kontrol ettiği için bir algoritma hiperparametresidir; model hiperparametreleri katman sayısı veya karar ağacı derinliği gibi yapıyı tanımlar.",
+            "Dağıtım çoğu zaman iş akışının sonu sayılır. Oysa dağıtımdan sonra model kullanılır ve izlenir, çünkü istenen performansından uzaklaşabilir; ayarlanabilir ya da yeniden eğitilmiş bir modelle A/B testi üzerinden karşılaştırılarak değiştirilebilir."
+          ]
+        },
+        "en": {
+          "title": "The ML workflow",
+          "paragraphs": [
+            "The ML workflow is the sequence of activities that turns a business purpose into an operational ML model: understand the objectives, select a framework, select and build the algorithm, prepare and test the data, train the model, evaluate the model, tune the model, test the model, deploy the model, use the model, and monitor and tune the model. It is a logical sequence; in practice the steps are repeated iteratively, and evaluating the model often makes it necessary to return to the training step, and sometimes to data preparation.",
+            "The early steps set what everything else is measured against. The purpose of the model to be deployed is agreed with the stakeholders to align it with business priorities, and acceptance criteria, including ML functional performance metrics, are defined. The framework is selected from the objectives, acceptance criteria and business priorities. The algorithm is selected from factors including the objectives, acceptance criteria and available data; it may be coded by hand but is often retrieved from a library of pre-written code, and is then compiled to prepare for training if required. Data preparation comprises data acquisition, data pre-processing and feature engineering, and exploratory data analysis may be performed alongside. The data is based on the objectives; for example, for a real-time trading system it comes from the trading market. In some cases pre-gathered datasets, such as Kaggle datasets, can be used for the initial training of the model; otherwise raw data typically needs some pre-processing and feature engineering. The data used to train, tune and test the model must be representative of the operational data the model will use, and both the data and any automated data preparation steps need to be tested.",
+            "Training, evaluation and tuning together make up model generation. Some algorithms, such as those generating a neural network, read the training dataset several times; each iteration of training is an epoch. Model hyperparameters define the model structure, such as the number of layers of a neural network or the depth of a decision tree, while algorithm hyperparameters control the training, such as how many epochs to use. Evaluation measures the model against the agreed ML functional performance metrics on the validation dataset and should resemble a carefully controlled, clearly documented scientific experiment; in practice several models are trained with different algorithms (for example random forests, support vector machines and neural networks) and the best one is chosen. Tuning uses those results to adjust the model settings, either by modifying the training activity (for example the number of training steps or the amount of data used for training) or by updating attributes of the model (for example the number of neurons or the depth of a tree).",
+            "The generated model is then tested against an independent test dataset to show that the agreed criteria are met; if performance there is significantly lower than during evaluation, a different model may need to be selected. Non-functional tests, such as the time to train the model and the time and resources needed to provide a prediction, are performed too, typically by the data engineer or scientist, though testers with enough domain knowledge and access to the relevant resources can also perform them. The tuned model is re-engineered for deployment along with its related resources, including the data pipeline, normally through the framework; targets include embedded systems and the cloud, where the model can be accessed via a web API. In use the model runs scheduled batch predictions or real-time requests. Because it may drift from its intended performance, it is regularly evaluated against its acceptance criteria; its settings may be updated, or a model retrained with new data may be compared with the existing one using A/B testing. The workflow does not include integrating the model with the non-ML parts of the system; that integration is still needed (for example, vision applications have a data pipeline that cleans and modifies data before submitting it to the ML model), and integration, system and acceptance test levels may be performed."
+          ],
+          "keyPoints": [
+            "The workflow starts from understanding the objectives and runs through framework, algorithm, data, training, evaluation, tuning, testing and deployment to use and monitoring.",
+            "Acceptance criteria, including ML functional performance metrics, are defined when the objectives are agreed with stakeholders.",
+            "Data preparation comprises data acquisition, data pre-processing and feature engineering.",
+            "The data used for training, tuning and testing must be representative of the operational data.",
+            "Training, evaluation and tuning together form model generation.",
+            "Model hyperparameters define the model structure; algorithm hyperparameters control the training.",
+            "Evaluation uses the validation dataset; testing uses an independent test dataset.",
+            "A deployed model is regularly evaluated against its acceptance criteria to detect drift from its intended performance.",
+            "The workflow is a logical sequence that is applied iteratively in practice.",
+            "Integration of the model with the non-ML parts is not part of the workflow, but it is still required."
+          ],
+          "commonMistakes": [
+            "Evaluating and testing the model are often treated as the same step. Evaluation uses the validation dataset to guide tuning during model generation; testing comes afterwards and uses an independent test dataset to show that the agreed criteria are met.",
+            "The number of epochs is often called a model hyperparameter. Because it controls the training, it is an algorithm hyperparameter; model hyperparameters define the structure, such as the number of layers or the depth of a decision tree.",
+            "Deployment is often seen as the end of the workflow. After deployment the model is used and monitored, because it may drift from its intended performance; it may be tuned, or replaced by a retrained model after comparison through A/B testing."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-3.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Bir senaryo için MÖ biçimi seçmek",
+          "paragraphs": [
+            "Bir MÖ biçimi seçmek, senaryodan iki şeyi okumak demektir: elde hangi veri var ve hangi çıktı isteniyor. Müfredat bir kural değil yönergeler verir. Seçilen yaklaşım için yeterli eğitim ve test verisi bulunmalıdır ve denetimli öğrenme uygun şekilde etiketlenmiş veri gerektirir. Bir çıktı etiketi varsa denetimli öğrenme olabilir: çıktı kesikli ve kategorikse sınıflandırma, sayısal ve sürekliyse regresyon. Veri setinde çıktı sağlanmıyorsa denetimsiz öğrenme olabilir: problem benzer verileri gruplamaksa kümeleme, birlikte görülen veri öğelerini bulmaksa ilişkilendirme. Takviyeli öğrenme çevreyle etkileşimin olduğu bağlamlara ve birden çok durum içeren, her durumda karar gerektiren problemlere daha uygundur.",
+            "Yönergeleri kısa bir soru dizisi olarak uygulayın. Sistem bir çevrede hareket edip her durumda bir karar mı veriyor? Öyleyse takviyeli öğrenme uygulanabilir. Değilse, veri modelin üretmesi gereken çıktıyı taşıyor mu? Taşıyorsa o çıktıya bakın: kategori sınıflandırmayı, sürekli bir sayı regresyonu gösterir. Taşımıyorsa amaca bakın: benzer kayıtları gruplamak kümelemeyi, birlikte ortaya çıkan öğeleri bulmak ilişkilendirmeyi gösterir. Son olarak seçimi destekleyecek verinin, denetimli öğrenme seçildiyse etiketli olarak, gerçekten var olduğunu kontrol edin.",
+            "Çözümlü örnekler. Bir lojistik firması her biri mesafe, ağırlık, hava durumu ve saat cinsinden gerçekleşen teslim süresiyle kaydedilmiş 40.000 geçmiş teslimata sahip ve yeni siparişlerin teslim süresini tahmin etmek istiyor: etiket var ve sürekli bir sayı, dolayısıyla regresyon. Bir destek masasında personelin fatura, teknik veya hesap olarak etiketlediği 12.000 geçmiş kayıt var ve yeni kayıtlar aynı şekilde yönlendirilmek isteniyor: etiketli, kesikli kategoriler, dolayısıyla sınıflandırma. Bir süpermarket bir milyon fişi kullanarak hangi ürünlerin aynı sepette alındığını öğrenmek istiyor: çıktı etiketi yok, birlikte görülen öğeler aranıyor, dolayısıyla ilişkilendirme. Bir yayın servisi, adları önceden tanımlanmamış segmentlere kullanıcılarını gruplamak istiyor: çıktı etiketi yok, benzer veriler gruplanıyor, dolayısıyla kümeleme. Bir depo robotu her konumda bir hamle seçerek rafa ne kadar hızlı ulaştığına göre puanlanıyor: çevreyle etkileşim ve her durumda bir karar var, dolayısıyla takviyeli öğrenme."
+          ],
+          "keyPoints": [
+            "Seçilen yaklaşım için yeterli eğitim ve test verisi bulunmalıdır.",
+            "Denetimli öğrenme uygun şekilde etiketlenmiş veri gerektirir.",
+            "Bir çıktı etiketi denetimli öğrenmeye, veri setinde çıktının olmaması denetimsiz öğrenmeye işaret eder.",
+            "Kesikli ve kategorik bir çıktı sınıflandırmaya, sayısal ve sürekli bir çıktı regresyona işaret eder.",
+            "Benzer verileri gruplamak kümelemeye, birlikte görülen veri öğelerini bulmak ilişkilendirmeye işaret eder.",
+            "Çevreyle etkileşim ya da birden çok durumda alınan kararlar takviyeli öğrenmeye işaret eder."
+          ],
+          "commonMistakes": [
+            "Sayısal her çıktı çoğu zaman regresyon sanılır. Oysa regresyon sayısal ve sürekli bir çıktıya uyar; üç kayıt türü için kullanılan 1, 2 ve 3 gibi yalnızca birkaç kategoriyi kodlayan sayılar kesikli ve kategoriktir, dolayısıyla problem sınıflandırmadır.",
+            "Birlikte satın alınan ürünlerin önerilmesi çoğu zaman kümeleme olarak sınıflandırılır. Oysa birlikte görülen veri öğelerini bulmak ilişkilendirmedir; kümeleme ise müşterileri ya da ürünlerin kendisini benzerliğe göre gruplar.",
+            "İstenen çıktı açık olduğu için, geçmiş veri hiç etiketlenmemiş olsa bile çoğu zaman denetimli öğrenme seçilir. Oysa yönergeler denetimli öğrenme için uygun şekilde etiketlenmiş veri ister; bu veri yoksa seçim eldeki veriyle desteklenmez."
+          ]
+        },
+        "en": {
+          "title": "Selecting a form of ML for a scenario",
+          "paragraphs": [
+            "Choosing a form of ML means reading two things from the scenario: what data is available, and what output is wanted. The syllabus gives guidelines rather than a rule. There should be sufficient training and test data for the selected approach, and supervised learning needs properly labelled data. If there is an output label, it may be supervised learning: classification if the output is discrete and categorical, regression if it is numeric and continuous. If no output is provided in the dataset, it may be unsupervised learning: clustering if the problem involves grouping similar data, association if it involves finding co-occurring data items. Reinforcement learning is better suited to contexts with interaction with the environment, and to problems that involve multiple states with a decision at each state.",
+            "Apply the guidelines as a short sequence of questions. Does the system act in an environment and make a decision in each state? Then reinforcement learning may be applicable. If not, does the data carry the output the model should produce? If it does, look at that output: a category points to classification, a continuous number to regression. If it does not, look at the goal: grouping similar records points to clustering, finding items that occur together points to association. Finally, check that the data to support the choice really exists, labelled if supervised learning was chosen.",
+            "Worked examples. A logistics company holds 40,000 past deliveries, each recorded with distance, weight, weather and the actual delivery time in hours, and wants to estimate the delivery time of new orders: the label exists and is a continuous number, so regression. A helpdesk has 12,000 past tickets that staff tagged as billing, technical or account, and wants new tickets routed the same way: labelled, discrete categories, so classification. A supermarket wants to use a million receipts to learn which products are bought in the same basket: no output label, co-occurring items, so association. A streaming service wants to group its users into segments whose names are not defined beforehand: no output label, similar data grouped, so clustering. A warehouse robot chooses a move at each position and is scored on how fast it reaches the shelf: interaction with an environment and a decision at each state, so reinforcement learning."
+          ],
+          "keyPoints": [
+            "There should be sufficient training and test data for the selected approach.",
+            "Supervised learning requires properly labelled data.",
+            "An output label points to supervised learning; no output in the dataset points to unsupervised learning.",
+            "A discrete, categorical output points to classification; a numeric, continuous output points to regression.",
+            "Grouping similar data points to clustering; finding co-occurring data items points to association.",
+            "Interaction with an environment, or decisions across multiple states, points to reinforcement learning."
+          ],
+          "commonMistakes": [
+            "Any numeric output is often taken to mean regression. Regression fits an output that is numeric and continuous; numbers that only code a few categories, such as 1, 2 and 3 for three ticket types, are discrete and categorical, so the problem is classification.",
+            "Recommending products that are bought together is often classed as clustering. Finding co-occurring data items is association; clustering would group the customers or the products themselves by similarity.",
+            "Supervised learning is often chosen because the desired output is clear, even when the historical data was never labelled. The guidelines require properly labelled data for supervised learning; without it the choice is not supported by the available data."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-3.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "MÖ algoritması seçimindeki faktörler",
+          "paragraphs": [
+            "Optimal MÖ algoritmasını, MÖ modeli ayarlarını ve MÖ modeli hiperparametrelerini seçmek için kesin bir yaklaşım yoktur. Uygulamada bu üçlü bir faktörler karışımına dayanarak seçilir; MÖ iş akışı da algoritmanın hedeflere, kabul kriterlerine ve mevcut veriye göre seçildiğini söyler.",
+            "Müfredatın saydığı faktörler şunlardır. Gerekli işlevsellik; örneğin işlevselliğin sınıflandırma mı yoksa kesikli bir değerin tahmini mi gerektirdiği. Gerekli kalite özellikleri: doğruluk (bazı modeller daha doğru ama daha yavaş olabilir), mevcut bellek üzerindeki kısıtlar (örneğin gömülü bir sistemde), modelin eğitilme ve yeniden eğitilme hızı, tahmin hızı (örneğin gerçek zamanlı sistemlerde) ve şeffaflık, yorumlanabilirlik ve açıklanabilirlik gereksinimleri. Eğitim için mevcut verinin türü; bazı modeller yalnızca görüntü verisiyle çalışabilir. Eğitim ve test için mevcut veri miktarı; bazı modeller sınırlı veriyle diğerlerinden daha fazla aşırı uyum eğilimi gösterebilir. Modelin kullanması beklenen girdi verisindeki öznitelik sayısı; hız ve doğruluk gibi diğer faktörler bundan doğrudan etkilenebilir. Kümeleme için beklenen sınıf sayısı; bazı modeller birden fazla sınıfı olan problemler için uygun olmayabilir. Son olarak önceki deneyim ve deneme yanılma.",
+            "Bu faktörler birbirine karşı çeker; seçimin bir formül değil bir karışım olmasının nedeni budur. Doğrulukta öne çıkan bir model, gerçek zamanlı bir sistem için tahmin hızında geride kalabilir ya da gömülü bir cihazın belleğine sığmayabilir; açıklanamayan bir model, açıklanabilirliğin gerektiği yerde elenebilir. İş akışında anlatıldığı gibi uygulamada farklı algoritmalarla birkaç modelin eğitilip değerlendirme ve ayarlamadan sonra en iyisinin seçilmesi de bundandır: deneme yanılma, yöntemin bir eksikliği değil meşru bir faktördür."
+          ],
+          "keyPoints": [
+            "Optimal algoritma, model ayarları ve hiperparametrelerin seçimi için kesin bir yaklaşım yoktur.",
+            "Gerekli işlevsellik, yani modelin çözmesi gereken problem türü bir faktördür.",
+            "Gerekli kalite özellikleri doğruluk, bellek kısıtları, eğitim ve yeniden eğitim hızı, tahmin hızı ile şeffaflık, yorumlanabilirlik ve açıklanabilirlik gereksinimlerini kapsar.",
+            "Mevcut veri türü önemlidir; bazı modeller yalnızca görüntü verisi gibi belirli verilerle çalışır.",
+            "Mevcut veri miktarı önemlidir; bazı modeller sınırlı veriyle diğerlerinden daha fazla aşırı uyum gösterir.",
+            "Girdi öznitelik sayısı hız ve doğruluk gibi faktörleri doğrudan etkileyebilir.",
+            "Kümeleme için beklenen sınıf sayısı önemlidir; bazı modeller birden fazla sınıf için uygun değildir.",
+            "Önceki deneyim ve deneme yanılma da faktörler arasındadır."
+          ],
+          "commonMistakes": [
+            "En doğru algoritmanın her zaman doğru seçim olduğu sanılır. Oysa doğruluk gerekli kalite özelliklerinden yalnızca biridir; tahmin hızı, eğitim hızı, bellek kısıtları ve açıklanabilirlik gereksinimleriyle dengelenir ve daha doğru bir model daha yavaş olabilir.",
+            "Algoritma seçiminin kesin bir prosedürü izlediği sanılır. Oysa müfredat kesin bir yaklaşım olmadığını söyler; seçim, önceki deneyim ve deneme yanılmayı da içeren bir faktörler karışımından çıkar.",
+            "Veri miktarı bazen yalnızca eğitim süresini etkileyen bir konu olarak görülür. Oysa hangi algoritmanın uygun olduğunu da etkiler, çünkü bazı modeller yalnızca sınırlı veri varken diğerlerinden daha fazla aşırı uyum eğilimi gösterir."
+          ]
+        },
+        "en": {
+          "title": "Factors in selecting an ML algorithm",
+          "paragraphs": [
+            "There is no definitive approach to selecting the optimal ML algorithm, ML model settings and ML model hyperparameters. In practice the set is chosen from a mix of factors, and the ML workflow likewise says the algorithm is selected based on the objectives, the acceptance criteria and the available data.",
+            "The factors the syllabus lists are these. The required functionality, for example whether the functionality is classification or the prediction of a discrete value. The required quality characteristics: accuracy (some models may be more accurate but slower), constraints on available memory (for example in an embedded system), the speed of training and retraining the model, the speed of prediction (for example in real-time systems), and transparency, interpretability and explainability requirements. The type of data available for training; some models might only work with image data. The amount of data available for training and testing; some models may tend to overfit with limited data to a greater degree than others. The number of features in the input data the model is expected to use; other factors such as speed and accuracy are likely to be directly affected by it. The expected number of classes for clustering; some models may be unsuitable for problems with more than one class. And finally previous experience, and trial and error.",
+            "The factors pull against each other, which is why the choice is a mix rather than a formula. A model that wins on accuracy may lose on prediction speed for a real-time system or not fit into an embedded device's memory; a model that cannot be explained may be ruled out where explainability is required. It is also why, as the workflow describes, several models are in practice trained with different algorithms and the best one is chosen after evaluation and tuning: trial and error is a legitimate factor, not a failure of method."
+          ],
+          "keyPoints": [
+            "No definitive approach exists for selecting the optimal algorithm, model settings and hyperparameters.",
+            "The required functionality, meaning the kind of problem the model must solve, is a factor.",
+            "Required quality characteristics include accuracy, memory constraints, training and retraining speed, prediction speed, and transparency, interpretability and explainability requirements.",
+            "The type of data available matters, since some models only work with certain data such as images.",
+            "The amount of data available matters, since some models overfit more than others when data is limited.",
+            "The number of input features can directly affect factors such as speed and accuracy.",
+            "The expected number of classes for clustering matters, since some models are unsuitable for more than one class.",
+            "Previous experience and trial and error are factors too."
+          ],
+          "commonMistakes": [
+            "The most accurate algorithm is often assumed to be the right choice. Accuracy is only one required quality characteristic; it is weighed against prediction speed, training speed, memory constraints and explainability requirements, and a more accurate model may be slower.",
+            "Algorithm selection is often believed to follow a definitive procedure. The syllabus says there is no definitive approach; the choice comes from a mix of factors that includes previous experience and trial and error.",
+            "The amount of data is sometimes treated as relevant only to training time. It also affects which algorithm is suitable, because some models tend to overfit more than others when only a limited amount of data is available."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-3.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§3.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Aşırı uyum ve yetersiz uyum",
+          "paragraphs": [
+            "Aşırı uyum ve yetersiz uyum, bir modelin verideki örüntüleri doğru yakalayamamasının iki biçimidir. Aşırı uyumlu bir model eğitim verisini fazla yakından öğrenmiştir ve genelleme yapamaz; yetersiz uyumlu bir model ise eğitim verisindeki örüntülere bile uyamayacak kadar basittir.",
+            "Aşırı uyum, model bir veri noktaları kümesine fazla sıkı uyduğunda ve uygun şekilde genelleme yapamadığında ortaya çıkar. Böyle bir model eğitiminde kullanılan veriyle çok iyi çalışır, ancak yeni veriler için doğru tahmin üretmekte zorlanabilir. Model, gürültü ya da aykırı değer sayılabilecek noktalar dahil her veri noktasına uymaya çalıştığında ortaya çıkabilir; eğitim veri setinde yetersiz veri sağlandığında da görülebilir.",
+            "Yetersiz uyum, model eğitim verisindeki örüntülere doğru şekilde uyacak kadar gelişmiş olmadığında ortaya çıkar. Böyle modeller fazla basit olma eğilimindedir ve hem yeni veriler hem de eğitim verisine çok benzeyen veriler için doğru tahmin üretmekte zorlanabilir. Bir nedeni, girdiler ile çıktılar arasındaki önemli ilişkileri yansıtan öznitelikleri içermeyen bir eğitim veri setidir; diğeri, algoritmanın veriye doğru şekilde uymamasıdır, örneğin doğrusal olmayan veri için doğrusal bir model oluşturmak.",
+            "İkisini belirti ayırır. Eğitim verisinde iyi, yeni veride zayıf sonuç aşırı uyuma; her ikisinde de zayıf sonuç yetersiz uyuma işaret eder. Müfredatın uygulamalı egzersizi de aynı nedenleri gösterir: çok az veri içeren bir veri seti aşırı uyum, zayıf öznitelik korelasyonlarına sahip bir veri seti ise yetersiz uyum üretir."
+          ],
+          "keyPoints": [
+            "Aşırı uyum: model eğitim verisine fazla yakından uyar ve genelleme yapamaz.",
+            "Aşırı uyumlu bir model eğitim verisinde çok iyi çalışır, ancak yeni veride zorlanır.",
+            "Aşırı uyumun nedenleri gürültüye ve aykırı değerlere uymak ya da yetersiz eğitim verisi olabilir.",
+            "Yetersiz uyum: model eğitim verisindeki örüntülere uyacak kadar gelişmiş değildir.",
+            "Yetersiz uyumlu bir model hem yeni veride hem de eğitim verisine çok benzeyen veride zorlanır.",
+            "Yetersiz uyumun nedenleri önemli girdi-çıktı ilişkilerini yansıtmayan öznitelikler ya da doğrusal olmayan veri için doğrusal model gibi veriye uymayan bir algoritma olabilir."
+          ],
+          "commonMistakes": [
+            "Yetersiz uyumun, aşırı uyum gibi yalnızca yeni veride ortaya çıktığı sanılır. Oysa yetersiz uyumlu bir model eğitim verisine çok benzeyen verilerde de zorlanır; eğitim verisinde çok iyi sonuçla birlikte yalnızca yeni veride görülen zayıf sonuç aşırı uyuma işaret eder.",
+            "Küçük eğitim veri setleri, modelin 'öğrenecek çok az şeyi' olduğu düşünülerek bazen yetersiz uyumla ilişkilendirilir. Oysa müfredat yetersiz eğitim verisini aşırı uyumla ilişkilendirir; yetersiz uyum ise önemli girdi-çıktı ilişkilerini yansıtmayan özniteliklerle ve veriye uymayan bir algoritmayla ilişkilidir.",
+            "Aykırı değerler dahil her veri noktasına uymak bazen titiz bir modelin işareti sayılır. Oysa gürültüye ve aykırı değerlere uymak aşırı uyumun bir nedenidir: model eğitim verisine yakından uyar ve zayıf genelleme yapar."
+          ]
+        },
+        "en": {
+          "title": "Overfitting and underfitting",
+          "paragraphs": [
+            "Overfitting and underfitting are the two ways a model can fail to capture the patterns in its data properly. An overfitted model has learned its training data too closely and fails to generalise; an underfitted model is too simple to fit even the patterns in its training data.",
+            "Overfitting occurs when the model fits too closely to a set of data points and fails to properly generalise. Such a model works very well with the data used to train it but can struggle to provide accurate predictions for new data. It can occur when the model tries to fit every data point, including those that may be described as noise or outliers, and also when insufficient data is provided in the training dataset.",
+            "Underfitting occurs when the model is not sophisticated enough to accurately fit the patterns in the training data. Such models tend to be too simplistic and can struggle to provide accurate predictions for both new data and data very similar to the training data. One cause is a training dataset that does not contain features reflecting important relationships between inputs and outputs; another is an algorithm that does not correctly fit the data, such as a linear model created for non-linear data.",
+            "The symptom tells them apart. Good results on the training data with poor results on new data point to overfitting; poor results on both point to underfitting. The syllabus's hands-on exercise demonstrates the same causes: a dataset that contains very little data produces overfitting, and a dataset with poor feature correlations produces underfitting."
+          ],
+          "keyPoints": [
+            "Overfitting: the model fits the training data too closely and fails to generalise.",
+            "An overfitted model works very well on its training data but struggles with new data.",
+            "Overfitting can be caused by fitting noise and outliers, or by insufficient training data.",
+            "Underfitting: the model is not sophisticated enough to fit the patterns in the training data.",
+            "An underfitted model struggles with both new data and data very similar to its training data.",
+            "Underfitting can be caused by features that do not reflect important input-output relationships, or by an algorithm that does not fit the data, such as a linear model for non-linear data."
+          ],
+          "commonMistakes": [
+            "Underfitting is often thought to show only on new data, like overfitting. An underfitted model also struggles with data very similar to its training data; poor results on new data alone, alongside very good results on the training data, point to overfitting.",
+            "Small training datasets are sometimes linked to underfitting, on the idea that the model has 'too little to learn from'. The syllabus links insufficient training data to overfitting; underfitting is linked to features that do not reflect important input-output relationships and to an algorithm that does not fit the data.",
+            "Fitting every data point, outliers included, is sometimes seen as the sign of a thorough model. Fitting noise and outliers is a cause of overfitting: the model matches its training data closely and generalises poorly."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

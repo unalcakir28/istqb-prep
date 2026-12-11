@@ -19,9 +19,15 @@ lessons, the validator's blind spots, and running writers in parallel.
   `dataVersion` field is informational and is not what the client reads.
 
 - **The LO code is the primary key** — `FL-x.y.z` for CTFL, `AI-x.y.z` for
-  CT-AI v2.0. It stays in English even in the Turkish syllabus; it is
-  language-independent, and its prefix names the certification.
-- **Two certifications.** `data/ct-ai-v2.0/` has no official Turkish syllabus:
+  both CT-AI versions. It stays in English even in the Turkish syllabus (TTB's
+  CT-AI v1.0 text writes `YZ-x.y.z`); it is language-independent. The prefix
+  names the certification for CTFL, but CT-AI v1.0 and v2.0 share `AI-` and
+  some codes (`AI-1.1.1` means a different objective in each), so a code is
+  unique only within its certification directory.
+- **Three certifications.** `data/ct-ai-v1.0/` has an official TTB Turkish
+  syllabus, followed except where `objectives.json`/`syllabus.json` `source`
+  records a correction; its question ids are `ctai1-NNNN` and it examines K4
+  (2 points, like K3). `data/ct-ai-v2.0/` has no official Turkish syllabus:
   its `terms.json` records a `trSource` per term, and the TR objective texts
   are editorial (`docs/03` §8). Its question ids are `ctai-NNNN`; ids must be
   unique across certifications (check #25). Chunk names repeat across

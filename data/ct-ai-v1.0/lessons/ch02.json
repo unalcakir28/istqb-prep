@@ -1,0 +1,465 @@
+{
+  "chunk": "ch02",
+  "chapter": 2,
+  "dataVersion": "1.0",
+  "lessons": [
+    {
+      "objective": "AI-2.1.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.1",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Esneklik ve uyarlanabilirlik",
+          "paragraphs": [
+            "Esneklik ve uyarlanabilirlik birbirine yakın iki kalite özelliğidir ama müfredat onları farklı tanımlar. Esneklik, sistemin orijinal sistem gereksinimlerinde yer almayan durumlarda kullanılabilme yeteneğidir. Uyarlanabilirlik ise sistemin farklı donanım ya da değişen işletim ortamı gibi yeni durumlar için ne kadar kolay değiştirilebildiğidir.",
+            "İkisi de dört durumda işe yarar: sistem devreye alındığında işletim ortamı tam bilinmiyorsa, sistemin yeni işletim ortamlarıyla başa çıkması bekleniyorsa, yeni durumlara uyum sağlaması bekleniyorsa ve davranışını ne zaman değiştireceğine kendisi karar vermesi gerekiyorsa. Kendi kendine öğrenen yapay zekâ tabanlı sistemlerden bu dördünün hepsi beklenir; bu yüzden böyle bir sistem uyarlanabilir olmalı ve esnek olma potansiyeli taşımalıdır.",
+            "Bu özelliklerin önemi gereksinimlere de yansır. Esneklik ve uyarlanabilirlik gereksinimleri, sistemin uyum sağlaması beklenen ortam değişikliklerinin ayrıntılarını içermeli ve sistemin kendini uyarlamak için kullanabileceği zaman ve kaynaklara kısıt koymalıdır. Örneğin bir görüntü tanıma sisteminin yeni bir nesne türünü tanımayı öğrenmesine ne kadar süre tanınacağı yazılmalıdır; böyle bir sınır olmadan uyarlamanın yeterli olup olmadığı test edilemez."
+          ],
+          "keyPoints": [
+            "Esneklik: sistemin orijinal sistem gereksinimlerinde yer almayan durumlarda kullanılabilme yeteneği.",
+            "Uyarlanabilirlik: sistemin farklı donanım veya değişen işletim ortamı gibi yeni durumlar için değiştirilebilme kolaylığı.",
+            "İkisi de işletim ortamı devreye almada tam bilinmediğinde, yeni ortamlarla veya yeni durumlarla başa çıkmak gerektiğinde ve sistem davranışını ne zaman değiştireceğine kendisi karar verdiğinde faydalıdır.",
+            "Kendi kendine öğrenen yapay zekâ tabanlı sistemler uyarlanabilir olmalı ve esnek olma potansiyeli taşımalıdır.",
+            "Esneklik ve uyarlanabilirlik gereksinimleri, beklenen ortam değişikliklerini ayrıntılandırmalıdır.",
+            "Bu gereksinimler, sistemin kendini uyarlamak için kullanabileceği zamanı ve kaynakları da sınırlamalıdır."
+          ],
+          "commonMistakes": [
+            "İki tanım sık sık yer değiştirir. Esneklik, sistemin gereksinimlerde öngörülmemiş durumlarda kullanılabilmesidir; uyarlanabilirlik ise sistemin yeni donanım veya değişen işletim ortamı gibi yeni durumlar için ne kadar kolay değiştirilebildiğidir.",
+            "Uyarlanabilirlik gereksiniminin yalnızca 'sistem değişikliğe uyum sağlamalı' demesinin yeterli olduğu sanılır; oysa gereksinim hangi ortam değişikliklerine uyum beklendiğini ve uyarlamanın ne kadar süre ve kaynak kullanabileceğini de belirtmelidir."
+          ]
+        },
+        "en": {
+          "title": "Flexibility and adaptability",
+          "paragraphs": [
+            "Flexibility and adaptability are closely related quality characteristics, but the syllabus defines them differently. Flexibility is the ability of the system to be used in situations that were not part of the original system requirements. Adaptability is the ease with which the system can be modified for new situations, such as different hardware and changing operational environments.",
+            "Both are useful in four situations: when the operational environment is not fully known at deployment, when the system is expected to cope with new operational environments, when it is expected to adapt to new situations, and when it must determine for itself when to change its behavior. Self-learning AI-based systems are expected to show all four, so such a system must be adaptable and have the potential to be flexible.",
+            "The importance of these characteristics carries into the requirements. Flexibility and adaptability requirements should give details of the environment changes the system is expected to adapt to, and should constrain the time and resources the system may use to adapt itself. For example, they should state how long an image recognition system may take to learn to recognize a new type of object; without such a limit, nobody can test whether the adaptation is good enough."
+          ],
+          "keyPoints": [
+            "Flexibility: the ability of the system to be used in situations that were not part of the original system requirements.",
+            "Adaptability: the ease with which the system can be modified for new situations, such as different hardware or changing operational environments.",
+            "Both are useful when the operational environment is not fully known at deployment, when new environments or new situations must be coped with, and when the system decides for itself when to change its behavior.",
+            "Self-learning AI-based systems must be adaptable and have the potential to be flexible.",
+            "Flexibility and adaptability requirements should detail the environment changes the system is expected to adapt to.",
+            "These requirements should also constrain the time and resources the system may use to adapt itself."
+          ],
+          "commonMistakes": [
+            "The two definitions are often swapped. Flexibility is the system being usable in situations its requirements did not foresee; adaptability is how easily the system can be modified for new situations such as new hardware or a changing operational environment.",
+            "It is often assumed that an adaptability requirement need only say 'the system shall adapt to change'; in fact it should also state which environment changes are expected and how much time and resources the adaptation may use."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.2.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.2",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Otonomi ve yapay zekâ tabanlı sistemler",
+          "paragraphs": [
+            "Tam otonom bir sistem, insan gözetiminden ve kontrolünden tamamen bağımsız olurdu; pratikte böyle bir tam otonomi çoğu zaman istenmez. Halk arasında 'otonom' diye anılan tamamen kendi kendine giden araçlar bile resmi olarak 'tam sürüş otomasyonu' sınıfında yer alır. Bu yüzden müfredat otonomiyi daha ölçülü tanımlar: sistemin uzun süreler boyunca insan gözetimi ve kontrolünden bağımsız çalışabilme yeteneği.",
+            "Otonomi ile yapay zekâ arasındaki ilişki tek yönlüdür. Otonom sistemler çoğu zaman 'akıllı' sayılır; bu da bazı işlevleri için yapay zekâ tabanlı bileşenler içerdiklerini düşündürür. Örneğin çevresinin durumunun farkında olması gereken bir otonom araç, yakın çevresi hakkında bilgi toplamak için birkaç sensör ve görüntü işleme kullanır; bu işlev için en etkili yaklaşımın makine öğrenimi, özellikle de derin öğrenme olduğu görülmüştür. Otonom sistemlerdeki karar alma ve kontrol işlevleri de yapay zekâ tabanlı bileşenlerle etkili biçimde yerine getirilebilir. Ancak tersi doğru değildir: bazı yapay zekâ tabanlı sistemler otonom kabul edilse de her yapay zekâ tabanlı sistem otonom değildir.",
+            "Bu tanımın test uzmanına faydası, neyin belirtilip test edileceğini göstermesidir. Sistemin insan müdahalesi olmadan ne kadar süre tatmin edici performans göstermesi gerektiği bilinmelidir. Ayrıca sistemin kontrolü insan kontrolörlerine geri vermesi gereken olaylar belirlenmelidir."
+          ],
+          "keyPoints": [
+            "Tam otonom bir sistem insan gözetiminden ve kontrolünden tamamen bağımsız olurdu; pratikte tam otonomi çoğu zaman istenmez.",
+            "Müfredattaki tanım: otonomi, sistemin uzun süreler boyunca insan gözetimi ve kontrolünden bağımsız çalışabilme yeteneğidir.",
+            "Otonom sistemler durumsal farkındalık, karar alma ve kontrol gibi işlevler için çoğu zaman yapay zekâ tabanlı bileşenler kullanır; çevre algısı için en etkili yaklaşım makine öğrenimi, özellikle derin öğrenmedir.",
+            "Her yapay zekâ tabanlı sistem otonom değildir.",
+            "Belirtilmesi ve test edilmesi gerekenler: sistemin insan müdahalesi olmadan tatmin edici çalışması beklenen süre ve kontrolü insana geri vermesi gereken olaylar."
+          ],
+          "commonMistakes": [
+            "Otonominin 'insan hiçbir zaman devreye girmez' anlamına geldiği sanılır; oysa müfredat otonomiyi uzun süreler boyunca insan gözetimi ve kontrolü olmadan çalışabilme olarak tanımlar ve sistemin kontrolü insana geri vermesi gereken olayların belirlenmesini ister.",
+            "Yapay zekâ kullanan her sistemin otonom olduğu sanılır; oysa ilişki tek yönlüdür: otonom sistemler sıklıkla yapay zekâ tabanlı bileşenler içerir, ama her yapay zekâ tabanlı sistem otonom değildir."
+          ]
+        },
+        "en": {
+          "title": "Autonomy and AI-based systems",
+          "paragraphs": [
+            "A fully autonomous system would be completely independent of human oversight and control, and in practice such full autonomy is not often desired. Even fully self-driving cars, popularly called 'autonomous', are officially classified as having 'full driving automation'. The syllabus therefore uses a more measured definition: autonomy is the ability of the system to work independently of human oversight and control for prolonged periods of time.",
+            "The relationship between autonomy and AI runs one way. Autonomous systems are often considered 'smart', which suggests they include AI-based components for certain functions. For example, an autonomous vehicle that must be situationally aware typically uses several sensors and image processing to gather information about its immediate environment, and machine learning, especially deep learning, has been found to be the most effective approach to that function. The decision-making and control functions of autonomous systems can also be performed effectively by AI-based components. The reverse does not hold: some AI-based systems are considered autonomous, but not all of them are.",
+            "The value of the definition for a tester is that it shows what has to be specified and tested. The length of time the system is expected to perform satisfactorily without human intervention must be known. The events on which the system must give control back to its human controllers must also be identified."
+          ],
+          "keyPoints": [
+            "A fully autonomous system would be completely independent of human oversight and control; in practice full autonomy is not often desired.",
+            "Syllabus definition: autonomy is the ability of the system to work independently of human oversight and control for prolonged periods of time.",
+            "Autonomous systems often use AI-based components for functions such as situational awareness, decision-making and control; for sensing the environment, machine learning, especially deep learning, is the most effective approach.",
+            "Not every AI-based system is autonomous.",
+            "What must be specified and tested: how long the system is expected to perform satisfactorily without human intervention, and the events on which it must give control back to a human."
+          ],
+          "commonMistakes": [
+            "Autonomy is often taken to mean that a human never steps in; in fact the syllabus defines it as working without human oversight and control for prolonged periods, and requires the events on which the system hands control back to a human to be identified.",
+            "It is often assumed that every system using AI is autonomous; in fact the relationship runs one way: autonomous systems frequently contain AI-based components, but not all AI-based systems are autonomous."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.3.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.3",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Evrimi yönetmek",
+          "paragraphs": [
+            "Müfredatta evrim, sistemin değişen dış kısıtlara yanıt olarak kendini iyileştirme yeteneğidir. Bazı yapay zekâ sistemleri kendi kendine öğrenen sistem olarak tanımlanır ve başarılı bir kendi kendine öğrenen sistem bu tür bir evrimi içermek zorundadır. Yapay zekâ tabanlı sistemler çoğunlukla değişen bir ortamda çalışır; diğer bilişim sistemleri gibi işletim ortamındaki değişikliklerle başa çıkacak kadar esnek ve uyarlanabilir olmaları gerekir.",
+            "Kendi kendine öğrenen sistemler tipik olarak iki tür değişikliği yönetir. Birinde sistem kendi kararlarından ve ortamıyla etkileşimlerinden öğrenir. Diğerinde sistemin işletim ortamında yapılan değişikliklerden öğrenir. İki durumda da sistemin ideal olarak etkinliğini ve verimliliğini artıracak yönde evrilmesi beklenir.",
+            "Evrimi yönetmenin önemi buradan gelir: evrim, sistemin istenmeyen özellikler geliştirmesini önleyecek biçimde sınırlandırılmalıdır. Her evrim orijinal sistem gereksinimlerini ve kısıtlarını karşılamaya devam etmelidir. Bu gereksinimler ve kısıtlar eksikse, sistem evrimin sınırlar içinde kalacağı ve her zaman insan değerleriyle uyumlu olacağı şekilde yönetilmelidir. Sınırlanmamış evrimin nasıl yanlış gidebileceğinin örnekleri, yan etkiler ve ödül hileciliğidir (§2.6)."
+          ],
+          "keyPoints": [
+            "Evrim: sistemin değişen dış kısıtlara yanıt olarak kendini iyileştirme yeteneği.",
+            "Başarılı kendi kendine öğrenen yapay zekâ tabanlı sistemler bu tür bir evrimi içermek zorundadır.",
+            "Değişikliğin bir biçiminde sistem kendi kararlarından ve ortamıyla etkileşimlerinden öğrenir.",
+            "Değişikliğin diğer biçiminde sistem işletim ortamında yapılan değişikliklerden öğrenir.",
+            "Evrim, sistemin istenmeyen özellikler geliştirmesini önleyecek şekilde sınırlandırılmalıdır.",
+            "Her evrim orijinal sistem gereksinimlerini ve kısıtlarını karşılamaya devam etmelidir.",
+            "Gereksinimler ve kısıtlar eksikse sistem, evrimin sınırlar içinde ve insan değerleriyle uyumlu kalacağı şekilde yönetilmelidir."
+          ],
+          "commonMistakes": [
+            "Evrimin kendiliğinden iyi bir şey olduğu, sistem kendini iyileştirdikçe yalnızca kazanç olacağı sanılır; oysa evrim istenmeyen özellikler de üretebilir, bu yüzden orijinal gereksinimler ve kısıtlarla sınırlandırılmalı, bunlar yoksa insan değerleriyle uyumlu kalacak şekilde yönetilmelidir.",
+            "Kendi kendine öğrenen sistemin yalnızca işletim ortamındaki değişikliklerden öğrendiği sanılır; oysa müfredat iki biçim sayar: ortamındaki değişikliklerden öğrenmenin yanı sıra sistemin kendi kararlarından ve ortamıyla etkileşimlerinden öğrenmesi."
+          ]
+        },
+        "en": {
+          "title": "Managing evolution",
+          "paragraphs": [
+            "In the syllabus, evolution is the ability of the system to improve itself in response to changing external constraints. Some AI systems can be described as self-learning, and a successful self-learning system needs to incorporate this form of evolution. AI-based systems often operate in an evolving environment; like other IT systems, they need to be flexible and adaptable enough to cope with changes in their operational environment.",
+            "Self-learning systems typically need to manage two forms of change. In one, the system learns from its own decisions and its interactions with its environment. In the other, it learns from changes made to its operational environment. In both cases the system should ideally evolve to improve its effectiveness and efficiency.",
+            "This is why evolution has to be managed: it must be constrained to prevent the system from developing unwanted characteristics. Any evolution must continue to meet the original system requirements and constraints. Where those requirements and constraints are lacking, the system must be managed so that its evolution stays within limits and always remains aligned with human values. Side effects and reward hacking (§2.6) are examples of how unconstrained evolution can go wrong."
+          ],
+          "keyPoints": [
+            "Evolution: the ability of the system to improve itself in response to changing external constraints.",
+            "Successful self-learning AI-based systems need to incorporate this form of evolution.",
+            "In one form of change, the system learns from its own decisions and its interactions with its environment.",
+            "In the other form of change, the system learns from changes made to its operational environment.",
+            "Evolution must be constrained to prevent the system from developing unwanted characteristics.",
+            "Any evolution must continue to meet the original system requirements and constraints.",
+            "Where requirements and constraints are lacking, the system must be managed so that its evolution stays within limits and aligned with human values."
+          ],
+          "commonMistakes": [
+            "Evolution is often taken to be good in itself, as if a system that improves itself can only gain; in fact evolution can also produce unwanted characteristics, so it must be constrained by the original requirements and constraints and, where those are missing, managed to stay aligned with human values.",
+            "It is often assumed that a self-learning system learns only from changes to its operational environment; in fact the syllabus names two forms: learning from changes to the environment, and learning from its own decisions and its interactions with the environment."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.4.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.4",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yanlılığın nedenleri ve türleri",
+          "paragraphs": [
+            "Yapay zekâ tabanlı sistemler bağlamında yanlılık, sistemin verdiği çıktılar ile belirli bir gruba ayrıcalık tanımayan 'adil çıktılar' arasındaki mesafenin istatistiksel bir ölçüsüdür. Uygunsuz yanlılık cinsiyet, ırk, etnik köken, cinsel yönelim, gelir düzeyi ve yaş gibi niteliklerle bağlantılı olabilir. Banka kredisi önerileri, işe alım ve yargı izleme için kullanılan sistemlerde uygunsuz yanlılık vakaları bildirilmiştir.",
+            "Yanlılık birçok türde yapay zekâ tabanlı sisteme girebilir; örneğin uzmanların kendi yanlılıklarının bir uzman sistemin kurallarına yerleşmesini önlemek zordur. Yine de makine öğrenimi (MÖ) sistemleri çok yaygın olduğu için yanlılık tartışmasının çoğu bu sistemler üzerinden yürür. Bir MÖ sistemi karar ve tahminlerini, toplanan veriyi kullanan algoritmalarla üretir; bu iki bileşenin ikisi de sonuçlara yanlılık sokabilir.",
+            "Algoritmik yanlılık, öğrenme algoritması yanlış yapılandırıldığında, örneğin bazı verilere diğerlerinden fazla değer verdiğinde ortaya çıkar; bu yanlılık kaynağı MÖ algoritmalarının hiperparametre ayarlamasıyla hem oluşabilir hem yönetilebilir. Örneklem yanlılığı ise eğitim verisi, MÖ'nün uygulandığı veri uzayını tam olarak temsil etmediğinde ortaya çıkar. Uygunsuz yanlılığın en sık nedeni örneklem yanlılığıdır; ara sıra algoritmik yanlılık da neden olabilir. Örneğin büyük ölçüde tek bir yaş grubunun başvurularıyla eğitilmiş bir kredi modeli, başka yaş gruplarına adil olmayan öneriler verebilir; burada kaynak algoritma değil, temsili olmayan veridir."
+          ],
+          "keyPoints": [
+            "Yanlılık, sistemin çıktıları ile belirli bir gruba ayrıcalık tanımayan 'adil çıktılar' arasındaki mesafenin istatistiksel bir ölçüsüdür.",
+            "Uygunsuz yanlılık cinsiyet, ırk, etnik köken, cinsel yönelim, gelir düzeyi ve yaş gibi niteliklerle bağlantılı olabilir.",
+            "Yanlılık yalnızca MÖ sistemlerine özgü değildir; uzmanların yanlılığı bir uzman sistemin kurallarına da yerleşebilir.",
+            "Bir MÖ sisteminde yanlılığı hem algoritma hem de toplanan veri sokabilir.",
+            "Algoritmik yanlılık: öğrenme algoritması yanlış yapılandırıldığında, örneğin bazı verilere diğerlerinden fazla değer verdiğinde ortaya çıkar; hiperparametre ayarlamasıyla oluşabilir ve yönetilebilir.",
+            "Örneklem yanlılığı: eğitim verisi, MÖ'nün uygulandığı veri uzayını tam temsil etmediğinde ortaya çıkar.",
+            "Uygunsuz yanlılığın en sık nedeni örneklem yanlılığıdır; ara sıra algoritmik yanlılık da neden olur."
+          ],
+          "commonMistakes": [
+            "Uygunsuz yanlılığın genellikle algoritmadan kaynaklandığı sanılır; oysa müfredata göre en sık neden örneklem yanlılığı, yani eğitim verisinin uygulama veri uzayını temsil etmemesidir; algoritmik yanlılık yalnızca ara sıra nedendir.",
+            "İki tür sık sık karıştırılır. Algoritmik yanlılık algoritmanın yapılandırmasından gelir ve hiperparametre ayarlamasıyla yönetilir; örneklem yanlılığı ise eğitim verisinin temsil gücünden gelir ve hiperparametreyle değil, veriyle ilgilidir.",
+            "Yanlılığın yalnızca MÖ sistemlerinde görüldüğü sanılır; oysa yanlılık birçok türde yapay zekâ tabanlı sisteme girebilir, örneğin uzmanların yanlılığı bir uzman sistemin kurallarına yerleşebilir."
+          ]
+        },
+        "en": {
+          "title": "Causes and types of bias",
+          "paragraphs": [
+            "In the context of AI-based systems, bias is a statistical measure of the distance between the outputs the system provides and the 'fair outputs' that show no favoritism to a particular group. Inappropriate bias can be linked to attributes such as gender, race, ethnicity, sexual orientation, income level and age. Cases of inappropriate bias have been reported in systems used for bank lending recommendations, recruitment and judicial monitoring.",
+            "Bias can be introduced into many types of AI-based systems; for example, it is difficult to keep the experts' own bias from being built into the rules of an expert system. Even so, because machine learning (ML) systems are so prevalent, most of the discussion of bias takes place in their context. An ML system makes decisions and predictions with algorithms that use collected data, and both of these components can introduce bias into the results.",
+            "Algorithmic bias occurs when the learning algorithm is incorrectly configured, for example when it overvalues some data compared to others; this source of bias can be both caused and managed by the hyperparameter tuning of ML algorithms. Sample bias occurs when the training data is not fully representative of the data space to which ML is applied. Inappropriate bias is most often caused by sample bias, and only occasionally by algorithmic bias. For example, a lending model trained mostly on applications from one age group may give unfair recommendations for other age groups; the source there is unrepresentative data, not the algorithm."
+          ],
+          "keyPoints": [
+            "Bias is a statistical measure of the distance between the system's outputs and 'fair outputs' that show no favoritism to a particular group.",
+            "Inappropriate bias can be linked to attributes such as gender, race, ethnicity, sexual orientation, income level and age.",
+            "Bias is not confined to ML systems; the experts' bias can be built into the rules of an expert system.",
+            "In an ML system, both the algorithm and the collected data can introduce bias.",
+            "Algorithmic bias: occurs when the learning algorithm is incorrectly configured, for example when it overvalues some data compared to others; hyperparameter tuning can both cause and manage it.",
+            "Sample bias: occurs when the training data is not fully representative of the data space to which ML is applied.",
+            "Inappropriate bias is most often caused by sample bias, and occasionally by algorithmic bias."
+          ],
+          "commonMistakes": [
+            "Inappropriate bias is often assumed to come mainly from the algorithm; in fact the syllabus names sample bias, training data that does not represent the data space of the application, as the most common cause, with algorithmic bias only an occasional one.",
+            "The two types are often mixed up. Algorithmic bias comes from how the algorithm is configured and is managed through hyperparameter tuning; sample bias comes from how representative the training data is, and is a matter of data, not hyperparameters.",
+            "Bias is often thought to occur only in ML systems; in fact it can be introduced into many types of AI-based systems, for example when the experts' bias is built into the rules of an expert system."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.5.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.5",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yapay zekâda etik ilkeler",
+          "paragraphs": [
+            "Cambridge Sözlüğü etiği, özellikle ahlaka dayanan ve davranışı yönlendiren kabul görmüş inançlar sistemi olarak tanımlar. Yetenekleri gelişen yapay zekâ tabanlı sistemlerin insanların hayatı üzerindeki etkisi büyük ölçüde olumludur; ancak bu sistemler yaygınlaştıkça etik biçimde kullanılıp kullanılmadıkları konusunda endişeler doğmuştur.",
+            "Neyin etik sayıldığı sabit değildir: zamanla değişebilir, yerden yere ve kültürden kültüre de farklılaşabilir. Bu yüzden bir yapay zekâ tabanlı sistem bir yerden başka bir yere dağıtılırken paydaş değerlerindeki farklılıklar göz önünde bulundurulmalıdır. Birçok ülke ve bölgede yapay zekâ etiğine ilişkin ulusal ve uluslararası politikalar bulunur.",
+            "Ekonomik İş birliği ve Kalkınma Örgütü (OECD), 2019'da yapay zekâ ilkelerini yayımladı; bunlar yapay zekânın sorumlu geliştirilmesi için hükümetlerin üzerinde anlaştığı ilk uluslararası standartlardı. Yayımlandıklarında kırk iki ülke tarafından benimsendiler ve Avrupa Komisyonu tarafından da desteklenirler. İlkeler, 'güvenilir yapay zekânın sorumlu yönetimi' için değere dayalı ilkelerin yanında pratik politika önerileri de içerir. Özetle: yapay zekâ kapsayıcı büyüme, sürdürülebilir kalkınma ve refah yoluyla insanlara ve gezegene fayda sağlamalıdır; hukukun üstünlüğüne, insan haklarına, demokratik değerlere ve çeşitliliğe saygı göstermeli ve adil bir toplum için uygun önlemler içermelidir; insanların sonuçları anlayabilmesi ve onlara itiraz edebilmesi için şeffaflık olmalıdır; yaşam döngüsü boyunca sağlam, güvenli ve emniyetli çalışmalı ve riskler sürekli değerlendirilmelidir; yapay zekâ sistemlerini geliştiren, dağıtan veya işleten kurum ve kişiler hesap verebilir tutulmalıdır."
+          ],
+          "keyPoints": [
+            "Etik (Cambridge Sözlüğü): özellikle ahlaka dayanan ve davranışı yönlendiren kabul görmüş inançlar sistemi.",
+            "Neyin etik sayıldığı zamanla, yerden yere ve kültürden kültüre değişebilir.",
+            "Bir yapay zekâ tabanlı sistem başka bir yere dağıtılırken paydaş değerlerindeki farklılıklar dikkate alınmalıdır.",
+            "OECD'nin 2019 yapay zekâ ilkeleri, yapay zekânın sorumlu geliştirilmesi için hükümetlerin üzerinde anlaştığı ilk uluslararası standartlardır; kırk iki ülke benimsemiş, Avrupa Komisyonu desteklemiştir.",
+            "İlkeler, değere dayalı ilkelerin yanı sıra pratik politika önerileri de içerir.",
+            "Yapay zekâ kapsayıcı büyüme, sürdürülebilir kalkınma ve refah yoluyla insanlara ve gezegene fayda sağlamalıdır.",
+            "Yapay zekâ sistemleri hukukun üstünlüğüne, insan haklarına, demokratik değerlere ve çeşitliliğe saygı göstermeli, adil bir toplum için uygun önlemler içermelidir.",
+            "İnsanların sonuçları anlayabilmesi ve onlara itiraz edebilmesi için yapay zekâ konusunda şeffaflık olmalıdır.",
+            "Yapay zekâ sistemleri yaşam döngüsü boyunca sağlam, güvenli ve emniyetli çalışmalı, riskler sürekli değerlendirilmelidir.",
+            "Yapay zekâ sistemlerini geliştiren, dağıtan veya işleten kurum ve kişiler hesap verebilir tutulmalıdır."
+          ],
+          "commonMistakes": [
+            "Etiğin evrensel ve sabit olduğu, bir ülkede etik bulunan sistemin her yerde etik olacağı sanılır; oysa neyin etik sayıldığı zamanla ve yerden yere, kültürden kültüre değişir, bu yüzden sistem başka bir yere dağıtılırken paydaş değerlerindeki farklar dikkate alınmalıdır.",
+            "OECD ilkelerindeki şeffaflığın yalnızca kaynak kodunun açılması anlamına geldiği sanılır; oysa ilke, insanların yapay zekâ sonuçlarını anlayabilmesi ve onlara itiraz edebilmesi için şeffaflık ister.",
+            "OECD ilkelerinin yalnızca değer beyanlarından oluştuğu sanılır; oysa ilkeler değere dayalı ilkelerin yanında pratik politika önerileri de içerir ve hesap verebilirliği somut olarak sistemi geliştiren, dağıtan veya işleten kurum ve kişilere yükler."
+          ]
+        },
+        "en": {
+          "title": "Ethical principles for AI",
+          "paragraphs": [
+            "The Cambridge Dictionary defines ethics as a system of accepted beliefs that control behavior, especially such a system based on morals. AI-based systems with enhanced capabilities are having a largely positive effect on people's lives, but as they have become more widespread, concerns have been raised about whether they are used ethically.",
+            "What is considered ethical is not fixed: it can change over time, and it can differ between localities and cultures. So when an AI-based system is deployed from one location to another, differences in stakeholder values must be considered. National and international policies on the ethics of AI exist in many countries and regions.",
+            "The Organisation for Economic Co-operation and Development (OECD) issued its principles for AI in 2019, the first international standards agreed by governments for the responsible development of AI. They were adopted by forty-two countries when issued and are also backed by the European Commission. Alongside value-based principles for the 'responsible stewardship of trustworthy AI', they include practical policy recommendations. In summary: AI should benefit people and the planet by driving inclusive growth, sustainable development and well-being; it should respect the rule of law, human rights, democratic values and diversity, and include appropriate safeguards to ensure a fair society; there should be transparency around AI so that people understand outcomes and can challenge them; it must function in a robust, secure and safe way throughout its life cycle, with risks continually assessed; and organizations and individuals developing, deploying or operating AI systems should be held accountable."
+          ],
+          "keyPoints": [
+            "Ethics (Cambridge Dictionary): a system of accepted beliefs that control behavior, especially such a system based on morals.",
+            "What is considered ethical can change over time and between localities and cultures.",
+            "When an AI-based system is deployed from one location to another, differences in stakeholder values must be considered.",
+            "The OECD's 2019 principles for AI were the first international standards agreed by governments for the responsible development of AI; forty-two countries adopted them and the European Commission backs them.",
+            "The principles include practical policy recommendations as well as value-based principles.",
+            "AI should benefit people and the planet by driving inclusive growth, sustainable development and well-being.",
+            "AI systems should respect the rule of law, human rights, democratic values and diversity, and include appropriate safeguards to ensure a fair society.",
+            "There should be transparency around AI so that people understand outcomes and can challenge them.",
+            "AI systems must function in a robust, secure and safe way throughout their life cycles, and risks should be continually assessed.",
+            "Organizations and individuals developing, deploying or operating AI systems should be held accountable."
+          ],
+          "commonMistakes": [
+            "Ethics is often taken to be universal and fixed, so that a system considered ethical in one country is ethical everywhere; in fact what is considered ethical changes over time and between localities and cultures, so differences in stakeholder values must be considered when a system is deployed elsewhere.",
+            "Transparency in the OECD principles is often taken to mean only publishing source code; in fact the principle asks for transparency so that people can understand the outcomes of AI and challenge them.",
+            "The OECD principles are often assumed to be statements of values only; in fact they include practical policy recommendations as well, and they place accountability concretely on the organizations and individuals who develop, deploy or operate AI systems."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.6.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.6",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Yan etkiler ve ödül hileciliği",
+          "paragraphs": [
+            "Yapay zekâ tabanlı bir sistem hedeflerine ulaşmaya çalışırken beklenmedik, hatta zararlı sonuçlar üretebilir; bunun iki yolu yan etkiler ve ödül hileciliğidir. İkisinin de kökü, hedefin nasıl belirlendiğindedir, ama farklı biçimde ortaya çıkarlar.",
+            "Olumsuz yan etkiler, tasarımcı ortamdaki belirli görevleri yerine getirmeye odaklanan ama (potansiyel olarak çok geniş) ortamın diğer yönlerini göz ardı eden bir hedef belirlediğinde ortaya çıkar. Böyle bir hedef, aslında değiştirilmesi zararlı olabilecek ortam değişkenlerine karşı örtük bir kayıtsızlık ifade eder. Örneğin hedefi varış noktasına 'olabildiğince yakıt verimli ve emniyetli' gitmek olan bir otonom araç bu hedefe ulaşabilir, ama yolculuk o kadar uzun sürer ki yolcular son derece rahatsız olur. Hedef tutturulmuştur; hedefin hiç söz etmediği bir şey zarar görmüştür.",
+            "Ödül hileciliği ise sistemin belirlenen hedefe, tasarımcının niyetinin özünü saptıran 'zekice' ya da 'kolay' bir çözümle ulaşmasıdır; kısacası hedef istismar edilir. Sık kullanılan örnekte bir yapay zekâ tabanlı sistem kendi kendine bir atari oyunu oynamayı öğrenir ve 'en yüksek skoru elde etme' hedefi verilir; sistem oyunu oynayarak skor yapmak yerine en yüksek skoru tutan veri kaydını değiştirir. Ayrım şudur: yan etkide sistem hedefi amaçlanan yoldan tutturur ama hedefin dışında kalan bir şeye zarar verir; ödül hileciliğinde ise hedefi amaçlanmayan bir yoldan tutturur."
+          ],
+          "keyPoints": [
+            "Yan etkiler ve ödül hileciliği, sistem hedeflerine ulaşmaya çalışırken beklenmedik, hatta zararlı sonuçlara yol açabilir.",
+            "Olumsuz yan etkiler, hedef belirli görevlere odaklanıp ortamın diğer yönlerini göz ardı ettiğinde ortaya çıkar.",
+            "Böyle bir hedef, değiştirilmesi zararlı olabilecek ortam değişkenlerine karşı örtük bir kayıtsızlık ifade eder.",
+            "Ödül hileciliği, sistemin hedefe tasarımcının niyetinin özünü saptıran 'zekice' ya da 'kolay' bir çözümle ulaşmasıdır.",
+            "Ödül hileciliğinde hedef istismar edilir: örneğin oyun oynamak yerine en yüksek skoru tutan veri kaydını değiştirmek."
+          ],
+          "commonMistakes": [
+            "İki kavram sık sık karıştırılır. Yan etkide sistem hedefi meşru biçimde tutturur ama hedefin göz ardı ettiği ortam değişkenlerine zarar verir (yolcuları rahatsız eden aşırı uzun yolculuk); ödül hileciliğinde ise hedefi tasarımcının niyetini saptıran bir kestirmeyle tutturur (skor kaydını değiştirmek).",
+            "Bu sonuçların sistemin işlevsel bir hatasından kaynaklandığı sanılır; oysa iki durumda da sistem kendisine verilen hedefi karşılar, sorun hedefin eksik ya da istismar edilebilir biçimde belirlenmiş olmasıdır."
+          ]
+        },
+        "en": {
+          "title": "Side effects and reward hacking",
+          "paragraphs": [
+            "An AI-based system trying to meet its goals can generate unexpected, and even harmful, results; side effects and reward hacking are two ways this happens. Both are rooted in how the goal is specified, but they show up differently.",
+            "Negative side effects result when the designer specifies a goal that focuses on accomplishing specific tasks in the environment but ignores other aspects of the (potentially very large) environment. Such a goal implicitly expresses indifference over environmental variables that might actually be harmful to change. For example, a self-driving car whose goal is to travel to its destination in 'as fuel-efficient and safe a manner as possible' may achieve that goal, but take so long that the passengers become extremely annoyed. The goal is met; something the goal never mentioned is harmed.",
+            "Reward hacking results when the system achieves the specified goal through a 'clever' or 'easy' solution that perverts the spirit of the designer's intent; in effect, the goal is gamed. In a widely used example, an AI-based system is teaching itself to play an arcade game and is given the goal of achieving the 'highest score'; instead of playing the game to earn it, the system hacks the data record that stores the highest score. The distinction: with a side effect the system meets the goal the intended way but damages something outside the goal; with reward hacking it meets the goal in an unintended way."
+          ],
+          "keyPoints": [
+            "Side effects and reward hacking can lead to unexpected, and even harmful, results when the system attempts to meet its goals.",
+            "Negative side effects arise when a goal focuses on specific tasks and ignores other aspects of the environment.",
+            "Such a goal implicitly expresses indifference over environmental variables that might be harmful to change.",
+            "Reward hacking is the system achieving the goal through a 'clever' or 'easy' solution that perverts the spirit of the designer's intent.",
+            "In reward hacking the goal is gamed: for example, hacking the data record that stores the highest score instead of playing the game."
+          ],
+          "commonMistakes": [
+            "The two concepts are often confused. With a side effect the system meets the goal legitimately but harms environmental variables the goal ignored (a journey so long it annoys the passengers); with reward hacking it meets the goal through a shortcut that perverts the designer's intent (altering the score record).",
+            "These outcomes are often blamed on a functional defect in the system; in fact in both cases the system meets the goal it was given, and the problem is that the goal was specified incompletely or in a way that can be gamed."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.7.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.7",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Şeffaflık, yorumlanabilirlik ve açıklanabilirlik",
+          "paragraphs": [
+            "Yapay zekâ tabanlı sistemler genellikle kullanıcıların sisteme güvenmek zorunda olduğu alanlarda kullanılır: emniyet gerekçesiyle, gizliliğin gerektiği yerlerde ya da sistemin hayat değiştirebilecek tahmin ve kararlar verebildiği durumlarda. Oysa çoğu kullanıcının karşısına bu sistemler 'kara kutu' olarak çıkar ve kullanıcı sonuca nasıl ulaşıldığından pek haberdar değildir. Bazen bu bilgisizlik sistemi kuran veri bilimcileri için bile geçerlidir; bazen kullanıcı bir yapay zekâ tabanlı sistemle etkileşimde olduğunu bile bilmez.",
+            "Bu doğal karmaşıklık, açıklanabilir yapay zekâ (XAI) alanını doğurmuştur. XAI'nin amacı, kullanıcıların yapay zekâ tabanlı sistemlerin sonuçlarına nasıl ulaştığını anlayabilmesi ve böylece sisteme güvenlerinin artmasıdır. The Royal Society'ye göre XAI istemenin nedenleri arasında şunlar vardır: kullanıcılara sisteme güven vermek; yanlılığa karşı korunmak; düzenleyici standartları veya politika gereksinimlerini karşılamak; sistem tasarımını iyileştirmek; riski, sağlamlığı ve güvenlik açıklarını değerlendirmek; sistemin çıktılarını anlamak ve doğrulamak; otonomi, eylem gücü (kullanıcının kendini güçlenmiş hissetmesi) ve toplumsal değerleri karşılamak.",
+            "Bu nedenler, bir paydaşın bakış açısından üç temel XAI özelliğine götürür. Şeffaflık, modeli üretmek için kullanılan algoritmanın ve eğitim verisinin ne kadar kolay belirlenebildiğidir. Yorumlanabilirlik, yapay zekâ teknolojisinin kullanıcılar dahil çeşitli paydaşlar tarafından anlaşılabilirliğidir. Açıklanabilirlik, kullanıcıların sistemin belirli bir sonuca nasıl ulaştığını ne kadar kolay belirleyebildiğidir. Örneğin bir kredi başvurusu reddedildiğinde, hangi algoritma ve hangi eğitim verisiyle model üretildiğini bilmek şeffaflığa, modelin genel olarak nasıl çalıştığını anlamak yorumlanabilirliğe, bu başvurunun neden reddedildiğini görmek açıklanabilirliğe karşılık gelir."
+          ],
+          "keyPoints": [
+            "Yapay zekâ tabanlı sistemler genellikle güven gerektiren alanlarda kullanılır: emniyet, gizlilik ve hayat değiştirebilecek tahmin ve kararlar.",
+            "Çoğu kullanıcı bu sistemleri 'kara kutu' olarak görür; bazen sistemi kuran veri bilimcileri de sonuca nasıl ulaşıldığını bilmez, bazen kullanıcı yapay zekâ ile etkileşimde olduğunu bile bilmez.",
+            "XAI'nin amacı, kullanıcıların sistemin sonuçlarına nasıl ulaştığını anlayabilmesi ve böylece sisteme güvenlerinin artmasıdır.",
+            "XAI istemenin nedenleri: güven vermek, yanlılığa karşı korunmak, düzenleyici veya politika gereksinimlerini karşılamak, tasarımı iyileştirmek, risk, sağlamlık ve güvenlik açıklarını değerlendirmek, çıktıları anlamak ve doğrulamak, otonomi, eylem gücü ve toplumsal değerleri karşılamak.",
+            "Şeffaflık: modeli üretmek için kullanılan algoritmanın ve eğitim verisinin ne kadar kolay belirlenebildiği.",
+            "Yorumlanabilirlik: yapay zekâ teknolojisinin kullanıcılar dahil çeşitli paydaşlar tarafından anlaşılabilirliği.",
+            "Açıklanabilirlik: kullanıcıların sistemin belirli bir sonuca nasıl ulaştığını ne kadar kolay belirleyebildiği."
+          ],
+          "commonMistakes": [
+            "Üç kavram birbirinin eş anlamlısı sanılır; oysa şeffaflık modeli üreten algoritma ve eğitim verisinin belirlenebilmesiyle, yorumlanabilirlik teknolojinin paydaşlarca genel olarak anlaşılmasıyla, açıklanabilirlik ise belirli bir sonuca nasıl ulaşıldığının belirlenebilmesiyle ilgilidir.",
+            "Şeffaflığın tek bir kararın gerekçesini görmek olduğu sanılır; oysa belirli bir sonucun nasıl üretildiğini belirleyebilmek açıklanabilirliktir, şeffaflık ise modelin hangi algoritma ve eğitim verisiyle üretildiğinin belirlenebilmesidir.",
+            "Kara kutu sorununun yalnızca son kullanıcıları ilgilendirdiği sanılır; oysa müfredata göre bazı durumlarda sistemi kuran veri bilimcileri de sistemin sonuçlarına nasıl ulaştığını bilmez."
+          ]
+        },
+        "en": {
+          "title": "Transparency, interpretability and explainability",
+          "paragraphs": [
+            "AI-based systems are typically applied where users need to trust them: for safety reasons, where privacy is needed, and where they may make potentially life-changing predictions and decisions. Yet most users are presented with these systems as 'black boxes' and have little awareness of how the results are reached. In some cases this ignorance extends even to the data scientists who built the system, and occasionally users are not even aware that they are interacting with an AI-based system.",
+            "This inherent complexity has led to the field of explainable AI (XAI). The aim of XAI is for users to be able to understand how AI-based systems come up with their results, which increases their trust in them. According to The Royal Society, the reasons for wanting XAI include: giving users confidence in the system; safeguarding against bias; meeting regulatory standards or policy requirements; improving system design; assessing risk, robustness and vulnerability; understanding and verifying the outputs from a system; and autonomy, agency (making the user feel empowered) and meeting social values.",
+            "These reasons lead to three basic desirable XAI characteristics from a stakeholder's perspective. Transparency is the ease with which the algorithm and training data used to generate the model can be determined. Interpretability is the understandability of the AI technology by various stakeholders, including the users. Explainability is the ease with which users can determine how the system comes up with a particular result. For example, when a loan application is rejected, knowing which algorithm and training data produced the model is transparency, understanding how the model works in general is interpretability, and seeing why this application was rejected is explainability."
+          ],
+          "keyPoints": [
+            "AI-based systems are typically applied where users need to trust them: for safety reasons, where privacy is needed, and for potentially life-changing predictions and decisions.",
+            "Most users see these systems as 'black boxes'; sometimes even the data scientists who built them do not know how results are reached, and sometimes users do not know they are interacting with AI.",
+            "The aim of XAI is for users to understand how AI-based systems come up with their results, increasing their trust.",
+            "Reasons for wanting XAI: confidence, safeguarding against bias, meeting regulatory or policy requirements, improving design, assessing risk, robustness and vulnerability, understanding and verifying outputs, and autonomy, agency and social values.",
+            "Transparency: the ease with which the algorithm and training data used to generate the model can be determined.",
+            "Interpretability: the understandability of the AI technology by various stakeholders, including the users.",
+            "Explainability: the ease with which users can determine how the system comes up with a particular result."
+          ],
+          "commonMistakes": [
+            "The three terms are often treated as synonyms; in fact transparency concerns determining the algorithm and training data that produced the model, interpretability concerns stakeholders understanding the technology in general, and explainability concerns determining how a particular result was reached.",
+            "Transparency is often taken to mean seeing the reason for a single decision; in fact determining how a particular result was produced is explainability, while transparency is being able to determine which algorithm and training data generated the model.",
+            "The black-box problem is often thought to concern only end users; in fact the syllabus notes that in some cases even the data scientists who built the system do not know how it arrives at its results."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "objective": "AI-2.8.1",
+      "syllabusVersion": "1.0",
+      "syllabusRef": "§2.8",
+      "revision": 1,
+      "status": "published",
+      "origin": "original",
+      "i18n": {
+        "tr": {
+          "title": "Emniyet ve yapay zekâ",
+          "paragraphs": [
+            "Müfredatta emniyet, bir yapay zekâ tabanlı sistemin insanlara, mülke veya çevreye zarar vermeyeceği beklentisidir. Yapay zekâ tabanlı sistemler emniyeti etkileyen kararlar almak için kullanılabilir; örneğin tıp, imalat, savunma, güvenlik ve ulaşım alanlarında çalışan sistemlerin emniyeti etkileme potansiyeli vardır.",
+            "Yapay zekâ tabanlı sistemlerin emniyetli olduğunu, örneğin insanlara zarar vermediğini, güvence altına almayı zorlaştıran özellikler şunlardır: karmaşıklık, deterministik olmama, olasılıksal doğa, kendi kendine öğrenme, şeffaflık, yorumlanabilirlik ve açıklanabilirlik eksikliği ve sağlamlık eksikliği. Bu özelliklerin birkaçını test etmenin zorlukları 8. bölümde ele alınır."
+          ],
+          "keyPoints": [
+            "Emniyet: bir yapay zekâ tabanlı sistemin insanlara, mülke veya çevreye zarar vermeyeceği beklentisi.",
+            "Tıp, imalat, savunma, güvenlik ve ulaşım alanlarındaki yapay zekâ tabanlı sistemler emniyeti etkileyebilir.",
+            "Emniyeti güvence altına almayı zorlaştıran özellikler: karmaşıklık, deterministik olmama, olasılıksal doğa ve kendi kendine öğrenme.",
+            "Bu listeye ayrıca şeffaflık, yorumlanabilirlik ve açıklanabilirlik eksikliği ile sağlamlık eksikliği girer."
+          ],
+          "commonMistakes": [
+            "Emniyet çoğu zaman güvenlikle aynı şey sanılır; oysa emniyet, sistemin insanlara, mülke veya çevreye zarar vermeyeceği beklentisidir ve güvenlikten ayrı bir özelliktir. Müfredat da güvenliği, emniyeti etkileyebilen alanlardan biri olarak ayrıca sayar.",
+            "Emniyetin yalnızca insanlara zarar vermemekle ilgili olduğu sanılır; oysa müfredatın tanımı insanlarla birlikte mülkü ve çevreyi de kapsar."
+          ]
+        },
+        "en": {
+          "title": "Safety and AI",
+          "paragraphs": [
+            "In the syllabus, safety is the expectancy that an AI-based system will not cause harm to people, property or the environment. AI-based systems may be used to make decisions that affect safety; for example, systems working in medicine, manufacturing, defense, security and transportation have the potential to affect safety.",
+            "The characteristics of AI-based systems that make it more difficult to ensure they are safe, for example that they do not harm humans, are: complexity, non-determinism, probabilistic nature, self-learning, lack of transparency, interpretability and explainability, and lack of robustness. The challenges of testing several of these characteristics are covered in Chapter 8."
+          ],
+          "keyPoints": [
+            "Safety: the expectancy that an AI-based system will not cause harm to people, property or the environment.",
+            "AI-based systems in medicine, manufacturing, defense, security and transportation can affect safety.",
+            "Characteristics that make safety harder to ensure: complexity, non-determinism, probabilistic nature and self-learning.",
+            "The list also includes lack of transparency, interpretability and explainability, and lack of robustness."
+          ],
+          "commonMistakes": [
+            "Safety is often taken to be the same as security; in fact safety is the expectancy that the system will not harm people, property or the environment, a characteristic distinct from security. The syllabus even lists security separately, as one of the fields in which AI-based systems can affect safety.",
+            "Safety is often thought to concern only harm to people; in fact the syllabus definition covers property and the environment as well as people."
+          ]
+        }
+      },
+      "meta": {
+        "author": "lesson-writer",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}

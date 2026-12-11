@@ -79,7 +79,7 @@ for (const theme of THEMES) {
     await page.goto("/");
     await page
       .getByRole("group", { name: en.home.certificationLabel })
-      .getByRole("button", { name: /^CT-AI v/ })
+      .getByRole("button", { name: /^CT-AI v2\.0/ })
       .click();
     const notice = page.getByRole("region", {
       name: new RegExp(`^${escapeRegExp(en.ttbPaper.title.split("{{")[0])}`),

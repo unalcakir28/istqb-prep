@@ -39,8 +39,10 @@ actually tests, not a neighbouring one.
 
 **K-level honesty.** K1 recalls, K2 explains or compares, K3 applies a technique
 to a given situation. A question that is answered by reading one cell out of a
-supplied table is not K3 even if its objective is K3. K3 exists only in chapters
-4 and 5. There is no K4.
+supplied table is not K3 even if its objective is K3. For CTFL, K3 exists only
+in chapters 4 and 5 and there is no K4. CT-AI has K3 in several chapters, and
+CT-AI v1.0 also has K4 (analyse: weigh a scenario's factors to select the best
+option, 2 points like K3); read the certification's `syllabus.json`.
 
 **Per-option rationale.** Every option needs a rationale in both languages, and
 a wrong option's rationale must say _what that option actually describes_ — not

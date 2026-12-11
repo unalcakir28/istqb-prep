@@ -1,0 +1,2182 @@
+{
+  "chunk": "ch07-a",
+  "chapter": 7,
+  "dataVersion": "1.0",
+  "questions": [
+    {
+      "id": "ctai1-0181",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.1",
+      "syllabusRef": "§7.1",
+      "objectives": [
+        "AI-7.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "specification",
+        "exploratory-development"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir perakendecinin yapay zekâ projesi, üç yıllık sadakat kartı işlemlerinden yola çıkıyor. Başlangıç belgesi yalnızca sistemin \"sepet tutarını artırması\" ve \"hangi müşterinin hangi teklife yanıt vereceğini tahmin etmesi\" gerektiğini söylüyor; hangi tahminlerin elde edilebileceği verilerden keşfedilecek. Bir test uzmanı, testlerini dayandırabileceği bir spesifikasyon istiyor. Bu durum, müfredatın spesifikasyon zorluklarına ilişkin hangi nedenini örnekliyor?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bir veri setinden başlayan keşif niteliğindeki geliştirme; gereksinimler iş hedefleri ve gerekli tahminlerde kalır."
+            },
+            {
+              "id": "b",
+              "text": "Olasılıksal davranış; bu da tahmin doğruluğu gibi bazı beklenen kalite gereksinimleri için tolerans belirtmeyi gerekli kılar."
+            },
+            {
+              "id": "c",
+              "text": "İnsan davranışını yeniden üretme hedefi; bu da yerine geçilen insanlar kadar iyi olma gereksinimini doğurur."
+            },
+            {
+              "id": "d",
+              "text": "Gereksinimlerde tanımlanması gereken evrim ve otonomi gibi yeni ve yapay zekâya özgü kalite özellikleri."
+            }
+          ],
+          "rationale": {
+            "summary": "Proje bir veri setinden başlıyor ve hangi tahminlerin elde edilebileceğini açık bırakıyor. Müfredat bu keşif niteliğindeki çalışma biçimini, yalnızca üst düzey iş hedefleri ve gerekli tahminler olarak yazılan gereksinimlerle ilişkilendirir; bu da test uzmanına gerçek davranışı karşılaştırabileceği çok az şey bırakır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre birçok yapay zekâ projesinde gereksinimler yalnızca üst düzey iş hedefleri ve gerekli tahminler olarak belirtilir, çünkü geliştirme keşif niteliğindedir: proje bir veri setiyle başlar ve amaç bu veriden hangi tahminlerin elde edilebileceğini belirlemektir. Geleneksel bir projede ise gerekli mantık en baştan belirlenir. Başlangıç belgesi tam olarak bunu gösteriyor.",
+              "b": "Yanlış. Bu, olasılıksal doğa nedenidir ve doğruluk gereksinimleri için neden tolerans gerekebileceğini açıklar. Başlangıç belgesi hiçbir doğruluk hedefi vermiyor; buradaki zorluk bir toleransın nasıl yazılacağı değil, gereksinimlerin iş hedeflerinde durmasıdır.",
+              "c": "Yanlış. Bu, insan davranışını yeniden üretme nedenidir: insan uzmanlar kadar iyi olma gibi bir gereksinim test doğrulayıcı tanımlamayı zorlaştırır. Senaryoda sistemden bir insan faaliyetinin yerini alması ya da onunla aynı düzeyde olması istenmiyor.",
+              "d": "Yanlış. Bu, uyarlanabilirlik, esneklik, evrim ve otonomi gibi yapay zekâya özgü kalite özelliklerine ilişkin nedendir; bu özelliklerin yeniliği onları tanımlamayı ve test etmeyi zorlaştırır. Senaryo böyle özelliklerin tanımlanmasıyla değil, üst düzeyde bırakılmış fonksiyonel hedeflerle ilgilidir."
+            }
+          },
+          "hints": [
+            "Projenin nereden başladığına ve başlangıç belgesinin neyi sonradan keşfedilmeye bıraktığına bakın."
+          ]
+        },
+        "en": {
+          "stem": "A retailer's AI project starts from three years of loyalty-card transactions. The kick-off document says only that the system should \"increase basket value\" and \"predict which customers are likely to respond to which offers\"; which predictions are achievable is to be discovered from the data. A tester asks for a specification to base the tests on. Which of the syllabus's reasons for specification difficulties does this situation illustrate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Exploratory development that starts from a dataset, so requirements stop at business goals and required predictions."
+            },
+            {
+              "id": "b",
+              "text": "Probabilistic behaviour, which makes it necessary to state tolerances for quality requirements such as prediction accuracy."
+            },
+            {
+              "id": "c",
+              "text": "A goal of replicating human behaviour, which leads to a requirement to be as good as the people the system replaces."
+            },
+            {
+              "id": "d",
+              "text": "Novel AI-specific quality characteristics, such as evolution and autonomy, that have to be defined in the requirements."
+            }
+          ],
+          "rationale": {
+            "summary": "The project starts from a dataset and leaves open which predictions are achievable. The syllabus links this exploratory way of working to requirements written only as high-level business goals and required predictions, which leaves the tester little to check actual behaviour against.",
+            "byOption": {
+              "a": "Correct. The syllabus says that in many AI projects requirements are specified only as high-level business goals and required predictions, because development is exploratory: the project starts with a dataset and the goal is to determine which predictions can be obtained from it. A conventional project, by contrast, specifies the required logic from the start. The kick-off document shows exactly this.",
+              "b": "Incorrect. This is the probabilistic-nature reason, which explains why accuracy requirements may need tolerances. The kick-off document states no accuracy target at all; the difficulty here is not how to write a tolerance but that the requirements stop at business goals.",
+              "c": "Incorrect. This is the human-replication reason: a requirement such as performing as well as human experts makes a test oracle hard to define. Nothing in the scenario asks the system to replace or match a human activity.",
+              "d": "Incorrect. This is the reason concerning AI-specific quality characteristics such as adaptability, flexibility, evolution and autonomy, whose novelty makes them hard to define and test. The scenario is about functional goals left at a high level, not about defining such characteristics."
+            }
+          },
+          "hints": [
+            "Look at where the project starts and at what the kick-off document leaves to be discovered later."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0182",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.1",
+      "syllabusRef": "§7.1",
+      "objectives": [
+        "AI-7.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "specification",
+        "test-oracle"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir sigorta şirketinin belge sınıflandırma sistemi için yazdığı gereksinim şöyle: \"Sistem, gelen hasar belgelerini en az bugünkü hasar uzmanlarımız kadar doğru yönlendirmelidir.\" Bir denetim, tek tek hasar uzmanlarının doğruluğunun deneyimli uzmanlardan yeni işe başlayanlara kadar çok geniş bir aralıkta değiştiğini gösteriyor. Müfredat bu gereksinimin test edilmesindeki temel zorluk olarak neyi gösterir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Zayıf tanımlanmış bir davranış gereksinimidir ve uzmanların beceri farkının genişliği test doğrulayıcı tanımlamayı zorlaştırır."
+            },
+            {
+              "id": "b",
+              "text": "Uzmanların geçmiş kararları hazır bir test doğrulayıcıdır; geriye yalnızca sistemin yönlendirmelerini bunlarla karşılaştırmak kalır."
+            },
+            {
+              "id": "c",
+              "text": "Olasılıksal bir sisteme doğruluk toleransı verilemeyeceği için gereksinim kesin beklenen çıktılarla değiştirilmelidir."
+            },
+            {
+              "id": "d",
+              "text": "Hasar belgeleri büyük veri olacağından karşılaştırma için temsil edici test verisi oluşturmak ve yönetmek zordur."
+            }
+          ],
+          "rationale": {
+            "summary": "Gereksinim, sistemin yerini aldığı insanlar kadar iyi olmasını istiyor. Müfredata göre insan davranışını yeniden üretmeyi hedefleyen sistemlerde bu tür gereksinimler genellikle zayıf tanımlanmıştır ve yerine geçilen insanların yetenekleri büyük ölçüde farklılık gösterdiğinde test doğrulayıcı tanımlamak özellikle zorlaşır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre sistem hedefleri belirli bir işlevsellik yerine insan davranışını yeniden üretmeyi gerektirdiğinde, bu çoğu zaman yerine geçilen insan faaliyetleri kadar ya da onlardan iyi olmaya dayanan zayıf tanımlanmış davranış gereksinimlerine yol açar. Bu, özellikle yerine geçilen insanların yetenekleri büyük ölçüde farklıysa test doğrulayıcı tanımlamayı zorlaştırır; denetim bulgusu tam olarak budur.",
+              "b": "Yanlış. Bu, insan ölçütünün hazır bir test doğrulayıcı sağladığı yanılgısıdır. Hangi uzmanın kararlarının referans sayılacağı, gereksinimin tam olarak açık bıraktığı şeydir; doğruluk geniş bir aralıkta değiştiğinden geçmiş kararlar tek bir beklenen sonuç tanımlamaz.",
+              "c": "Yanlış. Bu, olasılıksal doğa nedenini tersine çevirir. Müfredata göre birçok yapay zekâ tabanlı sistemin olasılıksal doğası, tahmin doğruluğu gibi kalite gereksinimleri için tolerans belirtmeyi gerekli kılabilir; tolerans iyi bir spesifikasyonun parçasıdır, kaldırılacak bir şey değildir.",
+              "d": "Yanlış. Bu, başka bir bölümdeki test verisi zorluğudur: büyük veri (yüksek hacim, yüksek hız, yüksek çeşitlilik) oluşturması ve yönetmesi zor olan veridir. Senaryoda veri hacmine ya da hızına işaret eden bir şey yoktur; sorun gereksinimin ifadesindedir."
+            }
+          },
+          "hints": [
+            "Tek bir testin beklenen sonucunun ne olacağını ve bunun kimin performansıyla karşılaştırılacağını sorun."
+          ]
+        },
+        "en": {
+          "stem": "An insurer's requirement for a document-classification system reads: \"The system shall route incoming claim documents at least as accurately as our claims handlers do today.\" An audit shows that the accuracy of individual handlers varies widely, from experienced specialists to recent hires. What does the syllabus identify as the main testing challenge with this requirement?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is a poorly specified behaviour requirement, and the wide spread in handler skill makes a test oracle hard to define."
+            },
+            {
+              "id": "b",
+              "text": "Past handler decisions form a ready-made test oracle, so all that is left is to compare the system's routing with them."
+            },
+            {
+              "id": "c",
+              "text": "It should be replaced by exact expected outputs, because a probabilistic system cannot be given an accuracy tolerance."
+            },
+            {
+              "id": "d",
+              "text": "The claim documents will be big data, so representative test data for this comparison would be difficult to create and to manage."
+            }
+          ],
+          "rationale": {
+            "summary": "The requirement asks the system to be as good as the people it replaces. The syllabus says that where systems aim to replicate human behaviour, such requirements are often poorly specified, and a test oracle becomes especially hard to define when the capabilities of the humans being replaced vary widely.",
+            "byOption": {
+              "a": "Correct. The syllabus says that where the system goals call for replicating human behaviour rather than providing specific functionality, this often leads to poorly specified behaviour requirements based on being as good as, or better than, the human activities replaced. This makes a test oracle difficult to define, especially when the humans being replaced vary widely in capability, which is exactly what the audit found.",
+              "b": "Incorrect. This is the misconception that a human benchmark supplies the test oracle. Which handler's decisions count as the reference is exactly what the requirement leaves open; with accuracy varying widely, the past decisions do not define one expected result.",
+              "c": "Incorrect. This inverts the probabilistic-nature reason. The syllabus says the probabilistic nature of many AI-based systems can make it necessary to specify tolerances for quality requirements such as prediction accuracy; a tolerance is part of a good specification, not something to remove.",
+              "d": "Incorrect. This is a test data challenge from a different section: big data (high-volume, high-velocity, high-variety) is difficult to create and manage. Nothing in the scenario points to data volume or speed; the problem lies in how the requirement is worded."
+            }
+          },
+          "hints": [
+            "Ask what the expected result of a single test would be, and whose performance it would be measured against."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0183",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.1",
+      "syllabusRef": "§7.1",
+      "objectives": [
+        "AI-7.1.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "specification",
+        "acceptance-criteria",
+        "quality-characteristics"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Aşağıdaki ifadelerden hangi İKİSİ, müfredatın yapay zekâ tabanlı sistemlerin spesifikasyonunun neden özellikle zor olduğuna ilişkin verdiği nedenleri yansıtır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ulaşılabilecek doğruluk çoğu zaman bağımsız test sonuçları elde edilene kadar bilinmez; bu yüzden kabul kriterleri çoğu zaman uygulama başladıktan sonra belirlenir."
+            },
+            {
+              "id": "b",
+              "text": "Uyarlanabilirlik, evrim ve otonomi gibi özellikler gereksinimlerde tanımlanmalıdır, ancak yeni olmaları onları tanımlamayı ve test etmeyi zorlaştırır."
+            },
+            {
+              "id": "c",
+              "text": "Sistem gerekli davranışı eğitim verisinden kendisi öğrendiği için spesifikasyonlar yapay zekâ tabanlı sistemlerde geleneksel sistemlere göre daha az önemlidir."
+            },
+            {
+              "id": "d",
+              "text": "Doğal dil tanıma ya da bilgisayarlı görü ile kurulan arayüzler daha esnek oldukları için, geleneksel arayüzlere göre daha az etkileşim yolunun belgelenmesini gerektirir."
+            },
+            {
+              "id": "e",
+              "text": "Toleranslar gereksinimi test edilemez kıldığından, yapay zekâ tabanlı sistemlerde doğruluk gereksinimleri kesin değerler olarak yazılmalıdır."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredatın saydığı nedenler arasında doğruluğun bağımsız test sonuçlarına kadar bilinmemesi (ve bu yüzden kabul kriterlerinin geç belirlenmesi) ile yapay zekâya özgü kalite özelliklerinin yeni olduğu için tanımlanmasının ve test edilmesinin zorluğu vardır. Diğer ifadeler ya spesifikasyonun önemini küçümser ya da müfredatın nedenlerini tersine çevirir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre yapay zekâ tabanlı sistemin doğruluğu çoğu zaman bağımsız testin sonuçları elde edilene kadar bilinmez. Keşif niteliğindeki geliştirmeyle birlikte bu, istenen kabul kriterleri belirlendiğinde uygulama zaten sürdüğü için çoğu zaman yetersiz spesifikasyonlara yol açar.",
+              "b": "Doğru. Müfredata göre uyarlanabilirlik, esneklik, evrim ve otonomi gibi yapay zekâ tabanlı sistemlere özgü kalite özellikleri gereksinim spesifikasyonunun parçası olarak düşünülüp tanımlanmalıdır; bu özelliklerin yeniliği onları tanımlamayı ve test etmeyi zorlaştırabilir.",
+              "c": "Yanlış. Bu, öğrenilen davranışın spesifikasyonu önemsizleştirdiği yanılgısıdır. Müfredata göre sistem gereksinimleri ve tasarım spesifikasyonları hem yapay zekâ tabanlı hem geleneksel sistemler için eşit derecede önemlidir; test uzmanları gerçek davranışı onlara göre kontrol eder ve eksik, test edilemez spesifikasyonlar test doğrulayıcı problemi yaratır.",
+              "d": "Yanlış. Bu, kullanıcı arayüzü nedenini tersine çevirir. Müfredata göre yapay zekâ doğal dil tanıma, bilgisayarlı görü ya da insanlarla fiziksel etkileşim gibi kullanıcı arayüzlerinde kullanıldığında sistemin daha fazla esneklik göstermesi gerekir ve bu esneklik, etkileşimin gerçekleşebileceği tüm farklı yolları belirlemeyi ve belgelemeyi zorlaştırır.",
+              "e": "Yanlış. Bu, olasılıksal doğa nedenini tersine çevirir. Müfredata göre birçok yapay zekâ tabanlı sistemin olasılıksal doğası, tahminlerin doğruluğu gibi bazı beklenen kalite gereksinimleri için tolerans belirtmeyi gerekli kılabilir."
+            }
+          },
+          "hints": [
+            "Her ifade için sorun: spesifikasyonu yazmayı ya da test etmeyi zorlaştıran bir şeyi mi anlatıyor, yoksa zorluğun var olmadığını mı savunuyor?"
+          ]
+        },
+        "en": {
+          "stem": "Which TWO statements reflect reasons the syllabus gives for why specifying AI-based systems is particularly challenging?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The achievable accuracy is often unknown until independent test results exist, so acceptance criteria are often set after implementation has begun."
+            },
+            {
+              "id": "b",
+              "text": "Characteristics such as adaptability, evolution and autonomy have to be defined in the requirements, but their novelty makes them hard to define and test."
+            },
+            {
+              "id": "c",
+              "text": "Specifications matter less for AI-based systems than for conventional systems, because the system learns its required behaviour from the training data by itself."
+            },
+            {
+              "id": "d",
+              "text": "Interfaces built with natural language recognition or computer vision need fewer documented interaction paths than conventional interfaces, because they are more flexible."
+            },
+            {
+              "id": "e",
+              "text": "Accuracy requirements for AI-based systems should be stated as exact values, because tolerances make a requirement untestable."
+            }
+          ],
+          "rationale": {
+            "summary": "Among the reasons the syllabus lists are that accuracy is often unknown until independent test results exist (so acceptance criteria come late), and that AI-specific quality characteristics are hard to define and test because they are novel. The other statements either play down the importance of specifications or invert one of the syllabus's reasons.",
+            "byOption": {
+              "a": "Correct. The syllabus says the accuracy of an AI-based system is often unknown until the test results from independent testing are available. Together with the exploratory development approach, this often leads to inadequate specifications, because implementation is already in progress by the time the desired acceptance criteria are determined.",
+              "b": "Correct. The syllabus says quality characteristics specific to AI-based systems, such as adaptability, flexibility, evolution and autonomy, need to be considered and defined as part of the requirements specification, and that their novelty can make them difficult to define and test.",
+              "c": "Incorrect. This is the misconception that learned behaviour makes specifications less relevant. The syllabus says system requirements and design specifications are equally important for AI-based and conventional systems; testers check actual behaviour against them, and incomplete, untestable specifications create a test oracle problem.",
+              "d": "Incorrect. This inverts the user-interface reason. The syllabus says that where AI implements user interfaces, such as natural language recognition, computer vision or physical interaction with humans, the system must show increased flexibility, and that flexibility makes it harder to identify and document all the different ways the interactions might happen.",
+              "e": "Incorrect. This inverts the probabilistic-nature reason. The syllabus says the probabilistic nature of many AI-based systems can make it necessary to specify tolerances for some expected quality requirements, such as the accuracy of predictions."
+            }
+          },
+          "hints": [
+            "For each statement, ask whether it describes something that makes the specification harder to write or test, or argues that the difficulty does not exist."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0184",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.2",
+      "syllabusRef": "§7.2",
+      "objectives": [
+        "AI-7.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "input-data-testing",
+        "data-pipeline"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir dolandırıcılık tespiti projesinde veri bilimciler eğitim verisini, elle çalıştırdıkları not defteri betiklerinden oluşan bir veri hattıyla hazırladı. İşletimdeki tahminler için mühendislik ekibi, aynı veri hazırlama adımlarını canlı işlemler üzerinde uygulayan tamamen otomatik bir veri hattı kurdu. Müfredat, bu iki veri hattının testte nasıl ele alınmasını önerir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Oldukça farklı biçimlerde test edilebilirler; ancak iki hattın fonksiyonel eşdeğerliğinin test edilmesi de düşünülmelidir."
+            },
+            {
+              "id": "b",
+              "text": "İşletim veri hattı aynı hazırlama adımlarını uyguladığından, eğitim veri hattını test etmek her iki hat için de yeterlidir."
+            },
+            {
+              "id": "c",
+              "text": "Eğitim veri hattı artık kullanılmayan bir prototip olduğundan yalnızca işletim veri hattının test edilmesi gerekir."
+            },
+            {
+              "id": "d",
+              "text": "Çıktıları modelin fonksiyonel performansını belirlediği için her ikisi de MÖ model testinin parçası olarak test edilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre eğitim için kullanılan veri hattı, işletimde kullanılan tamamen mühendislikle kurulmuş otomatik sürüme göre bir prototip sayılabilir; bu yüzden ikisinin testi oldukça farklı olabilir. Yine de iki sürümün fonksiyonel eşdeğerliğinin test edilmesi de düşünülmelidir. Veri hattının testi girdi verisi testinin parçasıdır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre eğitim veri hattı, işletimde kullanılan tamamen mühendislikle kurulmuş otomatik sürüme kıyasla bir prototip olarak görülebilir; bu nedenle iki sürümün testi oldukça farklı olabilir, ancak fonksiyonel eşdeğerliklerinin test edilmesi de düşünülmelidir.",
+              "b": "Yanlış. Bu, bir veri hattını test etmenin diğerini de kapsadığı yanılgısıdır. Eğitim veri hattı bir prototip, işletim veri hattı ise ayrı olarak kurulmuş otomatik bir sürümdür; ikincisindeki hatalar birincisinin testiyle ortaya çıkmaz. Müfredatın ikisini ayrı ele almasının ve eşdeğerliklerini ayrıca düşünmesinin nedeni budur.",
+              "c": "Yanlış. Bu, eğitim veri hattını testin dışında bırakır. Girdi verisi testinin amacı, sistemin hem eğitim hem tahmin için kullandığı verinin en yüksek kalitede olmasını sağlamaktır ve veri hattının statik ve dinamik testi bunun parçasıdır. Müfredat ayrıca iki sürümün fonksiyonel olarak eşdeğer olup olmadığının değerlendirilmesini önerir; bu da eğitim veri hattının kapsamda olmasını gerektirir.",
+              "d": "Yanlış. Bu, veri hattının testini yanlış test seviyesine koyar. Veri hattının statik ve dinamik testi girdi verisi testine aittir ve veri hattı veri hazırlama bileşenlerinden oluştuğu için bileşen testi ile entegrasyon testini içerir. MÖ model testi ise seçilen modeli performans kriterlerine göre sınar."
+            }
+          },
+          "hints": [
+            "İki veri hattının ne kadar farklı biçimde kurulduğunu ve çıktıları aynı olmazsa neyin ters gidebileceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "In a fraud-detection project, the data scientists prepared the training data with a pipeline of notebook scripts that they ran by hand. For operational prediction, the engineering team built a fully automated pipeline that performs the same data preparation steps on live transactions. How does the syllabus suggest these two pipelines are treated in testing?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They may be tested quite differently, but testing whether the two are functionally equivalent should also be considered."
+            },
+            {
+              "id": "b",
+              "text": "Testing the training pipeline is enough for both of them, because the operational pipeline performs the same preparation steps."
+            },
+            {
+              "id": "c",
+              "text": "Only the operational pipeline needs testing, because the training pipeline is a prototype that is no longer in use."
+            },
+            {
+              "id": "d",
+              "text": "Both are tested as part of ML model testing, because their output determines the functional performance of the model."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says the data pipeline for training can be considered a prototype compared with the fully engineered, automated version used operationally, so the testing of the two may be quite distinct. However, testing the functional equivalence of the two versions should also be considered. Testing the data pipeline is part of input data testing.",
+            "byOption": {
+              "a": "Correct. The syllabus says the training pipeline can be considered a prototype compared with the fully engineered, automated version used operationally, so the testing of the two versions may be quite distinct, but testing their functional equivalence should also be considered.",
+              "b": "Incorrect. This is the misconception that testing one pipeline covers the other. The training pipeline is a prototype and the operational one a separately engineered, automated version; defects in the latter are not exposed by testing the former. That is why the syllabus treats them separately and considers their equivalence as well.",
+              "c": "Incorrect. This drops the training pipeline from testing. Input data testing aims to ensure that the data the system uses for both training and prediction is of the highest quality, and static and dynamic testing of the data pipeline is part of it. The syllabus also suggests considering whether the two versions are functionally equivalent, which needs the training pipeline in scope.",
+              "d": "Incorrect. This places pipeline testing at the wrong test level. Static and dynamic testing of the data pipeline belongs to input data testing, and because the pipeline consists of data preparation components it involves component testing and integration testing. ML model testing checks the selected model against its performance criteria."
+            }
+          },
+          "hints": [
+            "Consider how differently the two pipelines were built, and what could go wrong if their outputs were not the same."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0185",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.2",
+      "syllabusRef": "§7.2",
+      "objectives": [
+        "AI-7.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "system-testing",
+        "ml-functional-performance"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir anahtar kelime algılama modeli, üzerinde uzlaşılmış MÖ fonksiyonel performans kriterlerine göre MÖ model testinden geçti. Ekip daha sonra modeli akıllı bir hoparlöre sığdırmak için derin sinir ağını boyutunu azaltacak şekilde sıkıştırdı ve mikrofon sürücüsü ile kullanıcı arayüzüyle birlikte cihaza yerleştirdi. Müfredat, MÖ fonksiyonel performans kriterlerinin yeniden test edilmesi hakkında ne söyler?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sistem testinde yeniden test edilirler; model bilinçli olarak değiştirildiği için bu burada özellikle önemlidir."
+            },
+            {
+              "id": "b",
+              "text": "Yeniden test gerekmez: MÖ model testi kriterlerin karşılandığını zaten gösterdi, sıkıştırma ise yalnızca modelin boyutunu değiştirir."
+            },
+            {
+              "id": "c",
+              "text": "Bileşen testinde yeniden test edilirler; model mikrofon sürücüsüyle birlikte bu seviyede test edilir."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca kabul testinde yeniden test edilirler; kriterlerin yeterince karşılanıp karşılanmadığına karar veren seviye odur."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre sistem testinde MÖ fonksiyonel performans kriterleri yeniden test edilir; amaç, model tam sisteme yerleştirildiğinde ilk MÖ model testinin sonuçlarının olumsuz etkilenmediğinden emin olmaktır. Bu, yapay zekâ bileşeni bilinçli olarak değiştirildiğinde (örneğin bir derin sinir ağının boyutunu azaltmak için sıkıştırılması) özellikle önemlidir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre sistem testi sırasında MÖ fonksiyonel performans kriterleri, model tam bir sisteme yerleştirildiğinde ilk MÖ model testinin sonuçlarının olumsuz etkilenmediğinden emin olmak için yeniden test edilir. Bu test, yapay zekâ bileşeni bilinçli olarak değiştirildiğinde, örneğin bir derin sinir ağı boyutunu azaltmak için sıkıştırıldığında, özellikle önemlidir.",
+              "b": "Yanlış. Bu, kriterlerin yalnızca bir kez, MÖ model testinde kontrol edildiği yanılgısıdır. Modeli tam sisteme yerleştirmek ve burada olduğu gibi bilinçli olarak değiştirmek önceki sonuçları etkileyebilir; müfredatın kriterleri yeniden test etmesinin nedeni budur.",
+              "c": "Yanlış. Müfredat bileşen testini kullanıcı arayüzleri ve iletişim bileşenleri gibi model olmayan bileşenler için geçerli geleneksel test seviyesi olarak tanımlar. Modelin cihazdaki diğer bileşenlerle birlikte, tam sistem içinde ölçülmesi bileşen testinin konusu değildir.",
+              "d": "Yanlış. Kabul testi tam sistemin müşteri için kabul edilebilir olup olmadığını belirler. Müfredat MÖ fonksiyonel performans kriterlerini kabul testiyle, yapay zekâ bir hizmet olarak sağlandığında hizmetin uygunluğunu değerlendirmek bağlamında ilişkilendirir. Burada model cihaza yerleştirilmiştir ve müfredat yeniden testi sistem testine koyar."
+            }
+          },
+          "hints": [
+            "Modeli ilk kez tam cihazın içinde hangi seviyenin gördüğünü ve modelin kendi testlerinden sonra yapılan bir değişikliğin neden önemli olduğunu düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A keyword-spotting model passed ML model testing against its agreed ML functional performance criteria. To fit it onto a smart speaker, the team then compressed the deep neural network to reduce its size and embedded it in the device together with the microphone driver and the user interface. What does the syllabus say about re-testing the ML functional performance criteria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "They are re-tested during system testing; this is especially important here, because the model was deliberately changed."
+            },
+            {
+              "id": "b",
+              "text": "No re-test is needed: ML model testing already showed the criteria are met, and compression only changes the model's size."
+            },
+            {
+              "id": "c",
+              "text": "They are re-tested in component testing, the level at which the model is tested together with the microphone driver."
+            },
+            {
+              "id": "d",
+              "text": "They are re-tested in acceptance testing only, the level that decides whether the criteria have been sufficiently achieved."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says the ML functional performance criteria are re-tested during system testing, to ensure that the results of the initial ML model testing are not adversely affected once the model is embedded in a complete system. This is especially important where the AI component has been deliberately changed, for example by compressing a deep neural network to reduce its size.",
+            "byOption": {
+              "a": "Correct. The syllabus says that during system testing the ML functional performance criteria are re-tested to ensure that the test results from the initial ML model testing are not adversely affected when the model is embedded within a complete system, and that this is especially important where the AI component has been deliberately changed, such as by compressing a deep neural network to reduce its size.",
+              "b": "Incorrect. This is the misconception that the criteria are checked only once, in ML model testing. Embedding the model in the complete system, and deliberately changing it as here, can affect the earlier results, which is why the syllabus re-tests them.",
+              "c": "Incorrect. The syllabus describes component testing as the conventional level that applies to non-model components, such as user interfaces and communication components. Measuring the model together with the other parts of the device, inside the complete system, is not what component testing covers.",
+              "d": "Incorrect. Acceptance testing determines whether the complete system is acceptable to the customer. The syllabus links ML functional performance criteria to acceptance testing where AI is provided as a service, to judge the service's suitability. Here the model is embedded in the device, and the syllabus places the re-test in system testing."
+            }
+          },
+          "hints": [
+            "Think about which level first sees the model inside the complete device, and why a change made after the model's own tests matters."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0186",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.2",
+      "syllabusRef": "§7.2",
+      "objectives": [
+        "AI-7.2.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "ai-as-a-service",
+        "component-integration-testing",
+        "acceptance-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir destek talebi yönlendirme uygulaması, her talebi bir üçüncü tarafın API üzerinden hizmet olarak sunduğu metin sınıflandırma modeline gönderiyor ve dönen kategoriye göre talebi atıyor. Hangi İKİ ifade, müfredatın bu hizmetin testini test seviyelerine nasıl yerleştirdiğiyle örtüşür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sağlanan hizmetin API testi normalde bileşen entegrasyon testinin parçası olarak yapılır."
+            },
+            {
+              "id": "b",
+              "text": "Hizmetin sisteme uygun olup olmadığına ve MÖ fonksiyonel performans kriterlerini karşılayıp karşılamadığına karar vermek için kabul testi gerekebilir."
+            },
+            {
+              "id": "c",
+              "text": "Hizmetin API testi, sistemin model bileşenlerine uygulanan test seviyesi olan bileşen testine aittir."
+            },
+            {
+              "id": "d",
+              "text": "Model dışarıda olduğu için veri mühendislerinin ve alan uzmanlarının artık hiçbir test seviyesinde testi desteklemesi gerekmez."
+            },
+            {
+              "id": "e",
+              "text": "Hizmetin API'si, üçüncü tarafın işletim ortamının yerini alan bir simülatör içinde, sistem testinde test edilmelidir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre yapay zekâ bir hizmet olarak sağlandığında, sağlanan hizmetin API testinin bileşen entegrasyon testinin parçası olarak yapılması normaldir. Kabul testi ise hizmetin amaçlanan sisteme uygunluğunu ve örneğin MÖ fonksiyonel performans kriterlerinin yeterince karşılanıp karşılanmadığını belirlemek için gerekebilir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre bileşen entegrasyon testi yapay zekâ olan ve olmayan bileşenlerin doğru etkileşim kurduğunu sınar ve yapay zekâ bir hizmet olarak sağlandığında, sağlanan hizmetin API testinin bu seviyenin parçası olarak yapılması normaldir.",
+              "b": "Doğru. Müfredata göre yapay zekâ bir hizmet olarak sağlandığında, hizmetin amaçlanan sistem için uygunluğunu ve örneğin MÖ fonksiyonel performans kriterlerinin yeterince karşılanıp karşılanmadığını belirlemek için kabul testi gerekebilir.",
+              "c": "Yanlış. Bu, bileşen testinin kapsamını yanlış tanımlar. Müfredata göre bileşen testi kullanıcı arayüzleri ve iletişim bileşenleri gibi model olmayan bileşenlere uygulanan geleneksel test seviyesidir; hizmetin API testi ise bileşen entegrasyon testine aittir.",
+              "d": "Yanlış. Bu, dışarıdan alınan bir modelin uzman desteğini gereksiz kıldığı yanılgısıdır. Müfredata göre yapay zekâ bileşenlerinin test edildiği tüm test seviyelerinde testin veri mühendisleri/veri bilimciler ve alan uzmanları tarafından yakından desteklenmesi önemlidir.",
+              "e": "Yanlış. Bu, sistem testinin simülatör seçeneğini yanlış yere taşır. Müfredata göre simülatörde test, test senaryoları işletim ortamında tehlikeli ya da tekrarlanması zor olduğunda tam sistemin sistem testi için kullanılır; bir hizmetin API testi ise bileşen entegrasyon testinin parçasıdır."
+            }
+          },
+          "hints": [
+            "Uygulamanın hizmetle kurduğu bağlantının hangi seviyede sınandığını, hizmetin bir bütün olarak işe yarayıp yaramadığına ise hangi seviyede karar verildiğini ayrı ayrı düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A ticket-routing application sends each support ticket to a third party's text-classification model, which is provided as a service through an API, and assigns the ticket according to the category returned. Which TWO statements match how the syllabus places the testing of this service in the test levels?",
+          "options": [
+            {
+              "id": "a",
+              "text": "API testing of the provided service is normally performed as part of component integration testing."
+            },
+            {
+              "id": "b",
+              "text": "Acceptance testing may be needed to decide whether the service suits the system and achieves the ML functional performance criteria."
+            },
+            {
+              "id": "c",
+              "text": "API testing of the service belongs in component testing, the test level that applies to the model components of the system."
+            },
+            {
+              "id": "d",
+              "text": "Because the model is external, data engineers and domain experts no longer need to support testing at any of the test levels."
+            },
+            {
+              "id": "e",
+              "text": "The service's API should be tested in system testing, inside a simulator that stands in for the third party's operational environment."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says that where AI is provided as a service, it is normal to perform API testing of the provided service as part of component integration testing. Acceptance testing may be needed to determine the suitability of the service for the intended system and, for example, whether the ML functional performance criteria have been sufficiently achieved.",
+            "byOption": {
+              "a": "Correct. The syllabus says component integration testing checks that AI and non-AI components interact correctly, and that where AI is provided as a service it is normal to perform API testing of the provided service as part of component integration testing.",
+              "b": "Correct. The syllabus says that where AI is provided as a service, acceptance testing may be needed to determine the suitability of the service for the intended system and, for example, whether the ML functional performance criteria have been sufficiently achieved.",
+              "c": "Incorrect. This misdescribes component testing. The syllabus says component testing is the conventional level that applies to non-model components, such as user interfaces and communication components; API testing of the service belongs to component integration testing.",
+              "d": "Incorrect. This is the misconception that an externally provided model makes expert support unnecessary. The syllabus says that for all test levels that include the testing of AI components, it is important for testing to be closely supported by data engineers/scientists and domain experts.",
+              "e": "Incorrect. This moves system testing's simulator option to the wrong place. The syllabus uses testing in a simulator for system testing of the complete system, when test scenarios are hazardous or difficult to replicate in the operational environment; API testing of a service is part of component integration testing."
+            }
+          },
+          "hints": [
+            "Consider separately at which level the application's connection to the service is checked, and at which level it is decided whether the service is fit for the system as a whole."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0187",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.3",
+      "syllabusRef": "§7.3",
+      "objectives": [
+        "AI-7.3.1"
+      ],
+      "kLevel": "K1",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "test-data",
+        "big-data",
+        "data-privacy"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Aşağıdakilerden hangi İKİSİ, müfredatta yapay zekâ tabanlı sistemler için test verisiyle ilişkili zorluklar arasında sayılır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yüksek hacimli, yüksek hızlı ve yüksek çeşitlilikteki büyük verinin oluşturulması ve yönetilmesi zor olabilir."
+            },
+            {
+              "id": "b",
+              "text": "Kişisel ya da gizli veriler temizleme, şifreleme veya karartma gerektirebilir ve kullanımları için yasal onay gerekebilir."
+            },
+            {
+              "id": "c",
+              "text": "Test ortamının, sistemin birlikte çalıştığı diğer yapay zekâ tabanlı sistemleri taklit etmek için bir düzeyde deterministik olmama içermesi gerekebilir."
+            },
+            {
+              "id": "d",
+              "text": "İnsanlar sistemin önerilerine fazla güvenip diğer kaynaklardan gelen girdileri dikkate almayabilir."
+            },
+            {
+              "id": "e",
+              "text": "Sistemin üretimdeki gibi çalışması için yapay zekâya özgü işlemcilerin test ortamına dahil edilmesi gerekebilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredat test verisiyle ilgili dört zorluk sayar: büyük verinin oluşturulması ve yönetilmesi, girdi verisinin zamanla değişmesi gerekebilmesi, kişisel ya da gizli verilerin özel teknikler ve yasal onay gerektirebilmesi ve test uzmanlarının veri bilimcilerle aynı veri edinimi ve ön işleme uygulamasını kullanmasının hataları maskeleyebilmesi. Çeldiriciler test ortamına ya da otomasyon yanlılığına ilişkindir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre büyük veri (yüksek hacimli, yüksek hızlı ve yüksek çeşitlilikte veri) oluşturulması ve yönetilmesi zor olabilir; örneğin yüksek hızda büyük miktarda görüntü ve ses tüketen bir sistem için temsil edici test verisi oluşturmak zor olabilir.",
+              "b": "Doğru. Müfredata göre kişisel ya da başka türlü gizli veriler temizleme, şifreleme veya karartma için özel teknikler gerektirebilir ve kullanımları için yasal onay da gerekebilir.",
+              "c": "Yanlış. Bu bir test verisi zorluğu değil, çoklu ajan sistemleri için bir test ortamı gereksinimidir: sistemin birlikte çalıştığı yapay zekâ tabanlı sistemlerin deterministik olmayan davranışını taklit edebilmek için ortamın kendisi bir düzeyde deterministik olmama içerebilir.",
+              "d": "Yanlış. Bu, otomasyon yanlılığının birinci biçimidir: insanın sistemin önerilerini kabul edip kendisi dahil diğer kaynaklardan gelen girdileri dikkate almaması. Test verisinin elde edilmesiyle değil, sistemi kullanan insanın davranışıyla ilgilidir.",
+              "e": "Yanlış. Bu, test ortamının donanımına ilişkin bir husustur: bazı yapay zekâ tabanlı sistemler yapay zekâya özgü işlemciler gibi bu amaçla tasarlanmış donanımlarda çalışır ve bunların test ortamına dahil edilme ihtiyacı test planlamasında ele alınır. Test verisi zorluğu değildir."
+            }
+          },
+          "hints": [
+            "Her seçenek için sorun: zorluk test verisinin kendisinden mi doğuyor, yoksa test ortamından ya da sistemi kullanan insanlardan mı?"
+          ]
+        },
+        "en": {
+          "stem": "Which TWO of the following does the syllabus list among the challenges associated with test data for AI-based systems?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Big data, which is high-volume, high-velocity and high-variety, can be difficult to create and manage."
+            },
+            {
+              "id": "b",
+              "text": "Personal or confidential data may need sanitization, encryption or redaction, and legal approval may be needed to use it."
+            },
+            {
+              "id": "c",
+              "text": "The test environment may need a level of non-determinism to mimic the other AI-based systems the system works with."
+            },
+            {
+              "id": "d",
+              "text": "Humans may be too trusting of the system's recommendations and fail to consider inputs from other sources."
+            },
+            {
+              "id": "e",
+              "text": "AI-specific processors may have to be included in the test environment for the system to run as it does in production."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus lists four test data challenges: big data is difficult to create and manage; input data may need to change over time; personal or confidential data may need special techniques and legal approval; and when testers use the same data acquisition and pre-processing implementation as the data scientists, defects may be masked. The distractors concern the test environment or automation bias.",
+            "byOption": {
+              "a": "Correct. The syllabus says big data (high-volume, high-velocity and high-variety data) can be difficult to create and manage; for example, it may be difficult to create representative test data for a system that consumes large volumes of images and audio at high speed.",
+              "b": "Correct. The syllabus says personal or otherwise confidential data may need special techniques for sanitization, encryption or redaction, and that legal approval for its use may also be required.",
+              "c": "Incorrect. This is not a test data challenge but a test environment need for multi-agent systems: to mimic the non-determinism of the AI-based systems the system under test works with, the environment itself may need a level of non-determinism.",
+              "d": "Incorrect. This is the first form of automation bias: the human accepts the system's recommendations and fails to consider inputs from other sources, including themselves. It concerns the behaviour of the people using the system, not the acquisition of test data.",
+              "e": "Incorrect. This is a consideration about the hardware in the test environment: some AI-based systems are hosted on purpose-built hardware such as AI-specific processors, and the need to include it in the test environment is considered in test planning. It is not a test data challenge."
+            }
+          },
+          "hints": [
+            "For each option, ask whether the difficulty comes from the test data itself, or from the test environment or the people using the system."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0188",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.3",
+      "syllabusRef": "§7.3",
+      "objectives": [
+        "AI-7.3.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "test-data",
+        "facial-recognition"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Müfredat, bir yüz tanıma sistemini test etmek için kaydedilmiş fotoğrafların \"yaşlandırılması\" gerekebileceğini belirtir. Bu örnek hangi test verisi zorluğunu gösterir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Girdi verisinin, özellikle gerçek dünyadaki olayları temsil ettiğinde, zamanla değişmesi gerekebilir."
+            },
+            {
+              "id": "b",
+              "text": "Kavram kayması: işletim ortamı zamanla değişir, bu yüzden eğitilmiş modelin yeniden eğitilmesi gerekir."
+            },
+            {
+              "id": "c",
+              "text": "Aşırı uyum: model yalnızca eğitildiği fotoğraflara benzeyen fotoğraflarda iyi sonuç verir."
+            },
+            {
+              "id": "d",
+              "text": "Örneklem yanlılığı: veri setindeki fotoğraflar sistemin hizmet ettiği nüfusu temsil etmez."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredatın test verisi zorlukları arasında, girdi verisinin özellikle gerçek dünyadaki olayları temsil ettiğinde zamanla değişmesinin gerekebileceği sayılır. Örnek olarak, bir yüz tanıma sistemini test etmek için kaydedilmiş fotoğrafların, insanların gerçek hayatta birkaç yıl içinde yaşlanmasını temsil edecek şekilde yaşlandırılması gerekebilir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre girdi verisinin, özellikle gerçek dünyadaki olayları temsil ediyorsa, zamanla değişmesi gerekebilir; müfredatın örneği tam olarak yüz tanıma için kaydedilmiş fotoğrafların, insanların birkaç yıl içinde yaşlanmasını temsil etmek üzere yaşlandırılmasıdır.",
+              "b": "Yanlış. Bu, kavram kaymasıdır: işletim ortamı eğitilmiş model buna karşılık gelecek şekilde değişmeden değişir ve modelin çıktıları giderek daha az doğru hale gelir; tipik hafifletmeler sistemi kullanımdan kaldırmak ya da yeniden eğitmektir. Fotoğrafların yaşlandırılması ise modelin değil, test verisinin hazırlanmasına ilişkindir.",
+              "c": "Yanlış. Bu, aşırı uyumdur: model eğitim verisine benzeyen verilerde çok iyi, diğerlerinde kötü sonuç verir ve eğitim veri setinden tamamen bağımsız bir veri setiyle tespit edilir. Fotoğrafları yaşlandırmanın amacı ise test verisini zaman içindeki gerçek değişime uydurmaktır.",
+              "d": "Yanlış. Bu, örneklem yanlılığıdır: veri setinin seçimi, sistemin kullanılacağı nüfusu tam olarak temsil etmez. Müfredatın yaşlandırma örneği ise veri setinin nasıl seçildiğiyle değil, zaman içinde değişen gerçek dünyayı yansıtmak için test verisinin değiştirilmesiyle ilgilidir."
+            }
+          },
+          "hints": [
+            "Fotoğraflardaki insanlar ile gerçek hayattaki aynı insanlar arasında zamanla ne değişir?"
+          ]
+        },
+        "en": {
+          "stem": "The syllabus mentions that photographs recorded for testing a facial recognition system may need to be \"aged\". Which test data challenge does this example illustrate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Input data may need to change over time, particularly where it represents events in the real world."
+            },
+            {
+              "id": "b",
+              "text": "Concept drift: the operational environment changes over time and the trained model has to be re-trained."
+            },
+            {
+              "id": "c",
+              "text": "Overfitting: the model performs well only on photographs similar to the ones it was trained on."
+            },
+            {
+              "id": "d",
+              "text": "Sample bias: the photographs in the dataset do not represent the population the system serves."
+            }
+          ],
+          "rationale": {
+            "summary": "Among the syllabus's test data challenges is that input data may need to change over time, particularly if it represents events in the real world. Its example is that photographs recorded to test a facial recognition system may need to be aged to represent people ageing over several years in real life.",
+            "byOption": {
+              "a": "Correct. The syllabus says input data may need to change over time, particularly if it represents events in the real world, and its example is exactly this: recorded photographs for testing facial recognition may need to be aged to represent the ageing of people over several years.",
+              "b": "Incorrect. This is concept drift: the operational environment changes without the trained model changing correspondingly, so the model's outputs become less accurate; typical mitigations are retiring or re-training the system. Ageing photographs concerns the preparation of test data, not the model.",
+              "c": "Incorrect. This is overfitting: the model gives excellent results on data similar to its training data and poor results otherwise, detected with a dataset completely independent of the training dataset. Ageing the photographs serves to keep the test data in line with real change over time.",
+              "d": "Incorrect. This is sample bias: the selection of the dataset is not fully representative of the population the system will be used for. The ageing example is not about how the dataset was selected but about changing test data to reflect a real world that changes over time."
+            }
+          },
+          "hints": [
+            "What changes over time between the people in the photographs and the same people in real life?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0189",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.3",
+      "syllabusRef": "§7.3",
+      "objectives": [
+        "AI-7.3.1"
+      ],
+      "kLevel": "K1",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 1,
+      "tags": [
+        "test-data",
+        "data-pre-processing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Zaman kazanmak isteyen bir test uzmanı, test verisini veri bilimcilerin eğitim verisi için yazdığı veri edinimi ve veri ön işleme betikleriyle hazırlıyor. Müfredat bu uygulamayla hangi zorluğu ilişkilendirir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test verisi de ortak hazırlık adımlarından geçtiği için oradaki hatalar gizli kalabilir."
+            },
+            {
+              "id": "b",
+              "text": "Test ve eğitim verisi aynı betiklerden geçtiği için model aşırı uyum gösterir."
+            },
+            {
+              "id": "c",
+              "text": "Eğitim ve işletim veri hatlarının fonksiyonel eşdeğerliğini kontrol etmek gereksiz hale gelir."
+            },
+            {
+              "id": "d",
+              "text": "Betikler veri bilimcilerce zaten gözden geçirildiği için testin bağımsızlığı artar."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre test uzmanları veri edinimi ve veri ön işleme için veri bilimcilerle aynı uygulamayı kullandığında bu adımlardaki hatalar maskelenebilir: test verisi aynı hatalı işlemden geçer ve testler o adımı bağımsız olarak sınamadığı için hatayı ortaya çıkaramaz.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre test uzmanları veri edinimi ve veri ön işleme için veri bilimcilerle aynı uygulamayı kullandığında bu adımlardaki hatalar maskelenebilir; ortak bir ön işleme hatası test verisini de aynı şekilde etkilediği için testler onu ortaya çıkaramaz.",
+              "b": "Yanlış. Bu, aşırı uyumdur: model eğitim verisine benzeyen verilerde çok iyi, diğerlerinde kötü sonuç verir. Aşırı uyum modelin eğitilmesinden doğar; test verisinin hangi betikle hazırlandığı modeli aşırı uyumlu hale getirmez. Müfredatın bu uygulamayla ilişkilendirdiği sorun, hataların gizlenmesidir.",
+              "c": "Yanlış. Bu, girdi verisi testindeki veri hattı konusunu karıştırır. Müfredata göre eğitim veri hattı bir prototip, işletim veri hattı ise tamamen mühendislikle kurulmuş bir sürüm olabilir ve fonksiyonel eşdeğerliklerinin test edilmesi düşünülmelidir. Test uzmanının betikleri yeniden kullanması bu ihtiyacı ortadan kaldırmaz.",
+              "d": "Yanlış. Bu, betikleri yeniden kullanmanın zararsız, hatta yararlı bir kısayol olduğu yanılgısıdır. Müfredat tam tersini söyler: aynı uygulamayı kullanmak bağımsızlığı artırmaz, o adımlardaki hataları maskeleyebilir."
+            }
+          },
+          "hints": [
+            "Betiklerde bir hata olsaydı, aynı betiklerle hazırlanmış test verisi bu hatayı gösterebilir miydi?"
+          ]
+        },
+        "en": {
+          "stem": "To save time, a tester prepares the test data with the same data acquisition and data pre-processing scripts that the data scientists wrote for the training data. Which difficulty does the syllabus associate with this practice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Defects in the shared preparation steps may go unnoticed, since the test data shares them."
+            },
+            {
+              "id": "b",
+              "text": "The model will overfit, because test and training data pass through the same scripts."
+            },
+            {
+              "id": "c",
+              "text": "Checking the functional equivalence of the training and operational pipelines becomes unnecessary."
+            },
+            {
+              "id": "d",
+              "text": "Test independence improves, because the data scientists have already reviewed the scripts."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says that when testers use the same implementation as the data scientists for data acquisition and data pre-processing, defects in these steps may be masked: the test data passes through the same faulty processing, and since the tests never exercise that step independently, they cannot expose the defect.",
+            "byOption": {
+              "a": "Correct. The syllabus says that when testers use the same implementation as the data scientists for data acquisition and data pre-processing, defects in these steps may be masked; a defect in the shared pre-processing affects the test data in the same way, so the tests cannot reveal it.",
+              "b": "Incorrect. This is overfitting: the model gives excellent results on data similar to its training data and poor results otherwise. Overfitting arises in training the model; which scripts prepare the test data does not make the model overfit. The problem the syllabus links to this practice is masked defects.",
+              "c": "Incorrect. This confuses the data pipeline topic of input data testing. The syllabus says the training pipeline may be a prototype and the operational one a fully engineered version, and that testing their functional equivalence should be considered. A tester reusing scripts does not remove that need.",
+              "d": "Incorrect. This is the misconception that reusing the scripts is a harmless or even helpful shortcut. The syllabus says the opposite: using the same implementation does not add independence, it can mask defects in those steps."
+            }
+          },
+          "hints": [
+            "If the scripts contained a defect, could test data prepared with the same scripts show it?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0190",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.4",
+      "syllabusRef": "§7.4",
+      "objectives": [
+        "AI-7.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "automation-bias",
+        "decision-support"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir banka, her kredi başvurusunun risk değerlendirmesini makine öğrenimiyle önceden dolduruyor; kredi uzmanları önceden doldurulmuş değerleri onaylıyor ya da düzeltiyor. Bir gözden geçirme, uzmanların ekteki maaş bordroları değerle açıkça çelişse bile bir değeri neredeyse hiç değiştirmediğini gösteriyor. Müfredat bu davranışı nasıl sınıflandırır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Otomasyon yanlılığının birinci biçimi: sistemin önerilerini diğer kaynaklardan gelen girdileri dikkate almadan kabul etmek."
+            },
+            {
+              "id": "b",
+              "text": "Otomasyon yanlılığının ikinci biçimi: insanın, çalışan sistemi yeterince gözetmediği için bir sistem arızasını gözden kaçırması."
+            },
+            {
+              "id": "c",
+              "text": "Modeldeki uygunsuz yanlılık: başvuru sahiplerini temsil etmeyen eğitim verisinden kaynaklanan yanlılık."
+            },
+            {
+              "id": "d",
+              "text": "Kavram kayması: başvuru sahipleri zamanla değiştikçe önceden doldurulan değerlerin doğruluğunun düşmesi."
+            }
+          ],
+          "rationale": {
+            "summary": "Uzmanlar, önlerindeki maaş bordrosu gibi başka bir kaynak öneriyle çelişse bile sistemin önerisini kabul ediyor. Müfredat bunu otomasyon (rehavet) yanlılığının birinci biçimi olarak tanımlar ve bir formun makine öğrenimiyle önceden doldurulup insan tarafından doğrulanmasını bu biçimin örneği olarak verir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre otomasyon/rehavet yanlılığının birinci biçimi, insanın sistemin sağladığı önerileri kabul etmesi ve kendisi dahil diğer kaynaklardan gelen girdileri dikkate almamasıdır. Müfredatın örneği de bir formun makine öğrenimiyle önceden doldurulması ve insanın bu veriyi doğrulamasıdır; çelişen maaş bordroları göz ardı edilen diğer kaynaktır.",
+              "b": "Yanlış. Bu, ikinci biçimdir: insan sistemi yeterince gözetmediği için bir sistem arızasını kaçırır; müfredatın örneği, kazadan hemen önce kontrolü devralması gereken ama dikkati giderek azalan yarı otonom araç yolcusudur. Buradaki uzmanlar ise her öneriyi tek tek doğrulamakla görevli ve önlerindeki başka bir kaynağı göz ardı ediyor.",
+              "c": "Yanlış. Bu, model ya da eğitim verisindeki bir yanlılığı anlatır. Otomasyon yanlılığı ise modelin değil, sisteme fazla güvenen insanın özelliğidir; senaryodaki bulgu modelin çıktısıyla değil, uzmanların bu çıktıya nasıl davrandığıyla ilgilidir.",
+              "d": "Yanlış. Bu, kavram kaymasıdır: işletim ortamı değişirken eğitilmiş model değişmez ve çıktıları giderek daha az doğru hale gelir. Senaryo modelin doğruluğunun zamanla düştüğünü değil, uzmanların çelişen kanıta rağmen öneriyi değiştirmediğini anlatıyor."
+            }
+          },
+          "hints": [
+            "Uzmanların önünde sistemin önerisi dışında hangi bilgi vardı ve onunla ne yaptılar?"
+          ]
+        },
+        "en": {
+          "stem": "A bank uses machine learning to pre-fill the risk assessment of each loan application, and loan officers confirm or correct the pre-filled values. A review shows that officers almost never change a value, even when the attached payslips clearly contradict it. How does the syllabus classify this behaviour?",
+          "options": [
+            {
+              "id": "a",
+              "text": "The first form of automation bias: accepting the system's recommendations without considering inputs from other sources."
+            },
+            {
+              "id": "b",
+              "text": "The second form of automation bias: a human missing a system failure because they do not adequately monitor the running system."
+            },
+            {
+              "id": "c",
+              "text": "Inappropriate bias in the model, caused by training data that does not represent the population of loan applicants."
+            },
+            {
+              "id": "d",
+              "text": "Concept drift: the pre-filled values have become less accurate as the loan applicants have changed over time."
+            }
+          ],
+          "rationale": {
+            "summary": "The officers accept the system's recommendation even when another source in front of them, the payslip, contradicts it. The syllabus describes this as the first form of automation (complacency) bias, and gives a machine-learning pre-populated form that a human then validates as its example.",
+            "byOption": {
+              "a": "Correct. The syllabus says the first form of automation/complacency bias is when the human accepts recommendations provided by the system and fails to consider inputs from other sources, including themselves. Its example is a form pre-populated by machine learning that a human then validates; the contradicting payslips are the other source being ignored.",
+              "b": "Incorrect. This is the second form: the human misses a system failure because they do not adequately monitor the system; the syllabus's example is a semi-autonomous vehicle occupant who must take over before an accident but pays less and less attention. The officers here are tasked with validating each recommendation and ignore another source in front of them.",
+              "c": "Incorrect. This describes a bias in the model or its training data. Automation bias is a property of the human who over-trusts the system, not of the model; the finding in the scenario concerns how the officers treat the output, not the output itself.",
+              "d": "Incorrect. This is concept drift: the operational environment changes while the trained model does not, so its outputs become less accurate over time. The scenario describes officers not changing a recommendation despite contradicting evidence, not a model losing accuracy over time."
+            }
+          },
+          "hints": [
+            "What information did the officers have besides the system's recommendation, and what did they do with it?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0191",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.4",
+      "syllabusRef": "§7.4",
+      "objectives": [
+        "AI-7.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "automation-bias",
+        "representative-users",
+        "autonomous-system"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir liman işletmecisi, konteynerleri kendi başına taşıyan yarı otonom vinçleri devreye alıyor; vinç bir şeye çarpmak üzereyse kontrol odasındaki bir operatörün kontrolü devralması gerekiyor. Test yöneticisi testleri otomasyon yanlılığını göz önünde tutarak planlıyor. Hangi yaklaşım müfredatın test uzmanlarından beklediğiyle örtüşür?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vincin kararlarının ve temsil edici operatörlerin kontrolü devralma tepkilerinin kalitesini birlikte test etmek."
+            },
+            {
+              "id": "b",
+              "text": "Operatörün dikkati test edilen sistemin dışında kaldığından yalnızca vincin kendi kontrol işlevlerini test etmek."
+            },
+            {
+              "id": "c",
+              "text": "Arızaları tipik kullanıcılardan daha erken fark ettikleri için operatör rolünde en deneyimli test uzmanlarını kullanmak."
+            },
+            {
+              "id": "d",
+              "text": "Eğitim verisindeki yanlılığı gidermek için vincin modelini daha çeşitli verilerle yeniden eğitmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryo otomasyon yanlılığının ikinci biçimine uygun düşüyor: sisteme giderek daha fazla güvenen insanın sistemi yeterince gözetmemesi. Müfredata göre her iki biçimde de test uzmanları insan karar vermesinin nasıl zayıflayabileceğini anlamalı ve hem sistemin önerilerinin kalitesini hem de temsil edici kullanıcıların verdiği karşılık gelen insan girdisinin kalitesini test etmelidir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre otomasyon yanlılığının her iki biçiminde de test uzmanları insan karar vermesinin nasıl zayıflayabileceğini anlamalı, hem sistemin önerilerinin kalitesini hem de temsil edici kullanıcıların sağladığı karşılık gelen insan girdisinin kalitesini test etmelidir. Burada insan girdisi, operatörün kontrolü devralma tepkisidir.",
+              "b": "Yanlış. Bu, sonucun kalitesini yalnızca sistemin belirlediği yanılgısıdır. Otomasyon yanlılığı tam da insanın sisteme fazla güvenip dikkatini azaltmasıdır; müfredat bu yüzden insan girdisinin kalitesinin de test edilmesini ister.",
+              "c": "Yanlış. Bu, testin temsil edici olması gerekliliğini göz ardı eder. Müfredat insan girdisinin kalitesinin temsil edici kullanıcılarla test edilmesini ister; uzman test uzmanları, gerçek operatörlerin zamanla sisteme fazla güvenme eğilimini yansıtmaz.",
+              "d": "Yanlış. Bu, otomasyon yanlılığını modelin ya da eğitim verisinin yanlılığıyla karıştırır. Otomasyon yanlılığı insanın sisteme yersiz güvenidir; modeli yeniden eğitmek operatörün dikkatinin azalmasını ele almaz."
+            }
+          },
+          "hints": [
+            "Bir kaza önlenecekse bu hem vince hem de kontrol odasındaki kişiye bağlıdır; hangisinin test edilmesi gerektiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A port operator is introducing semi-autonomous cranes that move containers on their own, while an operator in the control room must take over if a crane is about to collide with something. The test manager is planning the tests with automation bias in mind. Which approach matches what the syllabus says testers should do?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Test the quality of the crane's decisions and of the take-over responses given by representative operators."
+            },
+            {
+              "id": "b",
+              "text": "Test only the crane's own control functions, because the operator's attention lies outside the system under test."
+            },
+            {
+              "id": "c",
+              "text": "Use the most experienced testers in the operator role, because they notice failures sooner than typical users would."
+            },
+            {
+              "id": "d",
+              "text": "Re-train the crane's model with more varied data, so that the bias in its training data is removed."
+            }
+          ],
+          "rationale": {
+            "summary": "The scenario fits the second form of automation bias: a human who grows too trusting of the system and does not monitor it adequately. The syllabus says that in both forms testers should understand how human decision-making may be compromised, and test both the quality of the system's recommendations and the quality of the corresponding human input provided by representative users.",
+            "byOption": {
+              "a": "Correct. The syllabus says that in both forms of automation bias testers should understand how human decision-making may be compromised, and test for both the quality of the system's recommendations and the quality of the corresponding human input provided by representative users. Here the human input is the operator's take-over response.",
+              "b": "Incorrect. This is the misconception that the system alone decides the quality of the outcome. Automation bias is precisely the human over-trusting the system and paying less attention, which is why the syllabus asks for the quality of the human input to be tested too.",
+              "c": "Incorrect. This ignores the need for testing to be representative. The syllabus asks for the human input to be tested with representative users; expert testers do not reflect how real operators come to over-trust the system over time.",
+              "d": "Incorrect. This confuses automation bias with bias in the model or its training data. Automation bias is the human's misplaced trust in the system; re-training the model does not address the operator's declining attention."
+            }
+          },
+          "hints": [
+            "Whether an accident is avoided depends on both the crane and the person in the control room; think about which of them needs testing."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0192",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.4",
+      "syllabusRef": "§7.4",
+      "objectives": [
+        "AI-7.4.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "automation-bias",
+        "complacency-bias"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Otomasyon yanlılığıyla ilgili aşağıdaki ifadelerden hangi İKİSİ müfredata göre doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rehavet yanlılığı olarak da adlandırılır; insanların karar vermelerine yardım eden sistemlere yersiz biçimde fazla güvenidir."
+            },
+            {
+              "id": "b",
+              "text": "Birinci biçimde, makine öğrenimiyle önceden doldurulan bir form örneğinde, karar kalitesinin tipik olarak %5 ya da çok daha fazla düştüğü gösterilmiştir."
+            },
+            {
+              "id": "c",
+              "text": "Eğitim verisinde bulunan ve modelin, insanların aksi halde vereceği kararlar yerine otomatik kararları tercih etmesine yol açan bir yanlılık türüdür."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca karara hiçbir insanın katılmadığı tam otonom sistemlerde ortaya çıkar."
+            },
+            {
+              "id": "e",
+              "text": "Modelde bulunduğu için yalnızca model, bağımsız bir test veri setiyle test edilerek tespit edilebilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre otomasyon yanlılığı (rehavet yanlılığı), karar vermeye yardım eden sistemlere insanların yersiz biçimde fazla güvenmesidir ve iki biçimde ortaya çıkar. Birinci biçimin örneği olan makine öğrenimiyle önceden doldurulan formda, otomasyon yanlılığının bu biçiminin karar kalitesini tipik olarak %5 düşürdüğü gösterilmiştir; bu düşüş sistem bağlamına göre çok daha fazla olabilir. Çeldiriciler yanlılığı modele yükler ya da insanı karardan çıkarır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre yapay zekâ tabanlı sistemlerin bir kategorisi insanlara karar vermede yardım eder ve insanlar zaman zaman bu sistemlere fazla güvenir; bu yersiz güven otomasyon yanlılığı ya da rehavet yanlılığı olarak adlandırılabilir.",
+              "b": "Doğru. Müfredata göre birinci biçimin örneğinde, yani makine öğrenimiyle önceden doldurulan ve insanın doğruladığı bir formda, bu tür otomasyon yanlılığının kararların kalitesini tipik olarak %5 düşürdüğü gösterilmiştir; ancak bu, sistem bağlamına göre çok daha fazla olabilir.",
+              "c": "Yanlış. Bu, otomasyon yanlılığını model ya da eğitim verisindeki bir yanlılıkla karıştırır. Otomasyon yanlılığı modelin değil, sistemle çalışan insanın özelliğidir: insanın sistemin önerilerine ya da sistemin kendisine fazla güvenmesidir.",
+              "d": "Yanlış. Bu, otomasyon yanlılığını yanlı olabilecek bir insanın bulunmadığı yere koyar. Müfredat onu insanlara karar vermede yardım eden sistemlerde tanımlar: insan diğer kaynakları dikkate almadan sistemin önerilerini kabul eder ya da kazadan önce kontrolü devralması gereken yarı otonom araç yolcusu gibi sistemi yeterince gözetmez. Kararda bir insan yoksa sisteme fazla güvenecek kimse de yoktur.",
+              "e": "Yanlış. Bu, otomasyon yanlılığının modelde olduğu yanılgısına dayanır. Yanlılık insan davranışında olduğu için yalnızca modeli test etmek onu ortaya çıkarmaz; müfredat temsil edici kullanıcıların sağladığı insan girdisinin kalitesinin de test edilmesini ister."
+            }
+          },
+          "hints": [
+            "Her ifade için yanlılığın kimde bulunduğuna bakın: modelde ve verisinde mi, yoksa sistemle çalışan insanda mı?"
+          ]
+        },
+        "en": {
+          "stem": "Which TWO of the following statements about automation bias are correct according to the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It is also called complacency bias, and describes humans' misplaced over-trust in systems that help them make decisions."
+            },
+            {
+              "id": "b",
+              "text": "In the first form, illustrated by a form pre-filled by machine learning, decision quality was shown typically to fall by 5%, or far more."
+            },
+            {
+              "id": "c",
+              "text": "It is a bias in the training data that leads a model to favour automated decisions over the decisions that humans would otherwise have made."
+            },
+            {
+              "id": "d",
+              "text": "It arises only in fully autonomous systems, where no human takes part in the decision."
+            },
+            {
+              "id": "e",
+              "text": "Because it lives in the model, it can be detected only by testing the model on its own with an independent test dataset."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus describes automation bias (complacency bias) as humans' misplaced over-trust in systems that help them make decisions, taking two forms. For the first form's example, a form pre-populated by machine learning, this form of automation bias has been shown typically to reduce decision quality by 5%, possibly much more depending on the system context. The distractors place the bias in the model or remove the human from the decision.",
+            "byOption": {
+              "a": "Correct. The syllabus says one category of AI-based systems helps humans in decision-making, that humans are occasionally too trusting of these systems, and that this misplaced trust may be called either automation bias or complacency bias.",
+              "b": "Correct. The syllabus says that in the first form's example, a form pre-populated by machine learning that a human then validates, this form of automation bias has been shown typically to reduce the quality of decisions by 5%, but that this could be much greater depending on the system context.",
+              "c": "Incorrect. This confuses automation bias with bias in the model or its training data. Automation bias is a property of the human working with the system, not of the model: it is the human over-trusting the system or its recommendations.",
+              "d": "Incorrect. This places automation bias where there is no human to be biased. The syllabus describes it in systems that help humans make decisions: the human accepts the system's recommendations without considering other sources, or, like the occupant of a semi-autonomous vehicle who must take over before an accident, fails to monitor the system adequately. Without a human in the decision, there is no one to over-trust the system.",
+              "e": "Incorrect. This rests on the misconception that automation bias lives in the model. Because the bias lies in human behaviour, testing the model alone does not reveal it; the syllabus asks for the quality of the human input provided by representative users to be tested too."
+            }
+          },
+          "hints": [
+            "For each statement, check where it places the bias: in the model and its data, or in the human working with the system?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0193",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.5",
+      "syllabusRef": "§7.5",
+      "objectives": [
+        "AI-7.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "documentation",
+        "integration-testing",
+        "white-box-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test uzmanı, bir MÖ puanlama modelinin, bir kural motorunun ve bir müşteri portalının veri alışverişi yaptığı kredi onay sistemini test etmeye hazırlanıyor. Her parçanın diğerlerine hangi veriyi hangi biçimde gönderdiğini bilmesi gerekiyor ve testleri sistemin iç yapısından türetmek istiyor. Belgelerin hangi alanı buna en doğrudan destek olur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yapay zekâ olan ve olmayan bileşenlerin etkileşimini açıklayan mimari ve tasarım bilgileri."
+            },
+            {
+              "id": "b",
+              "text": "Rolleri ve tipik çalışma biçimleri dahil olmak üzere beklenen sistem kullanıcılarının ayrıntıları."
+            },
+            {
+              "id": "c",
+              "text": "Girdi verisinin kaynağı ve bu veriyle ilişkili meta veriler."
+            },
+            {
+              "id": "d",
+              "text": "Sistemin konuşlandırılacağı işletim ortamının spesifikasyonu."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre farklı yapay zekâ ve yapay zekâ olmayan bileşenlerin nasıl etkileşim kurduğunu açıklayan mimari ve tasarım bilgileri, entegrasyon testi hedeflerinin belirlenmesini destekler ve sistem yapısının beyaz kutu testi için bir temel sağlayabilir. Diğer belge alanları teste başka amaçlarla katkı sağlar.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre farklı yapay zekâ ve yapay zekâ olmayan bileşenlerin nasıl etkileşim kurduğunu açıklayan mimari ve tasarım bilgileri, entegrasyon testi hedeflerinin belirlenmesini destekler ve sistem yapısının beyaz kutu testi için bir temel sağlayabilir.",
+              "b": "Yanlış. Müfredata göre beklenen sistem kullanıcılarının ayrıntıları, testin temsil edici yapılabilmesi için gereklidir. Bileşenlerin birbirleriyle nasıl veri alışverişi yaptığını göstermezler.",
+              "c": "Yanlış. Müfredata göre girdi verisinin kaynağı ve meta verileri; güvenilir olmayan girdilerin fonksiyonel doğruluğunu, açık ya da örtük örneklem yanlılığını ve kendi kendine öğrenen sistemlerde kötü verilerden yanlış öğrenme dahil esnekliği test ederken net olarak anlaşılmalıdır. Bileşenler arası etkileşimi tanımlamaz.",
+              "d": "Yanlış. Müfredata göre işletim ortamının spesifikasyonu, sistemin otonomisini, esnekliğini ve uyarlanabilirliğini test ederken gereklidir. Sistemin iç yapısını ve bileşenlerinin etkileşimini anlatmaz."
+            }
+          },
+          "hints": [
+            "Entegrasyon testi ve beyaz kutu testi, sistemin hangi yönüne ilişkin bilgi gerektirir?"
+          ]
+        },
+        "en": {
+          "stem": "A tester is preparing to test a loan-approval system in which an ML scoring model, a rules engine and a customer portal exchange data. She needs to know which data each part sends to the others and in what form, and wants to derive tests from the internal structure. Which area of documentation supports this most directly?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Architectural and design information outlining how the AI and non-AI components interact."
+            },
+            {
+              "id": "b",
+              "text": "Details of the expected system users, including their roles and typical ways of working."
+            },
+            {
+              "id": "c",
+              "text": "The source of the input data, together with the metadata associated with it."
+            },
+            {
+              "id": "d",
+              "text": "The specification of the operating environment in which the system will be deployed and run."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says architectural and design information outlining how the different AI and non-AI components interact supports the identification of integration testing objectives and may provide a basis for white-box testing of the system structure. The other documentation areas support testing for other purposes.",
+            "byOption": {
+              "a": "Correct. The syllabus says architectural and design information outlining how the different AI and non-AI components interact supports the identification of integration testing objectives, and may provide a basis for white-box testing of the system structure.",
+              "b": "Incorrect. The syllabus says details of the expected system users are needed so that testing can be made representative. They do not show how the components exchange data.",
+              "c": "Incorrect. The syllabus says the source of the input data and its metadata must be clearly understood when testing the functional correctness of untrustworthy inputs, explicit or implicit sample bias, and flexibility, including mis-learning from poor data inputs in self-learning systems. It does not describe how the components interact.",
+              "d": "Incorrect. The syllabus says the specification of the operating environment is required when testing the autonomy, flexibility and adaptability of the system. It does not describe the internal structure of the system or how its components interact."
+            }
+          },
+          "hints": [
+            "What aspect of the system do integration testing and white-box testing need information about?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0194",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.5",
+      "syllabusRef": "§7.5",
+      "objectives": [
+        "AI-7.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "documentation",
+        "ai-component"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kredi puanlama yapay zekâ bileşeninin belgelerini gözden geçiren bir test uzmanı; birincil ve ikincil kullanım durumlarını, tipik kullanıcıları, kendi kendine öğrenme yaklaşımını, karar eşiklerini ve platformu listeleyen bir bölüm buluyor. Müfredat bu içeriği bir yapay zekâ bileşeninin tipik belgelerinde hangi başlık altına koyar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kullanım"
+            },
+            {
+              "id": "b",
+              "text": "Tasarım"
+            },
+            {
+              "id": "c",
+              "text": "Eğitim ve MÖ fonksiyonel performansı"
+            },
+            {
+              "id": "d",
+              "text": "Veri setleri"
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre bir yapay zekâ bileşeninin belgelerindeki Kullanım başlığı; birincil ve ikincil kullanım durumlarını, tipik kullanıcıları, kendi kendine öğrenme yaklaşımını, bilinen yanlılığı, etik konuları, emniyet konularını, şeffaflığı, karar eşiklerini, platformu ve kavram kaymasını kapsar. Karar eşikleri, Eğitim ve MÖ fonksiyonel performansı başlığındaki metrik eşikleriyle karıştırılmamalıdır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre Kullanım başlığı birincil ve ikincil kullanım durumlarını, tipik kullanıcıları, kendi kendine öğrenme yaklaşımını, bilinen yanlılığı, etik konuları, emniyet konularını, şeffaflığı, karar eşiklerini, platformu ve kavram kaymasını içerir; bulunan bölümün tüm öğeleri bu listededir.",
+              "b": "Yanlış. Müfredata göre Tasarım başlığı varsayımları ve teknik kararları kapsar. Kullanım durumları, kullanıcılar ya da karar eşikleri bu başlıkta yer almaz.",
+              "c": "Yanlış. Bu başlık MÖ algoritmasını, ağırlıkları, doğrulama veri setini, MÖ fonksiyonel performans metriklerinin seçimini, bu metrikler için eşikleri ve gerçekleşen metrikleri kapsar. Buradaki eşikler performans metrikleri içindir; sistemin karar eşikleri Kullanım başlığındadır.",
+              "d": "Yanlış. Müfredata göre Veri setleri başlığı öznitelikleri, toplamayı, erişilebilirliği, ön işleme gereksinimlerini, kullanımı, içeriği, etiketlemeyi, boyutu, gizliliği, güvenliği, yanlılık/adilliği ve kısıtlamaları kapsar. Kullanım durumları ve kullanıcılar bu başlıkta yer almaz."
+            }
+          },
+          "hints": [
+            "Bölümdeki öğelerin ortak noktası nedir: bileşenin nasıl kurulduğu mu, neyle eğitildiği mi, yoksa nasıl ve kimin tarafından kullanılacağı mı?"
+          ]
+        },
+        "en": {
+          "stem": "A tester reviewing the documentation of a credit-scoring AI component finds a section that lists primary and secondary use cases, typical users, the approach to self-learning, decision thresholds and the platform. Under which heading of the typical documentation of an AI component does the syllabus place this content?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Usage"
+            },
+            {
+              "id": "b",
+              "text": "Design"
+            },
+            {
+              "id": "c",
+              "text": "Training and ML functional performance"
+            },
+            {
+              "id": "d",
+              "text": "Datasets"
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus's Usage heading in AI component documentation covers primary and secondary use cases, typical users, approach to self-learning, known bias, ethical issues, safety issues, transparency, decision thresholds, platform and concept drift. Decision thresholds are not to be confused with the metric thresholds under Training and ML functional performance.",
+            "byOption": {
+              "a": "Correct. The syllabus says Usage covers primary and secondary use cases, typical users, approach to self-learning, known bias, ethical issues, safety issues, transparency, decision thresholds, platform and concept drift; every item in the section found is on that list.",
+              "b": "Incorrect. The syllabus says the Design heading covers assumptions and technical decisions. Use cases, users and decision thresholds are not part of it.",
+              "c": "Incorrect. This heading covers the ML algorithm, weights, validation dataset, selection of ML functional performance metrics, thresholds for those metrics and the actual metrics achieved. Its thresholds are for the performance metrics; the system's decision thresholds sit under Usage.",
+              "d": "Incorrect. The syllabus says the Datasets heading covers features, collection, availability, pre-processing requirements, use, content, labelling, size, privacy, security, bias/fairness and restrictions/constraints. Use cases and users are not part of it."
+            }
+          },
+          "hints": [
+            "What do the items in the section have in common: how the component was built, what it was trained on, or how and by whom it is to be used?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0195",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.5",
+      "syllabusRef": "§7.5",
+      "objectives": [
+        "AI-7.5.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "documentation",
+        "input-data",
+        "sample-bias"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir test uzmanı, kendi kendine öğrenen bir sohbet robotunun girdi verisinin nereden geldiğini ve bu veriye hangi meta verilerin eşlik ettiğini öğreniyor. Müfredata göre bu bilginin hangi İKİ test yönü için net olarak anlaşılması gerekir?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Güvenilir olmayan girdilerin fonksiyonel doğruluğu."
+            },
+            {
+              "id": "b",
+              "text": "Verideki açık ya da örtük örneklem yanlılığı."
+            },
+            {
+              "id": "c",
+              "text": "Beklenen kullanıcılar açısından temsil edici test."
+            },
+            {
+              "id": "d",
+              "text": "Sistemin işletim ortamındaki otonomisi."
+            },
+            {
+              "id": "e",
+              "text": "Bileşenler arası entegrasyon testi hedefleri."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre ilişkili meta veriler dahil olmak üzere girdi verisinin kaynağı; güvenilir olmayan girdilerin fonksiyonel doğruluğunu, açık ya da örtük örneklem yanlılığını ve kendi kendine öğrenen sistemlerde kötü veri girdilerinden yanlış öğrenme dahil esnekliği test ederken net olarak anlaşılmalıdır. Diğer seçenekler başka belge alanlarına dayanır.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre girdi verisinin kaynağı ve meta verileri, güvenilir olmayan girdilerin fonksiyonel doğruluğu test edilirken net olarak anlaşılmalıdır; bir girdinin nereden geldiğini bilmeden ona ne kadar güvenilebileceği değerlendirilemez.",
+              "b": "Doğru. Müfredata göre girdi verisinin kaynağı ve meta verileri, açık ya da örtük örneklem yanlılığı test edilirken net olarak anlaşılmalıdır; verinin nereden ve nasıl toplandığı, hangi grupların eksik ya da fazla temsil edildiğini gösterir.",
+              "c": "Yanlış. Müfredata göre testin temsil edici olabilmesi için gereken belge, beklenen sistem kullanıcılarının ayrıntılarıdır; girdi verisinin kaynağı değil.",
+              "d": "Yanlış. Müfredata göre otonomiyi (esneklik ve uyarlanabilirlikle birlikte) test ederken gereken belge, işletim ortamının spesifikasyonudur; girdi verisinin kaynağı değil.",
+              "e": "Yanlış. Müfredata göre entegrasyon testi hedeflerinin belirlenmesini destekleyen belge, yapay zekâ olan ve olmayan bileşenlerin nasıl etkileşim kurduğunu açıklayan mimari ve tasarım bilgileridir."
+            }
+          },
+          "hints": [
+            "Verinin nereden geldiğini bilmek, hangi test sorularını yanıtlamak için doğrudan gereklidir; hangi seçenekler ise başka bir belgeye ihtiyaç duyar?"
+          ]
+        },
+        "en": {
+          "stem": "A tester finds out where the input data of a self-learning chatbot comes from and which metadata accompanies it. According to the syllabus, for which TWO testing aspects does this need to be clearly understood?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Functional correctness of untrustworthy inputs."
+            },
+            {
+              "id": "b",
+              "text": "Explicit or implicit sample bias in the data."
+            },
+            {
+              "id": "c",
+              "text": "Representative testing for the expected users."
+            },
+            {
+              "id": "d",
+              "text": "The system's autonomy in its operating environment."
+            },
+            {
+              "id": "e",
+              "text": "Integration testing objectives between components."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says the source of any input data, including associated metadata, needs to be clearly understood when testing the functional correctness of untrustworthy inputs, explicit or implicit sample bias, and flexibility, including mis-learning from poor data inputs in self-learning systems. The other options rely on other documentation areas.",
+            "byOption": {
+              "a": "Correct. The syllabus says the source of the input data and its metadata must be clearly understood when testing the functional correctness of untrustworthy inputs; without knowing where an input comes from, how far it can be trusted cannot be judged.",
+              "b": "Correct. The syllabus says the source of the input data and its metadata must be clearly understood when testing for explicit or implicit sample bias; where and how the data was collected shows which groups are under- or over-represented.",
+              "c": "Incorrect. The syllabus says the documentation needed to make testing representative is the details of the expected system users, not the source of the input data.",
+              "d": "Incorrect. The syllabus says the documentation needed when testing autonomy (together with flexibility and adaptability) is the specification of the operating environment, not the source of the input data.",
+              "e": "Incorrect. The syllabus says the documentation that supports identifying integration testing objectives is the architectural and design information outlining how the AI and non-AI components interact."
+            }
+          },
+          "hints": [
+            "Knowing where the data comes from is directly needed to answer certain test questions; which options would need a different document instead?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0196",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.6",
+      "syllabusRef": "§7.6",
+      "objectives": [
+        "AI-7.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "concept-drift",
+        "operational-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir kayak ekipmanı perakendecisinin talep tahmin modeli, yayından önce üzerinde uzlaşılmış MÖ fonksiyonel performans kriterlerini karşıladı. Model o zamandan beri değiştirilmedi; ancak satış örüntüleri mevsimden mevsime kayıyor ve seyahat alışkanlıklarındaki ani bir değişiklik talebi farklılaştırdı. Müfredat bu modelin işletimde neden düzenli olarak test edilmesini ister?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Model değişmezken ortam değişebilir; çıktılar doğruluğunu yitirir ve bu, önlem alınabilecek kadar erken fark edilmelidir."
+            },
+            {
+              "id": "b",
+              "text": "Model işletimde kendi ağırlıklarını ayarladığı için kendi kendine öğrendiği her değişikliğin regresyon testinden geçmesi gerekir."
+            },
+            {
+              "id": "c",
+              "text": "Yayın öncesi test hiçbir zaman tüm girdileri kapsamadığı için düzenli test eksik kalan kapsamı zamanla tamamlar."
+            },
+            {
+              "id": "d",
+              "text": "Model ne kadar uzun çalışırsa o kadar aşırı uyum gösterir ve aşırı uyumun ne zaman başladığını yalnızca düzenli test gösterir."
+            }
+          ],
+          "rationale": {
+            "summary": "Bu, kavram kaymasıdır: işletim ortamı zamanla değişir, eğitilmiş model ise buna karşılık gelecek şekilde değişmez; bu yüzden çıktılar giderek daha az doğru ve daha az kullanışlı hale gelir. Değişiklik mevsimsel ya da ani olabilir. Müfredata göre kaymaya yatkın sistemler, kaymanın sorun hafifletilebilecek kadar erken tespit edilmesi için uzlaşılmış MÖ fonksiyonel performans kriterlerine göre düzenli olarak test edilmelidir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre işletim ortamı eğitilmiş model buna karşılık gelecek şekilde değişmeden değişebilir; bu kavram kaymasıdır ve tipik olarak çıktıları giderek daha az doğru ve kullanışlı yapar. Kaymaya yatkın sistemler, kayma sorun hafifletilebilecek kadar erken tespit edilsin diye uzlaşılmış MÖ fonksiyonel performans kriterlerine göre düzenli olarak test edilmelidir.",
+              "b": "Yanlış. Bu, kendi kendine öğrenen bir sistemi anlatır: yeni öğrenilen işlevsellik kabul edilemez olabilir ve önceki işlevsellikle performans karşılaştırması içeren otomatik regresyon testiyle hafifletilir. Senaryodaki model ise hiç değişmedi; değişen, modelin dışındaki ortamdır.",
+              "c": "Yanlış. Bu, düzenli testi yayın öncesi testin eksik kapsamını kapatmanın bir yolu olarak görür. Kavram kaymasında sorun eksik kapsam değil, yayından sonra değişen gerçek dünyadır; model yayın anında kriterleri karşılamış olsa bile doğruluğunu yitirebilir.",
+              "d": "Yanlış. Bu, aşırı uyumu yanlış tanımlar. Aşırı uyum modelin eğitimden gelen bir özelliğidir: eğitim verisine benzeyen verilerde çok iyi, diğerlerinde kötü sonuç verir ve tamamen bağımsız bir veri setiyle tespit edilir. Değişmeyen bir model çalıştıkça daha fazla aşırı uyum göstermez."
+            }
+          },
+          "hints": [
+            "Model değişmediyse, doğruluğunun düşmesine ne yol açabilir ve bu ne zaman ortaya çıkar?"
+          ]
+        },
+        "en": {
+          "stem": "A ski-equipment retailer's demand-forecasting model met its agreed ML functional performance criteria before release. The model has not been changed since, but sales patterns shift from season to season, and a sudden change in travel habits has altered demand. Why does the syllabus call for testing this model regularly in operation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Because the environment can shift while the model stays the same, so outputs lose accuracy; this must be caught in time."
+            },
+            {
+              "id": "b",
+              "text": "Because the model adjusts its own weights in operation, so every change that it learns by itself must be regression-tested."
+            },
+            {
+              "id": "c",
+              "text": "Because pre-release testing never covers every input, so regular testing gradually completes the missing coverage."
+            },
+            {
+              "id": "d",
+              "text": "Because the model overfits more the longer it runs, and only regular testing shows when the overfitting begins."
+            }
+          ],
+          "rationale": {
+            "summary": "This is concept drift: the operational environment changes over time without the trained model changing correspondingly, so the outputs typically become less accurate and less useful. The change can be seasonal or abrupt. The syllabus says systems prone to drift should be regularly tested against their agreed ML functional performance criteria, so that drift is detected soon enough for the problem to be mitigated.",
+            "byOption": {
+              "a": "Correct. The syllabus says the operational environment can change over time without the trained model changing correspondingly; this is concept drift, and it typically makes the outputs increasingly less accurate and less useful. Systems prone to it should be regularly tested against their agreed ML functional performance criteria so that drift is detected soon enough for the problem to be mitigated.",
+              "b": "Incorrect. This describes a self-learning system, whose newly self-learnt functionality may be unacceptable and is met with automated regression testing including a performance comparison with the previous functionality. The model in the scenario has not changed at all; what changed is the environment outside it.",
+              "c": "Incorrect. This treats regular testing as a way to make up for incomplete pre-release coverage. With concept drift the problem is not missing coverage but a real world that changes after release; the model can lose accuracy even though it met the criteria when released.",
+              "d": "Incorrect. This misdescribes overfitting. Overfitting is a property the model gets in training: excellent results on data similar to the training data, poor results otherwise, detected with a completely independent dataset. An unchanged model does not overfit more the longer it runs."
+            }
+          },
+          "hints": [
+            "If the model has not changed, what could make its accuracy fall, and when would that show up?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0197",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.6",
+      "syllabusRef": "§7.6",
+      "objectives": [
+        "AI-7.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "single",
+      "selectCount": 1,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "concept-drift",
+        "re-training",
+        "ab-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Düzenli test, bir müşteri kaybı tahmin modelinin müşteri davranışı kaydığı için uzlaşılmış MÖ fonksiyonel performans kriterlerini artık karşılamadığını gösteriyor. Ekip modeli kullanımdan kaldırmak yerine yeniden eğitmeye karar veriyor. Müfredat bundan sonra nasıl bir yol tarif eder?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Güncel veriyle yeniden eğitmek; ardından onaylama ve regresyon testi ile muhtemelen yeni sürümün kazanması gereken bir A/B testi."
+            },
+            {
+              "id": "b",
+              "text": "Sonuçlar karşılaştırılabilir kalsın diye özgün eğitim verisiyle yeniden eğitmek ve ilk MÖ model testini tekrarlamak."
+            },
+            {
+              "id": "c",
+              "text": "Güncel veriyle yeniden eğitip doğrudan yayına almak; güncel veri, başka test gerekmeden kaymayı ortadan kaldırır."
+            },
+            {
+              "id": "d",
+              "text": "Güncel veriyle yeniden eğitmek; ardından yeni sürümün yalnızca özgün sürümle eşit sonuç vermesinin yeterli olduğu bir A/B testi yapmak."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre kavram kaymasının tipik hafifletmeleri sistemi kullanımdan kaldırmak ya da yeniden eğitmektir. Yeniden eğitim güncel eğitim verisiyle yapılır; ardından onaylama testi, regresyon testi ve muhtemelen güncellenmiş B sisteminin özgün A sisteminden daha iyi performans göstermesi gereken bir tür A/B testi gelir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre yeniden eğitim güncel eğitim verisiyle yapılır ve ardından onaylama testi, regresyon testi ve muhtemelen bir tür A/B testi gelir; bu A/B testinde güncellenmiş B sistemi özgün A sisteminden daha iyi performans göstermelidir.",
+              "b": "Yanlış. Bu, kaymanın nedenini göz ardı eder. Model, artık işletim ortamını temsil etmeyen veriden öğrendiği için doğruluğunu yitirdi; müfredat yeniden eğitimin güncel eğitim verisiyle yapılmasını ister. Özgün veriyle yeniden eğitmek aynı eski kavramı yeniden üretir.",
+              "c": "Yanlış. Bu, yeniden eğitimi düzeltmenin son adımı sayan yanılgıdır. Müfredata göre yeniden eğitilen sistem onaylama testi, regresyon testi ve muhtemelen bir A/B testinden geçer; güncel veri kendi başına yeni sürümün daha iyi olduğunu kanıtlamaz.",
+              "d": "Yanlış. Bu, A/B testinin ölçütünü yanlış koyar. Müfredata göre bu A/B testinde güncellenmiş B sistemi özgün A sisteminden daha iyi performans göstermelidir; yalnızca eşit sonuç vermesi yetmez."
+            }
+          },
+          "hints": [
+            "Yeniden eğitimde hangi verinin kullanılacağını ve yeni sürümün eskisinin yerine geçmeden önce neyi kanıtlaması gerektiğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "Regular testing shows that a customer-churn prediction model no longer meets its agreed ML functional performance criteria, because customer behaviour has drifted. The team decides to re-train the model rather than retire it. Which way forward does the syllabus describe?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Re-train on up-to-date data, then do confirmation and regression testing and possibly an A/B test the new version must win."
+            },
+            {
+              "id": "b",
+              "text": "Re-train with the original training data so that the results stay comparable, then repeat the original ML model testing on it."
+            },
+            {
+              "id": "c",
+              "text": "Re-train with up-to-date data and release directly, because fresh data removes the drift without any further testing."
+            },
+            {
+              "id": "d",
+              "text": "Re-train with up-to-date data, then run an A/B test in which the new version only needs to match the original one."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says typical mitigations for concept drift are retiring the system or re-training it. Re-training is performed with up-to-date training data and followed by confirmation testing, regression testing and possibly a form of A/B testing, in which the updated B-system must outperform the original A-system.",
+            "byOption": {
+              "a": "Correct. The syllabus says re-training is performed with up-to-date training data and followed by confirmation testing, regression testing and possibly a form of A/B testing, in which the updated B-system must outperform the original A-system.",
+              "b": "Incorrect. This ignores the cause of the drift. The model lost accuracy because it learned from data that no longer represents the operational environment; the syllabus calls for re-training with up-to-date training data. Re-training on the original data reproduces the outdated concept.",
+              "c": "Incorrect. This is the misconception that re-training is the last step of the fix. The syllabus says the re-trained system is followed by confirmation testing, regression testing and possibly an A/B test; fresh data alone does not show that the new version is better.",
+              "d": "Incorrect. This sets the wrong bar for the A/B test. The syllabus says the updated B-system must outperform the original A-system; merely matching it is not enough."
+            }
+          },
+          "hints": [
+            "Think about which data the re-training should use, and what the new version has to prove before it replaces the old one."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0198",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.6",
+      "syllabusRef": "§7.6",
+      "objectives": [
+        "AI-7.6.1"
+      ],
+      "kLevel": "K2",
+      "type": "multi",
+      "selectCount": 2,
+      "points": 1,
+      "difficulty": 2,
+      "tags": [
+        "concept-drift"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a",
+        "b"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Kavram kaymasıyla ilgili aşağıdaki ifadelerden hangi İKİSİ müfredata göre doğrudur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mevsimsel olabilir; sistem dışındaki kültürel, ahlaki ya da toplumsal değişikliklerden kaynaklanınca ani de olabilir."
+            },
+            {
+              "id": "b",
+              "text": "Pazarlama kampanyaları potansiyel müşterilerin davranışını zaman içinde değiştirdiğinde ortaya çıkabilir."
+            },
+            {
+              "id": "c",
+              "text": "Eğitilmiş model kendini değiştirdiğinde, örneğin işletim sırasında kendi kendine öğrenmeye devam ettiğinde ortaya çıkar."
+            },
+            {
+              "id": "d",
+              "text": "Yalnızca yavaş yavaş geliştiği için modeli yılda bir kez test etmek onu zamanında yakalamaya yeter."
+            },
+            {
+              "id": "e",
+              "text": "En iyi, model düzenli aralıklarla özgün eğitim veri setine karşı yeniden test edilerek tespit edilir."
+            }
+          ],
+          "rationale": {
+            "summary": "Müfredata göre kavram kayması, işletim ortamının eğitilmiş model buna karşılık gelecek şekilde değişmeden zamanla değişmesidir; pazarlama kampanyalarının potansiyel müşterilerin davranışını zaman içinde değiştirmesi bunun bir örneğidir. Değişiklik mevsimsel ya da (COVID-19 örneğindeki gibi) sistem dışındaki kültürel, ahlaki veya toplumsal değişikliklerden doğan ani bir değişiklik olabilir.",
+            "byOption": {
+              "a": "Doğru. Müfredata göre bu tür değişiklikler mevsimsel olabilir ya da sistem dışındaki kültürel, ahlaki veya toplumsal değişikliklerden kaynaklanan ani değişiklikler olabilir; ani değişikliğe örnek olarak COVID-19 salgınının satış projeksiyonu ve borsa modellerinin doğruluğuna etkisi verilir.",
+              "b": "Doğru. Müfredat bunu örnek olarak verir: pazarlama kampanyalarının etkisi, potansiyel müşterilerin davranışında zaman içinde bir değişikliğe yol açabilir. İşletim ortamı değişir, eğitilmiş model ise buna karşılık gelecek şekilde değişmez; bu kavram kaymasıdır.",
+              "c": "Yanlış. Bu, kavram kaymasını kendi kendine öğrenmeyle karıştırır. Müfredata göre kavram kaymasında model değil, işletim ortamı değişir; eğitilmiş model buna karşılık gelecek şekilde değişmez.",
+              "d": "Yanlış. Bu, kaymanın yalnızca yavaş geliştiği yanılgısıdır. Müfredata göre kayma ani de olabilir ve kaymaya yatkın sistemler, kayma sorun hafifletilebilecek kadar erken tespit edilsin diye düzenli olarak test edilmelidir; yıllık bir test ani bir değişikliği aylarca kaçırabilir.",
+              "e": "Yanlış. Özgün eğitim veri seti, kayma başlamadan önceki dünyayı yansıtır; model ona karşı hâlâ iyi sonuç verebilir. Müfredat kaymaya yatkın sistemlerin, işletimde uzlaşılmış MÖ fonksiyonel performans kriterlerine göre düzenli olarak test edilmesini ister."
+            }
+          },
+          "hints": [
+            "Kaymada neyin değişip neyin aynı kaldığını ve değişikliğin hangi hızlarda gelebileceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "Which TWO of the following statements about concept drift are correct according to the syllabus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "It can be seasonal, or abrupt when caused by cultural, moral or societal changes that are external to the system."
+            },
+            {
+              "id": "b",
+              "text": "It can arise when marketing campaigns change the behaviour of potential customers over a period of time."
+            },
+            {
+              "id": "c",
+              "text": "It occurs when the trained model changes itself, for example by self-learning in operation."
+            },
+            {
+              "id": "d",
+              "text": "It only develops slowly, so testing the model once a year is enough to catch it in time."
+            },
+            {
+              "id": "e",
+              "text": "It is best detected by re-testing the model at regular intervals against the original training dataset it was built from."
+            }
+          ],
+          "rationale": {
+            "summary": "The syllabus says concept drift is the operational environment changing over time without the trained model changing correspondingly; one example is marketing campaigns changing the behaviour of potential customers over time. The change can be seasonal, or abrupt when caused by cultural, moral or societal changes external to the system, as with COVID-19.",
+            "byOption": {
+              "a": "Correct. The syllabus says such changes could be seasonal, or abrupt changes due to cultural, moral or societal changes external to the system; its example of an abrupt change is the COVID-19 pandemic and its effect on the accuracy of models used for sales projections and stock markets.",
+              "b": "Correct. The syllabus gives this as an example: the impact of marketing campaigns may result in a change in the behaviour of potential customers over a period of time. The operational environment changes while the trained model does not change correspondingly, which is concept drift.",
+              "c": "Incorrect. This confuses concept drift with self-learning. The syllabus says that with concept drift it is the operational environment that changes, while the trained model does not change correspondingly.",
+              "d": "Incorrect. This is the misconception that drift is always gradual. The syllabus says drift can also be abrupt, and that systems prone to drift should be regularly tested so that it is detected soon enough to be mitigated; a yearly test could miss an abrupt change for months.",
+              "e": "Incorrect. The original training dataset reflects the world before the drift began, so the model may still do well against it. The syllabus asks for systems prone to drift to be regularly tested against their agreed ML functional performance criteria in operation."
+            }
+          },
+          "hints": [
+            "Think about what changes and what stays the same in drift, and how quickly the change can arrive."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0199",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.7",
+      "syllabusRef": "§7.7",
+      "objectives": [
+        "AI-7.7.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "test-approach",
+        "risk-analysis",
+        "representative-data"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir bitki hastalığı tespit uygulaması yaprak fotoğraflarını sınıflandırıyor. Eğitim ve test veri setleri, araştırmacıların laboratuvarda tekdüze ışık altında çektiği fotoğraflardan oluşturuldu. Model yayından önce uzlaşılmış MÖ fonksiyonel performans kriterlerini test veri setinde ve aşırı uyumu dışlamak için ikinci bir laboratuvarda çekilmiş, tamamen bağımsız bir veri setinde karşıladı. Veri gözden geçirmeleri etiketleri doğru buldu; işletim veri hattının dinamik testi ve entegrasyon testi de geçti. Bir saha pilotunda çiftçiler yaprakları açık havada telefonlarıyla fotoğraflıyor ve uygulama ilk günden beri kriterlerin çok altında kalıyor. Test yaklaşımına yapılacak hangi ekleme en olası riski ele alır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Seçilen veri setlerinin sahada çekilen fotoğrafları ne kadar temsil ettiğinin bitki uzmanları ve çiftçilerce gözden geçirilmesi."
+            },
+            {
+              "id": "b",
+              "text": "Kavram kaymasını ortaya çıktığı anda tespit edebilmek için işletimdeki sistemin uzlaşılmış kriterlere göre daha sık test edilmesi."
+            },
+            {
+              "id": "c",
+              "text": "Aşırı uyumu tespit etmek için modelin eğitim veri setinden tamamen bağımsız bir başka veri setiyle test edilmesi."
+            },
+            {
+              "id": "d",
+              "text": "Veri hattının tek tek bileşenlerine yönelik dinamik testin ve tüm veri hattının entegrasyon testinin kapsamının genişletilmesi."
+            }
+          ],
+          "rationale": {
+            "summary": "Kriterler modelin tek başına testinde karşılanmış, ama işletimde karşılanmıyor. Aşırı uyum bağımsız veri setiyle, hatalı veri hattı ise dinamik ve entegrasyon testleriyle dışlanmış; sorun ilk günden var olduğu için kavram kayması da zayıf bir açıklama. Geriye kalan risk, eğitim ve test veri setlerinin işletimde karşılaşılan veriyi temsil etmemesidir; müfredata göre bunu seçilen veri setlerinin uzmanlar (ya da kullanıcılar) tarafından gözden geçirilmesi hafifletir.",
+            "byOption": {
+              "a": "Doğru. Müfredatın risk tablosuna göre MÖ bileşeni kriterleri tek başına karşıladığı halde kriterlerin işletimde sağlanamaması, modelin eğitimi ve testi için kullanılan veri setlerinin işletimde karşılaşılan veriyi temsil etmemesinden kaynaklanabilir ve seçilen veri setlerinin uzmanlar (ya da kullanıcılar) tarafından gözden geçirilmesi bu olasılığı azaltabilir. İki laboratuvarın tekdüze ışıklı fotoğrafları, çiftçilerin açık havada telefonla çektiği fotoğrafları temsil etmiyor.",
+              "b": "Yanlış. Bu, kavram kaymasının hafifletmesidir: işletimdeki sistemin daha sık test edilmesi, ortam zamanla değiştikçe düşen doğruluğu yakalar. Burada ise uygulama ilk günden beri kriterlerin altında; zamanla başlayan bir düşüş yok, bu yüzden daha sık test sorunu tespit eder ama nedenini ele almaz.",
+              "c": "Yanlış. Bu, aşırı uyumun hafifletmesidir: model eğitim verisine benzeyen verilerde çok iyi, diğerlerinde kötü sonuç veriyorsa eğitim veri setinden tamamen bağımsız bir veri setiyle test edilir. Bu kontrol zaten yapıldı ve geçti: model ikinci, bağımsız bir laboratuvar veri setine genelleme yaptı, yani kendi eğitim setine bağlı değil. Ancak iki laboratuvar da aynı tekdüze ışığı paylaşıyor; arıza, saha koşullarını temsil etmeyen veri setlerinden geliyor, yani kriterlerin tek başına karşılanıp işletimde karşılanmaması riskidir. Geriye kalan risk, seçilen veri setlerinin saha fotoğraflarını temsil etmemesidir; müfredat bunu aşırı uyum kontrolünü tekrarlayarak değil, seçilen veri setlerini uzmanlara ya da kullanıcılara gözden geçirterek hafifletir.",
+              "d": "Yanlış. Bu, hatalı işletim veri hattı riskinin hafifletmesidir. Veri hattının dinamik testi ve entegrasyon testi zaten geçti ve belirtiler veri hattı yerine verinin temsil ediciliğine işaret ediyor; aynı testleri genişletmek bu senaryodaki riski ele almaz."
+            }
+          },
+          "hints": [
+            "Senaryoda hangi risklerin zaten test edilip dışlandığını işaretleyin; geriye kalan açıklama, model ile saha arasındaki hangi farka dayanıyor?"
+          ]
+        },
+        "en": {
+          "stem": "A plant-disease detection app classifies photographs of leaves. The training and test datasets were built from photographs that researchers took in a laboratory under uniform lighting. Before release, the model met its agreed ML functional performance criteria on the test dataset and, to rule out overfitting, also on a completely independent dataset photographed in a second laboratory. Data reviews found the labels correct, and dynamic testing and integration testing of the operational data pipeline passed. In a field pilot, farmers photograph leaves outdoors with their phones, and from the first day the app performs far below the criteria. Which addition to the test approach addresses the most likely risk?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Reviews of the selected datasets by plant experts and farmers, to judge how well they represent photos taken in the field."
+            },
+            {
+              "id": "b",
+              "text": "More frequent testing of the operational system against the criteria, to detect concept drift as soon as it appears."
+            },
+            {
+              "id": "c",
+              "text": "Testing the model with another dataset that is completely independent of the training dataset, to detect overfitting."
+            },
+            {
+              "id": "d",
+              "text": "Extending the dynamic testing of the individual pipeline components and the integration testing of the complete data pipeline."
+            }
+          ],
+          "rationale": {
+            "summary": "The criteria were met with the model in isolation but are not delivered operationally. Overfitting was ruled out with an independent dataset and a faulty pipeline with dynamic and integration testing; because the problem existed from the first day, concept drift is a weak explanation too. What remains is the risk that the training and test datasets do not represent the data encountered operationally, which the syllabus says reviews of the selected datasets by experts (or users) can mitigate.",
+            "byOption": {
+              "a": "Correct. The syllabus's risk table says that failing to deliver the criteria operationally, despite the ML component meeting them in isolation, could be due to the datasets used for training and testing not being representative of the data encountered operationally, and that reviews of the selected datasets by experts (or users) may mitigate this. Uniformly lit photographs from two laboratories do not represent farmers' outdoor phone photographs.",
+              "b": "Incorrect. This is the mitigation for concept drift: more frequent testing of the operational system catches accuracy that falls as the environment changes over time. Here the app has been below the criteria from the first day; there is no decline over time, so more frequent testing would detect the problem but not address its cause.",
+              "c": "Incorrect. This is the mitigation for overfitting: when a model gives excellent results on data similar to its training data and poor results otherwise, it is tested with a dataset completely independent of the training dataset. That check has already been run and passed: the model generalised to a second, independent lab dataset, so it is not tied to its own training set. Both labs share the same uniform lighting, however, so the failure comes from datasets that do not represent field conditions, which is the risk of criteria met in isolation but not operationally. The remaining risk is that the selected datasets do not represent field photographs, and the syllabus mitigates that by having experts or users review the selected datasets, not by repeating the overfitting check.",
+              "d": "Incorrect. This is the mitigation for the risk of a faulty operational data pipeline. Dynamic and integration testing of the pipeline already passed, and the symptoms point to the representativeness of the data rather than to the pipeline; extending the same tests does not address the risk in this scenario."
+            }
+          },
+          "hints": [
+            "Mark which risks the scenario has already tested and ruled out; what difference between the model's data and the field does the remaining explanation rest on?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0200",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.7",
+      "syllabusRef": "§7.7",
+      "objectives": [
+        "AI-7.7.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "test-approach",
+        "self-learning-system",
+        "regression-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir haber uygulamasının öneri motoru kendi kendine öğrenen bir sistemdir: her gece bir önceki günün tıklamalarından öğrenir ve yeni davranış sabah yayına girer. Editörler tıklama veri akışını gözden geçirip temiz buldu; kullanıcı araştırması da okuyucuların önerilerin nasıl oluşturulduğu konusunda kafasının karışmadığını gösteriyor. Ancak geçen ay iki gece döngüsü, önerileri bir önceki güne göre belirgin biçimde daha az ilgili hale getirdi ve bu ancak okuyucular şikâyet edince fark edildi. Ekip bu tür döngülerin okuyuculara ulaşmadan yakalanmasını istiyor. Test yaklaşımının merkezinde hangi hafifletme olmalıdır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Her gece döngüsü için, önceki işlevsellikle bir performans karşılaştırması da içeren otomatik regresyon testi."
+            },
+            {
+              "id": "b",
+              "text": "Sorunlu tıklama verisini her döngüden önce belirlemek için sistemin öğrendiği verinin uzmanlarca gözden geçirilmesi."
+            },
+            {
+              "id": "c",
+              "text": "Kullanıcıların beklemeyeceği öğrenmeyi tespit etmek için test uzmanlarının uygulamayı keşfettiği tecrübeye dayalı test."
+            },
+            {
+              "id": "d",
+              "text": "Okuyucular öğelerin neden önerildiğini anlasın diye açıklanabilirlik, yorumlanabilirlik ve şeffaflık testi."
+            }
+          ],
+          "rationale": {
+            "summary": "Senaryo, kendi kendine öğrenen sistemin kullanıcıların beklediği hizmeti sağlamaması riskini anlatıyor ve olası nedenlerden birini öne çıkarıyor: yeni öğrenilen işlevsellik kabul edilemez. Veri zaten temiz bulundu, açıklanabilirlik bir sorun değil ve ekip her döngüyü yayından önce otomatik olarak yakalamak istiyor. Müfredata göre bu neden, önceki işlevsellikle performans karşılaştırması içeren otomatik regresyon testiyle hafifletilir.",
+            "byOption": {
+              "a": "Doğru. Müfredatın risk tablosuna göre kendi kendine öğrenen sistem, yeni öğrenilen işlevsellik kabul edilemez olduğu için arızalanabilir ve bu, önceki işlevsellikle performans karşılaştırması içeren otomatik regresyon testiyle hafifletilebilir. Önerilerin bir önceki güne göre daha az ilgili hale gelmesi tam olarak bu karşılaştırmanın yakalayacağı durumdur ve otomasyon her gece döngüsüne yetişir.",
+              "b": "Yanlış. Bu, öğrenme verisinin uygunsuz olduğu nedenin hafifletmesidir: uzman gözden geçirmesi sorunlu veriyi belirleyebilir. Senaryoda editörler veriyi zaten gözden geçirip temiz buldu; üstelik elle yapılan bir gözden geçirme her gece döngüsünün sonucunu yayından önce ölçmez.",
+              "c": "Yanlış. Bu, sistemin kullanıcıların beklemediği bir biçimde öğrenmesine karşı önerilen hafifletmedir. Tecrübeye dayalı test bu tür sorunları bulabilir, ancak her gece döngüsünü yayından önce otomatik olarak önceki sürümle karşılaştırmaz; ekibin istediği bu yakalama değildir.",
+              "d": "Yanlış. Bu, kullanıcıların sistemin kararlarını nasıl verdiğini anlamadıkları için hayal kırıklığına uğraması riskine karşılık gelir. Kullanıcı araştırması okuyucuların bu konuda kafasının karışmadığını gösteriyor; sorun önerilerin anlaşılabilirliği değil, ilgililiğinin düşmesidir."
+            }
+          },
+          "hints": [
+            "Senaryonun dışladığı nedenleri ayıklayın; sonra ekibin her gece, yayından önce ve otomatik olarak neyi karşılaştırmak isteyeceğini düşünün."
+          ]
+        },
+        "en": {
+          "stem": "A news app's recommender is a self-learning system: every night it learns from the previous day's clicks, and the new behaviour goes live in the morning. Editors have reviewed the click data feed and found it clean, and user research shows readers are not confused about how the recommendations are made. Last month, however, two nightly cycles made the recommendations clearly less relevant than the day before, and this was noticed only after readers complained. The team wants such cycles caught before they reach readers. Which mitigation should be central to the test approach?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Automated regression testing of each cycle, including a performance comparison with the previous functionality."
+            },
+            {
+              "id": "b",
+              "text": "Expert reviews of the data the system learns from, to identify problematic click data before each cycle runs."
+            },
+            {
+              "id": "c",
+              "text": "Experience-based testing by testers exploring the app, to detect learning in ways that users would not expect."
+            },
+            {
+              "id": "d",
+              "text": "Testing for explainability, interpretability and transparency, so that readers understand why items are recommended."
+            }
+          ],
+          "rationale": {
+            "summary": "The scenario describes the risk that a self-learning system does not provide the service users expect, and points to one of its possible causes: newly self-learnt functionality that is unacceptable. The data was already found clean, explainability is not the issue, and the team wants each cycle caught automatically before release. The syllabus says this cause can be mitigated by automated regression testing including a performance comparison with the previous functionality.",
+            "byOption": {
+              "a": "Correct. The syllabus's risk table says a self-learning system may fail because new self-learnt functionality is unacceptable, and that this could be mitigated by automated regression testing including a performance comparison with the previous functionality. Recommendations becoming less relevant than the day before is exactly what that comparison catches, and automation keeps pace with a nightly cycle.",
+              "b": "Incorrect. This is the mitigation for the cause where the data used for self-learning is inappropriate: expert reviews can identify the problematic data. The editors have already reviewed the data and found it clean, and a manual review does not measure the result of each nightly cycle before it goes live.",
+              "c": "Incorrect. This is the mitigation suggested for a system that learns in a way users do not expect. Experience-based testing can find such problems, but it does not automatically compare each nightly cycle with the previous version before release, which is the catch the team wants.",
+              "d": "Incorrect. This answers the risk of users being frustrated because they do not understand how the system determines its decisions. User research shows readers are not confused about that; the problem is falling relevance of the recommendations, not their understandability."
+            }
+          },
+          "hints": [
+            "Set aside the causes the scenario rules out, then think about what the team would want to compare every night, before release and automatically."
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ctai1-0201",
+      "revision": 1,
+      "syllabusVersion": "1.0",
+      "chapter": 7,
+      "section": "7.7",
+      "syllabusRef": "§7.7",
+      "objectives": [
+        "AI-7.7.1"
+      ],
+      "kLevel": "K4",
+      "type": "single",
+      "selectCount": 1,
+      "points": 2,
+      "difficulty": 3,
+      "tags": [
+        "test-approach",
+        "non-functional-testing",
+        "risk-based-testing"
+      ],
+      "origin": "original",
+      "status": "published",
+      "correct": [
+        "a"
+      ],
+      "media": null,
+      "i18n": {
+        "tr": {
+          "stem": "Bir araç içi sesli asistan, uzlaşılmış MÖ fonksiyonel performans kriterlerinin tamamını karşıladı ve sürücüler komutlarının doğru tanındığını doğruluyor. Buna rağmen sürücüler piyasaya çıkıştan beri asistanın otoyol hızında çok yavaş yanıt verdiğinden, uzun yolculuklarda telefon pilini tükettiğinden ve saatlerce kullanımdan sonra zaman zaman yanıt vermeyi bıraktığından şikâyet ediyor. Test yaklaşımına yapılacak hangi ekleme bu riski en iyi ele alır?",
+          "options": [
+            {
+              "id": "a",
+              "text": "İlgili kalite özelliklerini risk bazlı bir yaklaşımla önceliklendirmek ve bunlara karşılık gelen fonksiyonel olmayan testleri yapmak."
+            },
+            {
+              "id": "b",
+              "text": "Yüksek hassasiyet gerekirken yüksek hatırlama seçilmiş olabileceği için seçilen MÖ fonksiyonel performans metriklerini uzmanlarla gözden geçirmek."
+            },
+            {
+              "id": "c",
+              "text": "Sürücülerin gerçekte verdiği komutları temsil edip etmediklerini görmek için eğitim ve test veri setlerini uzmanlara ya da kullanıcılara gözden geçirtmek."
+            },
+            {
+              "id": "d",
+              "text": "Kavram kaymasını erken tespit etmek için işletimdeki sistemi kriterlerine göre daha sık test etmek."
+            }
+          ],
+          "rationale": {
+            "summary": "Kriterler karşılanmış ve sonuçlar, yani tanınan komutlar doğru; şikâyetler hizmete ilişkin: yanıt süresi, kaynak tüketimi ve uzun süreli kullanımda yanıt vermeyi bırakma. Müfredatın risk tablosu bunu, kriterler karşılandığı halde kullanıcıların sunulan hizmetten memnun olmaması riskiyle ilişkilendirir; neden, fonksiyonel olmayan gereksinimlere yeterince odaklanılmamasıdır ve kalite özelliklerini risk bazlı bir yaklaşımla önceliklendirip ilgili fonksiyonel olmayan testleri yapmak bu riski hafifletebilir.",
+            "byOption": {
+              "a": "Doğru. Müfredatın risk tablosuna göre MÖ fonksiyonel performans kriterleri karşılandığı halde kullanıcıların sunulan hizmetten memnun olmaması, sistemin fonksiyonel olmayan gereksinimlerine yeterince odaklanılmamasından kaynaklanabilir; yapay zekâ tabanlı sistemlerin kalite özellikleri ISO/IEC 25010'dakilerin ötesine uzanır. Kalite özelliklerini risk bazlı bir yaklaşımla önceliklendirip ilgili fonksiyonel olmayan testleri yapmak bu riski hafifletebilir.",
+              "b": "Yanlış. Bu, kriterler karşılandığı halde kullanıcıların sunulan sonuçlardan memnun olmaması riskinin hafifletmesidir: yanlış performans kriterleri seçilmiş olabilir. Burada sürücüler sonuçlardan, yani komutların tanınmasından memnun; şikâyetler hız, pil tüketimi ve uzun süreli çalışma gibi hizmet özelliklerine ilişkin.",
+              "c": "Yanlış. Bu, kriterler tek başına karşılandığı halde işletimde sağlanamaması riskinin hafifletmesidir: veri setleri işletimdeki veriyi temsil etmiyor olabilir. Sürücüler komutların doğru tanındığını doğruluyor; yani tanıma performansı işletimde de sağlanıyor ve sorun veri setlerinin temsil ediciliğinde değil.",
+              "d": "Yanlış. Bu, kavram kaymasının hafifletmesidir: ortam zamanla değiştikçe düşen doğruluğu yakalamak için işletimdeki sistem daha sık test edilir. Şikâyetler piyasaya çıkıştan beri var ve doğrulukla değil, hizmetin fonksiyonel olmayan özellikleriyle ilgili."
+            }
+          },
+          "hints": [
+            "Sürücülerin şikâyet ettiği şeyler sistemin ne yaptığıyla mı, yoksa bunu nasıl yaptığıyla mı ilgili?"
+          ]
+        },
+        "en": {
+          "stem": "An in-car voice assistant met all of its agreed ML functional performance criteria, and drivers confirm that it recognises their commands correctly. Even so, since launch, drivers have complained that it answers too slowly at motorway speed, drains the phone battery on long trips and sometimes stops responding after hours of use. Which addition to the test approach best addresses this risk?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Prioritise the relevant quality characteristics with a risk-based approach and perform the matching non-functional testing."
+            },
+            {
+              "id": "b",
+              "text": "Review the selected ML functional performance metrics with experts, in case high recall was chosen where high precision was needed."
+            },
+            {
+              "id": "c",
+              "text": "Have experts or users review the training and test datasets, to check that they represent the commands drivers really give."
+            },
+            {
+              "id": "d",
+              "text": "Test the operational system against its criteria more frequently, so that concept drift is detected early."
+            }
+          ],
+          "rationale": {
+            "summary": "The criteria are met and the results, the recognised commands, are correct; the complaints concern the service: response time, resource consumption and stopping responding during long use. The syllabus's risk table links this to the risk that users are unhappy with the delivered service although the criteria are met; the cause is a lack of focus on non-functional requirements, and prioritising the quality characteristics with a risk-based approach and performing the relevant non-functional testing could mitigate it.",
+            "byOption": {
+              "a": "Correct. The syllabus's risk table says that when the ML functional performance criteria are met but users are unhappy with the delivered service, the cause could be a lack of focus on the system's non-functional requirements, and that the quality characteristics of AI-based systems extend beyond those in ISO/IEC 25010. Using a risk-based approach to prioritise the quality characteristics and performing the relevant non-functional testing could mitigate this.",
+              "b": "Incorrect. This is the mitigation for the risk that users are unhappy with the delivered results although the criteria are met, because the wrong performance criteria were selected. Here drivers are happy with the results, the command recognition; their complaints concern service properties such as speed, battery use and long-running operation.",
+              "c": "Incorrect. This is the mitigation for the risk that the criteria, met in isolation, are not delivered operationally, because the datasets do not represent operational data. Drivers confirm their commands are recognised correctly, so recognition performance is delivered in operation and the problem does not lie in the datasets' representativeness.",
+              "d": "Incorrect. This is the mitigation for concept drift: the operational system is tested more frequently to catch accuracy that falls as the environment changes over time. The complaints have existed since launch and concern non-functional properties of the service, not accuracy."
+            }
+          },
+          "hints": [
+            "Are the drivers' complaints about what the system does, or about how it does it?"
+          ]
+        }
+      },
+      "meta": {
+        "author": "claude",
+        "reviewedBy": "question-verifier + lesson-verifier (two adversarial passes, 2026-12-11; CT-AI v1.0 — every key re-derived from the EN v1.0 syllabus and checked against the TTB Turkish text, findings of both rounds applied, K3 arithmetic recomputed, K4 scenarios checked for one defensible best answer, length and stem cues cleared both ways)",
+        "createdAt": "2026-12-11",
+        "updatedAt": "2026-12-11"
+      }
+    }
+  ]
+}
