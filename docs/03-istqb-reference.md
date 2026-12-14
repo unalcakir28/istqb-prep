@@ -1,7 +1,7 @@
 # 03 — ISTQB Reference Page
 
 > This document is the **verified factual foundation** the product is built on. Every line has been confirmed by reading the official PDFs. Constants are read from here when writing code.
-> **Last verified:** 19.09.2026 (CTFL) · 02.10.2026 (CT-AI v2.0, §8) · 11.12.2026 (CT-AI v1.0, §8)
+> **Last verified:** 19.09.2026 (CTFL) · 02.10.2026 (CT-AI v2.0, §8) · 11.12.2026 (CT-AI v1.0, §8) · 14.12.2026 (source sweep: ISTQB CTFL and CT-AI pages, *Exam Structures & Rules tables* v1.21, every TTB page cited in §3, §8 and §9; changes recorded in place)
 
 ---
 
@@ -162,34 +162,36 @@ Each answer PDF contains:
 ### Turkish sample exams (TTB)
 Page: https://www.turkishtestingboard.org/en/certified-tester-foundation-level-sample-exam-turkish/
 - Set A (TR): https://www.turkishtestingboard.org/files/exams/FL-orneksinav-A-ceviri.pdf — *"Örnek Sınav Set A, Versiyon 1.5, Syllabus v4.0 ile uyumludur"* [Sample Exam Set A, Version 1.5, compatible with Syllabus v4.0]; **questions and answers in a single PDF**; format: `1) ... (1 puan – 1 seçenek seçin)` [1) ... (1 point – select 1 option)], for multi-answer: `HANGİ İKİSİ` [WHICH TWO]
-- ⚠️ Direct PDF addresses for B, C, D could not be found; they are accessed via separate pages through the TTB menu.
+- Sets B, C and D in Turkish were listed on TTB's Foundation Level page on 14.12.2026, each as questions and answers in one PDF: B https://turkishtestingboard.org/files/exams/FL-orneksinav-B-tr.pdf · C https://turkishtestingboard.org/files/exams/FL-Sample-Exam-C-Q-A-TR.pdf · D https://turkishtestingboard.org/files/exams/ISTQB-CTFL-Sample-Exam-D-TR.pdf. Their document versions were not read; `data/ctfl-v4.0.1/meta.json` links each set's TTB page. Rule 1 applies to all four.
 - ⚠️ The Turkish translations lag behind the English ones (TR Set A v1.5 / v4.0 vs EN v1.7 / v4.0.1).
 
 ---
 
-## 5. All ISTQB certifications (September 2026)
+## 5. All ISTQB certifications (December 2026)
 
-> Source: *Exam Structures & Rules tables* v1.19 (19.08.2026) Overview table. This table is direct seed data for `data/certifications.json`.
+> Source: *Exam Structures & Rules tables* **v1.21 (09.11.2026)** Overview table, read 14.12.2026. This table is direct seed data for `data/certifications.json`. v1.20 corrected the CTAL-AT v2.0 sheet; v1.21 added CTEL-TM v2.0, CT-GaMe v2.0, CT-STA and CT-UT v2.0 and removed CTAL-TA v3.1. Neither touches the CTFL, CT-AI v1.0 or CT-AI v2.0 sheets. CT-DAT was in the Overview table before and is now in the catalogue too.
 
 | Stream | Level | Abbreviation | Name | Questions | Points | Pass mark | Duration | +25% | On TTB |
 |---|---|---|---|---|---|---|---|---|---|
 | Core | Foundation | **CTFL** | Certified Tester Foundation Level v4.0 | 40 | 40 | 26 | 60 | 75 | ✔ TR+EN |
 | Core | Advanced | CTAL-AT | Agile Tester v2.0 | 40 | 52 | 34 | 90 | 113 | ✔ |
 | Core | Advanced | CTAL-TA | Test Analyst v4.0 | 45 | 78 | 51 | 120 | 150 | ✔ TR |
-| Core | Advanced | CTAL-TA | Test Analyst v3.1 | 40 | 80 | 52 | 120 | 150 | — |
 | Core | Advanced | CTAL-TAE | Test Automation Engineering v2.0 | 40 | 66 | 43 | 90 | 113 | ✔ |
 | Core | Advanced | CTAL-TM | Test Management v3.0 | 50 | 88 | 58 | 120 | 150 | ✔ |
 | Core | Advanced | CTAL-TTA | Technical Test Analyst v4.0 | 45 | 78 | 51 | 120 | 150 | ✔ |
+| Core | Expert | CTEL-TM | Expert Level Test Management v2.0 | 45 | 113 | 74 | 150 | 188 | — |
 | Agile | Foundation | CTFL-AT | Agile Tester | 40 | 40 | 26 | 90 | 113 | ✔ EN |
 | Agile | Advanced | CTAL-ATT | Agile Technical Tester | 40 | 64 | 42 | 90 | 113 | — |
 | Specialist | — | CT-AcT | Acceptance Testing | 40 | 40 | 26 | 60 | 75 | — |
-| Specialist | — | CT-AI | AI Testing v2.0 | 40 | 44 | 29 | 60 | 75 | ✔ EN syllabus only; TTB exams from 21.10.2027 (§8) |
+| Specialist | — | CT-AI | AI Testing v2.0 | 40 | 44 | 29 | 60 | 75 | ✔ TR syllabus since 02.12.2026; TTB exams from 21.04.2027 (§8) |
 | Specialist | — | CT-AI | AI Testing v1.0 | 40 | 47 | 31 | 60 | 75 | ✔ TR |
 | Specialist | — | CT-ATLaS | Agile Test Leadership at Scale v2.0 | 40 | 71 | 47 | 120 | 150 | — |
 | Specialist | — | CT-ATLaS | ATLaS v2.0 UPGRADE | 23 | 44 | 29 | 75 | 94 | — |
 | Specialist | — | CT-AuT | Automotive Software Tester v2.1 | 40 | 40 | 26 | 60 | 75 | ✔ TR |
 | Specialist | — | CT-AuT | Automotive Software Tester v1.0 | 40 | 40 | 26 | 60 | 75 | ✔ |
-| Specialist | — | CT-GaMe | Game Testing | 40 | 40 | 26 | 60 | 75 | ✔ |
+| Specialist | — | CT-DAT | Digital Accessibility Testing | 40 | 44 | 29 | 59 | 74 | — |
+| Specialist | — | CT-GaMe | Game Testing v2.0 | 40 | 40 | 26 | 59 | 74 | — |
+| Specialist | — | CT-GaMe | Game Testing v1.0 | 40 | 40 | 26 | 60 | 75 | ✔ |
 | Specialist | — | CT-GenAI | Testing with Generative AI | 40 | 46 | 30 | 60 | 75 | ✔ |
 | Specialist | — | CT-GT | Gambling Industry Tester | 40 | 40 | 26 | 60 | 75 | — |
 | Specialist | — | CT-FT | Finance Testing | 40 | 45 | 30 | 60 | 75 | — |
@@ -198,19 +200,23 @@ Page: https://www.turkishtestingboard.org/en/certified-tester-foundation-level-s
 | Specialist | — | CT-PT | Performance Testing | 40 | 40 | 26 | 90 | 113 | ✔ |
 | Specialist | — | CT-QDO | Quality in DevOps | 40 | 45 | 30 | 60 | 75 | — |
 | Specialist | — | CT-SEC | Security Tester | 45 | 80 | 52 | 120 | 150 | — |
+| Specialist | — | CT-STA | Security Test Analyst | 40 | 44 | 29 | 90 | 113 | — |
 | Specialist | — | CT-STE | Security Test Engineer | 40 | 43 | 28 | 75 | 94 | — |
 | Specialist | — | CT-TAS | Test Automation Strategy v1.0 | 40 | 49 | 32 | 60 | 75 | — |
-| Specialist | — | CT-UT | Usability Testing | 40 | 40 | 26 | 60 | 75 | — |
+| Specialist | — | CT-UT | Usability Testing v2.0 | 40 | 47 | 31 | 60 | 75 | — |
+| Specialist | — | CT-UT | Usability Testing v1.0 | 40 | 40 | 26 | 60 | 75 | — |
 
-**Expert Level** (different exam structure, includes essays; not in the Overview table):
+**Expert Level:** since v1.21 the Overview table lists **CTEL-TM v2.0** (row above). The older Expert modules are still not in it:
 CTEL-ITP-ATP · CTEL-ITP-ITPI · CTEL-TM-SM · CTEL-TM-OTM · CTEL-TM-MTT
-⚠️ Expert Level exam parameters could not be verified in an official table.
+⚠️ Their exam parameters could not be verified in an official table.
+
+The "On TTB" column says whether TTB's registration page or menu lists the exam. On 14.12.2026 TTB's shop (`/kayit/`) listed CTFL, CTFL-AT, CT-PT, CT-AI, CT-GaMe, CT-AuT, CT-GenAI, CTAL-TM, CTAL-TA, CTAL-TTA and CTAL-TAE, plus CTFL + CT-AI, CTFL + CT-GenAI and CTFL + CT-GenAI + CT-AI bundles. It did not list CTAL-AT, which this table still marks ✔ from the menu; the rows added on 14.12.2026 are marked — because TTB names none of them by version.
 
 ### TTB practical information
 - Exam format: **Remote Online** (appointment system, from your own computer)
 - CTFL fee: **5,950 TRY + 20% VAT**
 - No prerequisite
-- TTB has been administering exams since 2006; ISO 9001 / 17024 certifications valid until May 2027
+- TTB has been administering exams since 2006; ISO 9001 / 17024 certifications valid until 14 May 2027 (site footer, read 14.12.2026)
 - **The exam booklet has questions in both Turkish and English** → direct basis for our bilingual UX
 
 ---
@@ -249,18 +255,21 @@ The following items must **not be asserted** in the product:
 1. **Negative marking** — not mentioned in any ISTQB document (TTB states there is none for exams taken through it, §9, which says nothing about the paper itself); can't be said to exist, can't be said not to.
 2. ~~**The ISTQB Glossary's CC BY 4.0 license**~~ — **verified 22.09.2026** and removed from this list. The footer of the rendered page (`glossary.istqb.org/en_US/search`, glossary V4.8.1) reads *"Except where otherwise noted, content on this site is licensed under a Creative Commons Attribution 4.0 International license"*, linking to creativecommons.org. Screenshot: `docs/evidence/istqb-glossary-licence-2026-09-22.png`. Two caveats carried forward: the live glossary is **V4.8.1**, not the syllabus's v4.0.1, and the API does not report the release, so the copied data records each term's `revision` and the index records `fetchedAt` (docs/08 §5); and *"except where otherwise noted"* makes the notice a default that a page can override, so each page is checked on its own.
 3. **Turkish term translation in the Glossary** — not found in the API.
-4. **Direct PDF addresses for TTB Turkish sample exams B/C/D.**
+4. ~~**Direct PDF addresses for TTB Turkish sample exams B/C/D.**~~ — found 14.12.2026 on TTB's Foundation Level page (§3).
 5. **Expert Level exam parameters.**
 6. The contradiction between TTB's "6 May 2024" date and ISTQB's 15.09.2024 errata date.
 7. Whether Sample Exams C and D will be updated to v4.0.1.
 8. **CTFL-AT exam length.** The *Exam Structures & Rules tables* v1.19 Overview row gives **90** minutes; ISTQB's CTFL-AT certification page (read 02.10.2026) gives **60** (+25% non-native). Not used by the product (F4-01 moved to CT-AI, §8); `data/certifications.json` keeps the tables' value.
-9. **Turkish wording of the CT-AI v2.0 learning objectives.** No Turkish v2.0 syllabus exists (§8), so the TR texts in `data/ct-ai-v2.0/objectives.json` are editorial translations, marked as such in that file's `source`.
+9. ~~**Turkish wording of the CT-AI v2.0 learning objectives.**~~ — settled 14.12.2026: TTB published the Turkish v2.0 syllabus on 02.12.2026 (§8), and `data/ct-ai-v2.0/objectives.json` now copies its texts.
+10. **Whether TTB still sells the CT-AI v1.0 exam after 21.04.2027.** ISTQB lets non-English v1.0 exams run until 21.10.2027, but TTB says v2.0 applies to its exams from 21.04.2027 and names no v1.0 date of its own.
+11. **The Glossary API's `used_in` lists, 14.12.2026.** A fresh `yarn fetch:glossary` would drop 5 CTFL terms (among them *test monitoring*, a CTFL v4.0 keyword) and 3 CT-AI v2.0 terms (among them *defect prediction*, which the v2.0 syllabus uses): their `used_in` now names only syllabi added since (Expert Test Management v2.0, Security Test Analyst, Usability Testing v2.0), not Foundation v4.0 or AI Testing v2.0. This reads as a data error on the API's side, so the glossary files kept their 05.10.2026 term sets; only the CT-AI v2.0 Turkish terms were refreshed from `terms.json`, offline. Re-run `yarn fetch:glossary` once the API lists these terms again.
 
 ---
 
 ## 8. CT-AI (Certified Tester AI Testing) — v2.0, and v1.0 beside it
 
 > **Last verified:** 02.10.2026. Read from the syllabus PDF and the *Exam Structures & Rules tables* v1.19, sheet "CT-AI v2.0". Neither is redistributed; local reading copies live in the git-ignored `.sources/`.
+> **Re-checked 14.12.2026:** the ISTQB page still offers syllabus v2.0 (no errata) and sample exam v2.2; tables v1.21 leave the CT-AI sheets unchanged. **TTB published the Turkish v2.0 syllabus** and **moved its v2.0 exam date from 21.10.2027 to 21.04.2027**; both rows below are updated.
 
 ### Why CT-AI and not CTFL-AT
 
@@ -274,17 +283,18 @@ F4-01 named CTFL-AT. ISTQB's CTFL-AT page (read 02.10.2026) says the certificati
 | Release announcement | 21.04.2026 (page metadata; the post shows no date) | istqb.org news |
 | v1.0 retirement | EN: **21.04.2027** · other languages: **21.10.2027** | ISTQB CT-AI page |
 | Prerequisite | CTFL | ISTQB CT-AI page |
-| Turkish syllabus | **None for v2.0.** TTB lists the v2.0 syllabus in English only. The Turkish TTB syllabus is v1.0 (2021). | TTB pages |
-| TTB exam | v1.0 today (40 questions, 47 points, pass 31); v2.0 *"will be valid in the exams to be held as of Thursday, October 21, 2027"* | TTB AI Testing exam page |
+| Turkish syllabus | **Yes, since 02.12.2026** — TTB's translation, 91 pages; its Revision History reads *"Türkçe çeviri 2.0 — Aralık 2, 2026 — TTB® Sürümü"*. LO codes stay `AI-x.y.z`, all 43 examinable LOs and K-levels match the English text. It writes *yapay zeka* (no circumflex), unlike TTB's v1.0 translation (*yapay zekâ*). | TTB v2.0 TR syllabus |
+| TTB exam | v1.0 today (40 questions, 47 points, pass 31); *"21 Nisan 2027 Çarşamba gününden itibaren yapılacak olan sınavlarda Certified Tester AI Testing (CT-AI) v2.0 geçerli olacaktır"* [v2.0 applies to exams held from Wednesday 21 April 2027]. When read on 02.10.2026 the same pages said 21 October 2027. | TTB v2.0 TR syllabus page, TTB AI Testing exam page and registration page (read 14.12.2026) |
 
 **Sources**
 - Syllabus PDF: https://istqb.org/?sdm_process_download=1&download_id=9558
 - Certification page: https://istqb.org/certifications/certified-tester-ai-testing-ct-ai/
 - Exam Structures & Rules tables: https://istqb.org/?sdm_process_download=1&download_id=3832
+- TTB v2.0 Turkish syllabus: https://www.turkishtestingboard.org/files/pdfs/ISTQB-CT-AI-Testing-V2-Syllabus-TR.pdf · page: https://www.turkishtestingboard.org/sertifikali-test-uzmani-yapay-zeka-testi-ct-ai-mufredati-v2-0-turkce/
 - TTB v2.0 syllabus page (EN): https://www.turkishtestingboard.org/sertifikali-test-uzmani-yapay-zeka-testi-ct-ai-mufredati-v2-0-ingilizce/
-- TTB v1.0 Turkish syllabus (terminology reference only): https://www.turkishtestingboard.org/files/ISTQB-CT-AI-Syllabus-v1-TR.pdf
+- TTB v1.0 Turkish syllabus: https://www.turkishtestingboard.org/files/ISTQB-CT-AI-Syllabus-v1-TR.pdf
 - TTB exam page: https://www.turkishtestingboard.org/en/ai-testing-exam/
-- Sample exam (questions v2.2, answers v2.2): linked from the ISTQB certification page. **Rule 1 applies** — never copied, translated or adapted.
+- Sample exam (questions v2.2, answers v2.2): linked from the ISTQB certification page; TTB mirrors the English one. No Turkish v2.0 sample exam was listed on 14.12.2026 (TTB's Turkish CT-AI sample is the v1.0 one). **Rule 1 applies** — never copied, translated or adapted.
 
 ### Exam
 
@@ -312,7 +322,7 @@ F4-01 named CTFL-AT. ISTQB's CTFL-AT page (read 02.10.2026) says the certificati
 
 > **Last verified:** 11.12.2026. Read from the English v1.0 syllabus PDF (2021-10-01, 99 pages, ISTQB's own copy), the TTB Turkish v1.0 syllabus, and the *Exam Structures & Rules tables* v1.19, sheet "CT-AI v1.0". None is redistributed; reading copies live in the git-ignored `.sources/`.
 
-**Why it is on the site too:** through TTB the CT-AI exam is the v1.0 paper until 21.10.2027 (table above), so a candidate in Turkey who sits it before that day studies v1.0. The site teaches both; the candidate picks one on the home screen.
+**Why it is on the site too:** through TTB the CT-AI exam is the v1.0 paper until 21.04.2027 (table above; until 14.12.2026 this said 21.10.2027), so a candidate in Turkey who sits it before that day studies v1.0. The site teaches both; the candidate picks one on the home screen.
 
 | Item | Value | Source |
 |---|---|---|
@@ -345,26 +355,26 @@ F4-01 named CTFL-AT. ISTQB's CTFL-AT page (read 02.10.2026) says the certificati
 
 ## 9. Taking the exam through TTB (F4-07)
 
-Read on **05.10.2026** from TTB's own pages (Turkish and English) and istqb.org; the in-app guide `/sinav-sureci` states only what is below. TTB's pages are the authority and can change without notice, so the guide gives the reading date in its intro, repeats it on the sale price, and links each section's pages.
+Read on **05.10.2026** and re-read on **14.12.2026** from TTB's own pages (Turkish and English) and istqb.org; the in-app guide `/sinav-sureci` states only what is below. TTB's pages are the authority and can change without notice, so the guide gives the reading date in its intro, repeats it on the sale price, and links each section's pages.
 
 | Topic | Verified fact | Source |
 |---|---|---|
 | Registration | Bought in TTB's online shop; TTB then e-mails the free slots and the candidate picks one. The date must be booked within 1 year of registering, or the right is lost. | [TTB FAQ](https://www.turkishtestingboard.org/sikca-sorulan-sorular/), [TTB exam info](https://www.turkishtestingboard.org/istqb-sinavlar-hakkinda-bilgi/) |
 | Prerequisite | None for CTFL, and no training is required. CT-AI needs CTFL. | TTB FAQ, [TTB CT-AI registration](https://www.turkishtestingboard.org/kayit/specialist-ai-testing/) |
 | Payment | Bank transfer (at the latest 15 days before the exam) or Visa / Mastercard / Amex. The e-archive invoice is issued against the T.C. kimlik number given at registration. | [TTB payment terms](https://www.turkishtestingboard.org/odeme-kosullari/), TTB FAQ |
-| Fee | List price **5,950 ₺ + 20% KDV** (CTFL and CT-AI). The shop showed a sale price of 4,700 ₺ + KDV on 05.10.2026; no end date is given; the English shop showed 98 USD + VAT. | [TTB CTFL page](https://www.turkishtestingboard.org/foundation-level/), [TTB CTFL registration](https://www.turkishtestingboard.org/kayit/foundation-level-certified-tester/), [TTB CT-AI registration](https://www.turkishtestingboard.org/kayit/specialist-ai-testing/) |
+| Fee | List price **5,950 ₺ + 20% KDV** (CTFL and CT-AI). The shop showed a sale price of 4,700 ₺ + KDV on 05.10.2026 and still on 14.12.2026; no end date is given; the English shop showed 98 USD + VAT on 05.10.2026 and **84 EUR + VAT** on 14.12.2026. On 14.12.2026 the shop also sold a CTFL + CT-AI bundle (11,900 ₺ list, 8,950 ₺ + KDV sale). | [TTB CTFL page](https://www.turkishtestingboard.org/foundation-level/), [TTB CTFL registration](https://www.turkishtestingboard.org/kayit/foundation-level-certified-tester/), [TTB CT-AI registration](https://www.turkishtestingboard.org/kayit/specialist-ai-testing/) |
 | Delivery | Remote online per the exam pages (TTB exam info also mentions in-class exams on set dates and in-person ones on request), on the Mettl platform, at a booked time, from the candidate's own computer, watched by a live proctor through the computer's camera and a smartphone's camera; the session is recorded. Time lost to a technical problem before the start does not count: the clock starts when the proctor starts the exam. The access e-mail arrives at the latest 3 days before; no reminder is sent. | TTB FAQ, TTB exam info |
 | Equipment | A computer with camera and microphone, a smartphone, a stable connection, current Chrome and the Mettl Secure Browser (which asks the candidate to close other applications). An ID card, passport or driving licence; a photo of face and ID at entry. A work computer is advised against. | TTB FAQ |
 | Forbidden | Breaks, leaving the screen, food, drink, tobacco, a second screen, headphones, a smart watch, dictionaries, a calculator, paper and pen, reading questions aloud, screenshots, noting questions. An erasable board is allowed if it is blank at the start and the end. The proctor's chat is for technical help only. | TTB FAQ |
 | Paper | The online exam has the same question count, time and pass rate as TTB's in-class exam. CTFL and CT-AI are both in Turkish and English, on the same screen. CTFL: 40 questions, 1 hour, pass mark 26, *"Yanlışlar doğruları götürmemektedir"* (wrong answers cost nothing). A candidate whose native language is not Turkish gets the English paper and 75 minutes; it is not optional and is declared in writing at registration. | TTB CTFL registration, TTB FAQ |
 | Result | By e-mail the same day; a summary by topic can be requested. The questions themselves are not shared. | TTB CTFL registration, TTB FAQ |
-| Certificate | An English e-certificate by e-mail the same day, verifiable through a link on it. CTFL certificates are valid for life. | TTB FAQ, [ISTQB certifications FAQ](https://istqb.org/help/certifications-2/) |
+| Certificate | The certificate number is in the result e-mail; *"Dijital sertifika düzenlenmemektedir"* [no digital certificate is issued] (TTB FAQ, read 14.12.2026; on 05.10.2026 the FAQ described an English e-certificate verifiable through a link). CTFL certificates are valid for life. | TTB FAQ, [ISTQB certifications FAQ](https://istqb.org/help/certifications-2/) |
 | Register | Listing on the ISTQB Successful Candidate Register is opt-in: a signed form sent to scr@turkishtestingboard.org. | [TTB SCR page](https://www.turkishtestingboard.org/istqb-sertifika-kazananlar/) |
 | Retake | A CTFL retake (2nd to 4th attempt) is **2,975 ₺ + KDV**. Per TTB there is no numeric limit, but under "ISTQB rules" attempts are limited to the number of question sets, which it does not publish; another provider is the alternative. | [TTB CTFL 2nd attempt](https://www.turkishtestingboard.org/kayit/foundation-level-2-katilim/), TTB FAQ, [ISTQB exam FAQ](https://istqb.org/help/exam/) (*"as many times as necessary"*) |
-| Postpone | Once, by e-mail at least 7 days before; later costs 50% of the fee. | TTB FAQ |
+| Postpone | Once, by e-mail at least 7 days before; later costs 50% of the fee. A candidate who rebooks more than 1 year after registering pays the current fee. | TTB FAQ |
 | Cancel | By e-mail at least 7 days before: full refund. Later: 50% refund. | TTB FAQ |
-| Appeal | Within 15 days of the result; answered within one month. | TTB FAQ |
-| CT-AI at TTB | The paper is **v1.0 (2021)**: 47 points, pass mark 31, until 21 October 2027 (§8). This site teaches both v1.0 and v2.0. | TTB CT-AI registration |
+| Appeal | Within 15 days of the result; answered within one month. Complaints (staff behaviour, procedure, privacy, ethics) have no time limit; both go to op@turkishtestingboard.org. | TTB FAQ |
+| CT-AI at TTB | The paper is **v1.0 (2021)**: 47 points, pass mark 31, until 21 April 2027 (§8; it read 21 October 2027 until TTB changed it). This site teaches both v1.0 and v2.0. | TTB CT-AI registration |
 
 **Contact for open questions:** certification@turkishtestingboard.org (TTB FAQ: *"Sınava kayıt olmadan önce certification@turkishtestingboard.org adresine e-mail göndererek program hakkında bilgi alabilirsiniz."*).
 

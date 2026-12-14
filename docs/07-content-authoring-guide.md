@@ -102,6 +102,8 @@ Every rationale carries `syllabusRef` (`§4.2.3`), `objectives[]`, and `kLevel`,
 2. **Secondary:** the TTB *Yazılım Testi Terimler Sözlüğü* (Software Testing Terms Glossary) — ⚠️ **based on v3.7, incompatible with v4.0.** Only used after verification.
 3. **Last resort:** editorial translation — marked as `trSource: "editorial"` and subject to review.
 
+The same order holds for each CT-AI version with its own TTB syllabus as the primary source: the v1.0 Turkish syllabus for `data/ct-ai-v1.0/`, and since 14.12.2026 the v2.0 Turkish syllabus (TTB, 02.12.2026) for `data/ct-ai-v2.0/` (`trSource: "ttb-ct-ai-v2.0"`). General testing terms keep the CTFL wording, so the triad stays *insan hatası/hata/arıza* even where a CT-AI syllabus writes *kusur* (v2.0 §5.1.3 *kusur enjeksiyonu testi* is written *hata enjeksiyonu testi*).
+
 > ### ⚠️ This section was completely rewritten on 19.09.2026
 > Its first version was written before the official TR syllabus was available and **most of it was wrong** —
 > in some rows the official term was even listed in the "do not use" column (e.g. **hata**, the correct

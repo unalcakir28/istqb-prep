@@ -186,7 +186,7 @@ test("CT-AI v1.0 says until when TTB examines it (F4-09)", async ({ page }) => {
   await page.goto("/");
   await pickerButton(page, CTAI_V1).click();
 
-  const date = new Intl.DateTimeFormat("en", { dateStyle: "long" }).format(new Date(2027, 9, 21));
+  const date = new Intl.DateTimeFormat("en", { dateStyle: "long" }).format(new Date(2027, 3, 21));
   await expect(
     page.getByRole("heading", {
       name: fill(en.ttbPaper.retiringTitle, {

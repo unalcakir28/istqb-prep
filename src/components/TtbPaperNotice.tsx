@@ -1,7 +1,7 @@
 /**
  * F4-09 — the version TTB examines, where it differs from the one taught.
  *
- * Through TTB the CT-AI exam is still the v1.0 paper until 21 October 2027,
+ * Through TTB the CT-AI exam is still the v1.0 paper until 21 April 2027,
  * and this site teaches both v1.0 and v2.0 (docs/03 §8): the v2.0 screens
  * say TTB still examines v1.0, the v1.0 screens say until when. A candidate picks the certification on the home screen
  * and starts from a setup screen, so the notice sits on both, not only on

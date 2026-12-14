@@ -15,7 +15,7 @@ const META = {
   syllabusVersion: "2.0",
   ttbPaper: {
     syllabusVersion: "1.0",
-    replacedOn: "2027-10-21",
+    replacedOn: "2027-04-21",
     source: "https://www.turkishtestingboard.org/en/ai-testing-exam/",
   },
 } as CertMeta;
@@ -35,7 +35,7 @@ describe("TtbPaperNotice (F4-09)", () => {
     expect(
       screen.getByRole("heading", { name: "TTB still examines CT-AI v1.0" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/teaches CT-AI v2\.0/)).toHaveTextContent("October 21, 2027");
+    expect(screen.getByText(/teaches CT-AI v2\.0/)).toHaveTextContent("April 21, 2027");
     expect(screen.getByRole("link", { name: "Taking the exam in Turkey" })).toHaveAttribute(
       "href",
       "/sinav-sureci",
@@ -43,7 +43,7 @@ describe("TtbPaperNotice (F4-09)", () => {
   });
 
   it("is gone from the first day TTB examines the taught version", () => {
-    const { container } = renderAt(META, new Date(2027, 9, 21));
+    const { container } = renderAt(META, new Date(2027, 3, 21));
 
     expect(container).toBeEmptyDOMElement();
   });
@@ -59,7 +59,7 @@ describe("TtbPaperNotice (F4-09)", () => {
     );
 
     expect(
-      screen.getByRole("heading", { name: "TTB examines CT-AI v1.0 until October 21, 2027" }),
+      screen.getByRole("heading", { name: "TTB examines CT-AI v1.0 until April 21, 2027" }),
     ).toBeInTheDocument();
     expect(screen.getByText(/follows v2\.0/)).toBeInTheDocument();
   });
