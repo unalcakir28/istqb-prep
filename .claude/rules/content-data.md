@@ -27,9 +27,10 @@ lessons, the validator's blind spots, and running writers in parallel.
 - **Three certifications.** `data/ct-ai-v1.0/` has an official TTB Turkish
   syllabus, followed except where `objectives.json`/`syllabus.json` `source`
   records a correction; its question ids are `ctai1-NNNN` and it examines K4
-  (2 points, like K3). `data/ct-ai-v2.0/` has no official Turkish syllabus:
-  its `terms.json` records a `trSource` per term, and the TR objective texts
-  are editorial (`docs/03` §8). Its question ids are `ctai-NNNN`; ids must be
+  (2 points, like K3). `data/ct-ai-v2.0/` has had an official TTB Turkish
+  syllabus since 02.12.2026 (`docs/03` §8): the TR objective texts and titles
+  copy it, and its `terms.json` records a `trSource` per term (TTB v2.0
+  wherever the term occurs there). Its question ids are `ctai-NNNN`; ids must be
   unique across certifications (check #25). Chunk names repeat across
   certifications, so `yarn publish:questions` needs `--cert <id>`. The
   manifest's certification list is generated from each `meta.json`; a new

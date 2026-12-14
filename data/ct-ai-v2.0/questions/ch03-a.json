@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": "ctai-0023",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -30,7 +30,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir depo robotunun doğru hareketlerden oluşan bir veri seti yoktur. Robot, paketleri almayı ortamında eylemler deneyerek öğrenir: bir paketi doğru yere koyduğunda puan kazanır, düşürdüğünde puan kaybeder. Bu duruma hangi MÖ biçimi EN İYİ uyar?",
+          "stem": "Bir depo robotunun doğru hareketlerden oluşan bir veri kümesi yoktur. Robot, paketleri almayı ortamında eylemler deneyerek öğrenir: bir paketi doğru yere koyduğunda puan kazanır, düşürdüğünde puan kaybeder. Bu duruma hangi makine öğrenimi biçimi EN İYİ uyar?",
           "options": [
             {
               "id": "a",
@@ -42,20 +42,20 @@
             },
             {
               "id": "c",
-              "text": "Takviyeli öğrenme, ödül ve ceza kullanılarak"
+              "text": "Pekiştirmeli öğrenme, ödül ve ceza kullanılarak"
             },
             {
               "id": "d",
-              "text": "Denetimli öğrenme, özellikle MÖ regresyonu"
+              "text": "Denetimli öğrenme, özellikle makine öğrenimi regresyonu"
             }
           ],
           "rationale": {
-            "summary": "Doğru cevaplardan oluşan bir veri seti olmadan, ortamla etkileşerek ve ödül ya da ceza alarak öğrenmek takviyeli öğrenmedir.",
+            "summary": "Doğru cevaplardan oluşan bir veri kümesi olmadan, ortamla etkileşerek ve ödül ya da ceza alarak öğrenmek pekiştirmeli öğrenmedir.",
             "byOption": {
-              "a": "Yanlış. Sınıflandırma denetimli öğrenmedir: etiketli veriyle eğitilir ve girdileri önceden tanımlı sınıflara atar. Robotun etiketli bir veri seti yoktur; kendi eylemlerinin sonucundan öğrenir.",
-              "b": "Yanlış. Kümeleme denetimsiz öğrenmedir: var olan etiketsiz bir veri setindeki veri noktalarını benzerliklerine göre gruplar. Robot veri gruplamaz; bir veri setinden değil, eylemlerine gelen geri bildirimden öğrenir.",
-              "c": "Doğru. Takviyeli öğrenmede akıllı ajan ortamıyla etkileşerek öğrenir ve eylemlerinin sonucuna göre olumlu geri bildirim (ödül) ya da olumsuz geri bildirim (ceza) alır; bir veri setinden değil deneyimden öğrenir. Robotik, müfredatın saydığı uygulama alanlarından biridir.",
-              "d": "Yanlış. MÖ regresyonu, etiketli veriden sürekli sayısal değerleri (ör. yaş, hisse fiyatı) tahmin eden denetimli öğrenmedir. Robotun kazandığı ya da kaybettiği puanlar, tahmin edilecek etiketli bir değer değil, eylemlerine gelen geri bildirimdir."
+              "a": "Yanlış. Sınıflandırma denetimli öğrenmedir: etiketli veriyle eğitilir ve girdileri önceden tanımlı sınıflara atar. Robotun etiketli bir veri kümesi yoktur; kendi eylemlerinin sonucundan öğrenir.",
+              "b": "Yanlış. Kümeleme denetimsiz öğrenmedir: var olan etiketsiz bir veri kümesindeki veri noktalarını benzerliklerine göre gruplar. Robot veri gruplamaz; bir veri kümesinden değil, eylemlerine gelen geri bildirimden öğrenir.",
+              "c": "Doğru. Pekiştirmeli öğrenmede akıllı ajan ortamıyla etkileşerek öğrenir ve eylemlerinin sonucuna göre olumlu geri bildirim (ödül) ya da olumsuz geri bildirim (ceza) alır; bir veri kümesinden değil deneyimden öğrenir. Robotik, ders programının saydığı uygulama alanlarından biridir.",
+              "d": "Yanlış. Makine öğrenimi regresyonu, etiketli veriden sürekli sayısal değerleri (ör. yaş, hisse fiyatı) tahmin eden denetimli öğrenmedir. Robotun kazandığı ya da kaybettiği puanlar, tahmin edilecek etiketli bir değer değil, eylemlerine gelen geri bildirimdir."
             }
           }
         },
@@ -99,7 +99,7 @@
     },
     {
       "id": "ctai-0024",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -125,7 +125,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir MÖ projesinde bir modelin MÖ regresyonu yaptığı belirtiliyor. Müfredata göre MÖ regresyonu NEDİR?",
+          "stem": "Bir makine öğrenimi projesinde bir modelin makine öğrenimi regresyonu yaptığı belirtiliyor. Ders programına göre makine öğrenimi regresyonu NEDİR?",
           "options": [
             {
               "id": "a",
@@ -141,15 +141,15 @@
             },
             {
               "id": "d",
-              "text": "Veri nitelikleri arasındaki ilişkileri veya bağımlılıkları belirleme"
+              "text": "Veri öznitelikleri arasındaki ilişkileri veya bağımlılıkları belirleme"
             }
           ],
           "rationale": {
-            "summary": "MÖ regresyonu, denetimli öğrenmede sürekli sayısal değer tahminidir; \"değişiklikten kaynaklanan hatalar\" anlamındaki regresyonla karıştırılmamalıdır.",
+            "summary": "Makine öğrenimi regresyonu, denetimli öğrenmede sürekli sayısal değer tahminidir; \"değişiklikten kaynaklanan hatalar\" anlamındaki regresyonla karıştırılmamalıdır.",
             "byOption": {
-              "a": "Yanlış. Bu, diğer ISTQB müfredatlarında kullanılan regresyon anlamıdır; müfredat, MÖ bağlamındaki MÖ regresyonunun bundan farklı olduğunu özellikle belirtir.",
-              "b": "Yanlış. Bu, sınıflandırmanın tanımıdır. Sınıflandırma ve MÖ regresyonu denetimli öğrenmenin iki türüdür, ama ilki sınıf, ikincisi sürekli sayısal değer üretir.",
-              "c": "Doğru. Müfredata göre MÖ regresyonu, denetimli öğrenmenin sürekli sayısal değerleri tahmin eden türüdür (ör. kişinin yaşını veya hisse fiyatlarını tahmin etmek).",
+              "a": "Yanlış. Bu, diğer ISTQB ders programlarında kullanılan regresyon anlamıdır; ders programı, makine öğrenimi bağlamındaki makine öğrenimi regresyonunun bundan farklı olduğunu özellikle belirtir.",
+              "b": "Yanlış. Bu, sınıflandırmanın tanımıdır. Sınıflandırma ve makine öğrenimi regresyonu denetimli öğrenmenin iki türüdür, ama ilki sınıf, ikincisi sürekli sayısal değer üretir.",
+              "c": "Doğru. Ders programına göre makine öğrenimi regresyonu, denetimli öğrenmenin sürekli sayısal değerleri tahmin eden türüdür (ör. kişinin yaşını veya hisse fiyatlarını tahmin etmek).",
               "d": "Yanlış. Bu, denetimsiz öğrenmenin ilişkilendirme türüdür (ör. satın alma davranışındaki örüntüleri bulmak); regresyon denetimli öğrenmeye aittir."
             }
           }
@@ -194,7 +194,7 @@
     },
     {
       "id": "ctai-0025",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -219,11 +219,11 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir model, model üretimi sırasındaki değerlendirmede kabul kriterlerini karşılamıştır. Bağımsız bir test veri setiyle sınandığında ise performansı değerlendirmedeki performansından belirgin biçimde düşüktür. MÖ iş akışına göre aşağıdakilerden hangisi GEREKEBİLİR?",
+          "stem": "Bir model, model üretimi sırasındaki değerlendirmede kabul kriterlerini karşılamıştır. Bağımsız bir test veri kümesiyle sınandığında ise performansı değerlendirmedeki performansından belirgin biçimde düşüktür. Makine öğrenimi iş akışına göre aşağıdakilerden hangisi GEREKEBİLİR?",
           "options": [
             {
               "id": "a",
-              "text": "Test veri setini eğitim verisine katmak ve aynı test veri setiyle yeniden sınamak, böylece sonucun yükseldiğini göstermek"
+              "text": "Test veri kümesini eğitim verisine katmak ve aynı test veri kümesiyle yeniden sınamak, böylece sonucun yükseldiğini göstermek"
             },
             {
               "id": "b",
@@ -241,10 +241,10 @@
           "rationale": {
             "summary": "İş akışı, test sonucunun değerlendirmeyle karşılaştırılmasını ve belirgin bir düşüş varsa model üretimine veya veri hazırlığına dönülmesini öngörür.",
             "byOption": {
-              "a": "Yanlış. Test veri seti bağımsız olmalıdır; eğitime katıldıktan sonra aynı veriyle sınamak bağımsızlığı yok eder ve düşüşün nedenini çözmek yerine gizler.",
-              "b": "Yanlış. Test, kabul edilen MÖ fonksiyonel performans kriterlerinin karşılandığını doğrular; değerlendirmeden belirgin biçimde düşük bir sonuç dağıtımın önünde engeldir; iyi bir değerlendirme bu sonucu geçersiz kılmaz.",
-              "c": "Doğru. Müfredata göre bağımsız test verisiyle elde edilen performans değerlendirmedekinden belirgin biçimde düşükse, model üretimi etkinliklerine veya hatta yeni bir model eğitmek için veri hazırlama ve test etmeye dönmek gerekebilir.",
-              "d": "Yanlış. Kabul kriterleri iş önceliklerine göre paydaşlarla anlaşılarak belirlenir; geçmek için kriteri gevşetmek, müfredattaki iş akışının önerdiği bir yanıt değildir."
+              "a": "Yanlış. Test veri kümesi bağımsız olmalıdır; eğitime katıldıktan sonra aynı veriyle sınamak bağımsızlığı yok eder ve düşüşün nedenini çözmek yerine gizler.",
+              "b": "Yanlış. Test, kabul edilen makine öğrenimi fonksiyonel performans kriterlerinin karşılandığını doğrular; değerlendirmeden belirgin biçimde düşük bir sonuç dağıtımın önünde engeldir; iyi bir değerlendirme bu sonucu geçersiz kılmaz.",
+              "c": "Doğru. Ders programına göre bağımsız test verisiyle elde edilen performans değerlendirmedekinden belirgin biçimde düşükse, model üretimi etkinliklerine veya hatta yeni bir model eğitmek için veri hazırlama ve test etmeye dönmek gerekebilir.",
+              "d": "Yanlış. Kabul kriterleri iş önceliklerine göre paydaşlarla anlaşılarak belirlenir; geçmek için kriteri gevşetmek, ders programındaki iş akışının önerdiği bir yanıt değildir."
             }
           }
         },
@@ -288,7 +288,7 @@
     },
     {
       "id": "ctai-0026",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -313,7 +313,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "MÖ iş akışında modeli oluşturan algoritmaya parametreler aktarılır. Aşağıdakilerden hangisi bir ALGORİTMA hiperparametresidir?",
+          "stem": "Makine öğrenimi iş akışında modeli oluşturan algoritmaya parametreler aktarılır. Aşağıdakilerden hangisi bir ALGORİTMA hiperparametresidir?",
           "options": [
             {
               "id": "a",
@@ -336,7 +336,7 @@
             "summary": "Model yapısını tanımlayan parametreler model hiperparametreleri, eğitimi denetleyenler algoritma hiperparametreleridir; yineleme sayısı ikinci gruptadır.",
             "byOption": {
               "a": "Yanlış. Model yapısını tanımlayan parametreler (ör. sinir ağının katman sayısı) model hiperparametreleridir; eğitimi denetleyenler algoritma hiperparametreleridir.",
-              "b": "Yanlış. Karar ağacının derinliği de modelin yapısını tanımlar, dolayısıyla bir model hiperparametresidir; müfredat bunu katman sayısıyla birlikte örnek verir.",
+              "b": "Yanlış. Karar ağacının derinliği de modelin yapısını tanımlar, dolayısıyla bir model hiperparametresidir; ders programı bunu katman sayısıyla birlikte örnek verir.",
               "c": "Doğru. Eğitimi denetleyen parametreler (ör. sinir ağı eğitiminde kullanılacak yineleme sayısı) algoritma hiperparametreleridir.",
               "d": "Yanlış. Ağırlıklar, eğitim sırasında kayıp geri beslenerek ayarlanan öğrenilmiş değerlerdir; algoritmaya eğitimden önce aktarılan hiperparametreler değildir."
             }
@@ -382,7 +382,7 @@
     },
     {
       "id": "ctai-0027",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -409,7 +409,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir ekip önceden eğitilmiş bir büyük dil modeli (LLM) kullanıyor ve modelin, kuruluşun iç ürün kılavuzlarına dair soruları daha isabetli yanıtlamasını istiyor. Bunun için erişimle artırılmış üretimi (RAG) kullanmaya karar veriyor. Aşağıdakilerden hangisi RAG'in bunu nasıl sağladığını doğru anlatır?",
+          "stem": "Bir ekip önceden eğitilmiş bir büyük dil modeli (LLM) kullanıyor ve modelin, kuruluşun iç ürün kılavuzlarına dair soruları daha isabetli yanıtlamasını istiyor. Bunun için erişim destekli üretimi (RAG) kullanmaya karar veriyor. Aşağıdakilerden hangisi RAG'in bunu nasıl sağladığını doğru anlatır?",
           "options": [
             {
               "id": "a",
@@ -434,7 +434,7 @@
               "a": "Yanlış. Bu ince ayardır: önceden eğitilmiş ağ göreve özgü veriyle ek eğitimden geçer ve model değişir. RAG'de önceden eğitilmiş modelde hiçbir değişiklik yapılmaz.",
               "b": "Yanlış. Yalnızca çıktı ucuna yakın katmanları yeniden eğitmek, ince ayarın uygulanabileceği yollardan biridir ve modeli değiştirir. RAG ise modeli değiştirmez, bunun yerine istemi zenginleştirir.",
               "c": "Doğru. RAG'de göreve özgü veri kaynakları aranabilir biçime dönüştürülür, ilgili belgeler bulunur ve LLM'e iletilen geliştirilmiş isteme eklenir; LLM'e daha ilgili bilgi ulaştığı için yanıtı büyük olasılıkla daha isabetli olur ve önceden eğitilmiş modelde hiçbir değişiklik yapılmaz.",
-              "d": "Yanlış. Modelin MÖ fonksiyonel performansını değerlendirip kabul kriterlerini karşılayana dek sürdürmek ince ayarın döngüsüdür (değerlendir, sonra ince ayara devam et). RAG modeli belgelere göre değerlendirmez; ilgili belgeleri isteme ekler."
+              "d": "Yanlış. Modelin makine öğrenimi fonksiyonel performansını değerlendirip kabul kriterlerini karşılayana dek sürdürmek ince ayarın döngüsüdür (değerlendir, sonra ince ayara devam et). RAG modeli belgelere göre değerlendirmez; ilgili belgeleri isteme ekler."
             }
           }
         },
@@ -478,7 +478,7 @@
     },
     {
       "id": "ctai-0028",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -504,7 +504,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, önceden eğitilmiş bir görüntü sınıflandırıcısına yeni bir görev için ince ayar yapıyor. Modelin sağlayıcısı, özgün görevinde modelin güvenilir ve adil çalıştığını bildiriyor. Ekibin ince ayarlı modeli yine de güvenilirlik ve adillik açısından test etmesi neden gerekir?",
+          "stem": "Bir ekip, önceden eğitilmiş bir görüntü sınıflandırıcısına yeni bir görev için ince ayar yapıyor. Modelin sağlayıcısı, özgün görevinde modelin güvenilir ve adil çalıştığını bildiriyor. Ekibin ince ayarlı modeli yine de güvenilirlik ve adalet açısından test etmesi neden gerekir?",
           "options": [
             {
               "id": "a",
@@ -516,20 +516,20 @@
             },
             {
               "id": "c",
-              "text": "Önceden eğitilmiş modeldeki yanlılıklar ve güvenlik açıkları genellikle yeni modele taşınır, görev farklı olsa bile"
+              "text": "Önceden eğitilmiş modeldeki önyargılar ve güvenlik açıkları genellikle yeni modele taşınır, görev farklı olsa bile"
             },
             {
               "id": "d",
-              "text": "Yalnızca erişimle artırılmış üretimde test gerekir; çünkü ince ayar, devralınan sınırlılıkları ortadan kaldırır"
+              "text": "Yalnızca erişim destekli üretimde test gerekir; çünkü ince ayar, devralınan sınırlılıkları ortadan kaldırır"
             }
           ],
           "rationale": {
-            "summary": "Önceden eğitilmiş modelin yanlılıkları ve güvenlik açıkları genellikle ince ayarlı yeni modele de geçer; sağlayıcının özgün görev raporu bunu ortadan kaldırmaz.",
+            "summary": "Önceden eğitilmiş modelin önyargıları ve güvenlik açıkları genellikle ince ayarlı yeni modele de geçer; sağlayıcının özgün görev raporu bunu ortadan kaldırmaz.",
             "byOption": {
               "a": "Yanlış. İnce ayar, önceden eğitilmiş ağı ek eğitimle uyarlar; öğrenilmiş değerleri rastgele değerlere sıfırlamaz. Rastgele başlangıç değerleri, bir ağın sıfırdan eğitimine özgüdür.",
               "b": "Yanlış. İnce ayarın temel yararlarından biri, sıfırdan oluşturmaya kıyasla çok daha az eğitim verisi ve çaba gerektirmesidir; veri fazlalığı test ihtiyacının gerekçesi değildir.",
-              "c": "Doğru. Müfredata göre önceden eğitilmiş modeldeki yanlılıklar veya güvenlik açıkları genellikle yeni modele geçer; bu nedenle yeni görevde güvenilir ve adil çalıştığını doğrulamak için test gerekir.",
-              "d": "Yanlış. İnce ayar devralınan yanlılıkları ve güvenlik açıklarını ortadan kaldırmaz; ayrıca müfredat, önceden eğitilmiş modelin ince ayar, erişimle artırılmış üretim veya ikisiyle birlikte kullanılabileceğini belirtir ve testi bunlardan birine bağlamaz."
+              "c": "Doğru. Ders programına göre önceden eğitilmiş modeldeki önyargılar veya güvenlik açıkları genellikle yeni modele geçer; bu nedenle yeni görevde güvenilir ve adil çalıştığını doğrulamak için test gerekir.",
+              "d": "Yanlış. İnce ayar devralınan önyargıları ve güvenlik açıklarını ortadan kaldırmaz; ayrıca ders programı, önceden eğitilmiş modelin ince ayar, erişim destekli üretim veya ikisiyle birlikte kullanılabileceğini belirtir ve testi bunlardan birine bağlamaz."
             }
           }
         },
@@ -573,7 +573,7 @@
     },
     {
       "id": "ctai-0029",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.2",
@@ -598,11 +598,11 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Veri hazırlığı; veri edinimi, veri ön işleme ve öznitelik mühendisliği (feature engineering) etkinliklerinden oluşur. Aşağıdakilerden hangisi ÖZNİTELİK MÜHENDİSLİĞİ etkinliğidir?",
+          "stem": "Veri hazırlığı; veri edinimi, veri ön işleme ve özellik mühendisliği (feature engineering) etkinliklerinden oluşur. Aşağıdakilerden hangisi ÖZELLİK MÜHENDİSLİĞİ etkinliğidir?",
           "options": [
             {
               "id": "a",
-              "text": "Veride tutarlılık sağlamak için öznitelik değerlerini ölçeklemek ve normalleştirmek"
+              "text": "Veride tutarlılık sağlamak için özellik değerlerini ölçeklemek ve normalleştirmek"
             },
             {
               "id": "b",
@@ -610,20 +610,20 @@
             },
             {
               "id": "c",
-              "text": "Sağlamlığı artırmak için veri artırımı yapmak ve karşıt örnekler eklemek"
+              "text": "Sağlamlığı artırmak için veri artırma uygulamak ve çekişmeli örnekler eklemek"
             },
             {
               "id": "d",
-              "text": "MÖ modelinin performansına yaptıkları katkıya göre ilgili öznitelikleri seçmek"
+              "text": "Makine öğrenimi modelinin performansına yaptıkları katkıya göre ilgili özellikleri seçmek"
             }
           ],
           "rationale": {
-            "summary": "Öznitelik mühendisliği, özniteliklerin seçilmesi ve bilgilendirici bir alt kümenin çıkarılmasıdır; ölçekleme, etiketleme ve artırım diğer veri hazırlığı etkinliklerine aittir.",
+            "summary": "Özellik mühendisliği, özelliklerin seçilmesi ve bilgilendirici bir alt kümenin çıkarılmasıdır; ölçekleme, etiketleme ve veri artırma diğer veri hazırlığı etkinliklerine aittir.",
             "byOption": {
-              "a": "Yanlış. Tutarlılık sağlamak için veri biçimlerini dönüştürmek, ölçeklemek ve normalleştirmek veri ön işleme etkinlikleridir; kullanılan özniteliklerin değerlerini değiştirir, hangi özniteliklerin kullanılacağını seçmez.",
-              "b": "Yanlış. Verileri etiketlemek, veri ediniminin bir parçasıdır; öznitelik mühendisliği, mevcut verilerden hangi özniteliklerin kullanılacağıyla ilgilidir.",
-              "c": "Yanlış. Veri artırımı ve karşıt örnekler eklemek, veri ön işlemenin altında sayılır; amaç örnek sayısını artırmak ve saldırılara karşı sağlamlığı güçlendirmektir.",
-              "d": "Doğru. Öznitelik mühendisliği, MÖ modelinin performansına katkısına göre ilgili özniteliklerin seçilmesini ve eğitim süresini ve hesaplama maliyetini azaltmak için bilgilendirici, gereksiz olmayan bir öznitelik alt kümesinin çıkarılmasını kapsar."
+              "a": "Yanlış. Tutarlılık sağlamak için veri biçimlerini dönüştürmek, ölçeklemek ve normalleştirmek veri ön işleme etkinlikleridir; kullanılan özelliklerin değerlerini değiştirir, hangi özelliklerin kullanılacağını seçmez.",
+              "b": "Yanlış. Verileri etiketlemek, veri ediniminin bir parçasıdır; özellik mühendisliği, mevcut verilerden hangi özelliklerin kullanılacağıyla ilgilidir.",
+              "c": "Yanlış. Veri artırma ve çekişmeli örnekler eklemek, veri ön işlemenin altında sayılır; amaç örnek sayısını artırmak ve saldırılara karşı sağlamlığı güçlendirmektir.",
+              "d": "Doğru. Özellik mühendisliği, makine öğrenimi modelinin performansına katkısına göre ilgili özelliklerin seçilmesini ve eğitim süresini ve hesaplama maliyetini azaltmak için bilgilendirici, gereksiz olmayan bir özellik alt kümesinin çıkarılmasını kapsar."
             }
           }
         },
@@ -667,7 +667,7 @@
     },
     {
       "id": "ctai-0030",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.2",
@@ -693,11 +693,11 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir MÖ modeli üretime alınacaktır. Eğitim ve işletim (operasyonel) verisinin hazırlanmasına ilişkin aşağıdaki ifadelerden hangisi müfredatla TUTARLIDIR?",
+          "stem": "Bir makine öğrenimi modeli üretime alınacaktır. Eğitim verisinin ve operasyonel verinin hazırlanmasına ilişkin aşağıdaki ifadelerden hangisi ders programıyla TUTARLIDIR?",
           "options": [
             {
               "id": "a",
-              "text": "İşletim verisinin dağılımları ve öznitelik aralıkları, modelin eğitimde görmediği durumlarla sınanması için eğitim verisinden bilinçli olarak farklı olmalıdır"
+              "text": "Operasyonel verinin dağılımları ve özellik aralıkları, modelin eğitimde görmediği durumlarla sınanması için eğitim verisinden bilinçli olarak farklı olmalıdır"
             },
             {
               "id": "b",
@@ -705,7 +705,7 @@
             },
             {
               "id": "c",
-              "text": "İşletim verisi eğitim verisinin özelliklerine uymalıdır, ancak hazırlık adımları üretim verimliliği ve ölçeklenebilirlik için uyarlanabilir"
+              "text": "Operasyonel veri eğitim verisinin özelliklerine uymalıdır, ancak hazırlık adımları üretim verimliliği ve ölçeklenebilirlik için uyarlanabilir"
             },
             {
               "id": "d",
@@ -713,11 +713,11 @@
             }
           ],
           "rationale": {
-            "summary": "İşletim verisi eğitim verisinin dağılım ve öznitelik aralıklarına uymalı, hazırlık adımları ise üretim için uyarlanabilir; EDA hazırlıkla paralel yürür.",
+            "summary": "Operasyonel veri eğitim verisinin dağılım ve özellik aralıklarına uymalı, hazırlık adımları ise üretim için uyarlanabilir; EDA hazırlıkla paralel yürür.",
             "byOption": {
-              "a": "Yanlış. Model, üretimde beklenen biçimde çalışsın diye işletim verisi eğitim verisinin özellikleriyle (dağılımlar, öznitelik aralıkları) eşleşmelidir; bilinçli olarak farklı olmamalıdır.",
+              "a": "Yanlış. Model, üretimde beklenen biçimde çalışsın diye operasyonel veri eğitim verisinin özellikleriyle (dağılımlar, özellik aralıkları) eşleşmelidir; bilinçli olarak farklı olmamalıdır.",
               "b": "Yanlış. Eğitim verisi hazırlığı genellikle yinelemeli bir süreçtir; bireysel etkinlikler proje gereksinimlerine göre yeniden sıralanabilir veya atlanabilir.",
-              "c": "Doğru. Müfredata göre işletim verisi, eğitim verisinin özelliklerine (ör. veri dağılımları ve öznitelik aralıkları) uymalıdır; hazırlık adımlarının kendisi ise üretim verimliliği ve ölçeklenebilirlik için uyarlanabilir.",
+              "c": "Doğru. Ders programına göre operasyonel veri, eğitim verisinin özelliklerine (ör. veri dağılımları ve özellik aralıkları) uymalıdır; hazırlık adımlarının kendisi ise üretim verimliliği ve ölçeklenebilirlik için uyarlanabilir.",
               "d": "Yanlış. EDA, veri hazırlığı etkinliklerine paralel olarak yürütülür; veride eğilimleri, örüntüleri ve anormallikleri keşfetmeye ve veriyi görselleştirmeye yarar."
             }
           }
@@ -762,7 +762,7 @@
     },
     {
       "id": "ctai-0031",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.2",
@@ -787,32 +787,32 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, birkaç aday modeli eğitiyor, bunları kararlaştırılan MÖ fonksiyonel performans metriklerine göre karşılaştırıyor ve sonuçlarla hiperparametreleri ayarlıyor. Bu değerlendirme ve ayarlama için hangi veri seti kullanılır?",
+          "stem": "Bir ekip, birkaç aday modeli eğitiyor, bunları kararlaştırılan makine öğrenimi fonksiyonel performans metriklerine göre karşılaştırıyor ve sonuçlarla hiperparametreleri ayarlıyor. Bu değerlendirme ve ayarlama için hangi veri kümesi kullanılır?",
           "options": [
             {
               "id": "a",
-              "text": "Eğitim veri seti"
+              "text": "Eğitim veri kümesi"
             },
             {
               "id": "b",
-              "text": "Ayrılmış veri seti olarak da bilinen test veri seti"
+              "text": "Ayrılmış test veri kümesi olarak da bilinen test veri kümesi"
             },
             {
               "id": "c",
-              "text": "Doğrulama veri seti"
+              "text": "Doğrulama veri kümesi"
             },
             {
               "id": "d",
-              "text": "Dağıtımdan sonra toplanan işletim verisi"
+              "text": "Dağıtımdan sonra toplanan operasyonel veri"
             }
           ],
           "rationale": {
-            "summary": "Eğitim veri seti eğitir, doğrulama veri seti modeli değerlendirip ayarlamak için, test (ayrılmış) veri seti ise ayarlanmış modeli sınamak için kullanılır.",
+            "summary": "Eğitim veri kümesi eğitir, doğrulama veri kümesi modeli değerlendirip ayarlamak için, test (ayrılmış) veri kümesi ise ayarlanmış modeli sınamak için kullanılır.",
             "byOption": {
-              "a": "Yanlış. Eğitim veri seti modeli eğitmek için kullanılır; modelin değerlendirilip ayarlanması için ayrı bir veri seti gerekir.",
-              "b": "Yanlış. Test veri seti, ayarlanmış modeli sınamak içindir; ayarlama kararlarında kullanılırsa bağımsızlığını yitirir ve nihai ölçüm tarafsız olmaktan çıkar.",
-              "c": "Doğru. Doğrulama veri seti, modeli değerlendirmek ve ardından ayarlamak için kullanılır.",
-              "d": "Yanlış. İşletim verisi, model kullanıma alındıktan sonra izleme sırasında gündeme gelir; geliştirme sırasında modelin değerlendirilip ayarlanması için kullanılan üç mantıksal veri setinden biri değildir."
+              "a": "Yanlış. Eğitim veri kümesi modeli eğitmek için kullanılır; modelin değerlendirilip ayarlanması için ayrı bir veri kümesi gerekir.",
+              "b": "Yanlış. Test veri kümesi, ayarlanmış modeli sınamak içindir; ayarlama kararlarında kullanılırsa bağımsızlığını yitirir ve nihai ölçüm tarafsız olmaktan çıkar.",
+              "c": "Doğru. Doğrulama veri kümesi, modeli değerlendirmek ve ardından ayarlamak için kullanılır.",
+              "d": "Yanlış. Operasyonel veri, model kullanıma alındıktan sonra izleme sırasında gündeme gelir; geliştirme sırasında modelin değerlendirilip ayarlanması için kullanılan üç mantıksal veri kümesinden biri değildir."
             }
           }
         },
@@ -856,7 +856,7 @@
     },
     {
       "id": "ctai-0032",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.2",
@@ -881,7 +881,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Elde yalnızca az miktarda veri vardır. Bir ekip küçük bir ayrılmış test seti ayırdıktan sonra kalan veriye 5-katlı çapraz doğrulama uyguluyor. Aşağıdakilerden hangisi bu çapraz doğrulamada olanı doğru anlatır?",
+          "stem": "Elde yalnızca az miktarda veri vardır. Bir ekip küçük bir ayrılmış test veri kümesi ayırdıktan sonra kalan veriye 5-katlı çapraz doğrulama uyguluyor. Aşağıdakilerden hangisi bu çapraz doğrulamada olanı doğru anlatır?",
           "options": [
             {
               "id": "a",
@@ -889,7 +889,7 @@
             },
             {
               "id": "b",
-              "text": "Model bir kez tüm katlar üzerinde eğitilir, sonra her kat sırayla ek bir test veri seti olarak kullanılır"
+              "text": "Model bir kez tüm katlar üzerinde eğitilir, sonra her kat sırayla ek bir test veri kümesi olarak kullanılır"
             },
             {
               "id": "c",
@@ -897,16 +897,16 @@
             },
             {
               "id": "d",
-              "text": "Beş kat, ayrılmış test seti yerine geçer; en iyi katın skoru nihai tarafsız performans olarak kullanılır"
+              "text": "Beş kat, ayrılmış test veri kümesi yerine geçer; en iyi katın skoru nihai tarafsız performans olarak kullanılır"
             }
           ],
           "rationale": {
-            "summary": "k-katlı çapraz doğrulama, her turda k-1 kat üzerinde eğitip tutulan katta doğrular, k kez tekrarlar ve metrikleri ortalar; nihai ölçüm ayrılmış test setindendir.",
+            "summary": "k-katlı çapraz doğrulama, her turda k-1 kat üzerinde eğitip tutulan katta doğrular, k kez tekrarlar ve metrikleri ortalar; nihai ölçüm ayrılmış test veri kümesindendir.",
             "byOption": {
               "a": "Yanlış. Eğitim ve doğrulama payları ters: her turda model k-1 kat üzerinde eğitilir, tek kat üzerinde doğrulanır. Ayrıca sonuçlar, en iyi skor alınarak değil, ortalaması alınarak raporlanır.",
-              "b": "Yanlış. Çapraz doğrulamada model her turda yeniden eğitilir ve tutulan kat doğrulama için kullanılır; modelin eğitildiği veriyle sınanması tarafsız bir tahmin vermez. Test veri seti ise ayrı tutulan ayrılmış veri setidir.",
-              "c": "Doğru. k-katlı çapraz doğrulamada veri k kata bölünür, her tur için model k-1 kat üzerinde eğitilir ve tutulan katta doğrulanır, bu k kez tekrarlanır; her kat bir kez doğrulama seti olur ve metrikler daha güvenilir bir tahmin için ortalanır.",
-              "d": "Yanlış. Çapraz doğrulama sonuçları hiperparametre ayarı ve performans tahmini içindir; nihai tarafsız ölçüm, son modelin ayrılmış test setinde bir kez değerlendirilmesiyle elde edilir. Ayrılmış test seti mümkün değilse çapraz doğrulama ortalaması iyimser yanlıdır."
+              "b": "Yanlış. Çapraz doğrulamada model her turda yeniden eğitilir ve tutulan kat doğrulama için kullanılır; modelin eğitildiği veriyle sınanması tarafsız bir tahmin vermez. Test veri kümesi ise ayrı tutulan ayrılmış test veri kümesidir.",
+              "c": "Doğru. k-katlı çapraz doğrulamada veri k kata bölünür, her tur için model k-1 kat üzerinde eğitilir ve tutulan katta doğrulanır, bu k kez tekrarlanır; her kat bir kez doğrulama veri kümesi olur ve metrikler daha güvenilir bir tahmin için ortalanır.",
+              "d": "Yanlış. Çapraz doğrulama sonuçları hiperparametre ayarı ve performans tahmini içindir; nihai tarafsız ölçüm, son modelin ayrılmış test veri kümesinde bir kez değerlendirilmesiyle elde edilir. Ayrılmış test veri kümesi mümkün değilse çapraz doğrulama ortalaması iyimser bir önyargıya sahiptir."
             }
           }
         },
@@ -950,7 +950,7 @@
     },
     {
       "id": "ctai-0033",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.3",
@@ -976,7 +976,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir istenmeyen e-posta (spam) filtresi ikili sınıflandırma yapar; pozitif sınıf \"spam\"dir. 200 test iletisinde karışıklık matrisi şöyledir: TP = 48 (spam olup spam diye tahmin edilen), FP = 12 (spam olmayıp spam diye tahmin edilen), FN = 32 (spam olup spam değil diye tahmin edilen), TN = 108 (spam olmayıp spam değil diye tahmin edilen). Müfredattaki formülü kullanarak filtrenin hassasiyeti (precision) nedir?",
+          "stem": "Bir istenmeyen e-posta (spam) filtresi ikili sınıflandırma yapar; pozitif sınıf \"spam\"dir. 200 test iletisinde karmaşıklık matrisi şöyledir: TP = 48 (spam olup spam diye tahmin edilen), FP = 12 (spam olmayıp spam diye tahmin edilen), FN = 32 (spam olup spam değil diye tahmin edilen), TN = 108 (spam olmayıp spam değil diye tahmin edilen). Ders programındaki formülü kullanarak filtrenin kesinliği (precision) nedir?",
           "options": [
             {
               "id": "a",
@@ -996,12 +996,12 @@
             }
           ],
           "rationale": {
-            "summary": "Hassasiyet = TP / (TP + FP) = 48 / 60 = %80. Diğer değerler yanlış formüllerden çıkar: doğruluk, hatırlama ve F1 skoru.",
+            "summary": "Kesinlik = TP / (TP + FP) = 48 / 60 = %80. Diğer değerler yanlış formüllerden çıkar: doğruluk, geri çağırma ve F1 puanı.",
             "byOption": {
-              "a": "Yanlış. (TP + TN) / (TP + TN + FP + FN) = (48 + 108) / 200 = %78 değeri doğruluktur (accuracy), hassasiyet değil; doğruluk tüm doğru sınıflandırmaların oranıdır.",
-              "b": "Yanlış. 2 * (0,80 * 0,60) / (0,80 + 0,60) = %68,6 değeri F1 skorudur, yani hassasiyet ile hatırlamanın harmonik ortalamasıdır; hassasiyetin kendisi değildir.",
-              "c": "Yanlış. 48 / (48 + 32) = 48 / 80 = %60 değeri hatırlamadır (recall); FP ile FN yer değiştirilmiş. Hatırlama, gerçek pozitiflerin ne kadarının yakalandığını gösterir.",
-              "d": "Doğru. Hassasiyet = TP / (TP + FP) * %100 = 48 / (48 + 12) * %100 = 48 / 60 * %100 = %80."
+              "a": "Yanlış. (TP + TN) / (TP + TN + FP + FN) = (48 + 108) / 200 = %78 değeri doğruluktur (accuracy), kesinlik değil; doğruluk tüm doğru sınıflandırmaların oranıdır.",
+              "b": "Yanlış. 2 * (0,80 * 0,60) / (0,80 + 0,60) = %68,6 değeri F1 puanıdır, yani kesinlik ile geri çağırmanın harmonik ortalamasıdır; kesinliğin kendisi değildir.",
+              "c": "Yanlış. 48 / (48 + 32) = 48 / 80 = %60 değeri geri çağırmadır (recall); FP ile FN yer değiştirilmiş. Geri çağırma, gerçek pozitiflerin ne kadarının yakalandığını gösterir.",
+              "d": "Doğru. Kesinlik = TP / (TP + FP) * %100 = 48 / (48 + 12) * %100 = 48 / 60 * %100 = %80."
             }
           }
         },
@@ -1045,7 +1045,7 @@
     },
     {
       "id": "ctai-0034",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.3",
@@ -1071,7 +1071,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir sahtecilik tespit modeli, işlemleri sahte (pozitif sınıf) veya meşru olarak sınıflandırır. 200 test işleminde karışıklık matrisi şöyledir: TP = 36, FP = 4, FN = 24, TN = 136. Müfredattaki formülleri kullanarak modelin F1 skoru yüzde olarak nedir?",
+          "stem": "Bir sahtecilik tespit modeli, işlemleri sahte (pozitif sınıf) veya meşru olarak sınıflandırır. 200 test işleminde karmaşıklık matrisi şöyledir: TP = 36, FP = 4, FN = 24, TN = 136. Ders programındaki formülleri kullanarak modelin F1 puanı yüzde olarak nedir?",
           "options": [
             {
               "id": "a",
@@ -1091,12 +1091,12 @@
             }
           ],
           "rationale": {
-            "summary": "Hassasiyet %90, hatırlama %60; F1 = 2 * (0,9 * 0,6) / (0,9 + 0,6) = %72. Diğer seçenekler aritmetik ortalama, doğruluk ve yalnızca hassasiyettir.",
+            "summary": "Kesinlik %90, geri çağırma %60; F1 = 2 * (0,9 * 0,6) / (0,9 + 0,6) = %72. Diğer seçenekler aritmetik ortalama, doğruluk ve yalnızca kesinliktir.",
             "byOption": {
-              "a": "Yanlış. Hassasiyet %90 ve hatırlama %60 için (90 + 60) / 2 = %75 aritmetik ortalamadır. F1 skoru ise harmonik ortalamadır ve düşük olan değere doğru çekilir.",
+              "a": "Yanlış. Kesinlik %90 ve geri çağırma %60 için (90 + 60) / 2 = %75 aritmetik ortalamadır. F1 puanı ise harmonik ortalamadır ve düşük olan değere doğru çekilir.",
               "b": "Yanlış. (36 + 136) / 200 = %86 doğruluktur (accuracy). Çok sayıda doğru negatif (TN) doğruluğu yükseltir, ama F1 hesabında TN hiç kullanılmaz.",
-              "c": "Doğru. Hassasiyet = 36 / (36 + 4) = %90; hatırlama = 36 / (36 + 24) = %60; F1 = 2 * (90 * 60) / (90 + 60) = 10800 / 150 = %72.",
-              "d": "Yanlış. 36 / (36 + 4) = %90 yalnızca hassasiyettir. F1 skoru hassasiyet ile hatırlamayı birlikte dikkate alır; 24 kaçırılan sahte işlem (FN) skoru düşürür."
+              "c": "Doğru. Kesinlik = 36 / (36 + 4) = %90; geri çağırma = 36 / (36 + 24) = %60; F1 = 2 * (90 * 60) / (90 + 60) = 10800 / 150 = %72.",
+              "d": "Yanlış. 36 / (36 + 4) = %90 yalnızca kesinliktir. F1 puanı kesinlik ile geri çağırmayı birlikte dikkate alır; 24 kaçırılan sahte işlem (FN) skoru düşürür."
             }
           }
         },
@@ -1140,7 +1140,7 @@
     },
     {
       "id": "ctai-0035",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.4",
@@ -1173,11 +1173,11 @@
             },
             {
               "id": "b",
-              "text": "Önceki katman aktivasyonlarının ağırlıklı toplamına yanlılık değeri eklenir; sonuç doğrusal olmayan aktivasyon fonksiyonuna girer"
+              "text": "Önceki katman aktivasyonlarının ağırlıklı toplamına önyargı değeri eklenir; sonuç doğrusal olmayan aktivasyon fonksiyonuna girer"
             },
             {
               "id": "c",
-              "text": "Aktivasyon fonksiyonu yalnızca nöronun yanlılık değerine uygulanır ve sonuç, çıktı katmanından geri gelen kayıp değeriyle çarpılır"
+              "text": "Aktivasyon fonksiyonu yalnızca nöronun önyargı değerine uygulanır ve sonuç, çıktı katmanından geri gelen kayıp değeriyle çarpılır"
             },
             {
               "id": "d",
@@ -1185,11 +1185,11 @@
             }
           ],
           "rationale": {
-            "summary": "Aktivasyon değeri = doğrusal olmayan aktivasyon fonksiyonu (önceki katman aktivasyonlarının ağırlıklı toplamı + nöronun yanlılık değeri).",
+            "summary": "Aktivasyon değeri = doğrusal olmayan aktivasyon fonksiyonu (önceki katman aktivasyonlarının ağırlıklı toplamı + nöronun önyargı değeri).",
             "byOption": {
               "a": "Yanlış. Her bağlantının kendi bağımsız bir ağırlığı vardır; katman için ortak tek ağırlık yoktur. Ayrıca toplam doğrusal değil, doğrusal olmayan bir aktivasyon fonksiyonundan geçirilir.",
-              "b": "Doğru. Her bağlantının kendi ağırlığı vardır; ağırlıklı toplama nöronun kendi yanlılık değeri eklenir ve toplam doğrusal olmayan aktivasyon fonksiyonundan geçirilir; sonuç, aktivasyon değeridir.",
-              "c": "Yanlış. Aktivasyon fonksiyonu, ağırlıklı toplam ile yanlılık değerinin toplamına uygulanır. Kayıp (loss) ise eğitimde ağırlıkları ve yanlılık değerlerini ayarlamak için geri beslenir; aktivasyon değerinin hesabının parçası değildir.",
+              "b": "Doğru. Her bağlantının kendi ağırlığı vardır; ağırlıklı toplama nöronun kendi önyargı değeri eklenir ve toplam doğrusal olmayan aktivasyon fonksiyonundan geçirilir; sonuç, aktivasyon değeridir.",
+              "c": "Yanlış. Aktivasyon fonksiyonu, ağırlıklı toplam ile önyargı değerinin toplamına uygulanır. Kayıp (loss) ise eğitimde ağırlıkları ve önyargı değerlerini ayarlamak için geri beslenir; aktivasyon değerinin hesabının parçası değildir.",
               "d": "Yanlış. Aktivasyon değeri, önceki katmanın aktivasyon değerlerinden hesaplanır; bilinen doğru sonuçla karşılaştırma, ağın çıktısı için eğitimde yapılan kayıp hesabıdır, tek bir nöronun hesabı değildir."
             }
           }
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "ctai-0036",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.4",
@@ -1276,16 +1276,16 @@
             },
             {
               "id": "d",
-              "text": "Kayıp ağ boyunca geri beslenir; farkı en aza indirmek için ağırlık ve yanlılık değerleri ayarlanır"
+              "text": "Kayıp ağ boyunca geri beslenir; farkı en aza indirmek için ağırlık ve önyargı değerleri ayarlanır"
             }
           ],
           "rationale": {
-            "summary": "Kayıp ağ boyunca geri beslenir ve ağırlık ile yanlılık değerleri, fark en aza inecek biçimde ayarlanır; ağın öğrenmesi budur.",
+            "summary": "Kayıp ağ boyunca geri beslenir ve ağırlık ile önyargı değerleri, fark en aza inecek biçimde ayarlanır; ağın öğrenmesi budur.",
             "byOption": {
-              "a": "Yanlış. Öğrenme tam olarak kaybın ağdaki değerleri ayarlamasıyla gerçekleşir; kayıp eğitim boyunca ağırlıkları ve yanlılık değerlerini etkiler.",
-              "b": "Yanlış. Farklı aktivasyon fonksiyonları farklı aktivasyon değerleri üretir, ama eğitimde ayarlanan şey fonksiyon seçimi değil, ağırlık ve yanlılık değerleridir.",
+              "a": "Yanlış. Öğrenme tam olarak kaybın ağdaki değerleri ayarlamasıyla gerçekleşir; kayıp eğitim boyunca ağırlıkları ve önyargı değerlerini etkiler.",
+              "b": "Yanlış. Farklı aktivasyon fonksiyonları farklı aktivasyon değerleri üretir, ama eğitimde ayarlanan şey fonksiyon seçimi değil, ağırlık ve önyargı değerleridir.",
               "c": "Yanlış. Katman sayısı gibi ağın yapısını tanımlayan değerler hiperparametrelerdir ve eğitimden önce verilir; eğitimdeki kayıp ağın yapısını değiştirmez.",
-              "d": "Doğru. Kayıp, ağ boyunca geri beslenir ve ağırlık ile yanlılık değerlerini ayarlayarak fark en aza indirilir; eğitim verisi ağdan geçtikçe değerler kademeli olarak ayarlanır."
+              "d": "Doğru. Kayıp, ağ boyunca geri beslenir ve ağırlık ile önyargı değerlerini ayarlayarak fark en aza indirilir; eğitim verisi ağdan geçtikçe değerler kademeli olarak ayarlanır."
             }
           }
         },
@@ -1329,7 +1329,7 @@
     },
     {
       "id": "ctai-0037",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.4",
@@ -1359,28 +1359,28 @@
           "options": [
             {
               "id": "a",
-              "text": "Nöron kapsamı"
+              "text": "Nöron kapsama alanı"
             },
             {
               "id": "b",
-              "text": "Nöron sınır kapsamı"
+              "text": "Nöron sınır kapsama alanı"
             },
             {
               "id": "c",
-              "text": "Ağı uygulayan kodun deyim kapsamı"
+              "text": "Ağı uygulayan kaynak kodun deyim kapsamı"
             },
             {
               "id": "d",
-              "text": "k-bölümlü nöron kapsamı"
+              "text": "k-çok bölümlü nöron kapsama alanı"
             }
           ],
           "rationale": {
-            "summary": "Her nöronun çıktı aralığını k bölüme ayırıp etkinleşen bölümlerin oranını ölçen ölçüm, k-bölümlü nöron kapsamıdır (kMNC).",
+            "summary": "Her nöronun çıktı aralığını k bölüme ayırıp etkinleşen bölümlerin oranını ölçen ölçüm, k-çok bölümlü nöron kapsama alanıdır (kMNC).",
             "byOption": {
-              "a": "Yanlış. Nöron kapsamı, çıktısı test sırasında belirlenen bir eşiği aşan nöronların oranını ölçer; nöron çıktı aralığını bölümlere ayırmaz.",
-              "b": "Yanlış. Nöron sınır kapsamı, çıktısı eğitimde ulaşılan en yüksek değeri aşan veya en düşük değerin altına inen nöronların oranını ölçer; aralığı bölümlere ayırmaz.",
-              "c": "Yanlış. Deyim kapsamı çalıştırılan kod deyimlerini sayar; nöron aktivasyonları hakkında bir şey söylemez. Sinir ağları açıkça kodlanmış yollar izlemez, davranışlarını öğrenilmiş ağırlıklar, yanlılık değerleri ve aktivasyonlar belirler; bu nedenle ağın iç işleyişi için özel kapsam ölçümleri gerekir.",
-              "d": "Doğru. k-bölümlü nöron kapsamında (kMNC) her nöronun olası çıktı aralığı k bölüme ayrılır ve kapsam, test sırasında etkinleştirilen bölümlerin oranıdır."
+              "a": "Yanlış. Nöron kapsama alanı, çıktısı test sırasında belirlenen bir eşiği aşan nöronların oranını ölçer; nöron çıktı aralığını bölümlere ayırmaz.",
+              "b": "Yanlış. Nöron sınır kapsama alanı, çıktısı eğitimde ulaşılan en yüksek değeri aşan veya en düşük değerin altına inen nöronların oranını ölçer; aralığı bölümlere ayırmaz.",
+              "c": "Yanlış. Deyim kapsamı çalıştırılan kod deyimlerini sayar; nöron aktivasyonları hakkında bir şey söylemez. Sinir ağları açıkça kodlanmış yollar izlemez, davranışlarını öğrenilmiş ağırlıklar, önyargı değerleri ve aktivasyonlar belirler; bu nedenle ağın iç işleyişi için özel kapsam ölçümleri gerekir.",
+              "d": "Doğru. k-çok bölümlü nöron kapsama alanında (kMNC) her nöronun olası çıktı aralığı k bölüme ayrılır ve kapsam, test sırasında etkinleştirilen bölümlerin oranıdır."
             }
           }
         },
@@ -1424,7 +1424,7 @@
     },
     {
       "id": "ctai-0038",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.4",
@@ -1450,15 +1450,15 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir görüntü sınıflandırma sinir ağı için hazırlanan test paketi yüksek nöron kapsamına ulaşıyor. Bir paydaş, bu nedenle modelin gerçek dünya değişimlerine iyi genelleme yapacağı sonucuna varıyor. Müfredata göre EN İYİ yanıt hangisidir?",
+          "stem": "Bir görüntü sınıflandırma sinir ağı için hazırlanan test grubu yüksek nöron kapsama alanına ulaşıyor. Bir paydaş, bu nedenle modelin gerçek dünya değişimlerine iyi genelleme yapacağı sonucuna varıyor. Ders programına göre EN İYİ yanıt hangisidir?",
           "options": [
             {
               "id": "a",
-              "text": "Yüksek nöron kapsamı hiçbir bölümün test edilmeden kalmadığını gösterir, bu nedenle başka bir teknik gerekmez"
+              "text": "Yüksek nöron kapsama alanı hiçbir bölümün test edilmeden kalmadığını gösterir, bu nedenle başka bir teknik gerekmez"
             },
             {
               "id": "b",
-              "text": "Sinir ağlarında açıkça kodlanmış yol olmadığından nöron kapsamı anlamsızdır; yalnızca deyim kapsamı bir şey söyler"
+              "text": "Sinir ağlarında açıkça kodlanmış yol olmadığından nöron kapsama alanı anlamsızdır; yalnızca deyim kapsamı bir şey söyler"
             },
             {
               "id": "c",
@@ -1466,15 +1466,15 @@
             },
             {
               "id": "d",
-              "text": "Eşik değeri yükseltilip nöron kapsamı %100'e çıkarılırsa, genellemenin sağlandığı kabul edilebilir"
+              "text": "Eşik değeri yükseltilip nöron kapsama alanı %100'e çıkarılırsa, genellemenin sağlandığı kabul edilebilir"
             }
           ],
           "rationale": {
-            "summary": "Nöron kapsamı test edilmemiş bölgeleri ortaya çıkarır, ama genellemeyi garanti etmez; sahte ilişkiler nedeniyle karşıt ve metamorfik test gibi tekniklerle tamamlanmalıdır.",
+            "summary": "Nöron kapsama alanı test edilmemiş bölgeleri ortaya çıkarır, ama genellemeyi garanti etmez; sahte ilişkiler nedeniyle çekişmeli ve metamorfik test gibi tekniklerle tamamlanmalıdır.",
             "byOption": {
-              "a": "Yanlış. Kapsam, test girdilerinin ağın iç işleyişini ne kadar uyardığını gösterir, ama genellemeyi garanti etmez; müfredat, test uzmanlarının karşıt test ve metamorfik test gibi diğer teknikleri de kullanmasını söyler.",
-              "b": "Yanlış. Nöron kapsamı gibi yapısal ölçümler, hiç etkinleşmeyen nöron veya katmanları ortaya koyarak test edilmemiş alanları gösterdiği için yararlıdır; yalnızca tek başına yeterli değildir.",
-              "c": "Doğru. Yapısal kapsam tek başına ağın iyi genelleyeceğini veya gerçek dünya değişimlerini ele alacağını garanti etmez; sinir ağları sahte ilişkiler öğrenip yanlış nedenlerle doğru aktivasyonlar üretebilir. Bu yüzden karşıt test ve metamorfik test gibi diğer teknikler de kullanılmalıdır.",
+              "a": "Yanlış. Kapsam, test girdilerinin ağın iç işleyişini ne kadar uyardığını gösterir, ama genellemeyi garanti etmez; ders programı, test uzmanlarının çekişmeli test ve metamorfik test gibi diğer teknikleri de kullanmasını söyler.",
+              "b": "Yanlış. Nöron kapsama alanı gibi yapısal ölçümler, hiç etkinleşmeyen nöron veya katmanları ortaya koyarak test edilmemiş alanları gösterdiği için yararlıdır; yalnızca tek başına yeterli değildir.",
+              "c": "Doğru. Yapısal kapsam tek başına ağın iyi genelleyeceğini veya gerçek dünya değişimlerini ele alacağını garanti etmez; sinir ağları sahte ilişkiler öğrenip yanlış nedenlerle doğru aktivasyonlar üretebilir. Bu yüzden çekişmeli test ve metamorfik test gibi diğer teknikler de kullanılmalıdır.",
               "d": "Yanlış. Kapsam yüzdesi ne kadar yüksek olursa olsun yapısal bir ölçümdür; sahte ilişkiler yüzünden doğru görünen aktivasyonlar genellemeyi kanıtlamaz."
             }
           }
@@ -1519,7 +1519,7 @@
     },
     {
       "id": "ctai-0098",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -1545,7 +1545,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, bir ofis ısıtma sistemi için bir kontrolcü geliştiriyor. Doğru ayarlardan oluşan bir veri seti yoktur. Kontrolcü binada ayarlar dener; odalar düşük enerji tüketimiyle konforlu kaldığında olumlu, aksi durumda olumsuz bir puan alır. Müfredata göre, aşağıdakilerden hangisi burada kullanılan MÖ biçiminin bir zorluğudur?",
+          "stem": "Bir ekip, bir ofis ısıtma sistemi için bir kontrolcü geliştiriyor. Doğru ayarlardan oluşan bir veri kümesi yoktur. Kontrolcü binada ayarlar dener; odalar düşük enerji tüketimiyle konforlu kaldığında olumlu, aksi durumda olumsuz bir puan alır. Ders programına göre, aşağıdakilerden hangisi burada kullanılan makine öğrenimi biçiminin bir zorluğudur?",
           "options": [
             {
               "id": "a",
@@ -1565,12 +1565,12 @@
             }
           ],
           "rationale": {
-            "summary": "Veri seti olmadan, eylemlerinin sonucuna olumlu ya da olumsuz geri bildirim alarak öğrenen kontrolcü takviyeli öğrenme kullanır; müfredat bu biçimin zorlukları olarak ortamı kurmayı, ödül fonksiyonunu tasarlamayı ve en iyi stratejiyi seçmeyi sayar.",
+            "summary": "Veri kümesi olmadan, eylemlerinin sonucuna olumlu ya da olumsuz geri bildirim alarak öğrenen kontrolcü pekiştirmeli öğrenme kullanır; ders programı bu biçimin zorlukları olarak ortamı kurmayı, ödül fonksiyonunu tasarlamayı ve en iyi stratejiyi seçmeyi sayar.",
             "byOption": {
-              "a": "Doğru. Kontrolcü, eylemlerinin sonucuna göre ödül ve ceza alarak öğrenen akıllı bir ajan gibi davranır; bu takviyeli öğrenmedir. Müfredat, ödül fonksiyonunu tasarlamayı bu biçimin zorlukları arasında, ortamı kurmak ve istenen hedefe ulaşmak için en iyi stratejiyi seçmekle birlikte sayar.",
-              "b": "Yanlış. Her girdiyi karşılık gelen bir çıktı etiketiyle eşleştirmek denetimli öğrenmenin ihtiyacıdır: model, girdiden çıktıya eşlemeyi etiketli eğitim verisinden öğrenir. Kontrolcünün doğru ayarlardan oluşan bir veri seti yoktur; deneyimden öğrenir.",
+              "a": "Doğru. Kontrolcü, eylemlerinin sonucuna göre ödül ve ceza alarak öğrenen akıllı bir ajan gibi davranır; bu pekiştirmeli öğrenmedir. Ders programı, ödül fonksiyonunu tasarlamayı bu biçimin zorlukları arasında, ortamı kurmak ve istenen hedefe ulaşmak için en iyi stratejiyi seçmekle birlikte sayar.",
+              "b": "Yanlış. Her girdiyi karşılık gelen bir çıktı etiketiyle eşleştirmek denetimli öğrenmenin ihtiyacıdır: model, girdiden çıktıya eşlemeyi etiketli eğitim verisinden öğrenir. Kontrolcünün doğru ayarlardan oluşan bir veri kümesi yoktur; deneyimden öğrenir.",
               "c": "Yanlış. Girdileri önceden tanımlı sınıflara atamak sınıflandırmadır; etiketli veriyle eğitilen bir denetimli öğrenme görevidir. Kontrolcü okumaları sınıflara ayırmaz; eylemler dener ve sonuçlarına gelen geri bildirimden öğrenir.",
-              "d": "Yanlış. Veri noktalarını benzerliklerine göre gruplamak kümelemedir; var olan etiketsiz bir veri seti üzerinde yapılan bir denetimsiz öğrenme görevidir. Kontrolcü veri gruplamaz; ortamıyla etkileşerek öğrenir."
+              "d": "Yanlış. Veri noktalarını benzerliklerine göre gruplamak kümelemedir; var olan etiketsiz bir veri kümesi üzerinde yapılan bir denetimsiz öğrenme görevidir. Kontrolcü veri gruplamaz; ortamıyla etkileşerek öğrenir."
             }
           }
         },
@@ -1614,7 +1614,7 @@
     },
     {
       "id": "ctai-0099",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -1639,11 +1639,11 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir model \"modeli test et\" etkinliğini geçmiştir. Ekip ardından modeli, veri hattıyla birlikte, bir araçtaki gömülü bir cihazda çalışabilecek şekilde yeniden mühendislikten geçirir. MÖ iş akışına göre, model kullanıma alınmadan ÖNCE bu model için hangi adım gereklidir?",
+          "stem": "Bir model \"modeli test et\" etkinliğini geçmiştir. Ekip ardından modeli, veri hattıyla birlikte, bir araçtaki gömülü bir cihazda çalışabilecek şekilde yeniden mühendislikten geçirir. Makine öğrenimi iş akışına göre, model kullanıma alınmadan ÖNCE bu model için hangi adım gereklidir?",
           "options": [
             {
               "id": "a",
-              "text": "Doğrulama veri setiyle değerlendirmeyi yeniden yapmak ve hiperparametrelerini yeniden ayarlamak"
+              "text": "Doğrulama veri kümesiyle değerlendirmeyi yeniden yapmak ve hiperparametrelerini yeniden ayarlamak"
             },
             {
               "id": "b",
@@ -1651,20 +1651,20 @@
             },
             {
               "id": "c",
-              "text": "Modeli yeni işletim verisiyle yeniden eğitmek ve eski modelle A/B testi yaparak karşılaştırmak"
+              "text": "Modeli yeni operasyonel veriyle yeniden eğitmek ve eski modelle A/B testi yaparak karşılaştırmak"
             },
             {
               "id": "d",
-              "text": "Bağımsız test veri seti kriterleri zaten doğruladığı için modeli doğrudan kullanıma almak"
+              "text": "Bağımsız test veri kümesi kriterleri doğruladığı için modeli doğrudan kullanıma almak"
             }
           ],
           "rationale": {
             "summary": "Model üretimi ve testinden sonra model genellikle veri hattıyla birlikte dağıtım için yeniden mühendislikten geçirilir ve dağıtılan bu model, kabul kriterlerini hâlâ karşıladığını doğrulamak için test edilir.",
             "byOption": {
-              "a": "Yanlış. Modeli doğrulama veri setiyle değerlendirmek ve hiperparametrelerini ayarlamak, model üretiminin \"modeli değerlendir\" ve \"modeli ayarla\" etkinlikleridir; model test edilmeden önce gelirler. İş akışının dağıtım için yeniden mühendislikten sonra istediği kontrol bunlar değildir.",
+              "a": "Yanlış. Modeli doğrulama veri kümesiyle değerlendirmek ve hiperparametrelerini ayarlamak, model üretiminin \"modeli değerlendir\" ve \"modeli ayarla\" etkinlikleridir; model test edilmeden önce gelirler. İş akışının dağıtım için yeniden mühendislikten sonra istediği kontrol bunlar değildir.",
               "b": "Doğru. İş akışına göre \"model üretimi ve testi\" tamamlandığında ayarlanmış model genellikle veri hattıyla birlikte dağıtım için yeniden mühendislikten geçirilir ve yeniden mühendislikten geçirilmiş dağıtılan model, kabul kriterlerini hâlâ karşıladığını doğrulamak için test edilir.",
-              "c": "Yanlış. Yeni verilerle yeniden eğitmek ve en son modeli var olan modelle bir tür A/B testiyle karşılaştırmak, model işletimde kullanılırken kayma fark edildiğinde yapılan \"modeli izle ve ayarla\" etkinliğine aittir. Bu model henüz kullanıma alınmamıştır.",
-              "d": "Yanlış. Bu seçenek, bağımsız test veri setinin sonuçları gelince işin bittiğini varsayar. İş akışı orada bitmez: yeniden mühendislikten geçirilmiş dağıtılan model, kabul kriterlerini hâlâ karşıladığını doğrulamak için yeniden test edilir."
+              "c": "Yanlış. Yeni verilerle yeniden eğitmek ve en son modeli var olan modelle bir tür A/B testiyle karşılaştırmak, model operasyonel kullanımdayken sapma fark edildiğinde yapılan \"modeli izle ve ayarla\" etkinliğine aittir. Bu model henüz kullanıma alınmamıştır.",
+              "d": "Yanlış. Bu seçenek, bağımsız test veri kümesinin sonuçları gelince işin bittiğini varsayar. İş akışı orada bitmez: yeniden mühendislikten geçirilmiş dağıtılan model, kabul kriterlerini hâlâ karşıladığını doğrulamak için yeniden test edilir."
             }
           }
         },
@@ -1708,7 +1708,7 @@
     },
     {
       "id": "ctai-0100",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.1",
@@ -1756,8 +1756,8 @@
           "rationale": {
             "summary": "İnce ayarın başarısı, özgün görev ile yeni görev arasındaki benzerliğe bağlıdır; aynı kamera görüntülerinde başka bir yol kullanıcısını sınıflandırmak küçük bir farktır, girdi türünün ya da görev türünün değişmesi ise büyük bir farktır.",
             "byOption": {
-              "a": "Yanlış. Görüntülerden konuşma sesine geçmek görevler arasında büyük bir farktır. Müfredat, bir görüntü sınıflandırıcısını konuşma aksanlarına uyarlamayı, fark daha büyük olduğu için daha az etkili kalan ince ayar örneği olarak verir.",
-              "b": "Yanlış. Bu görev trafik konusunu korur ama görevi değiştirir: sürekli bir sayısal değeri tahmin etmek sınıflandırma değil MÖ regresyonudur ve girdi görüntü değil sensör kayıtlarıdır. Belirleyici olan konu alanının değil görevlerin benzerliğidir; burada fark büyüktür.",
+              "a": "Yanlış. Görüntülerden konuşma sesine geçmek görevler arasında büyük bir farktır. Ders programı, bir görüntü sınıflandırıcısını konuşma aksanlarına uyarlamayı, fark daha büyük olduğu için daha az etkili kalan ince ayar örneği olarak verir.",
+              "b": "Yanlış. Bu görev trafik konusunu korur ama görevi değiştirir: sürekli bir sayısal değeri tahmin etmek sınıflandırma değil makine öğrenimi regresyonudur ve girdi görüntü değil sensör kayıtlarıdır. Belirleyici olan konu alanının değil görevlerin benzerliğidir; burada fark büyüktür.",
               "c": "Doğru. İnce ayarın başarısı özgün görev ile yeni görev arasındaki benzerliğe bağlıdır ve küçük farklar oldukça etkili bir ince ayar sağlayabilir. Aynı tür kamera görüntülerinde bisiklet türlerini sınıflandırmak, taşıt türlerini sınıflandırmaktan küçük bir adımdır; bir kedi ırkı sınıflandırıcısını köpek ırklarına uyarlamaya benzer.",
               "d": "Yanlış. Sahtecilik tespiti de bir sınıflandırma görevidir, ancak görüntüler yerine tablo biçimindeki kayıtlar üzerindedir. \"Sınıflandırma\" adını paylaşmak iki görevi benzer yapmaz: ağın işlemeyi öğrendiği veri tamamen farklıdır, dolayısıyla fark büyüktür."
             }
@@ -1803,7 +1803,7 @@
     },
     {
       "id": "ctai-0101",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.2",
@@ -1829,7 +1829,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir üretim hattından gelen saatlik okumalardan oluşan bir veri setinde boşluklar vardır: bazı sıcaklık değerleri hiç kaydedilmemiştir. Bir veri mühendisi, eğitimden önce her boşluğu o sensörün kaydedilmiş sıcaklıklarının medyanıyla doldurur. Bu hangi veri hazırlığı etkinliğidir?",
+          "stem": "Bir üretim hattından gelen saatlik okumalardan oluşan bir veri kümesinde boşluklar vardır: bazı sıcaklık değerleri hiç kaydedilmemiştir. Bir veri mühendisi, eğitimden önce her boşluğu o sensörün kaydedilmiş sıcaklıklarının medyanıyla doldurur. Bu hangi veri hazırlığı etkinliğidir?",
           "options": [
             {
               "id": "a",
@@ -1837,7 +1837,7 @@
             },
             {
               "id": "b",
-              "text": "Öznitelik mühendisliği, bilgilendirici ve birbirini tekrarlamayan öznitelikleri çıkarma"
+              "text": "Özellik mühendisliği, bilgilendirici ve birbirini tekrarlamayan özellikleri çıkarma"
             },
             {
               "id": "c",
@@ -1851,8 +1851,8 @@
           "rationale": {
             "summary": "Eksik değerleri ortalama, medyan ya da mod ile doldurmak, verinin eksiksizliğini koruyan bir veri ön işleme etkinliği olan veri temizlemenin parçasıdır.",
             "byOption": {
-              "a": "Yanlış. Veri edinimi; ilgili veri türlerini belirlemeyi, veriyi veri tabanları, API'ler ya da gerçek zamanlı sensörler gibi kaynaklardan toplamayı ve denetimli öğrenme için veriyi etiketlemeyi kapsar. Okumalar zaten toplanmıştır; boşlukları doldurmak, veri setinde zaten bulunan veri üzerinde yapılan bir iştir.",
-              "b": "Yanlış. Öznitelik mühendisliği, öznitelikleri MÖ model performansına katkılarına göre seçer ve mevcut özniteliklerden bilgilendirici, birbirini tekrarlamayan bir alt küme çıkarır. Eksik değerleri doldurmak öznitelik seçmez ya da azaltmaz: sıcaklık özniteliği yerinde kalır, yalnızca boşlukları doldurulur.",
+              "a": "Yanlış. Veri edinimi; ilgili veri türlerini belirlemeyi, veriyi veri tabanları, API'ler ya da gerçek zamanlı sensörler gibi kaynaklardan toplamayı ve denetimli öğrenme için veriyi etiketlemeyi kapsar. Okumalar zaten toplanmıştır; boşlukları doldurmak, veri kümesinde zaten bulunan veri üzerinde yapılan bir iştir.",
+              "b": "Yanlış. Özellik mühendisliği, özellikleri makine öğrenimi model performansına katkılarına göre seçer ve mevcut özelliklerden bilgilendirici, birbirini tekrarlamayan bir alt küme çıkarır. Eksik değerleri doldurmak özellik seçmez ya da azaltmaz: sıcaklık özelliği yerinde kalır, yalnızca boşlukları doldurulur.",
               "c": "Doğru. Veriyi temizlemek veri ön işlemenin parçasıdır ve verinin eksiksizliğini korumak için eksik değerleri ortalama, medyan ya da mod gibi tekniklerle doldurmayı içerir. Her boşluğu sensörün medyanıyla doldurmak tam olarak budur.",
               "d": "Yanlış. Keşifsel veri analizi, veri hakkında içgörü sağlamak için veri hazırlığıyla paralel yürütülür: verideki eğilimleri, örüntüleri ve anomalileri keşfeder ve veriyi görselleştirir. Değerlerin eksik olduğunu ortaya çıkarabilir, ancak onları doldurmaz."
             }
@@ -1898,7 +1898,7 @@
     },
     {
       "id": "ctai-0102",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.2",
@@ -1924,32 +1924,32 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Nadir bir hastalık için geliştirilen bir sınıflandırıcının verisi o kadar kıttır ki ekip ayrılmış bir test seti ayıramaz. Ekip tüm veri üzerinde 10-katlı çapraz doğrulama uygular, sonuçları hiperparametreleri ayarlamak için kullanır ve on katın ortalama F1 skorunu modelin beklenen performansı olarak raporlar. Raporlanan değerle ilgili hangi ifade DOĞRUDUR?",
+          "stem": "Nadir bir hastalık için geliştirilen bir sınıflandırıcının verisi o kadar kıttır ki ekip ayrılmış bir test veri kümesi ayıramaz. Ekip tüm veri üzerinde 10-katlı çapraz doğrulama uygular, sonuçları hiperparametreleri ayarlamak için kullanır ve on katın ortalama F1 puanını modelin beklenen performansı olarak raporlar. Raporlanan değerle ilgili hangi ifade DOĞRUDUR?",
           "options": [
             {
               "id": "a",
-              "text": "Yanlı değildir, çünkü her kat doğrulama seti olarak bir kez kullanılmıştır"
+              "text": "Önyargılı değildir, çünkü her kat doğrulama veri kümesi olarak bir kez kullanılmıştır"
             },
             {
               "id": "b",
-              "text": "İyimser yanlıdır ve yanlı olmayan bir performans tahmini işlevi göremez"
+              "text": "İyimser bir önyargıya sahiptir ve tarafsız bir performans tahmini işlevi göremez"
             },
             {
               "id": "c",
-              "text": "Kötümser yanlıdır, çünkü her turda model yalnızca dokuz katla eğitilir"
+              "text": "Kötümser bir önyargı taşır, çünkü her turda model yalnızca dokuz katla eğitilir"
             },
             {
               "id": "d",
-              "text": "Yalnızca k, 10 yerine tam olarak 5 seçilirse yanlı olmayan bir tahmindir"
+              "text": "Yalnızca k, 10 yerine tam olarak 5 seçilirse tarafsız bir tahmindir"
             }
           ],
           "rationale": {
-            "summary": "Veri aşırı kıt olduğu için ayrılmış bir test seti mümkün değilse, çapraz doğrulamanın ortalama performansı iyimser yanlıdır; yanlı olmayan değerlendirme, nihai modelin ayrılmış test setinde bir kez değerlendirilmesinden gelir.",
+            "summary": "Veri aşırı kıt olduğu için ayrılmış bir test veri kümesi mümkün değilse, çapraz doğrulamanın ortalama performansı iyimser bir önyargıya sahiptir; tarafsız değerlendirme, nihai modelin ayrılmış test veri kümesinde bir kez değerlendirilmesinden gelir.",
             "byOption": {
-              "a": "Yanlış. Her katın bir kez doğrulama seti olması k-katlı çapraz doğrulamanın işleyişidir ve katların ortalaması tek bir bölmeden daha güvenilir bir tahmin verir. Bu yanlılığı ortadan kaldırmaz: müfredata göre ayrılmış test seti olmadan çapraz doğrulamanın ortalama performansı iyimser yanlıdır.",
-              "b": "Doğru. Müfredata göre aşırı veri kıtlığı nedeniyle ayrılmış bir test seti mümkün değilse, çapraz doğrulamanın ortalama performansı iyimser yanlıdır ve yanlı olmayan bir tahmin işlevi göremez. Nihai ve yanlı olmayan değerlendirme, nihai modelin ayrılmış test setinde bir kez değerlendirilmesinden gelir.",
-              "c": "Yanlış. Yanlılığın yönü ters verilmiştir. Müfredata göre aşırı veri kıtlığı nedeniyle ayrılmış bir test seti mümkün değilse çapraz doğrulamanın ortalama performansı iyimser yanlıdır: modelin performansını olduğundan düşük değil, yüksek gösterir. Her turda k-1 kat üzerinde eğitmek, k-katlı çapraz doğrulamanın olağan işleyişidir.",
-              "d": "Yanlış. k, kullanıcının belirlediği bir tam sayıdır ve genellikle 5 ya da 10 seçilir; iki değer de çapraz doğrulama ortalamasını yanlı olmayan bir tahmine dönüştürmez. Eksik olan belirli bir k değeri değil, ayrılmış test setidir."
+              "a": "Yanlış. Her katın bir kez doğrulama veri kümesi olması k-katlı çapraz doğrulamanın işleyişidir ve katların ortalaması tek bir bölmeden daha güvenilir bir tahmin verir. Bu önyargıyı ortadan kaldırmaz: ders programına göre ayrılmış test veri kümesi olmadan çapraz doğrulamanın ortalama performansı iyimser bir önyargıya sahiptir.",
+              "b": "Doğru. Ders programına göre aşırı veri kıtlığı nedeniyle ayrılmış bir test veri kümesi mümkün değilse, çapraz doğrulamanın ortalama performansı iyimser bir önyargıya sahiptir ve tarafsız bir tahmin işlevi göremez. Nihai ve tarafsız değerlendirme, nihai modelin ayrılmış test veri kümesinde bir kez değerlendirilmesinden gelir.",
+              "c": "Yanlış. Önyargının yönü ters verilmiştir. Ders programına göre aşırı veri kıtlığı nedeniyle ayrılmış bir test veri kümesi mümkün değilse çapraz doğrulamanın ortalama performansı iyimser bir önyargıya sahiptir: modelin performansını olduğundan düşük değil, yüksek gösterir. Her turda k-1 kat üzerinde eğitmek, k-katlı çapraz doğrulamanın olağan işleyişidir.",
+              "d": "Yanlış. k, kullanıcının belirlediği bir tam sayıdır ve genellikle 5 ya da 10 seçilir; iki değer de çapraz doğrulama ortalamasını tarafsız bir tahmine dönüştürmez. Eksik olan belirli bir k değeri değil, ayrılmış test veri kümesidir."
             }
           }
         },
@@ -1993,7 +1993,7 @@
     },
     {
       "id": "ctai-0103",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.3",
@@ -2024,11 +2024,11 @@
           "options": [
             {
               "id": "a",
-              "text": "Hassasiyet, %90"
+              "text": "Kesinlik, %90"
             },
             {
               "id": "b",
-              "text": "Hatırlama, %90"
+              "text": "Geri çağırma, %90"
             },
             {
               "id": "c",
@@ -2036,16 +2036,16 @@
             },
             {
               "id": "d",
-              "text": "Hatırlama, %75"
+              "text": "Geri çağırma, %75"
             }
           ],
           "rationale": {
-            "summary": "Hatırlama = TP / (TP + FN) = 45 / (45 + 15) = %75. Gerçek sınıf satırlarda olduğundan FN, sağlam tahmin edilen 15 gerçekten hatalı dikiştir; 45 / 50 = %90 hassasiyet, 230 / 250 = %92 doğruluktur.",
+            "summary": "Geri çağırma = TP / (TP + FN) = 45 / (45 + 15) = %75. Gerçek sınıf satırlarda olduğundan FN, sağlam tahmin edilen 15 gerçekten hatalı dikiştir; 45 / 50 = %90 kesinlik, 230 / 250 = %92 doğruluktur.",
             "byOption": {
-              "a": "Yanlış. Hassasiyet = TP / (TP + FP) = 45 / (45 + 5) = 45 / 50 = %90. Pozitif tahminlerden ne kadar emin olunabileceğini, yani hatalı diye işaretlenen dikişlerin ne kadarının gerçekten hatalı olduğunu ölçer. Müdürün tam olarak sorduğu, sağlam tahmin edilen 15 hatalı dikişi hesaba katmaz.",
-              "b": "Yanlış. Metrik doğru ama hesap yanlış: %90, 45 / (45 + 5) işlemidir; gerçekten hatalı olan dikişlere değil, hatalı tahmin edilen dikişlere böler. Bu hassasiyet formülüdür; sayılar eksenler değiştirilmeden müfredattaki şeklin düzenine (tahmin edilen değerler satırlarda) yerleştirildiğinde de aynı %90 çıkar ve kaçırılan 15 dikiş yanlış pozitif sayılır.",
+              "a": "Yanlış. Kesinlik = TP / (TP + FP) = 45 / (45 + 5) = 45 / 50 = %90. Pozitif tahminlerden ne kadar emin olunabileceğini, yani hatalı diye işaretlenen dikişlerin ne kadarının gerçekten hatalı olduğunu ölçer. Müdürün tam olarak sorduğu, sağlam tahmin edilen 15 hatalı dikişi hesaba katmaz.",
+              "b": "Yanlış. Metrik doğru ama hesap yanlış: %90, 45 / (45 + 5) işlemidir; gerçekten hatalı olan dikişlere değil, hatalı tahmin edilen dikişlere böler. Bu kesinlik formülüdür; sayılar eksenler değiştirilmeden ders programındaki şeklin düzenine (tahmin edilen değerler satırlarda) yerleştirildiğinde de aynı %90 çıkar ve kaçırılan 15 dikiş yanlış pozitif sayılır.",
               "c": "Yanlış. Doğruluk = (TP + TN) / (TP + TN + FP + FN) = (45 + 185) / 250 = 230 / 250 = %92; tüm doğru sınıflandırmaların yüzdesidir. Doğru şekilde geçirilen 185 sağlam dikiş bu değeri belirler ve 60 hatalı dikişten 15'inin kaçırıldığını gizler.",
-              "d": "Doğru. Gerçekten hatalı olan dikişlerden modelin yakaladığı pay hatırlamadır = TP / (TP + FN). Gerçek sınıf satırlarda olduğundan TP = 45 (gerçekte hatalı, hatalı tahmin edilen) ve FN = 15 (gerçekte hatalı, sağlam tahmin edilen); dolayısıyla hatırlama = 45 / (45 + 15) = 45 / 60 = %75. 15 yanlış negatif, kaçırılan hatalı dikişlerdir."
+              "d": "Doğru. Gerçekten hatalı olan dikişlerden modelin yakaladığı pay geri çağırmadır = TP / (TP + FN). Gerçek sınıf satırlarda olduğundan TP = 45 (gerçekte hatalı, hatalı tahmin edilen) ve FN = 15 (gerçekte hatalı, sağlam tahmin edilen); dolayısıyla geri çağırma = 45 / (45 + 15) = 45 / 60 = %75. 15 yanlış negatif, kaçırılan hatalı dikişlerdir."
             }
           }
         },
@@ -2089,7 +2089,7 @@
     },
     {
       "id": "ctai-0104",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.4",
@@ -2124,7 +2124,7 @@
             },
             {
               "id": "b",
-              "text": "Eğitimin başında ağırlıklar ve yanlılık değerleri küçük rastgele değerler taşır"
+              "text": "Eğitimin başında ağırlıklar ve önyargı değerleri küçük rastgele değerler taşır"
             },
             {
               "id": "c",
@@ -2136,11 +2136,11 @@
             }
           ],
           "rationale": {
-            "summary": "Ağırlıklar ve yanlılık değerleri genellikle küçük rastgele değerlerle başlar (yanlılık değerleri bazen sıfırla); katmanların boyutu farklı olabilir, bir dönem eğitim veri setinden bir geçiştir ve girdileri çıktı katmanı değil girdi katmanı alır.",
+            "summary": "Ağırlıklar ve önyargı değerleri genellikle küçük rastgele değerlerle başlar (önyargı değerleri bazen sıfırla); katmanların boyutu farklı olabilir, bir dönem eğitim veri kümesinden bir geçiştir ve girdileri çıktı katmanı değil girdi katmanı alır.",
             "byOption": {
               "a": "Yanlış. Tam bağlantılı ağlarda bir katmandaki her nöron sonraki katmandaki her nörona bağlıdır, ancak art arda gelen katmanlarda farklı sayıda nöron bulunabilir. Tam bağlantı, gizli katmanların boyutunu girdi katmanına eşit olmaya zorlamaz.",
-              "b": "Doğru. Eğitimin başında nöronları bağlayan ağırlıklar ve her nöronun yanlılık değeri genellikle küçük rastgele değerlerle başlatılır; yanlılık değerleri bazen sıfıra ayarlanır. Bu değerler daha sonra kayıp (loss) ağ boyunca geri beslendikçe kademeli olarak ayarlanır.",
-              "c": "Yanlış. Bir dönem (epoch), eğitim veri setinden yapılan her bir geçiştir. Bir nöronun aktivasyon değerini ileri iletmesi, böyle bir geçiş içinde bilgiyi girdi nöronlarından çıktı nöronlarına taşıyan hesaplamanın bir parçasıdır.",
+              "b": "Doğru. Eğitimin başında nöronları bağlayan ağırlıklar ve her nöronun önyargı değeri genellikle küçük rastgele değerlerle başlatılır; önyargı değerleri bazen sıfıra ayarlanır. Bu değerler daha sonra kayıp (loss) ağ boyunca geri beslendikçe kademeli olarak ayarlanır.",
+              "c": "Yanlış. Bir dönem (epoch), eğitim veri kümesinden yapılan her bir geçiştir. Bir nöronun aktivasyon değerini ileri iletmesi, böyle bir geçiş içinde bilgiyi girdi nöronlarından çıktı nöronlarına taşıyan hesaplamanın bir parçasıdır.",
               "d": "Yanlış. Girdileri, örneğin bir kameradan gelen piksel değerlerini alan girdi katmanıdır. Çıktı katmanı sonuçları dış dünyaya verir; örneğin girdi görüntüsünün bir kedi olma olasılığını gösteren bir değer."
             }
           }
@@ -2185,7 +2185,7 @@
     },
     {
       "id": "ctai-0105",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 3,
       "section": "3.4",
@@ -2212,7 +2212,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir trafik işareti sınıflandırıcısı için nöron kapsamını ölçen bir test uzmanı, bir gizli katmandaki nöronların test sırasında hiçbir zaman eşiği aşmadığını görür. Müfredata göre EN İYİ yanıt hangisidir?",
+          "stem": "Bir trafik işareti sınıflandırıcısı için nöron kapsama alanını ölçen bir test uzmanı, bir gizli katmandaki nöronların test sırasında hiçbir zaman eşiği aşmadığını görür. Ders programına göre EN İYİ yanıt hangisidir?",
           "options": [
             {
               "id": "a",
@@ -2235,9 +2235,9 @@
             "summary": "Kapsam ölçümleri asıl olarak ağın test edilmemiş bölgelerini gösterdiği için yararlıdır; hiç etkinleşmeyen bir katman ilgili karar sınırlarını şüpheli kılar, bu yüzden test uzmanları onu çalıştıracak ek test girdileri tasarlar.",
             "byOption": {
               "a": "Doğru. Kapsam ölçümleri asıl olarak modelin test edilmemiş kalan ve hataları ya da öğrenilmemiş davranışları gizleyebilecek bölgelerini göstererek yardımcı olur. Bazı nöronlar ya da katmanlar test sırasında hiç etkinleşmiyorsa ilgili karar sınırlarındaki performans şüpheli olabilir; bu yüzden test uzmanları ağın az keşfedilmiş bölümlerini çalıştıracak ek test girdileri ya da test koşulları tasarlar.",
-              "b": "Yanlış. Müfredat bunun tersini söyler: modelin test edilmemiş kalan bölgeleri hataları ya da öğrenilmemiş davranışları gizleyebilir. Test sırasında hiç etkinleşmeyen bir katman, testteki bir boşluktur; o katmanın zararsız olduğunun kanıtı değildir.",
+              "b": "Yanlış. Ders programı bunun tersini söyler: modelin test edilmemiş kalan bölgeleri hataları ya da öğrenilmemiş davranışları gizleyebilir. Test sırasında hiç etkinleşmeyen bir katman, testteki bir boşluktur; o katmanın zararsız olduğunun kanıtı değildir.",
               "c": "Yanlış. Etkinleşen bölümlerin doğru çıktılar vermesi, hiç çalıştırılmamış katman hakkında bir şey söylemez; o katmanla ilgili karar sınırları şüpheli kalır. Yapısal kapsam yüksek olduğu yerde bile iyi genellemeyi garanti etmez, çünkü ağ yanlış nedenlerle doğru aktivasyonlar üretebilir.",
-              "d": "Yanlış. Nöron kapsamı, çıktısı belirli bir eşiği aşan nöronları sayar; eşiği düşürmek testlerin neyi çalıştırdığını değil ölçümün nasıl sayıldığını değiştirir. Katman eskisi kadar test edilmemiş kalır; ölçümün değeri, nerede ek test girdilerine ihtiyaç olduğunu göstermesindedir."
+              "d": "Yanlış. Nöron kapsama alanı, çıktısı belirli bir eşiği aşan nöronları sayar; eşiği düşürmek testlerin neyi çalıştırdığını değil ölçümün nasıl sayıldığını değiştirir. Katman eskisi kadar test edilmemiş kalır; ölçümün değeri, nerede ek test girdilerine ihtiyaç olduğunu göstermesindedir."
             }
           }
         },

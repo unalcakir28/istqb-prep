@@ -7,29 +7,29 @@
       "objective": "AI-6.1.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ modeli riskleri ve bunları azaltan test yaklaşımları",
+          "title": "Makine öğrenimi modeli riskleri ve bunları azaltan test yaklaşımları",
           "paragraphs": [
-            "Bu hedef bir eşleştirme becerisidir: bir MÖ modelinin taşıdığı riski görüp onu azaltmaya uygun test yaklaşımını söyleyebilmek. Müfredat bunu bir risk-yaklaşım tablosuyla verir; amaç tabloyu ezberlemek değil, her yaklaşımın hangi riske cevap verdiğini anlamaktır.",
-            "Eşleşmelerin bir kısmı doğrudandır: yanlı veya adil olmayan model için yanlılık testi, karşıt örnekler için karşıt test, aşırı uyum ve yetersiz uyum için bunlara özgü testler, kabul edilemez veri kayması veya kavram kayması için kayma testi, gerekli doğruluk veya hatırlama değerlerine ulaşılamaması için MÖ fonksiyonel performans testi. Kötü model belgeleri için model belgeleri gözden geçirmesi, yeni model sürümünün hata getirmesi için sırt sırta test, sürümün fonksiyonel performansı düşürmesi için A/B testi önerilir. Güncellenmiş modelin dağıtımı anında arızaya yol açıyorsa duman testi (smoke testing), regresyona yol açıyorsa regresyon testi, model API'sinde hata varsa API testi, yetersiz performans verimliliği için performans testi listelenir.",
-            "Tablonun ince noktası, birden çok yaklaşımın aynı riske, tek bir yaklaşımın da birden çok riske cevap verebilmesidir. Test doğrulayıcı sorununa metamorfik test, sırt sırta test ve A/B testi birlikte karşılık verir. Beklenmedik girdilerden doğan yapay zekâ sağlamlığı eksikliği için karşıt test ve fuzz testi; güvenlik açıkları ve emniyet açıkları, gizlilik ihlalleri ve zararlı çıktılar için kırmızı takım çalışması (red teaming) sayılır. Zayıf sistem gereksinimleri için ise gereksinim gözden geçirmesi, kırmızı takım çalışması ve keşif testi önerilir."
+            "Bu hedef bir eşleştirme becerisidir: bir makine öğrenimi modelinin taşıdığı riski görüp onu azaltmaya uygun test yaklaşımını söyleyebilmek. Ders programı bunu bir risk-yaklaşım tablosuyla verir; amaç tabloyu ezberlemek değil, her yaklaşımın hangi riske cevap verdiğini anlamaktır.",
+            "Eşleşmelerin bir kısmı doğrudandır: önyargılı veya adil olmayan model için önyargı testi, çekişmeli örnekler için çekişmeli test, aşırı uyum ve eksik öğrenme için bunlara özgü testler, kabul edilemez veri sapması veya kavram sapması için sapma testi, gerekli doğruluk veya geri çağırma değerlerine ulaşılamaması için makine öğrenimi fonksiyonel performans testi. Kötü model belgeleri için model belgeleri gözden geçirmesi, yeni model sürümünün hata getirmesi için arka arkaya test, sürümün fonksiyonel performansı düşürmesi için A/B testi önerilir. Güncellenmiş modelin dağıtımı anında arızaya yol açıyorsa duman testi (smoke testing), regresyona yol açıyorsa regresyon testi, model API'sinde hata varsa API testi, yetersiz performans verimliliği için performans testi listelenir.",
+            "Tablonun ince noktası, birden çok yaklaşımın aynı riske, tek bir yaklaşımın da birden çok riske cevap verebilmesidir. Test sonucunu bilen sorununa metamorfik test, arka arkaya test ve A/B testi birlikte karşılık verir. Beklenmedik girdilerden doğan yapay zeka sağlamlığı eksikliği için çekişmeli test ve fuzz testi; güvenlik açıkları ve emniyet açıkları, gizlilik ihlalleri ve zararlı çıktılar için kırmızı takım çalışması (red teaming) sayılır. Zayıf sistem gereksinimleri için ise gereksinim gözden geçirmesi, kırmızı takım çalışması ve keşif testi önerilir."
           ],
           "keyPoints": [
-            "Her MÖ modeli riski için müfredat bir veya birkaç risk azaltıcı test yaklaşımı önerir.",
-            "Yanlılık yanlılık testiyle, karşıt örnekler karşıt testle, aşırı veya yetersiz uyum kendi testleriyle, veri veya kavram kayması kayma testiyle azaltılır.",
-            "Doğruluk veya hatırlama gibi hedeflere ulaşılamaması riskine MÖ fonksiyonel performans testi karşılık verir.",
-            "Test doğrulayıcı sorununa metamorfik test, sırt sırta test ve A/B testi karşılık verir.",
-            "Model güncellemelerinin hata getirmesine sırt sırta test, fonksiyonel performansı düşürmesine A/B testi karşılık verir.",
+            "Her makine öğrenimi modeli riski için ders programı bir veya birkaç risk azaltıcı test yaklaşımı önerir.",
+            "Önyargı, önyargı testiyle; çekişmeli örnekler, çekişmeli testle; aşırı uyum veya eksik öğrenme kendi testleriyle, veri sapması veya kavram sapması sapma testiyle azaltılır.",
+            "Doğruluk veya geri çağırma gibi hedeflere ulaşılamaması riskine makine öğrenimi fonksiyonel performans testi karşılık verir.",
+            "Test sonucunu bilen sorununa metamorfik test, arka arkaya test ve A/B testi karşılık verir.",
+            "Model güncellemelerinin hata getirmesine arka arkaya test, fonksiyonel performansı düşürmesine A/B testi karşılık verir.",
             "Güvenlik açıkları ve emniyet açıkları, gizlilik ihlalleri ve zararlı çıktılar kırmızı takım çalışmasıyla ele alınır."
           ],
           "commonMistakes": [
-            "Eşleştirmenin bire bir olduğu sanılır; oysa tabloda aynı risk birden çok yaklaşıma (ör. test doğrulayıcı sorunu: üç yaklaşım), aynı yaklaşım birden çok riske (ör. kırmızı takım çalışması, hem zayıf gereksinimler hem güvenlik/emniyet açıkları) bağlanır.",
-            "Model güncellemesi riskinde A/B testi ile sırt sırta test birbirinin yerine konur; müfredata göre güncellemenin hata getirmesi sırt sırta testle, fonksiyonel performansı düşürmesi A/B testiyle karşılanır.",
-            "Aşırı uyum ve yetersiz uyum tek 'model kalitesi' riski gibi okunur; müfredat bunları ayrı iki risk olarak, her biri için ayrı bir test satırıyla verir."
+            "Eşleştirmenin bire bir olduğu sanılır; oysa tabloda aynı risk birden çok yaklaşıma (ör. test sonucunu bilen sorunu: üç yaklaşım), aynı yaklaşım birden çok riske (ör. kırmızı takım çalışması, hem zayıf gereksinimler hem güvenlik/emniyet açıkları) bağlanır.",
+            "Model güncellemesi riskinde A/B testi ile arka arkaya test birbirinin yerine konur; ders programına göre güncellemenin hata getirmesi arka arkaya testle, fonksiyonel performansı düşürmesi A/B testiyle karşılanır.",
+            "Aşırı uyum ve eksik öğrenme tek 'model kalitesi' riski gibi okunur; ders programı bunları ayrı iki risk olarak, her biri için ayrı bir test satırıyla verir."
           ]
         },
         "en": {
@@ -65,28 +65,28 @@
       "objective": "AI-6.1.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ modeli belgelerinin gözden geçirilmesi",
+          "title": "Makine öğrenimi modeli belgelerinin gözden geçirilmesi",
           "paragraphs": [
-            "Kaynak kodu doğrudan incelenebilen sistemlerden farklı olarak MÖ sistemlerinde makine tarafından üretilmiş kodun anlaşılabilirliği sınırlıdır, model kara kutudur ve davranış veriye bağlıdır; modeller de sık güncellenir. Bu yüzden belgeler geliştirici, test uzmanı ve düzenleyici için modeli anlamanın, değerlendirmenin ve ona güvenmenin ana aracıdır. Yüksek riskli sistemlerde belge denetimini geçmek çoğu zaman dağıtımın önkoşuludur.",
-            "Belgelendirme için Model Cards (modelin kullanım amacı, değerlendirme sonuçları ve etik değerlendirmeler) ve Datasheets for Datasets (veri setinin gerekçesi, bileşimi, toplanma süreci ve kullanımları) gibi çerçeveler vardır. Müfredattaki içerik listesi bir kontrol listesi olarak kullanılır: genel bilgiler, tasarım, kullanım, veri setleri, test, fonksiyonel, fonksiyonel olmayan ve operasyonel bölümler.",
-            "Gözden geçirmenin odağı belgeyi bu kontrol listesine karşı sınamaktır. Amaç eksik bilgileri, yanlışlıkları ve tutarsızlıkları bulmak, netliği ve okunabilirliği iyileştirmek, bakım yapılabilirliği artırmak, test ve dağıtım için yeterli bilgi sağlamak ve ilgili düzenleyici gereksinimlerin karşılandığını doğrulamaktır."
+            "Kaynak kodu doğrudan incelenebilen sistemlerden farklı olarak makine öğrenimi sistemlerinde makine tarafından üretilmiş kodun anlaşılabilirliği sınırlıdır, model kara kutudur ve davranış veriye bağlıdır; modeller de sık güncellenir. Bu yüzden belgeler geliştirici, test uzmanı ve düzenleyici için modeli anlamanın, değerlendirmenin ve ona güvenmenin ana aracıdır. Yüksek riskli sistemlerde belge denetimini geçmek çoğu zaman dağıtımın önkoşuludur.",
+            "Belgelendirme için Model Cards (modelin kullanım amacı, değerlendirme sonuçları ve etik değerlendirmeler) ve Datasheets for Datasets (veri kümesinin gerekçesi, bileşimi, toplanma süreci ve kullanımları) gibi çerçeveler vardır. Ders programındaki içerik listesi bir kontrol listesi olarak kullanılır: genel bilgiler, tasarım, kullanım, veri kümeleri, test, fonksiyonel, fonksiyonel olmayan ve operasyonel bölümler.",
+            "Gözden geçirmenin odağı belgeyi bu kontrol listesine karşı sınamaktır. Amaç eksik bilgileri, yanlışlıkları ve tutarsızlıkları bulmak, netliği ve okunabilirliği iyileştirmek, sürdürülebilirliği artırmak, test ve dağıtım için yeterli bilgi sağlamak ve ilgili düzenleyici gereksinimlerin karşılandığını doğrulamaktır."
           ],
           "keyPoints": [
-            "Belgeler önemlidir, çünkü MÖ sistemleri kara kutudur, veriye bağlıdır ve sık güncellenir.",
-            "Model Cards modeli, Datasheets for Datasets ise veri setini standart biçimde tanımlar.",
-            "Müfredattaki içerik listesi sekiz bölümden oluşur ve gözden geçirmede kontrol listesi işlevi görür.",
+            "Belgeler önemlidir, çünkü makine öğrenimi sistemleri kara kutudur, veriye bağlıdır ve sık güncellenir.",
+            "Model Cards modeli, Datasheets for Datasets ise veri kümesini standart biçimde tanımlar.",
+            "Ders programındaki içerik listesi sekiz bölümden oluşur ve gözden geçirmede kontrol listesi işlevi görür.",
             "Gözden geçirme eksik bilgileri, yanlışlıkları ve tutarsızlıkları belirlemeyi amaçlar.",
             "Gözden geçirme belgenin test ve dağıtım için yeterli bilgi sağladığını ve düzenleyici gereksinimlerin karşılandığını doğrular."
           ],
           "commonMistakes": [
             "Belge gözden geçirmesinin bir biçim kontrolünden ibaret olduğu sanılır; oysa belge, kara kutu bir modeli anlamanın ana aracıdır ve gözden geçirme içeriğin eksiksizliğini, doğruluğunu ve tutarlılığını da sınar.",
-            "Gözden geçirmenin yalnızca modeli anlatan bölümlere baktığı sanılır; kontrol listesi veri setlerini, test ve operasyonel bilgileri (dağıtım planı, izleme, geri alma planı) de kapsar.",
-            "Belge gözden geçirmesinin yalnızca yüksek riskli sistemler için önemli olduğu düşünülür; müfredata göre yüksek riskli sistemlerde belge denetimi çoğu zaman dağıtımın önkoşuludur, ancak tüm sistemlerde kapsamlı bir gözden geçirme kaliteyi doğrulamaya yardım eder."
+            "Gözden geçirmenin yalnızca modeli anlatan bölümlere baktığı sanılır; kontrol listesi veri kümelerini, test ve operasyonel bilgileri (dağıtım planı, izleme, geri alma planı) de kapsar.",
+            "Belge gözden geçirmesinin yalnızca yüksek riskli sistemler için önemli olduğu düşünülür; ders programına göre yüksek riskli sistemlerde belge denetimi çoğu zaman dağıtımın önkoşuludur, ancak tüm sistemlerde kapsamlı bir gözden geçirme kaliteyi doğrulamaya yardım eder."
           ]
         },
         "en": {
@@ -121,30 +121,30 @@
       "objective": "AI-6.1.3",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.3",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Olasılıksal MÖ sistemlerinde MÖ fonksiyonel performans testi",
+          "title": "Olasılıksal makine öğrenimi sistemlerinde makine öğrenimi fonksiyonel performans testi",
           "paragraphs": [
-            "MÖ fonksiyonel performans testi, doğruluk, hatırlama, hassasiyet ve F1 skoru gibi metrikleri ölçüp sonucu tanımlı kabul kriterleriyle karşılaştırır. Olasılıksal sistemlerde bu, tek bir geçti/kaldı kararı değildir: modelin davranışı büyük ve temsil edici bir veri seti üzerinde istatistiksel olarak ölçülür, çünkü sistem deterministik değildir.",
-            "Önkoşul, kabul kriterinin istatistiksel terimlerle yazılmasıdır: bir metrik, bir yanılma payı ve bir güven düzeyi. Bu üçlü gereken en az test sayısını belirler. Test sayısı arttıkça ya güven düzeyi sabit tutulur ve yanılma payı azalır (sonuç daha keskin olur, yanılma payı daralır) ya da yanılma payı sabit tutulur ve güven düzeyi artar (sonuç daha kesin olur). Müfredattaki örnekte '%95 güven düzeyinde ±%4 yanılma payıyla %98 doğruluk' için 601 test senaryosu gerekir ve en az 589'unun geçmesi beklenir. Emniyet açısından kritik sistemlerde '%95 güvenle %99 güvenilirlik' için 299 senaryo gerekir ve hepsi geçmelidir. Müfredat, adayların bu değerleri istatistiksel formüllerle türetmesinin veya hesaplamasının beklenmediğini belirtir.",
-            "Test veri seti, eğitim ve doğrulama veri setlerinden tamamen bağımsız olmalı ve işletimdeki girdi alanını temsil etmelidir. Sonuç basit bir geçen/kalan oranı olarak değil, istatistiksel güvenle raporlanır; örneğin '%95 güven düzeyinde %94 ±%4 doğruluk'. Ardışık test, kanıt yeterli olduğunda testi erken durdurmaya izin verir."
+            "Makine öğrenimi fonksiyonel performans testi, doğruluk, geri çağırma, kesinlik ve F1 puanı gibi metrikleri ölçüp sonucu tanımlı kabul kriterleriyle karşılaştırır. Olasılıksal sistemlerde bu, tek bir geçti/kaldı kararı değildir: modelin davranışı büyük ve temsil edici bir veri kümesi üzerinde istatistiksel olarak ölçülür, çünkü sistem deterministik değildir.",
+            "Önkoşul, kabul kriterinin istatistiksel terimlerle yazılmasıdır: bir metrik, bir hata marjı ve bir güven düzeyi. Bu üçlü gereken en az test sayısını belirler. Test sayısı arttıkça ya güven düzeyi sabit tutulur ve hata marjı azalır (sonuç daha keskin olur, hata marjı daralır) ya da hata marjı sabit tutulur ve güven düzeyi artar (sonuç daha kesin olur). Ders programındaki örnekte '%95 güven düzeyinde ±%4 hata marjıyla %98 doğruluk' için 601 test senaryosu gerekir ve en az 589'unun geçmesi beklenir. Emniyet açısından kritik sistemlerde '%95 güvenle %99 güvenilirlik' için 299 senaryo gerekir ve hepsi geçmelidir. Ders programı, adayların bu değerleri istatistiksel formüllerle türetmesinin veya hesaplamasının beklenmediğini belirtir.",
+            "Test veri kümesi, eğitim ve doğrulama veri kümelerinden tamamen bağımsız olmalı ve işletimdeki girdi alanını temsil etmelidir. Sonuç basit bir geçen/kalan oranı olarak değil, istatistiksel güvenle raporlanır; örneğin '%95 güven düzeyinde %94 ±%4 doğruluk'. Ardışık test, kanıt yeterli olduğunda testi erken durdurmaya izin verir."
           ],
           "keyPoints": [
-            "MÖ fonksiyonel performans testi, doğruluk, hatırlama, hassasiyet ve F1 skoru gibi metrikleri kabul kriterleriyle karşılaştırır.",
-            "Olasılıksal sistemlerde sonuç tek bir geçti/kaldı değil, büyük ve temsil edici bir veri seti üzerinde istatistiksel ölçümdür.",
-            "Kabul kriteri bir metrik, bir yanılma payı ve bir güven düzeyi olarak yazılır; bu, gereken en az test sayısını belirler.",
-            "Güven düzeyi sabitken test sayısı arttıkça yanılma payı azalır; yanılma payı sabitken güven düzeyi artar.",
-            "Test veri seti eğitim ve doğrulama veri setlerinden bağımsız olmalı ve işletimdeki girdi alanını temsil etmelidir.",
+            "Makine öğrenimi fonksiyonel performans testi, doğruluk, geri çağırma, kesinlik ve F1 puanı gibi metrikleri kabul kriterleriyle karşılaştırır.",
+            "Olasılıksal sistemlerde sonuç tek bir geçti/kaldı değil, büyük ve temsil edici bir veri kümesi üzerinde istatistiksel ölçümdür.",
+            "Kabul kriteri bir metrik, bir hata marjı ve bir güven düzeyi olarak yazılır; bu, gereken en az test sayısını belirler.",
+            "Güven düzeyi sabitken test sayısı arttıkça hata marjı azalır; hata marjı sabitken güven düzeyi artar.",
+            "Test veri kümesi eğitim ve doğrulama veri kümelerinden bağımsız olmalı ve işletimdeki girdi alanını temsil etmelidir.",
             "Sonuç istatistiksel güvenle raporlanır; ardışık test, yeterli kanıt toplanınca erken durmayı mümkün kılar."
           ],
           "commonMistakes": [
-            "Olasılıksal bir modelin bütün olarak 'geçti' veya 'kaldı' diye değerlendirilebileceği sanılır; oysa sonuç, yanılma payı ve güven düzeyiyle birlikte ölçülmüş bir metrik olarak raporlanır.",
-            "Test sayısı arttıkça sonucun 'daha doğru' olduğu söylenir; doğrusu, güven düzeyi sabitse sonucun daha keskin olduğu (yanılma payı küçülür), yanılma payı sabitse daha kesin olduğudur (güven düzeyi artar).",
-            "Gerekli test sayısının ne olursa olsun sabit olduğu, her zaman tüm senaryoların koşulması gerektiği sanılır; müfredattaki sayı en kötü durum varsayımına dayanır ve gözlenen doğruluk yüksek kaldığında ardışık testle daha erken durulabilir.",
-            "Eğitim verisinin bir kısmının test için yeniden kullanılabileceği düşünülür; test veri seti eğitim ve doğrulama veri setlerinden tamamen bağımsız olmalıdır."
+            "Olasılıksal bir modelin bütün olarak 'geçti' veya 'kaldı' diye değerlendirilebileceği sanılır; oysa sonuç, hata marjı ve güven düzeyiyle birlikte ölçülmüş bir metrik olarak raporlanır.",
+            "Test sayısı arttıkça sonucun 'daha doğru' olduğu söylenir; doğrusu, güven düzeyi sabitse sonucun daha keskin olduğu (hata marjı küçülür), hata marjı sabitse daha kesin olduğudur (güven düzeyi artar).",
+            "Gerekli test sayısının ne olursa olsun sabit olduğu, her zaman tüm senaryoların koşulması gerektiği sanılır; ders programındaki sayı en kötü durum varsayımına dayanır ve gözlenen doğruluk yüksek kaldığında ardışık testle daha erken durulabilir.",
+            "Eğitim verisinin bir kısmının test için yeniden kullanılabileceği düşünülür; test veri kümesi eğitim ve doğrulama veri kümelerinden tamamen bağımsız olmalıdır."
           ]
         },
         "en": {
@@ -181,29 +181,29 @@
       "objective": "AI-6.1.4",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.4",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ sistemlerinin karşıt testi",
+          "title": "Makine öğrenimi sistemlerinin çekişmeli testi",
           "paragraphs": [
-            "Karşıt test, modele kasıtlı olarak, çoğu zaman insanın fark edemeyeceği bozulmalar içeren girdiler vermektir. Bu girdiler modeli yanlış tahmine götürmek için tasarlanır; başarılı olurlarsa karşıt örnek adı verilir. Karşıt test girdileri genellikle meşru girdilerin hafifçe değiştirilmiş hâlleridir ve model onları yanlış sınıflandırır.",
-            "Amaç, açıkları bulup geliştiricilerin önlem almasını ve modeli daha sağlam yapmasını sağlamaktır. Karşılaşılan karşıt örnek kazara da olabilir, kötü niyetli bir saldırı da. Etkili test girdisi üretmek teknik olarak zordur ve gelişen saldırı tekniklerini takip etmek de süregelen bir zorluktur.",
-            "Karşıt test kara kutu ya da beyaz kutu olarak yapılabilir. Kara kutuda yalnızca girdi ve çıktı davranışına bakılır; ya iç yapısı bilinen eşdeğer bir model kurulup oradan karşıt girdiler üretilir ve eşdeğer modellerin sınıflandırma sınırlarını paylaştığı varsayımıyla (aktarılabilirlik) asıl modele uygulanır ya da kaba kuvvet (brute force) yaklaşımıyla çok sayıda rastgele test denenir. Beyaz kutuda mimari, parametreler ve eğitim süreci bilindiği için karşıt örnek üretmek genellikle kolaylaşır. Örnekler elle hazırlanabilir veya algoritmalarla otomatik üretilebilir."
+            "Çekişmeli test, modele kasıtlı olarak, çoğu zaman insanın fark edemeyeceği bozulmalar içeren girdiler vermektir. Bu girdiler modeli yanlış tahmine götürmek için tasarlanır; başarılı olurlarsa çekişmeli örnek adı verilir. Çekişmeli test girdileri genellikle meşru girdilerin hafifçe değiştirilmiş hâlleridir ve model onları yanlış sınıflandırır.",
+            "Amaç, açıkları bulup geliştiricilerin önlem almasını ve modeli daha sağlam yapmasını sağlamaktır. Karşılaşılan çekişmeli örnek kazara da olabilir, kötü niyetli bir saldırı da. Etkili test girdisi üretmek teknik olarak zordur ve gelişen saldırı tekniklerini takip etmek de süregelen bir zorluktur.",
+            "Çekişmeli test kara kutu ya da beyaz kutu olarak yapılabilir. Kara kutuda yalnızca girdi ve çıktı davranışına bakılır; ya iç yapısı bilinen eşdeğer bir model kurulup oradan çekişmeli girdiler üretilir ve eşdeğer modellerin sınıflandırma sınırlarını paylaştığı varsayımıyla (aktarılabilirlik) asıl modele uygulanır ya da kaba kuvvet (brute force) yaklaşımıyla çok sayıda rastgele test denenir. Beyaz kutuda mimari, parametreler ve eğitim süreci bilindiği için çekişmeli örnek üretmek genellikle kolaylaşır. Örnekler elle hazırlanabilir veya algoritmalarla otomatik üretilebilir."
           ],
           "keyPoints": [
-            "Karşıt test, modele kasıtlı olarak çoğu zaman insanın fark edemeyeceği bozulmalar içeren girdiler verir.",
-            "Modeli yanlış tahmine götüren girdilere karşıt örnek denir.",
-            "Karşıt örnekler kazara karşılaşılan ya da kötü niyetli saldırı için kullanılan örnekler olabilir.",
-            "Kara kutu karşıt testte eşdeğer bir model aracılığıyla üretilen girdiler, sınıflandırma sınırlarının paylaşıldığı varsayımıyla (aktarılabilirlik) asıl modele uygulanır.",
-            "Beyaz kutu karşıt testte modelin iç yapısının bilinmesi karşıt örnek üretmeyi genellikle kolaylaştırır.",
-            "Karşıt örnekler elle hazırlanabilir ya da algoritmalarla otomatik üretilebilir."
+            "Çekişmeli test, modele kasıtlı olarak çoğu zaman insanın fark edemeyeceği bozulmalar içeren girdiler verir.",
+            "Modeli yanlış tahmine götüren girdilere çekişmeli örnek denir.",
+            "Çekişmeli örnekler kazara karşılaşılan ya da kötü niyetli saldırı için kullanılan örnekler olabilir.",
+            "Kara kutu çekişmeli testte eşdeğer bir model aracılığıyla üretilen girdiler, sınıflandırma sınırlarının paylaşıldığı varsayımıyla (aktarılabilirlik) asıl modele uygulanır.",
+            "Beyaz kutu çekişmeli testte modelin iç yapısının bilinmesi çekişmeli örnek üretmeyi genellikle kolaylaştırır.",
+            "Çekişmeli örnekler elle hazırlanabilir ya da algoritmalarla otomatik üretilebilir."
           ],
           "commonMistakes": [
-            "Karşıt testin yalnızca kötü niyetli saldırganları modellediği sanılır; müfredat, modelin karşılaştığı kazara karşıt örnekleri de kapsar.",
-            "Karşıt testin modelin iç yapısına erişimi gerektirdiği sanılır; kara kutu yaklaşımı eşdeğer bir model ve aktarılabilirlik varsayımıyla ya da kaba kuvvetle de çalışır, beyaz kutu yalnızca işi kolaylaştırır.",
-            "Karşıt girdilerin bariz biçimde bozuk veri olduğu düşünülür; bunlar meşru girdilerin çoğu zaman insanın fark edemeyeceği küçük değişiklikleridir."
+            "Çekişmeli testin yalnızca kötü niyetli saldırganları modellediği sanılır; ders programı, modelin karşılaştığı kazara çekişmeli örnekleri de kapsar.",
+            "Çekişmeli testin modelin iç yapısına erişimi gerektirdiği sanılır; kara kutu yaklaşımı eşdeğer bir model ve aktarılabilirlik varsayımıyla ya da kaba kuvvetle de çalışır, beyaz kutu yalnızca işi kolaylaştırır.",
+            "Çekişmeli girdilerin bariz biçimde bozuk veri olduğu düşünülür; bunlar meşru girdilerin çoğu zaman insanın fark edemeyeceği küçük değişiklikleridir."
           ]
         },
         "en": {
@@ -239,21 +239,21 @@
       "objective": "AI-6.1.5",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.5",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
           "title": "Metamorfik test ve test senaryosu türetme",
           "paragraphs": [
-            "Metamorfik test (MT), daha önce geçmiş bir kaynak test senaryosundan yeni takip test senaryoları türeten bir tekniktir. Türetme bir metamorfik ilişkiyle (Mİ) yapılır. Mİ, gerekli bir fonksiyonun bir özelliğine dayanır ve girdideki bir değişikliğin aynı test senaryosunun beklenen sonucunda nasıl yansıdığını söyler. MT, beklenen sonucu üretmenin zor olduğu, yani ekonomik bir test doğrulayıcının bulunmadığı durumlarda özellikle işe yarar: mutlak değerler yerine çıktılar arasındaki ilişki kontrol edilir. Kontrol edilen hedefler tutarlılık, monotonluk (çıktı, girdideki değişime bağlı olarak belirli bir yönde değişir) ve değişmezliktir (çıktı bozulmalara rağmen sabit kalır). Yön ters de olabilir: müfredattaki örnekte içilen sigara sayısı arttıkça tahmin edilen ölüm yaşı azalmalıdır. MT çoğu test nesnesine, hem fonksiyonel hem fonksiyonel olmayan testte uygulanabilir.",
-            "Nasıl uygulanır: (1) geçmiş bir kaynak test senaryosu al; (2) alan bilgisi, gereksinimler veya alan özelliklerinden bir Mİ çıkar; (3) kaynak senaryonun girdisini Mİ'ye göre değiştirip takip senaryosunu yaz; (4) beklenen sonucu mutlak değer olarak değil ilişki olarak yaz; (5) takip senaryosunu koş ve ilişkinin tutup tutmadığına bak. Örnek (bize ait): bir MÖ modeli teslimat süresini mesafe, trafik yoğunluğu ve sipariş numarasını da içeren sipariş kaydından tahmin ediyor. Kaynak senaryo: 5 km, düşük trafik, tahmin 20 dakika ve bu makul bulunarak geçti. Mİ-1 (monotonluk): yalnızca mesafe artarsa tahmin azalmamalıdır. Takip senaryosu: 10 km, düşük trafik; beklenen sonuç 'en az 20 dakika'. Mİ-2 (değişmezlik): sipariş numarası gibi ilgisiz bir girdi değişirse tahmin aynı kalmalıdır. Takip senaryosu: 5 km, düşük trafik, farklı sipariş numarası; beklenen sonuç 'tam 20 dakika'. Görüldüğü gibi Mİ'ler bazen aynı, bazen farklı beklenen sonuç öngörür.",
+            "Metamorfik test (MT), daha önce geçmiş bir kaynak test senaryosundan yeni takip test senaryoları türeten bir tekniktir. Türetme bir metamorfik ilişkiyle (Mİ) yapılır. Mİ, gerekli bir fonksiyonun bir özelliğine dayanır ve girdideki bir değişikliğin aynı test senaryosunun beklenen sonucunda nasıl yansıdığını söyler. MT, beklenen sonucu üretmenin zor olduğu, yani ekonomik bir test sonucunu bilenin bulunmadığı durumlarda özellikle işe yarar: mutlak değerler yerine çıktılar arasındaki ilişki kontrol edilir. Kontrol edilen hedefler tutarlılık, monotonluk (çıktı, girdideki değişime bağlı olarak belirli bir yönde değişir) ve değişmezliktir (çıktı bozulmalara rağmen sabit kalır). Yön ters de olabilir: ders programındaki örnekte içilen sigara sayısı arttıkça tahmin edilen ölüm yaşı azalmalıdır. MT çoğu test nesnesine, hem fonksiyonel hem fonksiyonel olmayan testte uygulanabilir.",
+            "Nasıl uygulanır: (1) geçmiş bir kaynak test senaryosu al; (2) alan bilgisi, gereksinimler veya alan özelliklerinden bir Mİ çıkar; (3) kaynak senaryonun girdisini Mİ'ye göre değiştirip takip senaryosunu yaz; (4) beklenen sonucu mutlak değer olarak değil ilişki olarak yaz; (5) takip senaryosunu koş ve ilişkinin tutup tutmadığına bak. Örnek (bize ait): bir makine öğrenimi modeli teslimat süresini mesafe, trafik yoğunluğu ve sipariş numarasını da içeren sipariş kaydından tahmin ediyor. Kaynak senaryo: 5 km, düşük trafik, tahmin 20 dakika ve bu makul bulunarak geçti. Mİ-1 (monotonluk): yalnızca mesafe artarsa tahmin azalmamalıdır. Takip senaryosu: 10 km, düşük trafik; beklenen sonuç 'en az 20 dakika'. Mİ-2 (değişmezlik): sipariş numarası gibi ilgisiz bir girdi değişirse tahmin aynı kalmalıdır. Takip senaryosu: 5 km, düşük trafik, farklı sipariş numarası; beklenen sonuç 'tam 20 dakika'. Görüldüğü gibi Mİ'ler bazen aynı, bazen farklı beklenen sonuç öngörür.",
             "Sınırlar: yanlış veya eksik Mİ kümeleri yanlış bir güven verir; örneğin değişkenler arasındaki karmaşık etkileşimi gözden kaçıran bir Mİ. MT ilişki hatalarını yakalar ama her mutlak hatayı yakalamaz, bu yüzden başka tekniklerle birlikte kullanılır. Mİ'ler uzman gözden geçirmesi, referans modellerde çalıştırma ve uç durum kapsamının kontrolüyle doğrulanabilir."
           ],
           "keyPoints": [
             "MT, geçmiş bir kaynak test senaryosundan bir metamorfik ilişkiyle takip test senaryoları türetir.",
             "Mİ, girdideki bir değişikliğin beklenen sonuca nasıl yansıdığını tanımlar ve gerekli bir fonksiyonun özelliğine dayanır.",
-            "MT, ekonomik bir test doğrulayıcı olmadığında ya da model kara kutu olduğunda seçilir; çıktılar arasındaki ilişki kontrol edilir.",
+            "MT, ekonomik bir test sonucunu bilen olmadığında ya da model kara kutu olduğunda seçilir; çıktılar arasındaki ilişki kontrol edilir.",
             "Kontrol edilen hedeflere tutarlılık, monotonluk ve değişmezlik örnektir.",
             "Mİ'ler alan bilgisinden, gereksinimlerden veya alan özelliklerinden türetilir.",
             "Yanlış veya eksik Mİ kümeleri yanlış güven verir; MT diğer tekniklerle birlikte kullanılır."
@@ -299,28 +299,28 @@
       "objective": "AI-6.1.7",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.7",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Kayma testi: veri kayması ve kavram kayması",
+          "title": "Sapma testi: veri sapması ve kavram sapması",
           "paragraphs": [
-            "Kayma testi, işletimdeki bir MÖ sisteminde iki tür kaymayı belirler. Veri kayması, işletimdeki girdi verisinin istatistiksel özelliklerinin zamanla değişmesidir; girdi artık eğitim verisinden belirgin biçimde farklıdır (ör. eğitimde bulunmayan yeni oltalama saldırılarıyla karşılaşan bir istenmeyen posta filtresi). Kavram kayması ise girdi ile doğru çıktı arasındaki ilişkinin değişmesidir; modelin öğrendiği kurallar artık gerçeği yansıtmaz (ör. yeni bir düzenleme nedeniyle 'düşük riskli' işlem türünün 'yüksek riskli' sayılması).",
-            "Ayrım şuradadır: veri kaymasında girdinin dağılımı değişir, kavram kaymasında aynı girdinin doğru cevabı değişir. İki test biçimi vardır. Dinamik kayma testi kullanıcı geri bildirimine dayanır; bu geri bildirim güncel gerçek değeri verir, modelin çıktısıyla karşılaştırılır ve fark bir eşik değerle kıyaslanır. Geri bildirim doğrudan (kullanıcının öneriye puan vermesi) ya da dolaylı (izlenen filmlerden çıkarılan) olabilir.",
-            "Statik kayma testi güncel gerçek değere ihtiyaç duymaz; girdi ve tahmin edilen çıktı dağılımlarının istatistiksel özelliklerini Kolmogorov-Smirnov gibi bir testle karşılaştırır. Bu dağılımlardan herhangi birinde anlamlı fark, kayma olduğunun göstergesidir."
+            "Sapma testi, işletimdeki bir makine öğrenimi sisteminde iki tür sapmayı belirler. Veri sapması, işletimdeki girdi verisinin istatistiksel özelliklerinin zamanla değişmesidir; girdi artık eğitim verisinden belirgin biçimde farklıdır (ör. eğitimde bulunmayan yeni oltalama saldırılarıyla karşılaşan bir istenmeyen posta filtresi). Kavram sapması ise girdi ile doğru çıktı arasındaki ilişkinin değişmesidir; modelin öğrendiği kurallar artık gerçeği yansıtmaz (ör. yeni bir düzenleme nedeniyle 'düşük riskli' işlem türünün 'yüksek riskli' sayılması).",
+            "Ayrım şuradadır: veri sapmasında girdinin dağılımı değişir, kavram sapmasında aynı girdinin doğru cevabı değişir. İki test biçimi vardır. Dinamik sapma testi kullanıcı geri bildirimine dayanır; bu geri bildirim güncel gerçek değeri verir, modelin çıktısıyla karşılaştırılır ve fark bir eşik değerle kıyaslanır. Geri bildirim doğrudan (kullanıcının öneriye puan vermesi) ya da dolaylı (izlenen filmlerden çıkarılan) olabilir.",
+            "Statik sapma testi güncel gerçek değere ihtiyaç duymaz; girdi ve tahmin edilen çıktı dağılımlarının istatistiksel özelliklerini Kolmogorov-Smirnov gibi bir testle karşılaştırır. Bu dağılımlardan herhangi birinde anlamlı fark, sapma olduğunun göstergesidir."
           ],
           "keyPoints": [
-            "Kayma testi işletimdeki MÖ sistemlerinde veri kaymasını ve kavram kaymasını belirler.",
-            "Veri kayması, işletimdeki girdi verisinin istatistiksel özelliklerinin zamanla değişmesidir.",
-            "Kavram kayması, girdi ile doğru çıktı arasındaki ilişkinin zamanla değişmesidir.",
-            "Dinamik kayma testi, kullanıcı geri bildiriminden gelen güncel gerçek değeri model çıktısıyla karşılaştırır ve farkı bir eşikle kıyaslar.",
-            "Statik kayma testi güncel gerçek değere ihtiyaç duymaz; girdi ve tahmin edilen çıktı dağılımlarını Kolmogorov-Smirnov gibi bir testle karşılaştırır."
+            "Sapma testi işletimdeki makine öğrenimi sistemlerinde veri sapmasını ve kavram sapmasını belirler.",
+            "Veri sapması, işletimdeki girdi verisinin istatistiksel özelliklerinin zamanla değişmesidir.",
+            "Kavram sapması, girdi ile doğru çıktı arasındaki ilişkinin zamanla değişmesidir.",
+            "Dinamik sapma testi, kullanıcı geri bildiriminden gelen güncel gerçek değeri model çıktısıyla karşılaştırır ve farkı bir eşikle kıyaslar.",
+            "Statik sapma testi güncel gerçek değere ihtiyaç duymaz; girdi ve tahmin edilen çıktı dağılımlarını Kolmogorov-Smirnov gibi bir testle karşılaştırır."
           ],
           "commonMistakes": [
-            "Veri kayması ile kavram kayması aynı şey sanılır; veri kaymasında girdi dağılımı değişir, kavram kaymasında girdi ile doğru çıktı arasındaki ilişki değişir.",
-            "Her kayma testinin güncel gerçek değer gerektirdiği sanılır; yalnızca dinamik kayma testi gerektirir, statik kayma testi dağılımları karşılaştırır.",
-            "Kaymanın model eğitim sürecinde bir hata olduğu düşünülür; kayma, dağıtımdan sonra işletim ortamının zamanla değişmesinden doğar."
+            "Veri sapması ile kavram sapması aynı şey sanılır; veri sapmasında girdi dağılımı değişir, kavram sapmasında girdi ile doğru çıktı arasındaki ilişki değişir.",
+            "Her sapma testinin güncel gerçek değer gerektirdiği sanılır; yalnızca dinamik sapma testi gerektirir, statik sapma testi dağılımları karşılaştırır.",
+            "Sapmanın model eğitim sürecinde bir hata olduğu düşünülür; sapma, dağıtımdan sonra operasyonel ortamın zamanla değişmesinden doğar."
           ]
         },
         "en": {
@@ -355,28 +355,28 @@
       "objective": "AI-6.1.8",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.8",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Aşırı uyum ve yetersiz uyumun test yoluyla tespiti",
+          "title": "Aşırı uyum ve eksik öğrenmenin test yoluyla tespiti",
           "paragraphs": [
-            "Bir model aşırı uyumlu, yetersiz uyumlu ya da doğru uyumlu olabilir. Aşırı ve yetersiz uyum testi eğitim, değerlendirme ve ayarlama sırasında yapılmalıdır. Aşırı uyumda model eğitim verisini gereğinden iyi öğrenir ve temel örüntü yerine gürültüyü yakalar; sonuç, yeni ve görülmemiş verilerde zayıf genellemedir.",
-            "Aşırı uyumu bulmak için modelin MÖ fonksiyonel performansı, eğitimde kullanılmamış ayrı bir test veri setinde ölçülür; bu veri seti eğitimde kullanılmış olması beklenmeyen daha az rastlanan örnekleri de içermelidir. Model, test veri setinde doğrulama veri setine göre belirgin biçimde daha kötü çalışıyorsa aşırı uyumlu olabilir.",
-            "Yetersiz uyumda model verinin yapısını yakalayamayacak kadar basittir ya da eğitim verisi önemli bir girdi-çıktı ilişkisini yansıtan öznitelikleri içermez; hem eğitim hem doğrulama veri setinde performans düşüktür. Test sırasında doğruluk, hassasiyet, hatırlama veya F1 skoru gibi metrikler hem eğitim hem doğrulama veri setinde tutarlı biçimde düşükse bu, yetersiz uyuma işaret eder. Öğrenme eğrileri de yardımcı olur: eğitim ve doğrulama kayıpları yüksek ve birbirine yakın kalıyor, eğitim ilerledikçe belirgin iyileşme olmuyorsa bu, yetersiz uyuma işaret eder."
+            "Bir model aşırı uyumlu, eksik öğrenmiş ya da doğru uyumlu olabilir. Aşırı uyum ve eksik öğrenme testi eğitim, değerlendirme ve ayarlama sırasında yapılmalıdır. Aşırı uyumda model eğitim verisini gereğinden iyi öğrenir ve temel örüntü yerine gürültüyü yakalar; sonuç, yeni ve görülmemiş verilerde zayıf genellemedir.",
+            "Aşırı uyumu bulmak için modelin makine öğrenimi fonksiyonel performansı, eğitimde kullanılmamış ayrı bir test veri kümesinde ölçülür; bu veri kümesi eğitimde kullanılmış olması beklenmeyen daha az rastlanan örnekleri de içermelidir. Model, test veri kümesinde doğrulama veri kümesine göre belirgin biçimde daha kötü çalışıyorsa aşırı uyumlu olabilir.",
+            "Eksik öğrenmede model verinin yapısını yakalayamayacak kadar basittir ya da eğitim verisi önemli bir girdi-çıktı ilişkisini yansıtan özellikleri içermez; hem eğitim hem doğrulama veri kümesinde performans düşüktür. Test sırasında doğruluk, kesinlik, geri çağırma veya F1 puanı gibi metrikler hem eğitim hem doğrulama veri kümesinde tutarlı biçimde düşükse bu, eksik öğrenmeye işaret eder. Öğrenme eğrileri de yardımcı olur: eğitim ve doğrulama kayıpları yüksek ve birbirine yakın kalıyor, eğitim ilerledikçe belirgin iyileşme olmuyorsa bu, eksik öğrenmeye işaret eder."
           ],
           "keyPoints": [
-            "Aşırı ve yetersiz uyum testi eğitim, değerlendirme ve ayarlama sırasında yapılır.",
+            "Aşırı uyum ve eksik öğrenme testi eğitim, değerlendirme ve ayarlama sırasında yapılır.",
             "Aşırı uyum, modelin gürültüyü öğrenmesi ve yeni verilere zayıf genelleme yapmasıdır.",
-            "Test veri setindeki performans doğrulama veri setine göre belirgin biçimde kötüyse aşırı uyumdan şüphelenilir.",
-            "Yetersiz uyum, hem eğitim hem doğrulama veri setinde düşük performansla ortaya çıkar.",
-            "Öğrenme eğrilerinde eğitim ve doğrulama kayıplarının yüksek ve birbirine yakın kalması yetersiz uyuma işaret eder."
+            "Test veri kümesindeki performans doğrulama veri kümesine göre belirgin biçimde kötüyse aşırı uyumdan şüphelenilir.",
+            "Eksik öğrenme, hem eğitim hem doğrulama veri kümesinde düşük performansla ortaya çıkar.",
+            "Öğrenme eğrilerinde eğitim ve doğrulama kayıplarının yüksek ve birbirine yakın kalması eksik öğrenmeye işaret eder."
           ],
           "commonMistakes": [
-            "İki durumun aynı belirtiyi verdiği sanılır; aşırı uyumda test veri setindeki performans doğrulamadan belirgin biçimde düşüktür, yetersiz uyumda performans iki veri setinde de düşüktür.",
+            "İki durumun aynı belirtiyi verdiği sanılır; aşırı uyumda test veri kümesindeki performans doğrulamadan belirgin biçimde düşüktür, eksik öğrenmede performans iki veri kümesinde de düşüktür.",
             "Aşırı uyumlu modelin kötü bir model olduğu için her yerde düşük performans göstereceği sanılır; model gürültüyü ezberlediği için performans düşüşü asıl olarak görülmemiş verilerde ortaya çıkar.",
-            "Yalnızca tipik örneklerden oluşan bir test veri setinin yeterli olduğu düşünülür; müfredat, eğitimde kullanılmış olması olası olmayan daha az rastlanan örnekleri de eklemeyi söyler."
+            "Yalnızca tipik örneklerden oluşan bir test veri kümesinin yeterli olduğu düşünülür; ders programı, eğitimde kullanılmış olması olası olmayan daha az rastlanan örnekleri de eklemeyi söyler."
           ]
         },
         "en": {
@@ -411,29 +411,29 @@
       "objective": "AI-6.1.9",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.9",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ sistemlerinde A/B testi",
+          "title": "Makine öğrenimi sistemlerinde A/B testi",
           "paragraphs": [
             "A/B testi, programın iki varyantının (A ve B) aynı girdilere verdiği yanıtları karşılaştırarak hangisinin daha iyi olduğunu belirleme yaklaşımıdır. İstatistiksel bir yaklaşımdır ve farkları görmek için genellikle birden çok test koşumunun sonuçlarını karşılaştırır. Basit örnek: bir pazarlama listesinin yarısına A teklifi, yarısına B teklifi gönderilir ve başarıya göre seçim yapılır. Birçok e-ticaret şirketi bunu üretimde, farklı müşterileri farklı işlevlere yönlendirerek kullanır.",
-            "MÖ'de A/B testi sistem güncellemelerini sınamak için kullanılır, yeter ki MÖ fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterleri olsun. Her güncellemede güncellenmiş varyantın önceki varyant kadar ya da ondan daha iyi olduğu belirlenir. Karmaşık sistemlerde de kullanılabilir, örneğin akıllı şehir ulaşım yönlendirmesinde iki varyantın ardışık haftalardaki ortalama yolculuk sürelerini karşılaştırmak gibi. Kendi kendine öğrenen sistemlerde de kullanılır: sistem bir değişiklik yaptığında otomatik testler koşulur, özellikler değişiklik öncesiyle karşılaştırılır; sistem iyileştiyse değişiklik kabul edilir, aksi hâlde önceki duruma dönülür.",
-            "A/B testi test doğrulayıcı sorununa yaklaşımlardan biridir ve genellikle mevcut sistemi kısmi test doğrulayıcı olarak kullanır. Test senaryosu üretmez ve testlerin nasıl tasarlanacağı konusunda yol göstermez. Sırt sırta testten (§6.1.10) farkı şudur: A/B testi aynı MÖ sisteminin iki varyantını MÖ fonksiyonel performans metrikleri ve istatistiksel tekniklerle karşılaştırır, sırt sırta test ise hata bulmak içindir. Sık anılan istatistiksel teknikler t-testi, z-testi, ki-kare testi ve Mann-Whitney U testidir."
+            "Makine öğreniminde A/B testi sistem güncellemelerini sınamak için kullanılır, yeter ki makine öğrenimi fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterleri olsun. Her güncellemede güncellenmiş varyantın önceki varyant kadar ya da ondan daha iyi olduğu belirlenir. Karmaşık sistemlerde de kullanılabilir, örneğin akıllı şehir ulaşım yönlendirmesinde iki varyantın ardışık haftalardaki ortalama yolculuk sürelerini karşılaştırmak gibi. Kendi kendine öğrenen sistemlerde de kullanılır: sistem bir değişiklik yaptığında otomatik testler koşulur, özellikler değişiklik öncesiyle karşılaştırılır; sistem iyileştiyse değişiklik kabul edilir, aksi hâlde önceki duruma dönülür.",
+            "A/B testi test sonucunu bilen sorununa yaklaşımlardan biridir ve genellikle mevcut sistemi kısmi test sonucunu bilen olarak kullanır. Test senaryosu üretmez ve testlerin nasıl tasarlanacağı konusunda yol göstermez. Arka arkaya testten (§6.1.10) farkı şudur: A/B testi aynı makine öğrenimi sisteminin iki varyantını makine öğrenimi fonksiyonel performans metrikleri ve istatistiksel tekniklerle karşılaştırır, arka arkaya test ise hata bulmak içindir. Sık anılan istatistiksel teknikler t-testi, z-testi, ki-kare testi ve Mann-Whitney U testidir."
           ],
           "keyPoints": [
             "A/B testi, iki varyantın aynı girdilere yanıtını karşılaştırarak hangisinin daha iyi olduğunu belirler.",
             "İstatistiksel bir yaklaşımdır ve genellikle birden çok test koşumunun sonuçlarının karşılaştırılmasını gerektirir.",
-            "Güncellemelerin sınanması için, MÖ fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterleri gerekir.",
+            "Güncellemelerin sınanması için, makine öğrenimi fonksiyonel performans metrikleri gibi üzerinde anlaşılmış kabul kriterleri gerekir.",
             "Güncellenmiş varyantın önceki varyant kadar ya da ondan daha iyi olduğunu belirlemek için kullanılır.",
             "Kendi kendine öğrenen sistemlerde değişiklik sonrası özellikler öncekiyle karşılaştırılır; iyileşme yoksa önceki duruma dönülür.",
-            "Mevcut sistemi kısmi test doğrulayıcı olarak kullanır, test senaryosu üretmez."
+            "Mevcut sistemi kısmi test sonucunu bilen olarak kullanır, test senaryosu üretmez."
           ],
           "commonMistakes": [
             "A/B testinin test senaryosu tasarım tekniği olduğu sanılır; senaryo üretmez ve nasıl tasarlanacakları konusunda yol göstermez.",
-            "A/B testi ile sırt sırta test eş tutulur; A/B testi iki varyantı fonksiyonel performans metrikleri ve istatistikle karşılaştırır, sırt sırta test ise hata bulmayı amaçlar.",
-            "A/B testinin yalnızca pazarlama için olduğu düşünülür; müfredat bunu MÖ güncellemelerinin, karmaşık sistemlerin ve kendi kendine öğrenen sistemlerin testi için de gösterir."
+            "A/B testi ile arka arkaya test eş tutulur; A/B testi iki varyantı fonksiyonel performans metrikleri ve istatistikle karşılaştırır, arka arkaya test ise hata bulmayı amaçlar.",
+            "A/B testinin yalnızca pazarlama için olduğu düşünülür; ders programı bunu makine öğrenimi güncellemelerinin, karmaşık sistemlerin ve kendi kendine öğrenen sistemlerin testi için de gösterir."
           ]
         },
         "en": {
@@ -469,29 +469,29 @@
       "objective": "AI-6.1.10",
       "syllabusVersion": "2.0",
       "syllabusRef": "§6.1.10",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ sistemlerinde sırt sırta test",
+          "title": "Makine öğrenimi sistemlerinde arka arkaya test",
           "paragraphs": [
-            "Sırt sırta test, test doğrulayıcı sorununa pratik bir çözümdür. Sistemin alternatif bir sürümü referans noktası olarak, yani sözde test doğrulayıcı (pseudo-oracle) olarak kullanılır ve aynı girdiler verildiğinde çıktıları test edilen sistemin çıktılarıyla karşılaştırılır. Sözde test doğrulayıcı mevcut bir sistem olabilir ya da test için özel geliştirilebilir; ikincisinin bir maliyeti vardır.",
-            "Sözde test doğrulayıcı ile test edilen sistem ideal olarak ortak yazılım bileşenleri paylaşmamalıdır; aksi hâlde ikisi de aynı hatayı taşıyabilir ve ikisi de yanlışken çıktıları eşleşir. MÖ geliştirmede yeniden kullanılabilir açık kaynaklı bileşenler yaygın olduğundan bu özellikle sorunludur. Bu yüzden sözde test doğrulayıcı çoğu zaman farklı ve ideal olarak bağımsız bir ekip tarafından, farklı çerçeveler, algoritmalar veya model ayarlarıyla geliştirilir. Aynı sorunu çözüyorsa geleneksel yazılım da sözde test doğrulayıcı olabilir. Fonksiyonel sırt sırta testte sözde test doğrulayıcının yalnızca fonksiyonel davranışı eşleştirmesi yeterlidir, bu da onu ucuzlatabilir.",
-            "Bu yaklaşım beklenen sonuçları değil, yalnızca test girdilerini üretmeyi gerektirir; çünkü karşılaştırma noktasını sözde test doğrulayıcı sağlar. Girdiler regresyon test paketleri gibi mevcut test senaryolarından ya da eğitim verisinden otomatik üretilebilir. Sistemi yeni bir ortama taşırken ve ortamlar arası sonuçları karşılaştırırken değerlidir; uç durumlarda ince model davranışı hatalarını da ortaya çıkarabilir. A/B testinden farkı: A/B testi aynı MÖ sisteminin iki varyantını MÖ fonksiyonel performans metrikleri ve istatistiksel tekniklerle karşılaştırır, sırt sırta test hata bulmak için kullanılır."
+            "Arka arkaya test, test sonucunu bilen sorununa pratik bir çözümdür. Sistemin alternatif bir sürümü referans noktası olarak, yani sözde sonucu bilen (pseudo-oracle) olarak kullanılır ve aynı girdiler verildiğinde çıktıları test edilen sistemin çıktılarıyla karşılaştırılır. Sözde sonucu bilen mevcut bir sistem olabilir ya da test için özel geliştirilebilir; ikincisinin bir maliyeti vardır.",
+            "Sözde sonucu bilen ile test edilen sistem ideal olarak ortak yazılım bileşenleri paylaşmamalıdır; aksi hâlde ikisi de aynı hatayı taşıyabilir ve ikisi de yanlışken çıktıları eşleşir. Makine öğrenimi geliştirmede yeniden kullanılabilir açık kaynaklı bileşenler yaygın olduğundan bu özellikle sorunludur. Bu yüzden sözde sonucu bilen çoğu zaman farklı ve ideal olarak bağımsız bir ekip tarafından, farklı çerçeveler, algoritmalar veya model ayarlarıyla geliştirilir. Aynı sorunu çözüyorsa geleneksel yazılım da sözde sonucu bilen olabilir. Fonksiyonel arka arkaya testte sözde sonucu bilenin yalnızca fonksiyonel davranışı eşleştirmesi yeterlidir, bu da onu ucuzlatabilir.",
+            "Bu yaklaşım beklenen sonuçları değil, yalnızca test girdilerini üretmeyi gerektirir; çünkü karşılaştırma noktasını sözde sonucu bilen sağlar. Girdiler regresyon test grupları gibi mevcut test senaryolarından ya da eğitim verisinden otomatik üretilebilir. Sistemi yeni bir ortama taşırken ve ortamlar arası sonuçları karşılaştırırken değerlidir; uç durumlarda ince model davranışı hatalarını da ortaya çıkarabilir. A/B testinden farkı: A/B testi aynı makine öğrenimi sisteminin iki varyantını makine öğrenimi fonksiyonel performans metrikleri ve istatistiksel tekniklerle karşılaştırır, arka arkaya test hata bulmak için kullanılır."
           ],
           "keyPoints": [
-            "Sırt sırta test, alternatif bir sürümü sözde test doğrulayıcı olarak kullanıp çıktıları aynı girdilerle karşılaştırır.",
-            "Sözde test doğrulayıcı ile test edilen sistem ideal olarak ortak yazılım bileşenleri paylaşmamalıdır.",
-            "Sözde test doğrulayıcı çoğu zaman farklı ve ideal olarak bağımsız bir ekip tarafından, farklı çerçeve, algoritma veya ayarlarla geliştirilir.",
-            "Fonksiyonel sırt sırta testte sözde test doğrulayıcının yalnızca fonksiyonel davranışı eşleştirmesi yeterlidir.",
+            "Arka arkaya test, alternatif bir sürümü sözde sonucu bilen olarak kullanıp çıktıları aynı girdilerle karşılaştırır.",
+            "Sözde sonucu bilen ile test edilen sistem ideal olarak ortak yazılım bileşenleri paylaşmamalıdır.",
+            "Sözde sonucu bilen çoğu zaman farklı ve ideal olarak bağımsız bir ekip tarafından, farklı çerçeve, algoritma veya ayarlarla geliştirilir.",
+            "Fonksiyonel arka arkaya testte sözde sonucu bilenin yalnızca fonksiyonel davranışı eşleştirmesi yeterlidir.",
             "Yalnızca test girdileri üretilir; girdiler mevcut test senaryolarından ya da eğitim verisinden gelebilir.",
-            "Sırt sırta test, bir MÖ sistemini yeni bir ortama taşırken özellikle değerlidir."
+            "Arka arkaya test, bir makine öğrenimi sistemini yeni bir ortama taşırken özellikle değerlidir."
           ],
           "commonMistakes": [
-            "Referans sistemin her zaman doğru olduğu varsayılır; sözde test doğrulayıcı bir karşılaştırma noktasıdır ve ortak bileşenler paylaşılıyorsa iki sistem aynı hatayla eşleşebilir.",
-            "Sırt sırta testin beklenen sonuçları önceden hazırlamayı gerektirdiği sanılır; yalnızca girdi gerekir, beklenen sonuç sözde test doğrulayıcıdan gelir.",
-            "A/B testi ile sırt sırta test karıştırılır; sırt sırta test hata bulmak içindir, A/B testi iki varyantı fonksiyonel performans metrikleri ve istatistikle karşılaştırır."
+            "Referans sistemin her zaman doğru olduğu varsayılır; sözde sonucu bilen bir karşılaştırma noktasıdır ve ortak bileşenler paylaşılıyorsa iki sistem aynı hatayla eşleşebilir.",
+            "Arka arkaya testin beklenen sonuçları önceden hazırlamayı gerektirdiği sanılır; yalnızca girdi gerekir, beklenen sonuç sözde sonucu bilenden gelir.",
+            "A/B testi ile arka arkaya test karıştırılır; arka arkaya test hata bulmak içindir, A/B testi iki varyantı fonksiyonel performans metrikleri ve istatistikle karşılaştırır."
           ]
         },
         "en": {

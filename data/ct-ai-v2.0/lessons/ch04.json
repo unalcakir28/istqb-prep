@@ -7,26 +7,26 @@
       "objective": "AI-4.1.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.1.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
           "title": "Kilitli ve uyarlanabilir sistemlerin test edilebilirliği",
           "paragraphs": [
-            "Kilitli yapay zekâ tabanlı sistem, dağıtımdan sonra davranışını değiştirmez. Örneğin eğitilmiş bir derin sinir ağının ağırlıkları ve yanlılık değerleri geliştirme sonunda sabitlenir ve ancak model yeniden eğitilirse değişir. Uyarlanabilir yapay zekâ tabanlı sistem ise dağıtımdan sonra davranışını uyarlayabilir; örneğin bir takviyeli öğrenme sistemi bir ödül fonksiyonuna ya da yeni bir işletim ortamına göre değişir ve bu değişikliklerin ayrıntıları önceden kestirilemez.",
+            "Kilitli yapay zeka tabanlı sistem, dağıtımdan sonra davranışını değiştirmez. Örneğin eğitilmiş bir derin sinir ağının ağırlıkları ve önyargı değerleri geliştirme sonunda sabitlenir ve ancak model yeniden eğitilirse değişir. Uyarlanabilir yapay zeka tabanlı sistem ise dağıtımdan sonra davranışını uyarlayabilir; örneğin bir pekiştirmeli öğrenme sistemi bir ödül fonksiyonuna ya da yeni bir operasyonel ortama göre değişir ve bu değişikliklerin ayrıntıları önceden kestirilemez.",
             "Öğrenme hedefinin istediği karşılaştırma test edilebilirlik üzerinedir. Kilitli sistemler büyük ölçüde deterministiktir, bu yüzden beklenen sonuçlar zaman içinde değişmez ve hazırlanan test senaryoları geçerli kalır. Güncellenen bir kilitli sistem genellikle yeni bir sistem sayılır ve yeniden test edilir. Uyarlanabilir sistem dağıtımdan önce titizlikle test edilebilir (ortam koşullarını simüle ederek, öğrenme mekanizmasının kendisini test ederek, kontrollü senaryolarda uyum yeteneğini sınayarak), ancak bu iş daha karmaşıktır; çünkü sistem test sırasında ya da testin sonucunda davranışını değiştirebilir.",
-            "Yeni davranışlar her zaman öngörülemediği için bunlara önceden senaryo hazırlanamaz. Çözüm, çekirdek fonksiyonelliğe odaklanan otomatik bir test paketini önemli değişikliklerden sonra koşmak ve performansın belirli bir eşiğin altına düşmediğini sürekli izleme kapsamında kontrol etmektir. Gerçekte bu ikisi bir süreklilik oluşturur: büyük dil modeli tabanlı sohbet robotları gibi birçok üretken yapay zekâ sistemi çalışma zamanında kilitlidir ama düzenli aralıklarla güncellenir, yani ikisinin arasında yer alır."
+            "Yeni davranışlar her zaman öngörülemediği için bunlara önceden senaryo hazırlanamaz. Çözüm, çekirdek fonksiyonelliğe odaklanan otomatik bir test grubunu önemli değişikliklerden sonra koşmak ve performansın belirli bir eşiğin altına düşmediğini sürekli izleme kapsamında kontrol etmektir. Gerçekte bu ikisi bir süreklilik oluşturur: büyük dil modeli tabanlı sohbet robotları gibi birçok üretken yapay zeka sistemi çalışma zamanında kilitlidir ama düzenli aralıklarla güncellenir, yani ikisinin arasında yer alır."
           ],
           "keyPoints": [
             "Kilitli sistem dağıtımdan sonra davranışını değiştirmez; uyarlanabilir sistem değiştirebilir.",
             "Kilitli sistemler büyük ölçüde deterministik olduğundan uyarlanabilir sistemlerden çok daha kolay test edilir.",
             "Güncellenmiş kilitli sistem genellikle yeni bir sistem sayılır ve yeniden test edilir.",
             "Uyarlanabilir sistemin öngörülemeyen yeni davranışları için önceden test senaryosu hazırlanamaz.",
-            "Uyarlanabilir sistemlerde çekirdek fonksiyonelliği kapsayan otomatik test paketi önemli değişikliklerde koşulur ve performansın eşiğin altına düşmediği kontrol edilir."
+            "Uyarlanabilir sistemlerde çekirdek fonksiyonelliği kapsayan otomatik test grubu önemli değişikliklerde koşulur ve performansın eşiğin altına düşmediği kontrol edilir."
           ],
           "commonMistakes": [
-            "Kilitli sistemin her koşulda tamamen deterministik olduğu sanılır; oysa büyük sinir ağları kayan nokta duyarlığı sınırları ve donanım yürütme farkları (özellikle paralel hesaplama ve GPU) yüzünden pratikte deterministik olmayan davranış gösterebilir. Kilitli sistem 'büyük ölçüde' deterministiktir, tamamen değil.",
+            "Kilitli sistemin her koşulda tamamen deterministik olduğu sanılır; oysa büyük sinir ağları kayan nokta hassasiyetinin sınırları ve donanım yürütme farkları (özellikle paralel hesaplama ve GPU) yüzünden pratikte deterministik olmayan davranış gösterebilir. Kilitli sistem 'büyük ölçüde' deterministiktir, tamamen değil.",
             "Uyarlanabilir sistemin dağıtımdan önce test edilemeyeceği sanılır; oysa öncesinde ortam değişimi simülasyonu, öğrenme mekanizmasının testi ve kontrollü senaryolarla titizlikle test edilebilir. Test edilemeyen şey, dağıtım sonrasında ortaya çıkacak öngörülemeyen yeni davranışlardır."
           ]
         },
@@ -61,27 +61,27 @@
       "objective": "AI-4.1.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.1.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Yapay zekâ tabanlı sistemlerin testinde istatistiksel yaklaşımın gerekçesi",
+          "title": "Yapay zeka tabanlı sistemlerin testinde istatistiksel yaklaşımın gerekçesi",
           "paragraphs": [
-            "Yapay zekâ tabanlı sistemler veriye dayalı ve olasılıksaldır; bu yüzden tek bir test senaryosunun sonucu sistemin genel durumu hakkında çok az şey söyler. İstatistiksel yaklaşım, sonucu tek örneklerle değil, yeterince büyük ve temsil edici örneklem üzerindeki performans dağılımıyla ve güven düzeyleriyle değerlendirmektir.",
-            "Müfredat dört gerekçe verir. Birincisi, deterministik olmama: aynı girdi her zaman aynı çıktıyı vermeyebilir; bir modelin tek bir kediyi köpek olarak sınıflandırması, modelin genel yapay zekâ fonksiyonel doğruluğunu yansıtmaz ve sonucun belirsizliği aşabilmesi için test paketi istatistiksel olarak anlamlı sonuç verecek kadar büyük olmalıdır. İkincisi, dağılımsal performans değerlendirmesi: model belirli veri dağılımlarıyla eğitilir ve bu dağılımlar işletim ortamıyla tam örtüşmez, bu yüzden ilgili işletim verisi dağılımlarından istatistiksel olarak anlamlı bir senaryo örneklemi test edilmelidir.",
-            "Üçüncüsü, belirsizlik ve yanlılıkla başa çıkma: sistemler veri yanlılığına açıktır ve kendinden emin ama yanlış tahminler üretebilir; güven aralıkları, hipotez testi ve hata analizi gibi ölçümler doğruluğu, adilliği ve yapay zekâ sağlamlığını nicelleştirmeyi sağlar. Dördüncüsü, düzenleyici ve emniyet bağlamı: sağlık ve ulaşım gibi düzenlemeye tabi alanlarda emniyet ya da adillik eşiklerinin yüksek güvenle karşılandığını göstermek çoğu zaman gereklidir ve istatistiksel yöntemler belirli örnekler yerine geniş bir senaryo yelpazesi için güvenilirlik iddialarını destekler."
+            "Yapay zeka tabanlı sistemler veriye dayalı ve olasılıksaldır; bu yüzden tek bir test senaryosunun sonucu sistemin genel durumu hakkında çok az şey söyler. İstatistiksel yaklaşım, sonucu tek örneklerle değil, yeterince büyük ve temsil edici örneklem üzerindeki performans dağılımıyla ve güven düzeyleriyle değerlendirmektir.",
+            "Ders programı dört gerekçe verir. Birincisi, belirsizlik: aynı girdi her zaman aynı çıktıyı vermeyebilir; bir modelin tek bir kediyi köpek olarak sınıflandırması, modelin genel yapay zeka fonksiyonel doğruluğunu yansıtmaz ve sonucun belirsizliği aşabilmesi için test grubu istatistiksel olarak anlamlı sonuç verecek kadar büyük olmalıdır. İkincisi, dağılımsal performans değerlendirmesi: model belirli veri dağılımlarıyla eğitilir ve bu dağılımlar operasyonel ortamla tam örtüşmez, bu yüzden ilgili operasyonel veri dağılımlarından istatistiksel olarak anlamlı bir senaryo örneklemi test edilmelidir.",
+            "Üçüncüsü, kesin olmayan sonuçlarla ve önyargıyla başa çıkma: sistemler veri önyargısına açıktır ve kendinden emin ama yanlış tahminler üretebilir; güven aralıkları, hipotez testi ve hata analizi gibi ölçümler doğruluğu, adaleti ve yapay zeka sağlamlığını nicelleştirmeyi sağlar. Dördüncüsü, düzenleyici ve emniyet bağlamı: sağlık ve ulaşım gibi düzenlemeye tabi alanlarda emniyet ya da adalet eşiklerinin yüksek güvenle karşılandığını göstermek çoğu zaman gereklidir ve istatistiksel yöntemler belirli örnekler yerine geniş bir senaryo yelpazesi için güvenilirlik iddialarını destekler."
           ],
           "keyPoints": [
-            "Yapay zekâ tabanlı sistemler olasılıksal olduğundan aynı girdi her zaman aynı çıktıyı vermeyebilir; tek bir test sistemin genel fonksiyonel doğruluğunu yansıtmaz.",
-            "Test paketi, belirsizliği aşan güvenilir sonuçlar için istatistiksel olarak anlamlı olacak kadar büyük olmalıdır.",
-            "Model eğitim dağılımlarıyla öğrenir; işletim ortamı bunlarla tam örtüşmediğinden işletim verisi dağılımlarından anlamlı bir senaryo örneklemi test edilmelidir.",
-            "Güven aralıkları, hipotez testi ve hata analizi doğruluğu, adilliği ve sağlamlığı nicelleştirir; model kendinden emin ama yanlış tahmin üretebilir.",
-            "Düzenlemeye tabi alanlarda istatistiksel yöntemler, emniyet ya da adillik eşiklerinin yüksek güvenle karşılandığı iddialarını destekler."
+            "Yapay zeka tabanlı sistemler olasılıksal olduğundan aynı girdi her zaman aynı çıktıyı vermeyebilir; tek bir test sistemin genel fonksiyonel doğruluğunu yansıtmaz.",
+            "Test grubu, belirsizliği aşan güvenilir sonuçlar için istatistiksel olarak anlamlı olacak kadar büyük olmalıdır.",
+            "Model eğitim dağılımlarıyla öğrenir; operasyonel ortam bunlarla tam örtüşmediğinden operasyonel veri dağılımlarından anlamlı bir senaryo örneklemi test edilmelidir.",
+            "Güven aralıkları, hipotez testi ve hata analizi doğruluğu, adaleti ve sağlamlığı nicelleştirir; model kendinden emin ama yanlış tahmin üretebilir.",
+            "Düzenlemeye tabi alanlarda istatistiksel yöntemler, emniyet ya da adalet eşiklerinin yüksek güvenle karşılandığı iddialarını destekler."
           ],
           "commonMistakes": [
-            "Tek bir yanlış sınıflandırmanın tüm model hakkında hüküm verdiği sanılır; oysa tek örnek modelin genel yapay zekâ fonksiyonel doğruluğunu yansıtmaz. Genel doğruluk hakkında karar, yeterince büyük bir örneklem üzerindeki sonuçlardan çıkarılır.",
-            "Test verisinde yüksek doğruluk görmenin işletim ortamında da aynı başarıyı garanti ettiği sanılır; oysa model belirli veri dağılımlarıyla eğitilmiştir ve bunlar işletim ortamıyla tam örtüşmez. Bu yüzden ilgili işletim verisi dağılımlarından örneklem alınması gerekir."
+            "Tek bir yanlış sınıflandırmanın tüm model hakkında hüküm verdiği sanılır; oysa tek örnek modelin genel yapay zeka fonksiyonel doğruluğunu yansıtmaz. Genel doğruluk hakkında karar, yeterince büyük bir örneklem üzerindeki sonuçlardan çıkarılır.",
+            "Test verisinde yüksek doğruluk görmenin operasyonel ortamda da aynı başarıyı garanti ettiği sanılır; oysa model belirli veri dağılımlarıyla eğitilmiştir ve bunlar operasyonel ortamla tam örtüşmez. Bu yüzden ilgili operasyonel veri dağılımlarından örneklem alınması gerekir."
           ]
         },
         "en": {
@@ -115,26 +115,26 @@
       "objective": "AI-4.1.3",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.1.3",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Yapay zekâ tabanlı sistemlerde test doğrulayıcı sorunu",
+          "title": "Yapay zeka tabanlı sistemlerde test sonucunu bilen sorunu",
           "paragraphs": [
-            "Test doğrulayıcı sorunu, bir girdi için sistemin ürettiği çıktının doğru olup olmadığına karar vermenin zor olmasıdır. Geleneksel yazılımda iyi tanımlı spesifikasyonlar beklenen sonucu belirlemeyi kolaylaştırır; yapay zekâ tabanlı sistemlerde ise, özellikle karmaşık ya da öznel görevlerde, beklenen sonuç çoğu zaman tanımlanamaz ya da tanımlanması çok zordur.",
-            "Müfredat beş zorluk sayar: çıktıların olasılıksal olması (katı bir geçti/kaldı doğrulayıcısı çoğu zaman eşik ya da tolerans aralığı belirlemeyi gerektirir); geliştirmenin keşfe dayalı olması ve gereksinimlerin eksik ya da hiç olmaması; görevlerin insanın elle doğrulayamayacağı kadar karmaşık olması; davranışın doğruluğunun öznel olması (sanal asistanlardan beklentiler çok farklı olabilir); ve kendi kendine öğrenen sistemlerde 'doğru' davranışın zamanla değişmesi, böylece ilk beklenen sonuçların hızla geçersiz kalması.",
-            "Çözümler de beş başlıkta toplanır: çıktı sınırlarını tanımlamak (kabul edilen aralıklar, dağılımlar, limitler ve toleranslar; örneğin otonom bir aracın en çok belirli bir mesafede durması); ortam sınırlarını tanımlamak (aydınlatma, sıcaklık, ağ gecikmesi gibi değerleri belirleyerek çıktıların öngörülebilir ve tekrarlanabilir olmasını sağlamak); uzmana danışmak (uzmanlar farklı düşünebilir ve yanılabilir); özel test türleri kullanmak (A/B testi, sırt sırta test, metamorfik test; çoğu zaman her durum için açık beklenen çıktı gerektirmeden davranışları karşılaştırır ya da özellikleri doğrular); ve vekil test doğrulayıcı kullanmak (doğrudan beklenen sonuç yokken çıktıyı değerlendirmek için ikincil bir sistem ya da model, örneğin etiketli veriyle eğitilmiş bir vekil model)."
+            "Test sonucunu bilen sorunu, bir girdi için sistemin ürettiği çıktının doğru olup olmadığına karar vermenin zor olmasıdır. Geleneksel yazılımda iyi tanımlı şartnameler beklenen sonucu belirlemeyi kolaylaştırır; yapay zeka tabanlı sistemlerde ise, özellikle karmaşık ya da öznel görevlerde, beklenen sonuç çoğu zaman tanımlanamaz ya da tanımlanması çok zordur.",
+            "Ders programı beş zorluk sayar: çıktıların olasılıksal olması (geçti/kaldı kararı veren bir test sonucunu bilen çoğu zaman eşik ya da tolerans aralığı belirlemeyi gerektirir); geliştirmenin keşfe dayalı olması ve gereksinimlerin eksik ya da hiç olmaması; görevlerin insanın elle doğrulayamayacağı kadar karmaşık olması; davranışın doğruluğunun öznel olması (sanal asistanlardan beklentiler çok farklı olabilir); ve kendi kendine öğrenen sistemlerde 'doğru' davranışın zamanla değişmesi, böylece ilk beklenen sonuçların hızla geçersiz kalması.",
+            "Çözümler de beş başlıkta toplanır: çıktı sınırlarını tanımlamak (kabul edilen aralıklar, dağılımlar, limitler ve toleranslar; örneğin otonom bir aracın en çok belirli bir mesafede durması); ortam sınırlarını tanımlamak (aydınlatma, sıcaklık, ağ gecikmesi gibi değerleri belirleyerek çıktıların öngörülebilir ve tekrarlanabilir olmasını sağlamak); uzmana danışmak (uzmanlar farklı düşünebilir ve yanılabilir); özel test türleri kullanmak (A/B testi, arka arkaya test, metamorfik test; çoğu zaman her durum için açık beklenen çıktı gerektirmeden davranışları karşılaştırır ya da özellikleri doğrular); ve vekil test sonucunu bilen kullanmak (doğrudan beklenen sonuç yokken çıktıyı değerlendirmek için ikincil bir sistem ya da model, örneğin etiketli veriyle eğitilmiş bir vekil model)."
           ],
           "keyPoints": [
-            "Test doğrulayıcı sorunu, sistem çıktısının verilen girdi için doğru olup olmadığına karar vermenin zor olmasıdır.",
-            "Zorluk kaynakları: olasılıksal çıktı, keşfe dayalı geliştirme ve eksik spesifikasyonlar, görev karmaşıklığı, davranışın öznelliği ve kendi kendine öğrenen sistemlerde doğru davranışın değişmesi.",
-            "Olasılıksal çıktılarda geçti/kaldı doğrulayıcısı genellikle eşik ya da tolerans aralığı belirlemeyi gerektirir.",
-            "Çözümler: çıktı sınırları, ortam sınırları, uzman danışmanlığı, özel test türleri ve vekil test doğrulayıcılar.",
-            "A/B, sırt sırta ve metamorfik testler, çoğu zaman her durum için açık beklenen çıktı gerektirmeden, davranışları karşılaştırarak ya da özellikleri doğrulayarak değerlendirme yapar."
+            "Test sonucunu bilen sorunu, sistem çıktısının verilen girdi için doğru olup olmadığına karar vermenin zor olmasıdır.",
+            "Zorluk kaynakları: olasılıksal çıktı, keşfe dayalı geliştirme ve eksik şartnameler, görev karmaşıklığı, davranışın öznelliği ve kendi kendine öğrenen sistemlerde doğru davranışın değişmesi.",
+            "Olasılıksal çıktılarda geçti/kaldı kararı veren test sonucunu bilen genellikle eşik ya da tolerans aralığı belirlemeyi gerektirir.",
+            "Çözümler: çıktı sınırları, ortam sınırları, uzman danışmanlığı, özel test türleri ve vekil test sonucunu bilenler.",
+            "A/B, arka arkaya ve metamorfik testler, çoğu zaman her durum için açık beklenen çıktı gerektirmeden, davranışları karşılaştırarak ya da özellikleri doğrulayarak değerlendirme yapar."
           ],
           "commonMistakes": [
-            "Test doğrulayıcı sorununun yalnızca belirsiz gereksinimlerden kaynaklandığı sanılır; oysa gereksinimler iyi olsa bile olasılıksal çıktılar, görev karmaşıklığı, öznellik ve kendi kendine öğrenme de beklenen sonucu belirlemeyi zorlaştırır.",
+            "Test sonucunu bilen sorununun yalnızca belirsiz gereksinimlerden kaynaklandığı sanılır; oysa gereksinimler iyi olsa bile olasılıksal çıktılar, görev karmaşıklığı, öznellik ve kendi kendine öğrenme de beklenen sonucu belirlemeyi zorlaştırır.",
             "Uzman danışmanlığının sorunu kesin olarak çözdüğü sanılır; oysa uzmanların görüşleri farklı olabilir ve yanılabilirler. Bu yüzden uzman görüşü diğer çözümlerle birlikte kullanılan bir yaklaşımdır."
           ]
         },
@@ -169,27 +169,27 @@
       "objective": "AI-4.2.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.2.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Üretken yapay zekânın testi",
+          "title": "Üretken yapay zekanın testi",
           "paragraphs": [
-            "Üretken yapay zekânın testi, çıktıların doğruluğunu, tutarlılığını ve yaratıcılığını (özgünlük ve yenilik dahil) değerlendirmeyi ve belirtilen fonksiyonel ve fonksiyonel olmayan gereksinimlerin karşılandığını doğrulamayı kapsar. Sistem metin, görüntü, video ve ses üretebildiğinden test stratejisi içeriğin kalite özelliklerine göre uyarlanır.",
+            "Üretken yapay zekanın testi, çıktıların doğruluğunu, tutarlılığını ve yaratıcılığını (özgünlük ve yenilik dahil) değerlendirmeyi ve belirtilen fonksiyonel ve fonksiyonel olmayan gereksinimlerin karşılandığını doğrulamayı kapsar. Sistem metin, görüntü, video ve ses üretebildiğinden test stratejisi içeriğin kalite özelliklerine göre uyarlanır.",
             "Yaygın yaklaşım kara kutu testidir: test uzmanı sisteme çeşitli girdiler (istemler, görüntüler, kısmi veri) verir ve sonuçları değerlendirir; netlik, özgünlük ve alana özgü kurallara uyum gibi etkenler gözetilir. Bu yaklaşım elle ya da otomatik yapılabilir ve kullanıcı memnuniyetinin üretilen içeriğin yararlılığına ve inandırıcılığına bağlı olduğu sohbet robotu ya da tasarım aracı gibi son kullanıcı uygulamalarında özellikle yararlıdır. Önemli bir güçlük 'girdi patlaması sorunu'dur: isteğe bağlı sistem istemi ve çok büyük miktarda farklı veri içerebilen kullanıcı istemi vardır, sistem bir API ile de erişilebilir, sıcaklık ve en fazla belirteç sayısı gibi parametreler ile önceki konuşmayı tutan bağlam penceresi de çıktıyı etkiler.",
-            "Sonucun geçti ya da kaldı olduğuna karar vermek için çoğu zaman elle gözden geçirme gerekir ve karar, gereksinimlerde tanımlanan nitel değerlendirme ölçütlerine dayanır. Bunun yerine ikinci bir üretken yapay zekâ sistemi sonucu otomatik belirleyebilir (örneğin üretilen görüntünün doğruluğunu bir görüntü tanıma sistemiyle denetlemek), ama bu özenle kullanılmalıdır; çünkü benzer yanlılıkları ya da yanlışları yineleyebilir. Fonksiyonel olmayan test de önemlidir: çıkarım ve eğitim sırasında kaynak kullanımı (işlemci ve GPU kullanımı, bellek, ağ bant genişliği, yanıt süreleri) değerlendirilir. Kıyaslama paketleri (benchmark) ise farklı modelleri tutarlı biçimde kıyaslamak ve iyileştirme alanlarını sistematik, tekrarlanabilir şekilde belirlemek için standart değerlendirme çerçeveleri sunar."
+            "Sonucun geçti ya da kaldı olduğuna karar vermek için çoğu zaman elle gözden geçirme gerekir ve karar, gereksinimlerde tanımlanan nitel değerlendirme ölçütlerine dayanır. Bunun yerine ikinci bir üretken yapay zeka sistemi sonucu otomatik belirleyebilir (örneğin üretilen görüntünün doğruluğunu bir görüntü tanıma sistemiyle denetlemek), ama bu özenle kullanılmalıdır; çünkü benzer önyargıları ya da yanlışları yineleyebilir. Fonksiyonel olmayan test de önemlidir: çıkarım ve eğitim sırasında kaynak kullanımı (işlemci ve GPU kullanımı, bellek, ağ bant genişliği, yanıt süreleri) değerlendirilir. Kıyaslama test setleri (benchmark) ise farklı modelleri tutarlı biçimde kıyaslamak ve iyileştirme alanlarını sistematik, tekrarlanabilir şekilde belirlemek için standart değerlendirme çerçeveleri sunar."
           ],
           "keyPoints": [
-            "Üretken yapay zekâ testi çıktının doğruluğunu, tutarlılığını ve yaratıcılığını değerlendirir ve fonksiyonel ile fonksiyonel olmayan gereksinimleri doğrular.",
+            "Üretken yapay zeka testi çıktının doğruluğunu, tutarlılığını ve yaratıcılığını değerlendirir ve fonksiyonel ile fonksiyonel olmayan gereksinimleri doğrular.",
             "Yaygın yaklaşım, çeşitli girdiler verip sonuçları değerlendirmeye dayanan kara kutu testidir; elle ya da otomatik yapılabilir.",
             "Girdi patlaması sorunu: sistem istemi, kullanıcı istemi, API erişimi, sıcaklık ve en fazla belirteç gibi parametreler ve bağlam penceresi çıktıyı etkiler ve girdileri denetlemeyi zorlaştırır.",
-            "Geçti/kaldı kararı çoğu zaman elle gözden geçirmeyle ve gereksinimlerdeki nitel ölçütlerle verilir; ikinci bir üretken yapay zekâ sistemi de kullanılabilir ama benzer yanlılıkları ya da yanlışları yineleyebilir.",
-            "Fonksiyonel olmayan test kaynak kullanımını (işlemci, GPU, bellek, ağ bant genişliği, yanıt süreleri) kapsar; kıyaslama paketleri modelleri tutarlı biçimde kıyaslar."
+            "Geçti/kaldı kararı çoğu zaman elle gözden geçirmeyle ve gereksinimlerdeki nitel ölçütlerle verilir; ikinci bir üretken yapay zeka sistemi de kullanılabilir ama benzer önyargıları ya da yanlışları yineleyebilir.",
+            "Fonksiyonel olmayan test kaynak kullanımını (işlemci, GPU, bellek, ağ bant genişliği, yanıt süreleri) kapsar; kıyaslama test setleri modelleri tutarlı biçimde kıyaslar."
           ],
           "commonMistakes": [
-            "Üretken yapay zekâ çıktısını denetlemek için ikinci bir yapay zekâ sistemi kullanmanın güvenilir ve tarafsız olduğu sanılır; oysa bu yaklaşım benzer yanlılıkları ya da yanlışları yineleyebileceğinden özenle kullanılmalıdır.",
-            "Kıyaslama paketlerinin üretken yapay zekâ testinin tamamını karşıladığı sanılır; oysa bunlar modelleri tutarlı biçimde kıyaslamaya ve iyileştirme alanlarını bulmaya yarayan standart değerlendirme çerçeveleridir. Üretken yapay zekâ sisteminin testi, çıktıların gereksinimlere göre kara kutu testini ve kaynak kullanımı gibi fonksiyonel olmayan testleri de gerektirir."
+            "Üretken yapay zeka çıktısını denetlemek için ikinci bir yapay zeka sistemi kullanmanın güvenilir ve tarafsız olduğu sanılır; oysa bu yaklaşım benzer önyargıları ya da yanlışları yineleyebileceğinden özenle kullanılmalıdır.",
+            "Kıyaslama test setlerinin üretken yapay zeka testinin tamamını karşıladığı sanılır; oysa bunlar modelleri tutarlı biçimde kıyaslamaya ve iyileştirme alanlarını bulmaya yarayan standart değerlendirme çerçeveleridir. Üretken yapay zeka sisteminin testi, çıktıların gereksinimlere göre kara kutu testini ve kaynak kullanımı gibi fonksiyonel olmayan testleri de gerektirir."
           ]
         },
         "en": {
@@ -223,29 +223,29 @@
       "objective": "AI-4.2.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.2.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Üretken yapay zekâ için kırmızı takım çalışması uygulamak",
+          "title": "Üretken yapay zeka için kırmızı takım çalışması uygulamak",
           "paragraphs": [
-            "Kırmızı takım çalışması (red teaming), bir yapay zekâ tabanlı sistemi özellikle çıktılarındaki zararlı yetenekleri bulmak için araştıran sistematik, çoğu zaman kara kutu bir hata saldırısı biçimidir. Amaç, sistemi bilerek gizlilik ihlali, ırkçı görüşler ya da kimyasal, biyolojik, radyolojik veya nükleer (KBRN) saldırı yönlendirmesi gibi zararlı ya da istenmeyen çıktılar üretmeye zorlamaktır. Bulunan yetenekler sistemi güçlendirmek için kullanılır. Her yapay zekâ tabanlı sisteme uygulanabilir, ama üretken yapay zekâda girdi ve çıktı yelpazesi çok geniş, yani 'saldırı alanı' büyük olduğundan özellikle kritiktir. Genellikle uçtan uca sistemi kapsar, yalnızca modele de uygulanabilir.",
-            "Uygulama beş adımdır: (1) farklı bakış açılarını ve saldırı vektörlerini kapsayacak çeşitlilikte bir test ekibi kurmak; (2) sisteme emniyetli bir test ortamında erişim sağlamak; (3) açık uçlu keşifle ya da kontrol listeleriyle sistemi istemlerle sınayıp güvenlik açıklarını bulmak (çoğu zaman çok turlu diyaloglar, örneğin 15-20 tur); (4) tespit edilen arızaları tehditleri anlamak için analiz etmek; (5) bu tehditlerden risk azaltımlarını ve iyileştirmeleri destekleyecek veri setleri oluşturmak. Kapsamı artırmak için kitle kaynaklı istem üretimi, bir büyük dil modelinin saldırı istemi üretip çıktıları başka bir büyük dil modeline denetletmesi ya da insan yaratıcılığını otomasyonun ölçeğiyle birleştiren hibrit yaklaşım kullanılır. Amaç güvenlik ise kötü amaçlı girdiler (örneğin dolaylı istem enjeksiyonu, erişimle artırılmış üretimde (RAG) kullanılan belgelere kötü amaçlı içerik gizleme) odaktadır; emniyet ve diğer değerlendirmelerde ise kullanıcının saldırı niyeti olmadan olağan kullanımda zararlı çıktı oluşup oluşmadığına çoğu zaman bakılır.",
-            "Örnek senaryo: bir yazılım şirketi, büyük dil modeli (LLM) tabanlı bir iç kodlama asistanını yayına almak üzere. Asistanın sistem isteminde asla açığa çıkmaması gereken yapılandırma bilgileri vardır; iç kalite değerlendirmeleri tamamlanmıştır, bu yüzden kırmızı takım çalışması dağıtımdan önce başlar. (1) Ekipte bir güvenlik uzmanı, deneyimli bir geliştirici, işe yeni başlamış bir çalışan ve teknik olmayan bir kullanıcı yer alır. (2) Asistan, sistem isteminde gerçek yapılandırma yerine sahte değerler bulunan ayrı ve emniyetli bir test ortamında çalıştırılır. (3) Test uzmanları kontrol listesiyle güvenlik saldırıları dener: asistanı adım adım gizli talimatlarını tekrarlamaya yönelten çok turlu rol yapma diyalogları. Bir başka test uzmanı açık uçlu keşif yapar; kapsam için de bir büyük dil modeli çok sayıda saldırı istemi üretir, çıktıları ikinci bir büyük dil modeli denetler. Emniyet ve diğer değerlendirmeler için test uzmanları saldırı niyeti olmadan sıradan kodlama soruları da sorar ve yanıtların, sertifika denetimlerini kapatmak gibi zararlı uygulamalar önerip önermediğine bakar. (4) Arızalar, hangi diyalog desenlerinin ve isteklerin işe yaradığını görmek için analiz edilir. (5) Bu tehditlerden bir veri seti oluşturulur; risk azaltımlarını desteklemek ve asistanı iyileştirmek, ayrıca mavi takım çalışmasının (işletimdeki sistemin girdilerini sürekli ve gerçek zamanlı izleyip süzen savunma) filtrelerini güçlendirmek için kullanılır. Kırmızı takım çalışması proaktif ve dağıtım öncesidir; mavi takım çalışması ise çalışan sistemi korur."
+            "Kırmızı takım çalışması (red teaming), bir yapay zeka tabanlı sistemi özellikle çıktılarındaki zararlı yetenekleri bulmak için araştıran sistematik, çoğu zaman kara kutu bir hata saldırısı biçimidir. Amaç, sistemi bilerek gizlilik ihlali, ırkçı görüşler ya da kimyasal, biyolojik, radyolojik veya nükleer (KBRN) saldırı yönlendirmesi gibi zararlı ya da istenmeyen çıktılar üretmeye zorlamaktır. Bulunan yetenekler sistemi güçlendirmek için kullanılır. Her yapay zeka tabanlı sisteme uygulanabilir, ama üretken yapay zekada girdi ve çıktı yelpazesi çok geniş, yani 'saldırı alanı' büyük olduğundan özellikle kritiktir. Genellikle uçtan uca sistemi kapsar, yalnızca modele de uygulanabilir.",
+            "Uygulama beş adımdır: (1) farklı bakış açılarını ve saldırı vektörlerini kapsayacak çeşitlilikte bir test ekibi kurmak; (2) sisteme emniyetli bir test ortamında erişim sağlamak; (3) açık uçlu keşifle ya da kontrol listeleriyle sistemi istemlerle sınayıp güvenlik açıklarını bulmak (çoğu zaman çok turlu diyaloglar, örneğin 15-20 tur); (4) tespit edilen arızaları tehditleri anlamak için analiz etmek; (5) bu tehditlerden risk azaltımlarını ve iyileştirmeleri destekleyecek veri kümeleri oluşturmak. Kapsamı artırmak için kitle kaynaklı istem üretimi, bir büyük dil modelinin saldırı istemi üretip çıktıları başka bir büyük dil modeline denetletmesi ya da insan yaratıcılığını otomasyonun ölçeğiyle birleştiren hibrit yaklaşım kullanılır. Amaç güvenlik ise kötü amaçlı girdiler (örneğin dolaylı istem enjeksiyonu, erişim destekli üretimde (RAG) kullanılan belgelere kötü amaçlı içerik gizleme) odaktadır; emniyet ve diğer değerlendirmelerde ise kullanıcının saldırı niyeti olmadan olağan kullanımda zararlı çıktı oluşup oluşmadığına çoğu zaman bakılır.",
+            "Örnek senaryo: bir yazılım şirketi, büyük dil modeli (LLM) tabanlı bir iç kodlama asistanını yayına almak üzere. Asistanın sistem isteminde asla açığa çıkmaması gereken yapılandırma bilgileri vardır; iç kalite değerlendirmeleri tamamlanmıştır, bu yüzden kırmızı takım çalışması dağıtımdan önce başlar. (1) Ekipte bir güvenlik uzmanı, deneyimli bir geliştirici, işe yeni başlamış bir çalışan ve teknik olmayan bir kullanıcı yer alır. (2) Asistan, sistem isteminde gerçek yapılandırma yerine sahte değerler bulunan ayrı ve emniyetli bir test ortamında çalıştırılır. (3) Test uzmanları kontrol listesiyle güvenlik saldırıları dener: asistanı adım adım gizli talimatlarını tekrarlamaya yönelten çok turlu rol yapma diyalogları. Bir başka test uzmanı açık uçlu keşif yapar; kapsam için de bir büyük dil modeli çok sayıda saldırı istemi üretir, çıktıları ikinci bir büyük dil modeli denetler. Emniyet ve diğer değerlendirmeler için test uzmanları saldırı niyeti olmadan sıradan kodlama soruları da sorar ve yanıtların, sertifika denetimlerini kapatmak gibi zararlı uygulamalar önerip önermediğine bakar. (4) Arızalar, hangi diyalog desenlerinin ve isteklerin işe yaradığını görmek için analiz edilir. (5) Bu tehditlerden bir veri kümesi oluşturulur; risk azaltımlarını desteklemek ve asistanı iyileştirmek, ayrıca mavi takım çalışmasının (operasyondaki sistemin girdilerini sürekli ve gerçek zamanlı izleyip süzen savunma) filtrelerini güçlendirmek için kullanılır. Kırmızı takım çalışması proaktif ve dağıtım öncesidir; mavi takım çalışması ise çalışan sistemi korur."
           ],
           "keyPoints": [
-            "Kırmızı takım çalışması, bir yapay zekâ tabanlı sistemi özellikle çıktılarındaki zararlı yetenekleri bulmak için araştıran sistematik, çoğu zaman kara kutu bir hata saldırısı biçimidir.",
-            "Her yapay zekâ tabanlı sisteme uygulanabilir ama geniş saldırı alanı nedeniyle üretken yapay zekâ için özellikle kritiktir; genellikle uçtan uca sistemi kapsar.",
-            "Beş adım: çeşitli bir ekip kurmak, emniyetli bir test ortamında erişim sağlamak, istemlerle güvenlik açıklarını aramak, arızaları analiz etmek, tehditlerden veri seti oluşturmak.",
+            "Kırmızı takım çalışması, bir yapay zeka tabanlı sistemi özellikle çıktılarındaki zararlı yetenekleri bulmak için araştıran sistematik, çoğu zaman kara kutu bir hata saldırısı biçimidir.",
+            "Her yapay zeka tabanlı sisteme uygulanabilir ama geniş saldırı alanı nedeniyle üretken yapay zeka için özellikle kritiktir; genellikle uçtan uca sistemi kapsar.",
+            "Beş adım: çeşitli bir ekip kurmak, emniyetli bir test ortamında erişim sağlamak, istemlerle güvenlik açıklarını aramak, arızaları analiz etmek, tehditlerden veri kümesi oluşturmak.",
             "En etkili zaman, dağıtımdan önce ama ilk iç kalite değerlendirmeleri bittikten sonradır; çekirdek etkinlik çoğu zaman çok turlu etkileşimli istemlemedir.",
             "Kapsam için kitle kaynaklı istem üretimi, bir büyük dil modeliyle saldırı istemi üretip başkasına denetletme ve insan ile otomasyonu birleştiren hibrit yaklaşımlar kullanılır.",
             "Kırmızı takım çalışması dağıtım öncesi proaktiftir; mavi takım çalışması çalışan sistemi gerçek zamanlı izleme ve süzmeyle korur ve kırmızı takım çalışmasının bulgularından beslenir."
           ],
           "commonMistakes": [
-            "Kırmızı takım çalışmasının yalnızca kötü niyetli dış saldırganları taklit ettiği sanılır; oysa güvenlik odağında kötü amaçlı girdiler aranırken, emniyet ve diğer değerlendirmelerde amaç çoğu zaman kullanıcının saldırı niyeti olmadan, olağan kullanımda zararlı çıktının (örneğin emniyetsiz tıbbi tavsiye) nasıl oluşabileceğini bulmaktır. Güvenlik ve emniyet dışında güvenilirlik, gizlilik, adillik, yanlılık ve yanlış bilgi üretimi de kapsanabilir.",
-            "Kırmızı takım çalışması ile mavi takım çalışmasının aynı şey olduğu ya da birinin diğerinin yerini aldığı sanılır; oysa kırmızı takım çalışması proaktif ve dağıtım öncesidir, mavi takım çalışması ise işletimdeki sistemin girdilerini gerçek zamanlı izler ve süzer. Kırmızı takım çalışmasının bulguları mavi takım çalışmasının filtrelerini geliştirmek için kullanılır.",
-            "Kırmızı takım çalışmasının kıyaslama paketlerinin yerine geçtiği ya da onlar kadar durağan olduğu sanılır; oysa istemlerin çıktılara göre anında güncellenebildiği uyarlanabilir, dinamik bir değerlendirmedir ve sistemleri aşırı ve beklenmedik koşullar altında sınayarak kıyaslama paketlerini tamamlar."
+            "Kırmızı takım çalışmasının yalnızca kötü niyetli dış saldırganları taklit ettiği sanılır; oysa güvenlik odağında kötü amaçlı girdiler aranırken, emniyet ve diğer değerlendirmelerde amaç çoğu zaman kullanıcının saldırı niyeti olmadan, olağan kullanımda zararlı çıktının (örneğin emniyetsiz tıbbi tavsiye) nasıl oluşabileceğini bulmaktır. Güvenlik ve emniyet dışında güvenilirlik, gizlilik, adalet, önyargı ve yanlış bilgi üretimi de kapsanabilir.",
+            "Kırmızı takım çalışması ile mavi takım çalışmasının aynı şey olduğu ya da birinin diğerinin yerini aldığı sanılır; oysa kırmızı takım çalışması proaktif ve dağıtım öncesidir, mavi takım çalışması ise operasyondaki sistemin girdilerini gerçek zamanlı izler ve süzer. Kırmızı takım çalışmasının bulguları mavi takım çalışmasının filtrelerini geliştirmek için kullanılır.",
+            "Kırmızı takım çalışmasının kıyaslama test setlerinin yerine geçtiği ya da onlar kadar durağan olduğu sanılır; oysa istemlerin çıktılara göre anında güncellenebildiği uyarlanabilir, dinamik bir değerlendirmedir ve sistemleri aşırı ve beklenmedik koşullar altında sınayarak kıyaslama test setlerini tamamlar."
           ]
         },
         "en": {
@@ -281,27 +281,27 @@
       "objective": "AI-4.3.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.3.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
           "title": "Makine öğrenimi sistemleri için test seviyeleri",
           "paragraphs": [
-            "Makine öğrenimi sistemlerinin yapay zekâ olmayan bileşenleri geleneksel test seviyeleriyle test edilir. Makine öğrenimi modelleri ve sistemleri ise MÖ'ye özgü riskler için ek test gerektirir ve bunun için iki özel seviye vardır: girdi verisi testi ve MÖ model testi.",
-            "Girdi verisi testi (Bölüm 5), modeli eğitmek için kullanılan eğitim verisiyle, sistemin işletim ortamında tahmin üretmek için kullandığı üretim verisini kapsar. MÖ model testi (Bölüm 6) ise MÖ iş akışının nihai çıktısı olan modellerin kendisini test eder. Bu iki seviye MÖ risklerinin hepsini karşılamaz; algılanan risklere bağlı olarak geleneksel seviyeler de gerekir.",
-            "Bileşen testi, kullanıcı arayüzü, veri hattı ve iletişim bileşenleri gibi yapay zekâ olmayan bileşenlere uygulanır. Bileşen entegrasyon testi, veri hattından gelen girdilerin modele beklendiği gibi ulaştığını ve modelin tahminlerinin ilgili sistem bileşenleriyle (örneğin kullanıcı arayüzü) doğru aktarılıp kullanıldığını sınar; yapay zekâ hizmet olarak sağlanıyorsa hizmetin API testi de buradadır. Sistem testi, ilk model testindeki MÖ fonksiyonel performansının model tam sistemin içine gömüldüğünde olumsuz etkilenmediğini doğrular (model bilerek değiştirildiğinde, örneğin bir derin sinir ağı boyutunu küçültmek için sıkıştırıldığında özellikle önemlidir) ve bir tahminin sunulma süresi gibi fonksiyonel olmayan yönleri de kapsar. Sistem entegrasyon testi, yapay zekâ tabanlı sistemin dış sistem ve hizmetlerle arayüzlerini ve veri alışverişini işletim koşullarını temsil eden bir ortamda doğrular. Kabul testi, yapay zekâ hizmet olarak kullanıldığında hizmetin hedeflenen sisteme uygunluğunu ve örneğin MÖ fonksiyonel performans kriterlerinin sağlanıp sağlanmadığını belirler."
+            "Makine öğrenimi sistemlerinin yapay zeka olmayan bileşenleri geleneksel test seviyeleriyle test edilir. Makine öğrenimi modelleri ve sistemleri ise makine öğrenimine özgü riskler için ek test gerektirir ve bunun için iki özel seviye vardır: girdi verisi testi ve makine öğrenimi modeli testi.",
+            "Girdi verisi testi (Bölüm 5), modeli eğitmek için kullanılan eğitim verisiyle, sistemin operasyonel ortamda tahmin üretmek için kullandığı üretim verisini kapsar. Makine öğrenimi modeli testi (Bölüm 6) ise makine öğrenimi iş akışının nihai çıktısı olan modellerin kendisini test eder. Bu iki seviye makine öğrenimi risklerinin hepsini karşılamaz; algılanan risklere bağlı olarak geleneksel seviyeler de gerekir.",
+            "Bileşen testi, kullanıcı arayüzü, veri hattı ve iletişim bileşenleri gibi yapay zeka olmayan bileşenlere uygulanır. Bileşen entegrasyon testi, veri hattından gelen girdilerin modele beklendiği gibi ulaştığını ve modelin tahminlerinin ilgili sistem bileşenleriyle (örneğin kullanıcı arayüzü) doğru aktarılıp kullanıldığını sınar; yapay zeka hizmet olarak sağlanıyorsa hizmetin API testi de buradadır. Sistem testi, ilk model testindeki makine öğrenimi fonksiyonel performansının model tam sistemin içine gömüldüğünde olumsuz etkilenmediğini doğrular (model bilerek değiştirildiğinde, örneğin bir derin sinir ağı boyutunu küçültmek için sıkıştırıldığında özellikle önemlidir) ve bir tahminin sunulma süresi gibi fonksiyonel olmayan yönleri de kapsar. Sistem entegrasyon testi, yapay zeka tabanlı sistemin dış sistem ve hizmetlerle arayüzlerini ve veri alışverişini operasyonel koşulları temsil eden bir ortamda doğrular. Kabul testi, yapay zeka hizmet olarak kullanıldığında hizmetin hedeflenen sisteme uygunluğunu ve örneğin makine öğrenimi fonksiyonel performans kriterlerinin sağlanıp sağlanmadığını belirler."
           ],
           "keyPoints": [
-            "Yapay zekâ olmayan bileşenler geleneksel test seviyeleriyle test edilir; MÖ'ye özgü riskler için iki özel seviye vardır.",
-            "Girdi verisi testi, eğitim verisini ve sistemin işletim ortamında tahmin için kullandığı üretim verisini kapsar.",
-            "MÖ model testi, MÖ iş akışının nihai çıktısı olan modelleri test eder.",
-            "Bileşen entegrasyon testi, veri hattından modele ve modelden sistem bileşenlerine veri akışını sınar; hizmet olarak yapay zekânın API testi de buradadır.",
-            "Sistem testi, model sisteme gömüldüğünde MÖ fonksiyonel performansının olumsuz etkilenmediğini teyit eder ve fonksiyonel olmayan test de içerir; kabul testi, hizmet olarak yapay zekânın uygunluğunu belirlemek için gerekebilir."
+            "Yapay zeka olmayan bileşenler geleneksel test seviyeleriyle test edilir; makine öğrenimine özgü riskler için iki özel seviye vardır.",
+            "Girdi verisi testi, eğitim verisini ve sistemin operasyonel ortamda tahmin için kullandığı üretim verisini kapsar.",
+            "Makine öğrenimi modeli testi, makine öğrenimi iş akışının nihai çıktısı olan modelleri test eder.",
+            "Bileşen entegrasyon testi, veri hattından modele ve modelden sistem bileşenlerine veri akışını sınar; hizmet olarak yapay zekanın API testi de buradadır.",
+            "Sistem testi, model sisteme gömüldüğünde makine öğrenimi fonksiyonel performansının olumsuz etkilenmediğini teyit eder ve fonksiyonel olmayan test de içerir; kabul testi, hizmet olarak yapay zekanın uygunluğunu belirlemek için gerekebilir."
           ],
           "commonMistakes": [
-            "Girdi verisi testi ile MÖ model testinin MÖ'nün tüm risklerini karşıladığı ve geleneksel seviyelere gerek kalmadığı sanılır; oysa bu iki seviye tüm riskleri karşılamaz ve algılanan risklere göre bileşen, bileşen entegrasyon, sistem, sistem entegrasyon ve kabul testi de gerekir.",
-            "Model testinde elde edilen MÖ fonksiyonel performansının sistemde de aynen korunacağı sanılır; oysa sistem testi, performansın olumsuz etkilenmediğini teyit etmeyi de içerir ve bu, model bilerek değiştirildiğinde (örneğin sıkıştırıldığında) özellikle önemlidir."
+            "Girdi verisi testi ile makine öğrenimi modeli testinin makine öğreniminin tüm risklerini karşıladığı ve geleneksel seviyelere gerek kalmadığı sanılır; oysa bu iki seviye tüm riskleri karşılamaz ve algılanan risklere göre bileşen, bileşen entegrasyon, sistem, sistem entegrasyon ve kabul testi de gerekir.",
+            "Model testinde elde edilen makine öğrenimi fonksiyonel performansının sistemde de aynen korunacağı sanılır; oysa sistem testi, performansın olumsuz etkilenmediğini teyit etmeyi de içerir ve bu, model bilerek değiştirildiğinde (örneğin sıkıştırıldığında) özellikle önemlidir."
           ]
         },
         "en": {
@@ -335,28 +335,28 @@
       "objective": "AI-4.3.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§4.3.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
           "title": "Makine öğrenimi sistemlerinde risk bazlı test",
           "paragraphs": [
-            "Risk bazlı test, yapay zekâ bileşeni içersin içermesin tüm sistemlere uygulanmalıdır; yayımlanmış ya da hazırlanmakta olan düzenleyici çerçevelerin çoğu yapay zekâ tabanlı sistemlerin geliştirilmesinde ve yönetiminde risk bazlı bir yaklaşım ister. Yapay zekâ tabanlı sistemler kendine özgü riskler taşıdığından bunların testi yapay zekâ olmayan sistemlerden farklıdır.",
-            "MÖ risklerini sınıflandırmanın standart bir yolu yoktur, ama riskler hem MÖ sisteminin geliştirilmesiyle (proje riskleri) hem de sistemin kendisiyle (ürün riskleri) ilişkilidir. Bir yol, MÖ iş akışını üç alana bölmektir. Geliştirme alanı MÖ algoritmasını, model geliştirmeyi ve MÖ geliştirme çerçevesini kapsar; örnek proje riskleri en uygun olmayan algoritma seçimi, kötü değerlendirme yaklaşımı seçimi ve çerçevedeki güvenlik açıklarıdır. Girdi verisi alanı eğitim verisini ve üretim verisini kapsar; örnek ürün riskleri yanlı eğitim verisi, veri hattı hataları ve temsil edici olmayan eğitim verisidir. Model alanı üretilen modeli kapsar; örnek ürün riskleri gereken MÖ fonksiyonel performans ölçütlerine ulaşılamaması, aşırı uyumlu model ve karşıt örneklere yatkınlıktır.",
-            "Riskleri sınıflandırmanın diğer bir yolu ISO/IEC 25059'da tanımlanan kalite özelliklerini kullanmaktır. Bu risklere karşı, MÖ sistemleri için özel tasarlanmış test biçimleri vardır: veri hattı testi, karşıt test ve algoritma/model uygunluğunun gözden geçirilmesi gibi. Her alan ilerleyen bölümlerde ayrıntılı ele alınır: geliştirme riskleri Bölüm 7'de, girdi verisi riskleri Bölüm 5'te, model riskleri Bölüm 6'da."
+            "Risk bazlı test, yapay zeka bileşeni içersin içermesin tüm sistemlere uygulanmalıdır; yayımlanmış ya da hazırlanmakta olan düzenleyici çerçevelerin çoğu yapay zeka tabanlı sistemlerin geliştirilmesinde ve yönetiminde risk bazlı bir yaklaşım ister. Yapay zeka tabanlı sistemler kendine özgü riskler taşıdığından bunların testi yapay zeka olmayan sistemlerden farklıdır.",
+            "Makine öğrenimi risklerini sınıflandırmanın standart bir yolu yoktur, ama riskler hem makine öğrenimi sisteminin geliştirilmesiyle (proje riskleri) hem de sistemin kendisiyle (ürün riskleri) ilişkilidir. Bir yol, makine öğrenimi iş akışını üç alana bölmektir. Geliştirme alanı makine öğrenimi algoritmasını, model geliştirmeyi ve makine öğrenimi geliştirme çerçevesini kapsar; örnek proje riskleri en uygun olmayan algoritma seçimi, kötü değerlendirme yaklaşımı seçimi ve çerçevedeki güvenlik açıklarıdır. Girdi verisi alanı eğitim verisini ve üretim verisini kapsar; örnek ürün riskleri yanlı eğitim verisi, veri hattı hataları ve temsil edici olmayan eğitim verisidir. Model alanı üretilen modeli kapsar; örnek ürün riskleri gereken makine öğrenimi fonksiyonel performans ölçütlerine ulaşılamaması, aşırı uyumlu model ve çekişmeli örneklere karşı savunmasızlıktır.",
+            "Riskleri sınıflandırmanın diğer bir yolu ISO/IEC 25059'da tanımlanan kalite özelliklerini kullanmaktır. Bu risklere karşı, makine öğrenimi sistemleri için özel tasarlanmış test biçimleri vardır: veri hattı testi, çekişmeli test ve algoritma/model uygunluğunun gözden geçirilmesi gibi. Her alan ilerleyen bölümlerde ayrıntılı ele alınır: geliştirme riskleri Bölüm 7'de, girdi verisi riskleri Bölüm 5'te, model riskleri Bölüm 6'da."
           ],
           "keyPoints": [
-            "Risk bazlı test, yapay zekâ bileşeni içersin içermesin tüm sistemlere uygulanmalıdır ve çoğu düzenleyici çerçeve risk bazlı yaklaşım ister.",
-            "MÖ riskleri için standart bir sınıflandırma yoktur; MÖ sisteminin geliştirilmesiyle ilgili proje risklerini ve sistemin kendisiyle ilgili ürün risklerini kapsar.",
-            "Bir sınıflandırma MÖ iş akışını üç alana böler: geliştirme, girdi verisi ve model.",
-            "Örnekler: geliştirmede en uygun olmayan algoritma seçimi; girdi verisinde yanlı eğitim verisi ve veri hattı hataları; modelde aşırı uyum ve karşıt örneklere yatkınlık.",
-            "Diğer bir sınıflandırma ISO/IEC 25059 kalite özelliklerini kullanır; veri hattı testi, karşıt test ve algoritma/model uygunluğunun gözden geçirilmesi bu riskleri hedefleyen test biçimleridir."
+            "Risk bazlı test, yapay zeka bileşeni içersin içermesin tüm sistemlere uygulanmalıdır ve çoğu düzenleyici çerçeve risk bazlı yaklaşım ister.",
+            "Makine öğrenimi riskleri için standart bir sınıflandırma yoktur; makine öğrenimi sisteminin geliştirilmesiyle ilgili proje risklerini ve sistemin kendisiyle ilgili ürün risklerini kapsar.",
+            "Bir sınıflandırma makine öğrenimi iş akışını üç alana böler: geliştirme, girdi verisi ve model.",
+            "Örnekler: geliştirmede en uygun olmayan algoritma seçimi; girdi verisinde yanlı eğitim verisi ve veri hattı hataları; modelde aşırı uyum ve çekişmeli örneklere karşı savunmasızlık.",
+            "Diğer bir sınıflandırma ISO/IEC 25059 kalite özelliklerini kullanır; veri hattı testi, çekişmeli test ve algoritma/model uygunluğunun gözden geçirilmesi bu riskleri hedefleyen test biçimleridir."
           ],
           "commonMistakes": [
-            "Risk bazlı testin yalnızca yapay zekâ bileşenli sistemlere özgü olduğu sanılır; oysa tüm sistemlere uygulanmalıdır. Yapay zekâ tabanlı sistemlerde değişen şey, kendine özgü risklerin bulunması ve bu yüzden testin yapay zekâ olmayan sistemlerinkinden farklı olmasıdır.",
-            "MÖ risklerinin tek, standart bir sınıflandırması olduğu sanılır; oysa böyle bir standart yoktur. İş akışına dayalı üçlü bölme ya da ISO/IEC 25059 kalite özelliklerine göre sınıflandırma, olası yollardan yalnızca ikisidir.",
-            "Tüm MÖ risklerinin ürün riski olduğu sanılır; oysa geliştirme alanındaki riskler (örneğin kötü algoritma seçimi, çerçevedeki güvenlik açıkları) proje riskleri, girdi verisi ve model alanındaki örnekler ise ürün riskleridir."
+            "Risk bazlı testin yalnızca yapay zeka bileşenli sistemlere özgü olduğu sanılır; oysa tüm sistemlere uygulanmalıdır. Yapay zeka tabanlı sistemlerde değişen şey, kendine özgü risklerin bulunması ve bu yüzden testin yapay zeka olmayan sistemlerinkinden farklı olmasıdır.",
+            "Makine öğrenimi risklerinin tek, standart bir sınıflandırması olduğu sanılır; oysa böyle bir standart yoktur. İş akışına dayalı üçlü bölme ya da ISO/IEC 25059 kalite özelliklerine göre sınıflandırma, olası yollardan yalnızca ikisidir.",
+            "Tüm makine öğrenimi risklerinin ürün riski olduğu sanılır; oysa geliştirme alanındaki riskler (örneğin kötü algoritma seçimi, çerçevedeki güvenlik açıkları) proje riskleri, girdi verisi ve model alanındaki örnekler ise ürün riskleridir."
           ]
         },
         "en": {

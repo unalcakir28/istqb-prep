@@ -7,28 +7,28 @@
       "objective": "AI-5.1.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§5.1.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
           "title": "Girdi verisi riskleri ve bunları azaltan test yaklaşımları",
           "paragraphs": [
-            "Girdi verisi testinin amacı, MÖ sisteminin eğitimde, testte ve tahminde kullandığı verinin yeterli kalitede olduğunu doğrulamaktır. Bu başlıktaki hedef, ezberlenecek bir liste değil bir eşleştirmedir: her veri riski için hangi test yaklaşımının o riski azalttığını söyleyebilmek.",
-            "Eşleştirme şöyledir. Eğitim verisindeki hatalardan veya algoritma, model ya da geliştirme çerçevesindeki sorunlardan doğan yanlılık için yanlılık testi (5.1.2). Güvenilmez kaynaktan alınmış veya kötü yönetilen veri için veri kaynağı izlenebilirliği (data provenance) testi. Zehirlenmiş eğitim verisi için A/B testi, veri kaynağı izlenebilirliği testi, keşifsel veri analizi (EDA) ve kırmızı takım çalışması kapsamındaki saldırılar. Kendi içinde tutarsız veri, aralık dışı değer ve yanlış veri türü için veri seti kısıt testi (5.1.5). Yetersiz öznitelik seçimi için öznitelik testi.",
-            "Sınıf dengesizliği, veri artırmayla çarpılmış dağılım, eksik veri, yalnızca bir kullanım alt kümesine odaklanan veri ve değer aralığının tamamını kapsamayan veri için veri temsil ediciliği testi (5.1.4). Kötü etiketleme yönergeleri, belirsiz veri ve tutarsız etiketleme (annotation) için etiket doğruluğu testi (5.1.6). Zayıf tasarım veya entegrasyon nedeniyle, veri kalitesi hataları, canlı ortamda performans düşüşü, güvenlik ihlalleri veya kontrolsüz değişiklikler nedeniyle bozulan veri hattı için veri hattı testi (5.1.3).",
-            "Önemli ayrım şudur: aynı sonuç (kötü model) farklı veri hatalarından çıkabilir ve tablo her risk türünü ona uygun yaklaşımlarla eşleştirir (zehirlenmiş veri için birden fazla yaklaşım vardır). Yanlış aracı seçmek, örneğin sınıf dengesizliğini veri seti kısıt testiyle ya da yanlış etiketi veri temsil ediciliği testiyle aramak, hatayı gözden kaçırır."
+            "Girdi verisi testinin amacı, makine öğrenimi sisteminin eğitimde, testte ve tahminde kullandığı verinin yeterli kalitede olduğunu doğrulamaktır. Bu başlıktaki hedef, ezberlenecek bir liste değil bir eşleştirmedir: her veri riski için hangi test yaklaşımının o riski azalttığını söyleyebilmek.",
+            "Eşleştirme şöyledir. Eğitim verisindeki hatalardan veya algoritma, model ya da geliştirme çerçevesindeki sorunlardan doğan önyargı için önyargı testi (5.1.2). Güvenilmez kaynaktan alınmış veya kötü yönetilen veri için veri kökeni (data provenance) testi. Zehirlenmiş eğitim verisi için A/B testi, veri kökeni testi, keşifsel veri analizi (EDA) ve kırmızı takım çalışması kapsamındaki saldırılar. Kendi içinde tutarsız veri, aralık dışı değer ve yanlış veri türü için veri kümesi kısıt testi (5.1.5). Yetersiz özellik seçimi için özellik testi.",
+            "Sınıf dengesizliği, veri artırmayla çarpılmış dağılım, eksik veri, yalnızca bir kullanım alt kümesine odaklanan veri ve değer aralığının tamamını kapsamayan veri için veri temsil yeterliliği testi (5.1.4). Kötü etiketleme yönergeleri, belirsiz veri ve tutarsız etiketleme (annotation) için etiket doğruluğu testi (5.1.6). Zayıf tasarım veya entegrasyon nedeniyle, veri kalitesi hataları, canlı ortamda performans düşüşü, güvenlik ihlalleri veya kontrolsüz değişiklikler nedeniyle bozulan veri hattı için veri hattı testi (5.1.3).",
+            "Önemli ayrım şudur: aynı sonuç (kötü model) farklı veri hatalarından çıkabilir ve tablo her risk türünü ona uygun yaklaşımlarla eşleştirir (zehirlenmiş veri için birden fazla yaklaşım vardır). Yanlış aracı seçmek, örneğin sınıf dengesizliğini veri kümesi kısıt testiyle ya da yanlış etiketi veri temsil yeterliliği testiyle aramak, hatayı gözden kaçırır."
           ],
           "keyPoints": [
             "Girdi verisi testi; eğitim, test ve tahmin verisinin kalitesini gözden geçirme, istatistiksel teknik, EDA ve veri hattının statik ile dinamik testiyle sağlar.",
-            "Yanlılığa yol açan veri hataları için yanlılık testi uygulanır.",
-            "Zehirlenmiş veri için A/B testi, veri kaynağı izlenebilirliği testi, EDA ve kırmızı takım saldırıları uygulanır.",
-            "Tutarsız veri, aralık dışı değer ve yanlış veri türü için veri seti kısıt testi uygulanır.",
-            "Dengesiz veya eksik kapsamlı veri için veri temsil ediciliği testi, kötü etiketleme için etiket doğruluğu testi, hat bozulmaları için veri hattı testi uygulanır."
+            "Önyargıya yol açan veri hataları için önyargı testi uygulanır.",
+            "Zehirlenmiş veri için A/B testi, veri kökeni testi, EDA ve kırmızı takım saldırıları uygulanır.",
+            "Tutarsız veri, aralık dışı değer ve yanlış veri türü için veri kümesi kısıt testi uygulanır.",
+            "Dengesiz veya eksik kapsamlı veri için veri temsil yeterliliği testi, kötü etiketleme için etiket doğruluğu testi, hat bozulmaları için veri hattı testi uygulanır."
           ],
           "commonMistakes": [
             "Veri riskinin her türüne aynı testin uygulanabileceğini sanmak; oysa tabloda her risk kümesi kendine uygun bir testle eşleştirilir (ör. aralık dışı değer kısıt testine, hatalı etiket etiket doğruluğu testine aittir).",
-            "Sınıf dengesizliğini veri seti kısıt testiyle aramak; kısıt testi tek tek değerlerin ve değerler arası kuralların uyumunu denetler, dağılımın gerçek dünyayı yansıtıp yansıtmadığını denetlemez, bunu veri temsil ediciliği testi yapar."
+            "Sınıf dengesizliğini veri kümesi kısıt testiyle aramak; kısıt testi tek tek değerlerin ve değerler arası kuralların uyumunu denetler, dağılımın gerçek dünyayı yansıtıp yansıtmadığını denetlemez, bunu veri temsil yeterliliği testi yapar."
           ]
         },
         "en": {
@@ -63,28 +63,28 @@
       "objective": "AI-5.1.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§5.1.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Yanlılığın nasıl test edileceği",
+          "title": "Önyargının nasıl test edileceği",
           "paragraphs": [
-            "Yapay zekâ tabanlı bir sistemde yanlılık, cinsiyet, yaş veya ırk gibi hassas niteliklere dayanan, rastgele olmayan ve haksız bir muamele farkıdır; çoğu zaman yasa dışıdır ve sistemi ayrımcı yapar. Yanlılık testi, önce yanlılığın nereden gelebileceğini bilmeyi gerektirir.",
-            "İki ana kaynak vardır. Veri yanlılığı, eğitim verisindeki hatalardan doğar: temsil eksikliği, tarihsel çarpıklık veya kasıtlı zehirleme. Algoritmik yanlılık ise algoritmadaki, modeldeki veya geliştirme çerçevesindeki hatalardan doğar; müfredat örnek olarak kredi onay sisteminde kredi puanı için kullanılan bir karar eşiğini verir.",
-            "Yaklaşımlar şunlardır: tüm MÖ iş akışının, özellikle veri hazırlığının gözden geçirilmesi; veri seti belgelerinin (verinin nasıl toplandığı, etiketlendiği, hangi popülasyonları içerdiği) gözden geçirilmesi; veri hazırlama ve model kodunun statik analizi; eğitim verisinin görselleştirme ve kümeleme ile EDA'sı; etiket doğruluğu testi; dinamik test ve orantısız etki analizi. Dinamik testte bilinen yansız ve temsil edici bir veri seti sisteme verilir ve tahminler, hassas gruplar arasında istatistiksel olarak anlamlı fark açısından çözümlenir. Bu test, yanlılık eğitimde mi model geliştirmede mi girmiş olursa olsun model çıktısındaki yanlılığı yakalar.",
-            "Orantısız etki analizi dört adımdır: modelin hassas niteliklerini belirle; bu nitelikler için karşı olgusal örnekler üret (ör. bir kredi başvurusunda cinsiyeti erkekten kadına çevir); örnekleri modele ver; çok sayıda testin sonucunu istatistiksel olarak anlamlı bir sonuca varacak biçimde çözümle. Hassas nitelik değişince sonuç da değişiyorsa yanlılık vardır. Analiz nitelik kombinasyonlarına da uygulanabilir, ancak karşı olgusal örnekler gerçekçi olmalıdır; gerçekçi olmayan bir örneğe model, altta yatan yanlılığa değil örneğin gerçekçi olmayışına tepki verebilir."
+            "Yapay zeka tabanlı bir sistemde önyargı, cinsiyet, yaş veya ırk gibi hassas özelliklere dayanan, rastgele olmayan ve haksız bir muamele farkıdır; çoğu zaman yasa dışıdır ve sistemi ayrımcı yapar. Önyargı testi, önce önyargının nereden gelebileceğini bilmeyi gerektirir.",
+            "İki ana kaynak vardır. Veri önyargısı, eğitim verisindeki hatalardan doğar: temsil eksikliği, tarihsel çarpıklık veya kasıtlı zehirleme. Algoritmik önyargı ise algoritmadaki, modeldeki veya geliştirme çerçevesindeki hatalardan doğar; ders programı örnek olarak kredi onay sisteminde kredi puanı için kullanılan bir karar eşiğini verir.",
+            "Yaklaşımlar şunlardır: tüm makine öğrenimi iş akışının, özellikle veri hazırlığının gözden geçirilmesi; veri kümesi belgelerinin (verinin nasıl toplandığı, etiketlendiği, hangi popülasyonları içerdiği) gözden geçirilmesi; veri hazırlama ve model kodunun statik analizi; eğitim verisinin görselleştirme ve kümeleme ile EDA'sı; etiket doğruluğu testi; dinamik test ve farklı etki analizi. Dinamik testte bilinen yansız ve temsil edici bir veri kümesi sisteme verilir ve tahminler, hassas gruplar arasında istatistiksel olarak anlamlı fark açısından çözümlenir. Bu test, önyargı eğitimde mi model geliştirmede mi girmiş olursa olsun model çıktısındaki önyargıyı yakalar.",
+            "Farklı etki analizi dört adımdır: modelin hassas özelliklerini belirle; bu özellikler için karşı-olgusal örnekler üret (ör. bir kredi başvurusunda cinsiyeti erkekten kadına çevir); örnekleri modele ver; çok sayıda testin sonucunu istatistiksel olarak anlamlı bir sonuca varacak biçimde çözümle. Hassas özellik değişince sonuç da değişiyorsa önyargı vardır. Analiz özellik kombinasyonlarına da uygulanabilir, ancak karşı-olgusal örnekler gerçekçi olmalıdır; gerçekçi olmayan bir örneğe model, altta yatan önyargıya değil örneğin gerçekçi olmayışına tepki verebilir."
           ],
           "keyPoints": [
-            "Yanlılık, hassas niteliklere dayanan rastgele olmayan ve haksız muamele farkıdır.",
-            "Kaynaklar veri yanlılığı (eğitim verisindeki hatalar) ve algoritmik yanlılıktır (algoritma, model veya çerçevedeki hatalar).",
-            "Gözden geçirme, statik analiz, EDA, etiket doğruluğu testi ve dinamik test yanlılık arama yaklaşımlarıdır.",
-            "Dinamik test, yansız ve temsil edici bir veri setinin tahminlerini hassas gruplar arasında istatistiksel olarak karşılaştırır.",
-            "Orantısız etki analizi: hassas nitelikleri belirle, karşı olgusal örnek üret, modele ver, sonuçları istatistiksel olarak çözümle."
+            "Önyargı, hassas özelliklere dayanan rastgele olmayan ve haksız muamele farkıdır.",
+            "Kaynaklar veri önyargısı (eğitim verisindeki hatalar) ve algoritmik önyargıdır (algoritma, model veya çerçevedeki hatalar).",
+            "Gözden geçirme, statik analiz, EDA, etiket doğruluğu testi ve dinamik test önyargı arama yaklaşımlarıdır.",
+            "Dinamik test, yansız ve temsil edici bir veri kümesinin tahminlerini hassas gruplar arasında istatistiksel olarak karşılaştırır.",
+            "Farklı etki analizi: hassas özellikleri belirle, karşı-olgusal örnek üret, modele ver, sonuçları istatistiksel olarak çözümle."
           ],
           "commonMistakes": [
-            "Yanlılığın yalnızca eğitim verisinden geldiğini sanmak; algoritma, model veya geliştirme çerçevesindeki hatalar da (algoritmik yanlılık) yanlılık üretir. Model çıktısı üzerindeki dinamik test her iki kaynağı da yakalar.",
-            "Orantısız etki analizinde tek bir karşı olgusal çiftin sonucunu yeterli saymak; müfredat, hassas nitelik değişince sonucun değiştiğini göstermek için birden çok testin istatistiksel olarak anlamlı sonucunu ister."
+            "Önyargının yalnızca eğitim verisinden geldiğini sanmak; algoritma, model veya geliştirme çerçevesindeki hatalar da (algoritmik önyargı) önyargı üretir. Model çıktısı üzerindeki dinamik test her iki kaynağı da yakalar.",
+            "Farklı etki analizinde tek bir karşı-olgusal çiftin sonucunu yeterli saymak; ders programı, hassas özellik değişince sonucun değiştiğini göstermek için birden çok testin istatistiksel olarak anlamlı sonucunu ister."
           ]
         },
         "en": {
@@ -119,28 +119,28 @@
       "objective": "AI-5.1.3",
       "syllabusVersion": "2.0",
       "syllabusRef": "§5.1.3",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
           "title": "Veri hattı testinin biçimleri",
           "paragraphs": [
-            "Veri hattı testi, veri odaklı sistemin güvenilirliğini ve performansını doğrulamak ve MÖ iş akışı boyunca veri kalitesini korumak için gereklidir. Müfredat katmanlı bir yaklaşım anlatır; hedef, bu katmanları ve her birinin neyi sınadığını özetleyebilmektir.",
+            "Veri hattı testi, veri odaklı sistemin güvenilirliğini ve performansını doğrulamak ve makine öğrenimi iş akışı boyunca veri kalitesini korumak için gereklidir. Ders programı katmanlı bir yaklaşım anlatır; hedef, bu katmanları ve her birinin neyi sınadığını özetleyebilmektir.",
             "Tasarım aşamasında veri hattı tasarımı gözden geçirilir. Bileşen testi, veri alma bileşenlerini, dönüşüm betiklerini ve sensör arayüzlerini kapsar; gözden geçirme, statik analiz ve donanıma özgü testler kullanılır; dönüşüm mantığını, veri geçerlilik denetimi kurallarının uygulanışını, hata işlemeyi ve kötü amaçlı yazılım veya zehirli veri sokmaya yarayabilecek açıkları sınar. Bileşen entegrasyon testi, verinin iç arayüzlerden akışını ve veriden doğru anlam çıkarılmasını sınar; uyuşmayan arayüzleri ve bileşenler arası yanlış varsayımları yakalar.",
-            "Sistem testi, bütünüyle kurulmuş hattı sınar: önce temel işleyişi görmek için duman testi, sonra gereksinimlere uygunluk için fonksiyonel test (veri dönüşümü ve yönlendirme dahil), ardından yük altında performans, ölçeklenebilirlik ve güvenlik için fonksiyonel olmayan test. Hata enjeksiyonu testi, bozuk veri girdilerini benzeterek hattın veri bütünlüğünü koruyup koruyamadığını ölçer. Sırt sırta test, canlı hattı eğitim hattıyla karşılaştırır. Sistem entegrasyon testi, hattın veri kaynakları, depolama, izleme araçları ve model gibi alt tüketicilerle etkileşimini sınar.",
-            "Üretim ortamında test, sırt sırta test ile performansın önceki sürümlere göre aynı veya daha iyi olduğunu, A/B testi ile yeni hat sürümünün temel çizgiye göre iyileştiğini ve canlı veri akışında bozulma olmadığını doğrular; izleme araçları gerçek zamanlı gözlem sağlar. Yapılandırma yönetimi gözden geçirmeleri, eğitim, test ve üretimde doğru kod sürümlerinin, yapılandırmaların ve veri setlerinin kullanıldığını denetler. Strateji hattın amacına uymalıdır: çoğu kez keşif niteliğindeki eğitim hatlarında veri bütünlüğü öne çıkabilir, operasyonel hatlarda ise güvenilirlik, performans ve bakım yapılabilirlik önceliklidir."
+            "Sistem testi, bütünüyle kurulmuş hattı sınar: önce temel işleyişi görmek için duman testi, sonra gereksinimlere uygunluk için fonksiyonel test (veri dönüşümü ve yönlendirme dahil), ardından yük altında performans, ölçeklenebilirlik ve güvenlik için fonksiyonel olmayan test. Hata enjeksiyonu testi, bozuk veri girdilerini benzeterek hattın veri bütünlüğünü koruyup koruyamadığını ölçer. Arka arkaya test, canlı hattı eğitim hattıyla karşılaştırır. Sistem entegrasyon testi, hattın veri kaynakları, depolama, izleme araçları ve model gibi alt tüketicilerle etkileşimini sınar.",
+            "Üretim ortamında test, arka arkaya test ile performansın önceki sürümlere göre aynı veya daha iyi olduğunu, A/B testi ile yeni hat sürümünün temel çizgiye göre iyileştiğini ve canlı veri akışında bozulma olmadığını doğrular; izleme araçları gerçek zamanlı gözlem sağlar. Yapılandırma yönetimi gözden geçirmeleri, eğitim, test ve üretimde doğru kod sürümlerinin, yapılandırmaların ve veri kümelerinin kullanıldığını denetler. Strateji hattın amacına uymalıdır: çoğu kez keşif niteliğindeki eğitim hatlarında veri bütünlüğü öne çıkabilir, operasyonel hatlarda ise güvenilirlik, performans ve sürdürülebilirlik önceliklidir."
           ],
           "keyPoints": [
             "Veri hattı testi tasarım gözden geçirmesiyle başlar ve bileşen, bileşen entegrasyon, sistem, sistem entegrasyon ve üretim ortamı testi katmanlarıyla sürer.",
             "Bileşen testi veri alma, dönüşüm betikleri, geçerlilik denetimi kuralları ve hata işlemeyi sınar.",
-            "Sistem testi duman, fonksiyonel, fonksiyonel olmayan, hata enjeksiyonu ve sırt sırta testi içerir.",
+            "Sistem testi duman, fonksiyonel, fonksiyonel olmayan, hata enjeksiyonu ve arka arkaya testi içerir.",
             "Hata enjeksiyonu testi bozuk girdileri benzeterek hattın veri bütünlüğünü koruyup korumadığını ölçer.",
-            "Üretim ortamında sırt sırta test ve A/B testi uygulanır; yapılandırma yönetimi gözden geçirmeleri doğru sürümlerin kullanıldığını denetler."
+            "Üretim ortamında arka arkaya test ve A/B testi uygulanır; yapılandırma yönetimi gözden geçirmeleri doğru sürümlerin kullanıldığını denetler."
           ],
           "commonMistakes": [
-            "Veri hattı testini yalnızca bitmiş hattın uçtan uca testi sanmak; müfredat tasarım gözden geçirmesiyle ve bileşen düzeyinde statik testlerle başlayan katmanlı bir yaklaşım anlatır.",
-            "Eğitim hattı ile operasyonel hattın aynı öncelikle test edileceğini sanmak; eğitim hattında veri bütünlüğü, operasyonel hatta güvenilirlik, performans ve bakım yapılabilirlik öne çıkar."
+            "Veri hattı testini yalnızca bitmiş hattın uçtan uca testi sanmak; ders programı tasarım gözden geçirmesiyle ve bileşen düzeyinde statik testlerle başlayan katmanlı bir yaklaşım anlatır.",
+            "Eğitim hattı ile operasyonel hattın aynı öncelikle test edileceğini sanmak; eğitim hattında veri bütünlüğü, operasyonel hatta güvenilirlik, performans ve sürdürülebilirlik öne çıkar."
           ]
         },
         "en": {
@@ -175,28 +175,28 @@
       "objective": "AI-5.1.4",
       "syllabusVersion": "2.0",
       "syllabusRef": "§5.1.4",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Veri temsil ediciliğinin nasıl test edileceği",
+          "title": "Veri temsil yeterliliğinin nasıl test edileceği",
           "paragraphs": [
-            "Veri temsil ediciliği testi, eğitim, doğrulama ve test veri setlerinin özelliklerinin, modelin işletimde karşılaşacağı gerçek dünya verisine ne kadar yakın olduğunu belirler. Amaç, çarpık dağılımı, eksik veriyi, orantısız öznitelik dağılımını, işletim senaryolarının yetersiz kapsamını ve sınıf dengesizliğini yakalamaktır.",
-            "Test üç adımdan oluşur. Birinci adım hedef popülasyonu tanımlamaktır: kullanım durumlarını ve işletim bağlamını anlamak, son kullanıcıları ve ortamları çözümlemek, beklenen işletim verisi dağılımlarını ve kritik uç durumları alan uzmanlarına danışarak, mevcut sistemlerin verisini çözümleyerek veya güvenilir kaynaklardaki kıyaslama veri setlerini (ör. NIST) kullanarak belirlemek; ardından tabakalı örnekleme ile tüm ilgili alt grupları kapsayan bir temel çizgi oluşturmak.",
-            "İkinci adım veri özelliklerini çözümlemektir: değerlendirilen eğitim veya test veri setine ve beklenen işletim verisini temsil eden referans veri setine EDA uygulanır; dağılımlar histogram ve saçılım grafikleriyle görselleştirilir, öznitelik ilişkileri (özellikle korelasyonlar) çözümlenir; anomaliler, boşluklar ve olağandışı yığılmalar belirlenir. Üçüncü adım istatistiksel değerlendirmedir: dağılımları karşılaştırmak için Ki-kare ve Kolmogorov-Smirnov gibi testler, özellikle sınıflandırmada dengesizlik denetimi, tipik ve uç/sınır senaryoların kapsamının doğrulanması.",
-            "Zamanlama da önemlidir: bu test model eğitiminden önce yapılmalıdır. Dağıtımdan sonra ise işletim girdi verisi sürekli izlenir; eğitim dağılımından uzaklaşma, yani veri kayması işaretini verir (6.1.7)."
+            "Veri temsil yeterliliği testi, eğitim, doğrulama ve test veri kümelerinin özelliklerinin, modelin çalışırken karşılaşacağı gerçek dünya verisine ne kadar yakın olduğunu belirler. Amaç, çarpık dağılımı, eksik veriyi, orantısız özellik dağılımını, operasyonel senaryoların yetersiz kapsamını ve sınıf dengesizliğini yakalamaktır.",
+            "Test üç adımdan oluşur. Birinci adım hedef popülasyonu tanımlamaktır: kullanım durumlarını ve operasyonel bağlamı anlamak, son kullanıcıları ve ortamları çözümlemek, beklenen operasyonel veri dağılımlarını ve kritik uç durumları alan uzmanlarına danışarak, mevcut sistemlerin verisini çözümleyerek veya güvenilir kaynaklardaki karşılaştırma veri kümelerini (ör. NIST) kullanarak belirlemek; ardından tabakalı örnekleme ile tüm ilgili alt grupları kapsayan bir temel çizgi oluşturmak.",
+            "İkinci adım veri özelliklerini çözümlemektir: değerlendirilen eğitim veya test veri kümesine ve beklenen operasyonel veriyi temsil eden referans veri kümesine EDA uygulanır; dağılımlar histogram ve saçılım grafikleriyle görselleştirilir, özellik ilişkileri (özellikle korelasyonlar) çözümlenir; anomaliler, boşluklar ve olağandışı yığılmalar belirlenir. Üçüncü adım istatistiksel değerlendirmedir: dağılımları karşılaştırmak için Ki-kare ve Kolmogorov-Smirnov gibi testler, özellikle sınıflandırmada dengesizlik denetimi, tipik ve uç/sınır senaryoların kapsamının doğrulanması.",
+            "Zamanlama da önemlidir: bu test model eğitiminden önce yapılmalıdır. Dağıtımdan sonra ise operasyonel girdi verisi sürekli izlenir; eğitim dağılımından uzaklaşma, yani veri sapması işaretini verir (6.1.7)."
           ],
           "keyPoints": [
-            "Veri temsil ediciliği testi, veri setlerinin modelin işletimde karşılaşacağı gerçek dünya verisini ne kadar yansıttığını belirler.",
+            "Veri temsil yeterliliği testi, veri kümelerinin modelin çalışırken karşılaşacağı gerçek dünya verisini ne kadar yansıttığını belirler.",
             "Üç adım: hedef popülasyonu tanımla, veri özelliklerini EDA ile çözümle, istatistiksel teknikleri uygula.",
-            "Hedef popülasyon; alan uzmanları, mevcut sistemlerin verisi veya güvenilir kıyaslama veri setleriyle ve tabakalı örneklemeyle belirlenir.",
+            "Hedef popülasyon; alan uzmanları, mevcut sistemlerin verisi veya güvenilir karşılaştırma veri kümeleriyle ve tabakalı örneklemeyle belirlenir.",
             "Dağılımları karşılaştırmak için Ki-kare ve Kolmogorov-Smirnov gibi istatistiksel testler kullanılır.",
-            "Test model eğitiminden önce yapılır; dağıtımdan sonra girdi verisi, veri kayması için sürekli izlenir."
+            "Test model eğitiminden önce yapılır; dağıtımdan sonra girdi verisi, veri sapması için sürekli izlenir."
           ],
           "commonMistakes": [
-            "Temsil ediciliği yalnızca eğitim verisinin boyutuna bakarak değerlendirmek; ölçüt boyut değil, veri setinin gerçek işletim verisinin dağılımına ve kapsamına yakınlığıdır, bu yüzden bir referans veri seti gerekir.",
-            "Testi modelin dağıtımından sonra yapılacak bir iş sanmak; müfredat onu eğitimden önce yapmayı ister, dağıtımdan sonra yapılan ise veri kaymasını izlemedir."
+            "Temsil yeterliliğini yalnızca eğitim verisinin boyutuna bakarak değerlendirmek; ölçüt boyut değil, veri kümesinin gerçek operasyonel verinin dağılımına ve kapsamına yakınlığıdır, bu yüzden bir referans veri kümesi gerekir.",
+            "Testi modelin dağıtımından sonra yapılacak bir iş sanmak; ders programı onu eğitimden önce yapmayı ister, dağıtımdan sonra yapılan ise veri sapmasını izlemedir."
           ]
         },
         "en": {
@@ -231,30 +231,30 @@
       "objective": "AI-5.1.5",
       "syllabusVersion": "2.0",
       "syllabusRef": "§5.1.5",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Veri seti kısıt testinin uygulanması",
+          "title": "Veri kümesi kısıt testinin uygulanması",
           "paragraphs": [
-            "Veri seti kısıt testi, bir veri setindeki verinin önceden tanımlı kurallara ya da kısıtlara uyup uymadığını sınar; amaç MÖ'de kullanılan verinin bütünlüğünü ve tutarlılığını doğrulamaktır. Kısıtlar veri tabanı şemalarındaki gibi verinin mantıksal modelini oluşturur: veri doğruysa hepsi sağlanmalıdır. K3 hedefi, kısıtları sınıflandırıp somut bir veri setine uygulayabilmektir.",
-            "Tek değer kısıtları, tek bir örnekteki tek bir niteliğin değerine uygulanır. Eksik: eksik değerleri ve nitelikleri arar. Aralık: değerin verilen aralıkta olduğunu sınar. Tür: değerin belirtilen türe uyduğunu sınar (tam sayı olması gereken yere metin veya gerçel sayı gelmemelidir). Çoklu değer kısıtları ise genellikle tek bir niteliğin birçok örnekteki değerlerine uygulanır. Toplam: değerlerin toplamının bir sınıra eşit olmasını, aşmasını veya aşmamasını sınar. Sayı: boş olmayan değerlerin sayısını sınar. Yineleme: aynı veya yaklaşık aynı değerleri ya da örnekleri arar ve izin verilen sayıyı sınırlar (çoğu kez sıfır). Yararlı: bir niteliğin bazı değerleri tekrarlamasını bekler, çünkü her girdisi benzersiz olan nitelik (ör. kimlik, zaman damgası) modelin öğrenebileceği bir örüntü sunmaz. Aykırı değer: istatistiksel aykırı değerleri bulur. Özel bir çoklu değer biçimi olan karşılaştırma kısıtları değerleri birbiriyle kıyaslar: Büyüktür (bir niteliğin değeri başka bir niteliğinkinden büyük olmalı) ve Korelasyon (iki niteliğin değerleri ilişkili olmalı; müfredatın örneği: notu ortalamanın en az 1,33 standart sapma üstünde olan tüm öğrencilerin harf notu da 'A' olmalı). Büyüktür kesin bir karşılaştırmadır: 'büyük' eşitliği kapsamadığından eşit değerler bu kısıtı ihlal eder.",
-            "Pratik bir uygulama yolu (müfredattaki bir prosedür değil, bir çalışma yöntemi): (1) Şemadan, gereksinimlerden veya alan bilgisinden her nitelik için kısıtları çıkar ve türünü belirle. (2) Her kısıtı sınanabilir bir kural olarak yaz. (3) Kuralı her örneğe ya da nitelik sütununa uygula ve ihlal eden örnekleri listele. (4) İhlalleri yorumla: veri mi yanlış, yoksa kısıt mı eksik tanımlanmış?",
-            "Örnek: kredi başvurusu veri setinde kimlik, yaş, aylık gelir ve aylık taksit var. Satırlar (kimlik, yaş, gelir, taksit): S1: 1, 30, 5000, 1200. S2: 2, 17, 4000, 800. S3: 3, 40, (boş), 900. S4: 4, 35, 3000, 3500. S5: 5, 30, 5000, 1200. Kısıtlar: yaş 18 ile 75 arasında tam sayı (aralık ve tür), gelir boş olmayacak (eksik), gelir taksitten büyük olacak (büyüktür), kimlik hariç aynı satır olmayacak (yineleme). S2'de yaş 17 aralığı ihlal eder; S3'te gelir yoktur, eksik kısıtı ihlal edilir; S4'te taksit 3500, gelir 3000 olduğundan büyüktür kısıtı ihlal edilir; S5, kimlik dışında S1'in kopyasıdır, yineleme kısıtı ihlal edilir. S1 hiçbirini ihlal etmez ve tür kısıtı tüm satırlarda sağlanır.",
-            "Elle yapılabilir, ancak veri setlerinin büyüklüğü bu işin veri hattının parçası olarak otomatikleştirilmesini gerektirir. Araç, eğitim verisi anomalilerini veri bilimcilere, işletim verisi sorunlarını operasyon ekiplerine raporlayabilir."
+            "Veri kümesi kısıt testi, bir veri kümesindeki verinin önceden tanımlı kurallara ya da kısıtlara uyup uymadığını sınar; amaç makine öğreniminde kullanılan verinin bütünlüğünü ve tutarlılığını doğrulamaktır. Kısıtlar veri tabanı şemalarındaki gibi verinin mantıksal modelini oluşturur: veri doğruysa hepsi sağlanmalıdır. K3 hedefi, kısıtları sınıflandırıp somut bir veri kümesine uygulayabilmektir.",
+            "Tek değer kısıtları, tek bir örnekteki tek bir özniteliğin değerine uygulanır. Eksik: eksik değerleri ve öznitelikleri arar. Aralık: değerin verilen aralıkta olduğunu sınar. Tür: değerin belirtilen türe uyduğunu sınar (tam sayı olması gereken yere metin veya gerçel sayı gelmemelidir). Çoklu değer kısıtları ise genellikle tek bir özniteliğin birçok örnekteki değerlerine uygulanır. Toplam: değerlerin toplamının bir sınıra eşit olmasını, aşmasını veya aşmamasını sınar. Sayı: boş olmayan değerlerin sayısını sınar. Yineleme: aynı veya yaklaşık aynı değerleri ya da örnekleri arar ve izin verilen sayıyı sınırlar (çoğu kez sıfır). Yararlı: bir özniteliğin bazı değerleri tekrarlamasını bekler, çünkü her girdisi benzersiz olan öznitelik (ör. kimlik, zaman damgası) modelin öğrenebileceği bir örüntü sunmaz. Aykırı değer: istatistiksel aykırı değerleri bulur. Özel bir çoklu değer biçimi olan karşılaştırma kısıtları değerleri birbiriyle kıyaslar: Büyüktür (bir özniteliğin değeri başka bir özniteliğinkinden büyük olmalı) ve Korelasyon (iki özniteliğin değerleri ilişkili olmalı; ders programının örneği: notu ortalamanın en az 1,33 standart sapma üstünde olan tüm öğrencilerin harf notu da 'A' olmalı). Büyüktür kesin bir karşılaştırmadır: 'büyük' eşitliği kapsamadığından eşit değerler bu kısıtı ihlal eder.",
+            "Pratik bir uygulama yolu (ders programındaki bir prosedür değil, bir çalışma yöntemi): (1) Şemadan, gereksinimlerden veya alan bilgisinden her öznitelik için kısıtları çıkar ve türünü belirle. (2) Her kısıtı sınanabilir bir kural olarak yaz. (3) Kuralı her örneğe ya da öznitelik sütununa uygula ve ihlal eden örnekleri listele. (4) İhlalleri yorumla: veri mi yanlış, yoksa kısıt mı eksik tanımlanmış?",
+            "Örnek: kredi başvurusu veri kümesinde kimlik, yaş, aylık gelir ve aylık taksit var. Satırlar (kimlik, yaş, gelir, taksit): S1: 1, 30, 5000, 1200. S2: 2, 17, 4000, 800. S3: 3, 40, (boş), 900. S4: 4, 35, 3000, 3500. S5: 5, 30, 5000, 1200. Kısıtlar: yaş 18 ile 75 arasında tam sayı (aralık ve tür), gelir boş olmayacak (eksik), gelir taksitten büyük olacak (büyüktür), kimlik hariç aynı satır olmayacak (yineleme). S2'de yaş 17 aralığı ihlal eder; S3'te gelir yoktur, eksik kısıtı ihlal edilir; S4'te taksit 3500, gelir 3000 olduğundan büyüktür kısıtı ihlal edilir; S5, kimlik dışında S1'in kopyasıdır, yineleme kısıtı ihlal edilir. S1 hiçbirini ihlal etmez ve tür kısıtı tüm satırlarda sağlanır.",
+            "Elle yapılabilir, ancak veri kümelerinin büyüklüğü bu işin veri hattının parçası olarak otomatikleştirilmesini gerektirir. Araç, eğitim verisi anomalilerini veri bilimcilere, operasyonel veri sorunlarını operasyon ekiplerine raporlayabilir."
           ],
           "keyPoints": [
-            "Veri seti kısıt testi, verinin önceden tanımlı kural ve kısıtlara uyup uymadığını sınayarak bütünlük ve tutarlılığı doğrular.",
+            "Veri kümesi kısıt testi, verinin önceden tanımlı kural ve kısıtlara uyup uymadığını sınayarak bütünlük ve tutarlılığı doğrular.",
             "Tek değer kısıtları: eksik, aralık, tür.",
             "Çoklu değer kısıtları: toplam, sayı, yineleme, yararlı, aykırı değer.",
             "Karşılaştırma kısıtları: büyüktür ve korelasyon.",
-            "Pratik bir çalışma yöntemi (müfredat prosedürü değil): kısıtları çıkar ve türünü belirle, kural olarak yaz, veri setine uygula, ihlalleri yorumla; büyük veri setlerinde işlem veri hattında otomatikleştirilir."
+            "Pratik bir çalışma yöntemi (ders programı prosedürü değil): kısıtları çıkar ve türünü belirle, kural olarak yaz, veri kümesine uygula, ihlalleri yorumla; büyük veri kümelerinde işlem veri hattında otomatikleştirilir."
           ],
           "commonMistakes": [
             "Aralık kısıtını (tek değer) toplam veya sayı kısıtıyla (çoklu değer) karıştırmak: aralık tek bir örneğin tek bir değerine bakar, toplam ve sayı ise birçok örnekteki değerlere bakar.",
-            "Veri setindeki ihlalsiz görünen her kolonu doğru sanmak; kısıt testi yalnızca tanımlanan kısıtları sınar, tanımlanmamış bir kuralın ihlali bu testle görünmez.",
-            "Yararlı kısıtını bir başka yineleme denetimi sanmak; yineleme kısıtı tekrarlanan değer veya örnekleri sınırlar (çoğu kez sıfıra), yararlı kısıtı ise her girdisi benzersiz olan bir niteliği (kimlik, zaman damgası), öğrenilecek bir örüntü sunmadığı için ihlal olarak işaretler."
+            "Veri kümesindeki ihlalsiz görünen her kolonu doğru sanmak; kısıt testi yalnızca tanımlanan kısıtları sınar, tanımlanmamış bir kuralın ihlali bu testle görünmez.",
+            "Yararlı kısıtını bir başka yineleme denetimi sanmak; yineleme kısıtı tekrarlanan değer veya örnekleri sınırlar (çoğu kez sıfıra), yararlı kısıtı ise her girdisi benzersiz olan bir özniteliği (kimlik, zaman damgası), öğrenilecek bir örüntü sunmadığı için ihlal olarak işaretler."
           ]
         },
         "en": {
@@ -291,7 +291,7 @@
       "objective": "AI-5.1.6",
       "syllabusVersion": "2.0",
       "syllabusRef": "§5.1.6",
-      "revision": 2,
+      "revision": 3,
       "status": "published",
       "origin": "original",
       "i18n": {
@@ -299,21 +299,21 @@
           "title": "Etiket doğruluğu testi",
           "paragraphs": [
             "Denetimli öğrenmede etiket doğruluğu esastır: yanlış veya tutarsız etiketler modelin performansını ve genellemesini doğrudan zayıflatır. Etiket doğruluğu testi, bu etiket hatalarını bulmak için kullanılan yaklaşımların bir bileşimidir; hedef her yaklaşımın ne yaptığını açıklayabilmektir.",
-            "Üç yaklaşım insan odaklıdır. Uzman gözden geçirmesinde alan uzmanları veya eğitimli etiketleyiciler etiketli verinin bir örneklemini kendi bilgileri ve yönergelerle gözden geçirir. Çoklu etiketlemede aynı veri noktaları birden çok etiketleyici tarafından bağımsız etiketlenir ve sonuçlar bir tür sırt sırta testle karşılaştırılır; anlaşmazlıklar araştırılıp çözülmesi gereken hataları gösterir. Etiketleyiciler arası uyum (IAA), Cohen'in Kappa'sı veya basit yüzde uyumu gibi ölçütlerle ölçülebilir; düşük IAA, etiketleme yönergelerinde hata, belirsiz veri veya kötü etiketleme işareti olabilir. Risk bazlı önceliklendirmede ise gözden geçirme ve çoklu etiketleme, yanlış etiketlenme olasılığı yüksek (belirsiz veya sınıf sınırına yakın) ve uygulamanın başarısını ya da emniyetini en çok etkileyecek veri noktalarına odaklanır.",
-            "Diğer yaklaşımlar otomatik veya veri odaklıdır. Veri dağılımı analizinde, benzer veri setleri varsa etiket dağılımı onlarla karşılaştırılır ve anomaliler olası yanlış etiketleri gösterir. Otomatik kural tabanlı testler, önceden tanımlı etiket kurallarını sınar (ör. sınırlayıcı kutuların çakışmaması ve görüntü sınırını aşmaması). Model kaybı analizinde, eğitim sırasında yüksek kayıp veren, yani tahmini gerçek etiketten çok sapan veri noktaları yanlış etiketlenmiş olabilir. Model güven skoru analizinde, eğitilmiş modelin düşük güvenle tahmin ettiği noktalar yanlış etiketlenmiş, belirsiz veya eğitim dağılımı dışında olabilir.",
-            "Birleşim genellikle daha etkilidir; müfredat şu örneği verir: uzman gözden geçirmesi başta net etiketleme yönergeleri kurmakta değerlidir, ardından IAA skorları etiketleme sürecini iyileştirir, model geliştikçe de model tabanlı yaklaşımlar kalan etiket hatalarını bulur."
+            "Üç yaklaşım insan odaklıdır. Uzman gözden geçirmesinde alan uzmanları veya eğitimli anotatörler etiketli verinin bir örneklemini kendi bilgileri ve yönergelerle gözden geçirir. Çoklu etiketlemede aynı veri noktaları birden çok anotatör tarafından bağımsız etiketlenir ve sonuçlar bir tür arka arkaya testle karşılaştırılır; anlaşmazlıklar araştırılıp çözülmesi gereken hataları gösterir. Anotatörler arası uyum (IAA), Cohen'in Kappa'sı veya basit yüzde uyumu gibi ölçütlerle ölçülebilir; düşük IAA, etiketleme yönergelerinde hata, belirsiz veri veya kötü etiketleme işareti olabilir. Risk bazlı önceliklendirmede ise gözden geçirme ve çoklu etiketleme, yanlış etiketlenme olasılığı yüksek (belirsiz veya sınıf sınırına yakın) ve uygulamanın başarısını ya da emniyetini en çok etkileyecek veri noktalarına odaklanır.",
+            "Diğer yaklaşımlar otomatik veya veri odaklıdır. Veri dağılımı analizinde, benzer veri kümeleri varsa etiket dağılımı onlarla karşılaştırılır ve anomaliler olası yanlış etiketleri gösterir. Otomatik kural tabanlı testler, önceden tanımlı etiket kurallarını sınar (ör. sınırlayıcı kutuların çakışmaması ve görüntü sınırını aşmaması). Model kaybı analizinde, eğitim sırasında yüksek kayıp veren, yani tahmini gerçek etiketten çok sapan veri noktaları yanlış etiketlenmiş olabilir. Model güven skoru analizinde, eğitilmiş modelin düşük güvenle tahmin ettiği noktalar yanlış etiketlenmiş, belirsiz veya eğitim dağılımı dışında olabilir.",
+            "Birleşim genellikle daha etkilidir; ders programı şu örneği verir: uzman gözden geçirmesi başta net etiketleme yönergeleri kurmakta değerlidir, ardından IAA skorları etiketleme sürecini iyileştirir, model geliştikçe de model tabanlı yaklaşımlar kalan etiket hatalarını bulur."
           ],
           "keyPoints": [
             "Etiket doğruluğu denetimli öğrenmede esastır; yanlış veya tutarsız etiketler performansı ve genellemeyi zayıflatır.",
-            "Uzman gözden geçirmesi, etiketli verinin bir örnekleminin alan uzmanları veya eğitimli etiketleyiciler tarafından elle gözden geçirilmesidir.",
-            "Çoklu etiketlemede bağımsız etiketler sırt sırta testle karşılaştırılır ve uyum IAA ile (ör. Cohen'in Kappa'sı) ölçülür; düşük IAA yönerge, veri veya etiketleme sorununa işaret eder.",
+            "Uzman gözden geçirmesi, etiketli verinin bir örnekleminin alan uzmanları veya eğitimli anotatörler tarafından elle gözden geçirilmesidir.",
+            "Çoklu etiketlemede bağımsız etiketler arka arkaya testle karşılaştırılır ve uyum IAA ile (ör. Cohen'in Kappa'sı) ölçülür; düşük IAA yönerge, veri veya etiketleme sorununa işaret eder.",
             "Veri dağılımı analizi, kural tabanlı testler, model kaybı analizi ve model güven skoru analizi otomatik veya model tabanlı yaklaşımlardır.",
             "Yaklaşımların birleşimi genellikle daha etkilidir (ör. uzman gözden geçirmesi, sonra IAA, sonra model tabanlı analiz)."
           ],
           "commonMistakes": [
-            "Düşük etiketleyiciler arası uyumun her zaman etiketleyicilerin dikkatsizliğinden kaynaklandığını sanmak; düşük IAA etiketleme yönergelerindeki hataya veya belirsiz veriye de işaret edebilir.",
-            "Yüksek model kaybını modelin kötü olduğunun kanıtı saymak; müfredata göre yüksek kayıplı noktalar yanlış etiketlenmiş olabilir ve araştırılması gereken olası etiket hatalarıdır.",
-            "Yanlış etiketleri yalnızca veri seti kısıt testiyle aramaya çalışmak; kısıtlar ve kural tabanlı etiket testleri bir kuralı çiğneyen etiketleri yakalar, ama kurala uyan ve yine de gerçek dünyaya göre yanlış olan etiketi yakalamaz; bunu uzman gözden geçirmesi, çoklu etiketleme ve model tabanlı yaklaşımlar yapar."
+            "Düşük anotatörler arası uyumun her zaman anotatörlerin dikkatsizliğinden kaynaklandığını sanmak; düşük IAA etiketleme yönergelerindeki hataya veya belirsiz veriye de işaret edebilir.",
+            "Yüksek model kaybını modelin kötü olduğunun kanıtı saymak; ders programına göre yüksek kayıplı noktalar yanlış etiketlenmiş olabilir ve araştırılması gereken olası etiket hatalarıdır.",
+            "Yanlış etiketleri yalnızca veri kümesi kısıt testiyle aramaya çalışmak; kısıtlar ve kural tabanlı etiket testleri bir kuralı çiğneyen etiketleri yakalar, ama kurala uyan ve yine de gerçek dünyaya göre yanlış olan etiketi yakalamaz; bunu uzman gözden geçirmesi, çoklu etiketleme ve model tabanlı yaklaşımlar yapar."
           ]
         },
         "en": {

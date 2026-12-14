@@ -19,7 +19,7 @@ import { useDocumentTitle } from "@/lib/useDocumentTitle";
 import type { Lang } from "@/types/content";
 
 /** The day the facts on this page were read (docs/03 §9). */
-const CHECKED_ON = new Date(2026, 9, 5);
+const CHECKED_ON = new Date(2026, 11, 14);
 
 /** Each page's address in the interface language; its name is `process.page.<key>`. */
 interface SourcePage {

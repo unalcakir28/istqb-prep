@@ -7,27 +7,27 @@
       "objective": "AI-7.1.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§7.1.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ geliştirme riskleri ve bunları azaltan test yaklaşımları",
+          "title": "Makine öğrenimi geliştirme riskleri ve bunları azaltan test yaklaşımları",
           "paragraphs": [
-            "Bu hedef, modelin kendisinden çok onu üreten geliştirme araçlarındaki, yapılandırma seçimlerindeki ve dağıtım mekanizmalarındaki riskleri ele alır. Bu, AI-6.1.1'in model riskleriyle karıştırılmamalıdır. Müfredat yine bir risk-yaklaşım tablosu verir; hedef, bu tablodan örnek verebilmeyi ister.",
-            "Çerçeve riskleri: TensorFlow veya PyTorch gibi kütüphanelerin API'lerinin yanlış kullanımı için API testi; en uygun olmayan çerçeve seçimi için çerçeve uygunluğu gözden geçirmesi; hatalı çerçeve kurulumu veya derlemesi için duman testi (smoke testing); çerçevenin değerlendirme kodunun hatalı uygulanması için o kodun gözden geçirilmesi ve sonuçların elle hazırlanmış kıyaslama değerleriyle çapraz kontrolü; yavaş çerçeve için performans testi; zayıf kullanılabilirlik için kullanılabilirlik testi; güvenlik açıkları için güvenlik testi; zayıf kullanıcı belgeleri için çerçeve belgeleri gözden geçirmesi. Algoritma, model veya çerçevedeki sistemik adillik sorunları için yanlılık testi. Kütüphanedeki veya algoritma uygulamasındaki hata için MÖ fonksiyonel performans testi ve sırt sırta test.",
-            "Yapılandırma riskleri: en uygun olmayan algoritma seçimi için algoritma uygunluğu gözden geçirmesi ve A/B testi; en uygun olmayan hiperparametre seçimi için MÖ fonksiyonel performans testi ve A/B testi; verinin eğitim, doğrulama ve test veri setlerine hatalı ayrılması için veri ayırma gözden geçirmesi; kötü değerlendirme yaklaşımı (ör. k-katlı çapraz doğrulama) veya öğrenmenin rastgeleliği yüzünden test sonuçlarının yanlış yorumlanması için MÖ fonksiyonel performans testi. Dağıtım riskleri: dağıtım hatası için duman testi, MÖ fonksiyonel performans testi ve A/B testi; ortamla uyumsuzluk için duman testi ve MÖ sistemi dağıtım testi; yeni modelin mevcut modele üstünlük sağlamaması için gölge testi."
+            "Bu hedef, modelin kendisinden çok onu üreten geliştirme araçlarındaki, yapılandırma seçimlerindeki ve dağıtım mekanizmalarındaki riskleri ele alır. Bu, AI-6.1.1'in model riskleriyle karıştırılmamalıdır. Ders programı yine bir risk-yaklaşım tablosu verir; hedef, bu tablodan örnek verebilmeyi ister.",
+            "Çerçeve riskleri: TensorFlow veya PyTorch gibi kütüphanelerin API'lerinin yanlış kullanımı için API testi; en uygun olmayan çerçeve seçimi için çerçeve uygunluğu gözden geçirmesi; hatalı çerçeve kurulumu veya derlemesi için duman testi (smoke testing); çerçevenin değerlendirme kodunun hatalı uygulanması için o kodun gözden geçirilmesi ve sonuçların elle hazırlanmış kıyaslama değerleriyle çapraz kontrolü; yavaş çerçeve için performans testi; zayıf kullanılabilirlik için kullanılabilirlik testi; güvenlik açıkları için güvenlik testi; zayıf kullanıcı belgeleri için çerçeve belgeleri gözden geçirmesi. Algoritma, model veya çerçevedeki sistemik adalet sorunları için önyargı testi. Kütüphanedeki veya algoritma uygulamasındaki hata için makine öğrenimi fonksiyonel performans testi ve arka arkaya test.",
+            "Yapılandırma riskleri: en uygun olmayan algoritma seçimi için algoritma uygunluğu gözden geçirmesi ve A/B testi; en uygun olmayan hiperparametre seçimi için makine öğrenimi fonksiyonel performans testi ve A/B testi; verinin eğitim, doğrulama ve test veri kümelerine hatalı ayrılması için veri tahsisi gözden geçirmesi; kötü değerlendirme yaklaşımı (ör. k-katlı çapraz doğrulama) veya öğrenmenin rastgeleliği yüzünden test sonuçlarının yanlış yorumlanması için makine öğrenimi fonksiyonel performans testi. Dağıtım riskleri: dağıtım hatası için duman testi, makine öğrenimi fonksiyonel performans testi ve A/B testi; ortamla uyumsuzluk için duman testi ve makine öğrenimi sistemi dağıtım testi; yeni modelin mevcut modele üstünlük sağlamaması için gölge testi."
           ],
           "keyPoints": [
             "Geliştirme riskleri model değil, geliştirme araçları, yapılandırma seçimleri ve dağıtım mekanizmalarından doğar.",
             "Çerçeve API'lerinin yanlış kullanımı API testiyle, hatalı kurulum veya derleme duman testiyle azaltılır.",
             "Çerçeve ve algoritma seçimi uygunluk gözden geçirmeleriyle, algoritma seçimi ayrıca A/B testiyle ele alınır.",
-            "En uygun olmayan hiperparametre seçimi MÖ fonksiyonel performans testi ve A/B testiyle ele alınır.",
-            "Verinin veri setlerine hatalı ayrılması veri ayırma gözden geçirmesiyle ele alınır.",
+            "En uygun olmayan hiperparametre seçimi makine öğrenimi fonksiyonel performans testi ve A/B testiyle ele alınır.",
+            "Verinin veri kümelerine hatalı ayrılması veri tahsisi gözden geçirmesiyle ele alınır.",
             "Dağıtılan yeni modelin mevcut modele üstünlük sağlamaması riskine gölge testi karşılık verir."
           ],
           "commonMistakes": [
-            "MÖ geliştirme riskleri ile MÖ model riskleri aynı sanılır; geliştirme riskleri model dışındaki araçlardan, yapılandırmadan ve dağıtımdan doğar (ör. çerçeve seçimi, hiperparametre, dağıtım hatası).",
+            "Makine öğrenimi geliştirme riskleri ile makine öğrenimi model riskleri aynı sanılır; geliştirme riskleri model dışındaki araçlardan, yapılandırmadan ve dağıtımdan doğar (ör. çerçeve seçimi, hiperparametre, dağıtım hatası).",
             "Her geliştirme riskinin test çalıştırılarak azaltıldığı sanılır; birçoğu gözden geçirmeyle azaltılır (çerçeve uygunluğu, algoritma uygunluğu, veri ayırma, çerçeve belgeleri).",
             "Dağıtılan yeni modelin mevcut modele üstünlük sağlamaması riski için gölge testi gözden kaçırılır; 7.1.1 tablosu bu dağıtım riskini gölge testine bağlar: yeni model, canlı yanıtları etkilemeden aynı canlı isteklerle üretimdeki modele paralel olarak çalıştırılır."
           ]
@@ -65,16 +65,16 @@
       "objective": "AI-7.1.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§7.1.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "MÖ sistemi dağıtım testinin biçimleri",
+          "title": "Makine öğrenimi sistemi dağıtım testinin biçimleri",
           "paragraphs": [
-            "MÖ sistemi dağıtırken, hedef ortamda (bulut, uç cihaz, mobil) sistemin doğru ve güvenilir çalıştığı yedi test biçimiyle doğrulanır; her biri belirli bir dağıtım riskine cevap verir. Müfredat bu biçimleri sayar: kurulabilirlik, geri alma, kanarya (canary), gölge, model dönüştürme, cihazlar arası ve API testi.",
-            "Kurulabilirlik testi, sistemin desteklenen tüm ortamlarda kurulup yapılandırılabildiğini ve kaldırılabildiğini doğrular (GPU sürücüleri gibi bağımlılıklar dahil). Geri alma testi, başarısız veya bozulmuş bir dağıtımdan sonra önceki kararlı duruma dönülebildiğini doğrular; yalnızca modeli veya veri hattı dahil tüm sistemi kapsayabilir ve geri almaya hazır olmayı doğrulamak için dağıtımdan önce yapılmalıdır. Model dönüştürme testi, modelin eğitim biçiminden dağıtım biçimine dönüştürüldükten sonra kabul edilebilir tahmin doğruluğunu, tutarlı davranışı ve işletim verimliliğini (çıkarım hızı, bellek) koruduğunu doğrular. Cihazlar arası test, sistemin mobil, uç ve bulut sunucuları dahil hedeflerde doğru çalıştığını doğrular. API testi, iyi tanımlı ve standartlara uygun arayüzleri, girdi ve çıktı işlemeyi, hata mesajlarını ve dış sistemlerle entegrasyon akışlarını doğrular.",
-            "Kanarya testi ile gölge testi kolayca karıştırılabilir. Kanarya testinde güncellenmiş model gerçek trafiğin küçük bir bölümüne (ör. %5) sunulur ve gecikme, doğruluk ve hata oranları gibi gerçek zamanlı metrikler izlenir; yani yeni model canlı yanıtları etkiler. Gölge testinde yeni model mevcut üretim modeliyle paralel çalışır, aynı istekler her ikisine de yönlendirilir ama canlı yanıtları etkilemez; yeni ve eski model canlı veriyle düşük riskli ortamda karşılaştırılır ve performans regresyonları ile veri kayması gibi hatalar tam dağıtımdan önce bulunabilir."
+            "Makine öğrenimi sistemi dağıtılırken, hedef ortamda (bulut, uç cihaz, mobil) sistemin doğru ve güvenilir çalıştığı yedi test biçimiyle doğrulanır; her biri belirli bir dağıtım riskine cevap verir. Ders programı bu biçimleri sayar: kurulabilirlik, geri alma, kanarya (canary), gölge, model dönüştürme, cihazlar arası ve API testi.",
+            "Kurulabilirlik testi, sistemin desteklenen tüm ortamlarda kurulup yapılandırılabildiğini ve kaldırılabildiğini doğrular (GPU sürücüleri gibi bağımlılıklar dahil). Geri alma testi, başarısız veya bozulmuş bir dağıtımdan sonra önceki kararlı duruma dönülebildiğini doğrular; yalnızca modeli veya veri hattı dahil tüm sistemi kapsayabilir ve geri almaya hazır olmayı doğrulamak için dağıtımdan önce yapılmalıdır. Model dönüştürme testi, modelin eğitim biçiminden dağıtım biçimine dönüştürüldükten sonra kabul edilebilir tahmin doğruluğunu, tutarlı davranışı ve operasyonel verimliliğini (çıkarım hızı, bellek) koruduğunu doğrular. Cihazlar arası test, sistemin mobil, uç ve bulut sunucuları dahil hedeflerde doğru çalıştığını doğrular. API testi, iyi tanımlı ve standartlara uygun arayüzleri, girdi ve çıktı işlemeyi, hata mesajlarını ve dış sistemlerle entegrasyon akışlarını doğrular.",
+            "Kanarya testi ile gölge testi kolayca karıştırılabilir. Kanarya testinde güncellenmiş model gerçek trafiğin küçük bir bölümüne (ör. %5) sunulur ve gecikme, doğruluk ve hata oranları gibi gerçek zamanlı metrikler izlenir; yani yeni model canlı yanıtları etkiler. Gölge testinde yeni model mevcut üretim modeliyle paralel çalışır, aynı istekler her ikisine de yönlendirilir ama canlı yanıtları etkilemez; yeni ve eski model canlı veriyle düşük riskli ortamda karşılaştırılır ve performans regresyonları ile veri sapması gibi hatalar tam dağıtımdan önce bulunabilir."
           ],
           "keyPoints": [
             "Kurulabilirlik testi, desteklenen tüm ortamlarda kurulumu, yapılandırmayı ve kaldırmayı doğrular.",
@@ -86,8 +86,8 @@
           ],
           "commonMistakes": [
             "Kanarya ve gölge testi aynı sanılır; kanaryada yeni model trafiğin küçük bir bölümüne gerçekten yanıt verir, gölgede ise yanıtları kullanıcıya gitmez.",
-            "Geri alma testinin sorun çıktıktan sonra yapıldığı sanılır; müfredata göre geri almaya hazır olmayı doğrulamak için dağıtımdan önce yapılmalıdır.",
-            "Model dönüştürme testinin yalnızca dosya biçiminin açılıp açılmadığına baktığı sanılır; dönüşümden sonra tahmin doğruluğunun, davranış tutarlılığının ve işletim verimliliğinin korunduğunu doğrular."
+            "Geri alma testinin sorun çıktıktan sonra yapıldığı sanılır; ders programına göre geri almaya hazır olmayı doğrulamak için dağıtımdan önce yapılmalıdır.",
+            "Model dönüştürme testinin yalnızca dosya biçiminin açılıp açılmadığına baktığı sanılır; dönüşümden sonra tahmin doğruluğunun, davranış tutarlılığının ve operasyonel verimliliğinin korunduğunu doğrular."
           ]
         },
         "en": {

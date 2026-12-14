@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": "ctai-0053",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -37,32 +37,32 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, toplama yöntemleri belgelenmemiş bir üçüncü taraf veri aracısından satın aldığı veri setiyle bir makine öğrenimi (MÖ) modeli eğitmeyi planlıyor. Ekip verinin güvenilmez bir kaynaktan geldiğinden endişeleniyor. Müfredata göre bu riski azaltmak için hangi test yaklaşımı kullanılabilir?",
+          "stem": "Bir ekip, toplama yöntemleri belgelenmemiş bir üçüncü taraf veri aracısından satın aldığı veri kümesiyle bir makine öğrenimi modeli eğitmeyi planlıyor. Ekip verinin güvenilmez bir kaynaktan geldiğinden endişeleniyor. Ders programına göre bu riski azaltmak için hangi test yaklaşımı kullanılabilir?",
           "options": [
             {
               "id": "a",
-              "text": "Veri kaynağı izlenebilirliği testi (data provenance testing)"
+              "text": "Veri kökeni testi (data provenance testing)"
             },
             {
               "id": "b",
-              "text": "Veri seti kısıt testi (dataset constraint testing)"
+              "text": "Veri kümesi kısıt testi (dataset constraint testing)"
             },
             {
               "id": "c",
-              "text": "Veri temsil ediciliği testi (data representativeness testing)"
+              "text": "Veri temsil yeterliliği testi (data representativeness testing)"
             },
             {
               "id": "d",
-              "text": "Öznitelik testi (feature testing)"
+              "text": "Özellik testi (feature testing)"
             }
           ],
           "rationale": {
-            "summary": "Güvenilmez kaynaklardan edinilen eğitim verisi, kötü yönetilen veri ve zehirlenmiş eğitim verisi riskleri için müfredat veri kaynağı izlenebilirliği testini (data provenance testing) olası risk azaltma olarak listeler. Diğer üç yaklaşım başka risklere karşılık gelir.",
+            "summary": "Güvenilmez kaynaklardan edinilen eğitim verisi, kötü yönetilen veri ve zehirlenmiş eğitim verisi riskleri için ders programı veri kökeni testini (data provenance testing) olası risk azaltma olarak listeler. Diğer üç yaklaşım başka risklere karşılık gelir.",
             "byOption": {
-              "a": "Doğru. Veri kaynağı izlenebilirliği testi, verinin nereden geldiğini ve nasıl yönetildiğini sınar; güvenilmez kaynak riskine karşılık gelen azaltmadır.",
-              "b": "Yanlış. Veri seti kısıt testi, kendi içinde tutarsız veri setlerini, aralık dışı değerleri ve yanlış veri türlerini hedefler; verinin kaynağının güvenilirliğini sınamaz.",
-              "c": "Yanlış. Veri temsil ediciliği testi dengesiz, çarpık veya eksik veri ve kullanım durumlarının yalnızca bir alt kümesine odaklanan veri gibi risklere karşılık gelir; verinin işletim verisini ne kadar yansıttığını sınar, kaynağın güvenilirliğini sınamaz.",
-              "d": "Yanlış. Öznitelik testi, en uygun olmayan öznitelik seçimi riskine karşılık gelir; verinin kaynağıyla değil, modelin hangi öznitelikleri kullandığıyla ilgilidir."
+              "a": "Doğru. Veri kökeni testi, verinin nereden geldiğini ve nasıl yönetildiğini sınar; güvenilmez kaynak riskine karşılık gelen azaltmadır.",
+              "b": "Yanlış. Veri kümesi kısıt testi, kendi içinde tutarsız veri kümelerini, aralık dışı değerleri ve yanlış veri türlerini hedefler; verinin kaynağının güvenilirliğini sınamaz.",
+              "c": "Yanlış. Veri temsil yeterliliği testi dengesiz, çarpık veya eksik veri ve kullanım durumlarının yalnızca bir alt kümesine odaklanan veri gibi risklere karşılık gelir; verinin operasyonel veriyi ne kadar yansıttığını sınar, kaynağın güvenilirliğini sınamaz.",
+              "d": "Yanlış. Özellik testi, en uygun olmayan özellik seçimi riskine karşılık gelir; verinin kaynağıyla değil, modelin hangi özellikleri kullandığıyla ilgilidir."
             }
           }
         },
@@ -100,7 +100,7 @@
     },
     {
       "id": "ctai-0054",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -131,15 +131,15 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Aşağıdakilerden hangisi, bir girdi verisi riskini müfredatın girdi verisi riskleri tablosunda onunla eşleştirilen test yaklaşımıyla doğru biçimde eşleştirir?",
+          "stem": "Aşağıdakilerden hangisi, bir girdi verisi riskini ders programının girdi verisi riskleri tablosunda onunla eşleştirilen test yaklaşımıyla doğru biçimde eşleştirir?",
           "options": [
             {
               "id": "a",
-              "text": "Kendi içinde tutarsız veri seti: veri temsil ediciliği testi"
+              "text": "Kendi içinde tutarsız veri kümesi: veri temsil yeterliliği testi"
             },
             {
               "id": "b",
-              "text": "Veri hattının güvenlik ihlalleri veya kontrolsüz değişikliklerden etkilenmesi: veri seti kısıt testi"
+              "text": "Veri hattının güvenlik ihlalleri veya kontrolsüz değişikliklerden etkilenmesi: veri kümesi kısıt testi"
             },
             {
               "id": "c",
@@ -147,16 +147,16 @@
             },
             {
               "id": "d",
-              "text": "Eğitim verisindeki hatalardan kaynaklanan yanlılık: veri kaynağı izlenebilirliği testi"
+              "text": "Eğitim verisindeki hatalardan kaynaklanan önyargı: veri kökeni testi"
             }
           ],
           "rationale": {
             "summary": "Tabloda zayıf etiketleme yönergeleri ve zayıf etiketleme etiket doğruluğu testiyle eşleşir. Diğer üç seçenekte risk, başka bir risk için listelenen yaklaşımla eşleştirilmiştir.",
             "byOption": {
-              "a": "Yanlış. Kendi içinde tutarsız veri seti için tablodaki karşılık veri seti kısıt testidir; veri temsil ediciliği testi eksik, dengesiz veya çarpık veri gibi temsil sorunlarına karşılık gelir.",
-              "b": "Yanlış. Veri hattını etkileyen güvenlik ihlalleri ve kontrolsüz değişiklikler veri hattı testiyle eşleşir; veri seti kısıt testi veri setinin kurallara uygunluğunu sınar.",
+              "a": "Yanlış. Kendi içinde tutarsız veri kümesi için tablodaki karşılık veri kümesi kısıt testidir; veri temsil yeterliliği testi eksik, dengesiz veya çarpık veri gibi temsil sorunlarına karşılık gelir.",
+              "b": "Yanlış. Veri hattını etkileyen güvenlik ihlalleri ve kontrolsüz değişiklikler veri hattı testiyle eşleşir; veri kümesi kısıt testi veri kümesinin kurallara uygunluğunu sınar.",
               "c": "Doğru. Zayıf etiketleme yönergeleri, belirsiz veri ve zayıf etiketleme kaynaklı yanlış veya tutarsız etiketler, tabloda etiket doğruluğu testiyle eşleştirilir.",
-              "d": "Yanlış. Eğitim verisindeki hatalardan doğan yanlılığın karşılığı yanlılık testidir; veri kaynağı izlenebilirliği testi güvenilmez kaynaktan edinilen veriyle eşleşir."
+              "d": "Yanlış. Eğitim verisindeki hatalardan doğan önyargının karşılığı önyargı testidir; veri kökeni testi güvenilmez kaynaktan edinilen veriyle eşleşir."
             }
           }
         },
@@ -194,7 +194,7 @@
     },
     {
       "id": "ctai-0055",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -225,15 +225,15 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir kredi onay sisteminin MÖ modeli için ekip, başvuranın cinsiyeti dışında hiçbir şeyi değiştirmeden aynı başvuruyu iki cinsiyetle sunup modelin kararının değişip değişmediğini çok sayıda başvuruyla ölçmek istiyor. Müfredata göre yanlılık testi yaklaşımlarından hangisi bu çalışmayı doğru biçimde tanımlar?",
+          "stem": "Bir kredi onay sisteminin makine öğrenimi modeli için ekip, başvuranın cinsiyeti dışında hiçbir şeyi değiştirmeden aynı başvuruyu iki cinsiyetle sunup modelin kararının değişip değişmediğini çok sayıda başvuruyla ölçmek istiyor. Ders programına göre önyargı testi yaklaşımlarından hangisi bu çalışmayı doğru biçimde tanımlar?",
           "options": [
             {
               "id": "a",
-              "text": "Eğitim verisinde görselleştirme ve kümeleme yöntemleriyle, hassas nitelikler bakımından dengesiz dağılımları ve olağan dışı gruplamaları aramak"
+              "text": "Eğitim verisinde görselleştirme ve kümeleme yöntemleriyle, hassas özellikler bakımından dengesiz dağılımları ve olağan dışı gruplamaları aramak"
             },
             {
               "id": "b",
-              "text": "Hassas nitelikleri belirlemek, onlar için karşı olgusal örnekler üretmek, bunları modele sunmak ve çok sayıda testin sonucunu istatistiksel çözümlemek"
+              "text": "Hassas özellikleri belirlemek, onlar için karşı-olgusal örnekler üretmek, bunları modele sunmak ve çok sayıda testin sonucunu istatistiksel çözümlemek"
             },
             {
               "id": "c",
@@ -241,16 +241,16 @@
             },
             {
               "id": "d",
-              "text": "Eğitim verisinden hassas nitelikleri tamamen çıkarıp modeli yeniden eğitmek ve genel doğruluğunun düşüp düşmediğine bakmak"
+              "text": "Eğitim verisinden hassas özellikleri tamamen çıkarıp modeli yeniden eğitmek ve genel doğruluğunun düşüp düşmediğine bakmak"
             }
           ],
           "rationale": {
-            "summary": "Orantısız etki analizi; hassas nitelikleri belirleme, karşı olgusal örnekler üretme, modelin çıktısını üretme ve çok sayıda testin sonucunu istatistiksel olarak anlamlı bir sonuç için çözümleme adımlarından oluşur. Senaryodaki çalışma budur.",
+            "summary": "Farklı etki analizi; hassas özellikleri belirleme, karşı-olgusal örnekler üretme, modelin çıktısını üretme ve çok sayıda testin sonucunu istatistiksel olarak anlamlı bir sonuç için çözümleme adımlarından oluşur. Senaryodaki çalışma budur.",
             "byOption": {
-              "a": "Yanlış. Bu, eğitim verisinin keşifsel veri analizidir (EDA); veride dengesizlik arar ama modele karşı olgusal örnekler sunmaz.",
-              "b": "Doğru. Bu, orantısız etki analizinin dört adımıdır: hassas nitelikleri belirle, karşı olgusal örnekler üret, modelin çıktısını üret ve çok sayıda testi istatistiksel olarak çözümle.",
+              "a": "Yanlış. Bu, eğitim verisinin keşifsel veri analizidir (EDA); veride dengesizlik arar ama modele karşı-olgusal örnekler sunmaz.",
+              "b": "Doğru. Bu, farklı etki analizinin dört adımıdır: hassas özellikleri belirle, karşı-olgusal örnekler üret, modelin çıktısını üret ve çok sayıda testi istatistiksel olarak çözümle.",
               "c": "Yanlış. Birden fazla kişiye bağımsız etiketletme çoklu etiketleme yaklaşımıdır ve etiket doğruluğu testine aittir; modelin kararlarındaki farkı ölçmez.",
-              "d": "Yanlış. Müfredat yanlılık testi için böyle bir yöntem tanımlamaz; ayrıca hassas niteliği çıkarmak, değiştirilen niteliğin model çıktısını etkileyip etkilemediğini ölçmez."
+              "d": "Yanlış. Ders programı önyargı testi için böyle bir yöntem tanımlamaz; ayrıca hassas özelliği çıkarmak, değiştirilen özelliğin model çıktısını etkileyip etkilemediğini ölçmez."
             }
           }
         },
@@ -288,7 +288,7 @@
     },
     {
       "id": "ctai-0056",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -319,32 +319,32 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, bilinen yanlılıksız ve temsil edici bir veri setini eğitilmiş bir MÖ modelinden geçirip tahminleri hassas gruplar arasında istatistiksel olarak anlamlı sonuç farkları açısından çözümlüyor. Müfredata göre bu dinamik test yanlılığın hangi yönünü yakalar?",
+          "stem": "Bir ekip, bilinen önyargısız ve temsil edici bir veri kümesini eğitilmiş bir makine öğrenimi modelinden geçirip tahminleri hassas gruplar arasında istatistiksel olarak anlamlı sonuç farkları açısından çözümlüyor. Ders programına göre bu dinamik test önyargının hangi yönünü yakalar?",
           "options": [
             {
               "id": "a",
-              "text": "Kasıtlı eğitim verisi zehirlemesinden doğan yanlılığı; test bu yanlılığı verinin geldiği güvenilmez kaynağa kadar izler"
+              "text": "Kasıtlı eğitim verisi zehirlemesinden doğan önyargıyı; test bu önyargıyı verinin geldiği güvenilmez kaynağa kadar izler"
             },
             {
               "id": "b",
-              "text": "Veri hazırlama programlarında hassas niteliklerin yanlış işlenmesini; test bunu kodda satır satır bulur"
+              "text": "Veri hazırlama programlarında hassas özelliklerin yanlış işlenmesini; test bunu kodda satır satır bulur"
             },
             {
               "id": "c",
-              "text": "Verinin nasıl toplandığını ve hangi popülasyonların temsil edildiğini; test bunu veri seti belgelerinden okur"
+              "text": "Verinin nasıl toplandığını ve hangi popülasyonların temsil edildiğini; test bunu veri kümesi belgelerinden okur"
             },
             {
               "id": "d",
-              "text": "Model çıktılarındaki yanlılığı; test bunu, veri eğitiminde mi model geliştirmede mi ortaya çıktığına bakmaksızın görür"
+              "text": "Model çıktılarındaki önyargıyı; test bunu, veri eğitiminde mi model geliştirmede mi ortaya çıktığına bakmaksızın görür"
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre bilinen yanlılıksız ve temsil edici bir veri setini sistemden geçirmek, yanlılığın veri eğitimi sırasında mı yoksa model geliştirme sırasında mı ortaya çıktığından bağımsız olarak model çıktılarındaki yanlılığı belirler.",
+            "summary": "Ders programına göre bilinen önyargısız ve temsil edici bir veri kümesini sistemden geçirmek, önyargının veri eğitimi sırasında mı yoksa model geliştirme sırasında mı ortaya çıktığından bağımsız olarak model çıktılarındaki önyargıyı belirler.",
             "byOption": {
-              "a": "Yanlış. Dinamik test yanlılığı bir veri kaynağına kadar izlemez; eğitim verisi hatalarından ya da model geliştirmeden gelen her tür yanlılığı model çıktısında görür.",
+              "a": "Yanlış. Dinamik test önyargıyı bir veri kaynağına kadar izlemez; eğitim verisi hatalarından ya da model geliştirmeden gelen her tür önyargıyı model çıktısında görür.",
               "b": "Yanlış. Veri hazırlama programlarındaki ve model kodundaki kötü kalıpları bulmak statik analizin işidir; dinamik test kodu değil model tahminlerini çözümler.",
               "c": "Yanlış. Verinin nasıl toplandığını ve hangi popülasyonların temsil edildiğini inceleyen yaklaşım veri belgelerinin gözden geçirilmesidir; dinamik test model tahminlerine bakar.",
-              "d": "Doğru. Test model çıktılarına baktığı için yanlılık, ister veri eğitiminde ister model geliştirmede ortaya çıkmış olsun, saptanır."
+              "d": "Doğru. Test model çıktılarına baktığı için önyargı, ister veri eğitiminde ister model geliştirmede ortaya çıkmış olsun, saptanır."
             }
           }
         },
@@ -382,7 +382,7 @@
     },
     {
       "id": "ctai-0057",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -413,7 +413,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir veri hattının tümü kurulduktan sonra ekip, veri hattına bilinçli olarak bozuk ve beklenmedik veri girdileri verip hattın veri bütünlüğünü koruyup koruyamadığını ölçüyor. Müfredata göre bu faaliyet aşağıdakilerden hangisidir?",
+          "stem": "Bir veri hattının tümü kurulduktan sonra ekip, veri hattına bilinçli olarak bozuk ve beklenmedik veri girdileri verip hattın veri bütünlüğünü koruyup koruyamadığını ölçüyor. Ders programına göre bu faaliyet aşağıdakilerden hangisidir?",
           "options": [
             {
               "id": "a",
@@ -421,7 +421,7 @@
             },
             {
               "id": "b",
-              "text": "Sırt sırta test"
+              "text": "Arka arkaya test"
             },
             {
               "id": "c",
@@ -433,12 +433,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre hata enjeksiyonu testi, hatalı veri girdilerini simüle ederek hattın beklenmedik veya bozuk veriyle karşılaşınca veri bütünlüğünü koruma yeteneğini değerlendirir ve hattın sağlamlığını ölçer.",
+            "summary": "Ders programına göre hata enjeksiyonu testi, hatalı veri girdilerini simüle ederek hattın beklenmedik veya bozuk veriyle karşılaşınca veri bütünlüğünü koruma yeteneğini değerlendirir ve hattın sağlamlığını ölçer.",
             "byOption": {
               "a": "Yanlış. Duman testi, hattın temel işleyişini doğrulamak için sistem testinin başında yapılır; bozuk girdilerle sağlamlığı ölçmez.",
-              "b": "Yanlış. Sırt sırta test, operasyonel hattı eğitim hattıyla karşılaştırıp tutarlı işlev gösterdiğini doğrular; bozuk veri simüle etmez.",
+              "b": "Yanlış. Arka arkaya test, operasyonel hattı eğitim hattıyla karşılaştırıp tutarlı işlev gösterdiğini doğrular; bozuk veri simüle etmez.",
               "c": "Doğru. Hata enjeksiyonu testi, hatalı veri girdilerini simüle ederek hattın bozuk veri karşısında veri bütünlüğünü koruyup koruyamadığını değerlendirir.",
-              "d": "Yanlış. Yapılandırma yönetimi gözden geçirmeleri, eğitim, test ve üretimde doğru hat kodu sürümlerinin, yapılandırmaların ve veri setlerinin kullanıldığını doğrular; bozuk veriyle hattı zorlamaz."
+              "d": "Yanlış. Yapılandırma yönetimi gözden geçirmeleri, eğitim, test ve üretimde doğru hat kodu sürümlerinin, yapılandırmaların ve veri kümelerinin kullanıldığını doğrular; bozuk veriyle hattı zorlamaz."
             }
           }
         },
@@ -476,7 +476,7 @@
     },
     {
       "id": "ctai-0058",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -507,11 +507,11 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir kuruluş hem bir eğitim veri hattı hem de bir operasyonel veri hattı geliştiriyor. Müfredata göre test stratejileri bu iki hattın amacıyla nasıl uyumlu olmalıdır?",
+          "stem": "Bir kuruluş hem bir eğitim veri hattı hem de bir operasyonel veri hattı geliştiriyor. Ders programına göre test stratejileri bu iki hattın amacıyla nasıl uyumlu olmalıdır?",
           "options": [
             {
               "id": "a",
-              "text": "Eğitim hatlarının testi veri bütünlüğüne odaklanabilir; operasyonel hat testi güvenilirliğe, performansa ve bakım yapılabilirliğe öncelik verir"
+              "text": "Eğitim hatlarının testi veri bütünlüğüne odaklanabilir; operasyonel hat testi güvenilirliğe, performansa ve sürdürülebilirliğe öncelik verir"
             },
             {
               "id": "b",
@@ -527,12 +527,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre test stratejileri hattın amacıyla uyumlu olmalıdır: genellikle keşif niteliğindeki prototipler olan eğitim hatları, güvenilirliğe, performansa ve bakım yapılabilirliğe öncelik veren operasyonel hatlardan farklı önceliklere sahiptir; eğitim hattı testi veri bütünlüğüne odaklanabilir.",
+            "summary": "Ders programına göre test stratejileri hattın amacıyla uyumlu olmalıdır: genellikle keşif niteliğindeki prototipler olan eğitim hatları, güvenilirliğe, performansa ve sürdürülebilirliğe öncelik veren operasyonel hatlardan farklı önceliklere sahiptir; eğitim hattı testi veri bütünlüğüne odaklanabilir.",
             "byOption": {
-              "a": "Doğru. Eğitim hattı testi veri bütünlüğüne odaklanabilir; operasyonel hat testi güvenilirliğe, performansa ve bakım yapılabilirliğe öncelik verir.",
-              "b": "Yanlış. Öncelikler tersine çevrilmiştir; performans (güvenilirlik ve bakım yapılabilirlikle birlikte) operasyonel hat testinin önceliğidir, veri bütünlüğü ise eğitim hattı testinin odağı olabilir.",
-              "c": "Yanlış. Müfredat tam tersini söyler: test stratejileri hattın amacına göre uyarlanmalıdır ve eğitim hatlarının öncelikleri operasyonel hatlardan farklıdır.",
-              "d": "Yanlış. Eğitim hatları çoğunlukla keşif niteliğindeki prototiplerdir; sağlam olanlar operasyonel hatlardır, bu yüzden güvenilirlik ve bakım yapılabilirlik yükü operasyonel hatta aittir."
+              "a": "Doğru. Eğitim hattı testi veri bütünlüğüne odaklanabilir; operasyonel hat testi güvenilirliğe, performansa ve sürdürülebilirliğe öncelik verir.",
+              "b": "Yanlış. Öncelikler tersine çevrilmiştir; performans (güvenilirlik ve sürdürülebilirlikle birlikte) operasyonel hat testinin önceliğidir, veri bütünlüğü ise eğitim hattı testinin odağı olabilir.",
+              "c": "Yanlış. Ders programı tam tersini söyler: test stratejileri hattın amacına göre uyarlanmalıdır ve eğitim hatlarının öncelikleri operasyonel hatlardan farklıdır.",
+              "d": "Yanlış. Eğitim hatları çoğunlukla keşif niteliğindeki prototiplerdir; sağlam olanlar operasyonel hatlardır, bu yüzden güvenilirlik ve sürdürülebilirlik yükü operasyonel hatta aittir."
             }
           }
         },
@@ -570,7 +570,7 @@
     },
     {
       "id": "ctai-0059",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -601,15 +601,15 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, eğitim veri setinin gerçek dünyada karşılaşılacak veriyi ne kadar temsil ettiğini sınamak istiyor. Müfredata göre bu karşılaştırmanın dayanacağı temel veri nasıl oluşturulur?",
+          "stem": "Bir ekip, eğitim veri kümesinin gerçek dünyada karşılaşılacak veriyi ne kadar temsil ettiğini sınamak istiyor. Ders programına göre bu karşılaştırmanın dayanacağı temel veri nasıl oluşturulur?",
           "options": [
             {
               "id": "a",
-              "text": "Eğitim veri seti kendi içinde rastgele parçalara bölünür ve parçaların dağılımları birbiriyle karşılaştırılır"
+              "text": "Eğitim veri kümesi kendi içinde rastgele parçalara bölünür ve parçaların dağılımları birbiriyle karşılaştırılır"
             },
             {
               "id": "b",
-              "text": "Alan uzmanlarının görüşü, mevcut sistem verisi ve güvenilir kıyaslama veri setleriyle tabakalı referans veri oluşturulur"
+              "text": "Alan uzmanlarının görüşü, mevcut sistem verisi ve güvenilir karşılaştırma veri kümeleriyle tabakalı referans veri oluşturulur"
             },
             {
               "id": "c",
@@ -621,12 +621,12 @@
             }
           ],
           "rationale": {
-            "summary": "Temsil edicilik testinin ilk adımı hedef popülasyonu tanımlamaktır: alan uzmanlarına danışarak, mevcut sistemlerin verisini çözümleyerek veya güvenilir kıyaslama veri setlerini kullanarak beklenen dağılımlar ve kritik uç durumlar belirlenir; tabakalı örnekleme ile tüm ilgili alt grupları kapsayan bir referans oluşturulur.",
+            "summary": "Temsil yeterliliği testinin ilk adımı hedef popülasyonu tanımlamaktır: alan uzmanlarına danışarak, mevcut sistemlerin verisini çözümleyerek veya güvenilir karşılaştırma veri kümelerini kullanarak beklenen dağılımlar ve kritik uç durumlar belirlenir; tabakalı örnekleme ile tüm ilgili alt grupları kapsayan bir referans oluşturulur.",
             "byOption": {
               "a": "Yanlış. Eğitim setini kendi parçalarıyla karşılaştırmak, gerçek dünyayı temsil eden bağımsız bir referans sağlamaz; sorun tam da eğitim setinin gerçekle uyuşup uyuşmadığıdır.",
-              "b": "Doğru. Hedef popülasyon, alan uzmanları, mevcut sistemlerin verisi ve güvenilir kıyaslama veri setleriyle tanımlanır; tabakalı örnekleme tüm alt grupları kapsayan bir referans oluşturur.",
-              "c": "Yanlış. Müfredat tipik senaryoların yanında uç ve sınır durumların da yeterince kapsandığının doğrulanmasını ister; bu durumları dışarıda bırakmak temsil edicilik sorununun kendisidir.",
-              "d": "Yanlış. Bu, çoklu etiketleme ve etiketleyiciler arası uyum ölçümüdür ve etiket doğruluğu testine aittir; operasyonel veriyi temsil eden bir referans oluşturmaz."
+              "b": "Doğru. Hedef popülasyon, alan uzmanları, mevcut sistemlerin verisi ve güvenilir karşılaştırma veri kümeleriyle tanımlanır; tabakalı örnekleme tüm alt grupları kapsayan bir referans oluşturur.",
+              "c": "Yanlış. Ders programı tipik senaryoların yanında uç ve sınır durumların da yeterince kapsandığının doğrulanmasını ister; bu durumları dışarıda bırakmak temsil yeterliliği sorununun kendisidir.",
+              "d": "Yanlış. Bu, çoklu etiketleme ve anotatörler arası uyum ölçümüdür ve etiket doğruluğu testine aittir; operasyonel veriyi temsil eden bir referans oluşturmaz."
             }
           }
         },
@@ -664,7 +664,7 @@
     },
     {
       "id": "ctai-0060",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -696,7 +696,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Müfredata göre veri temsil ediciliği testinde dağılımları karşılaştırmak için hangi istatistiksel testler kullanılabilir ve bu test ne zaman yapılmalıdır?",
+          "stem": "Ders programına göre veri temsil yeterliliği testinde dağılımları karşılaştırmak için hangi istatistiksel testler kullanılabilir ve bu test ne zaman yapılmalıdır?",
           "options": [
             {
               "id": "a",
@@ -708,20 +708,20 @@
             },
             {
               "id": "c",
-              "text": "Ki-kare ve Kolmogorov-Smirnov testleri; model eğitiminden önce, dağıtımdan sonra da veri kayması sürekli izlenerek"
+              "text": "Ki-kare ve Kolmogorov-Smirnov testleri; model eğitiminden önce, dağıtımdan sonra da veri sapması sürekli izlenerek"
             },
             {
               "id": "d",
-              "text": "Yalnızca görsel grafikler; temsil edicilik istatistiksel testlerle ölçülemez ve dağıtım sonrası izleme de gerekmez"
+              "text": "Yalnızca görsel grafikler; temsil yeterliliği istatistiksel testlerle ölçülemez ve dağıtım sonrası izleme de gerekmez"
             }
           ],
           "rationale": {
-            "summary": "Müfredat dağılımları karşılaştırmak için Ki-kare ve Kolmogorov-Smirnov gibi biçimsel istatistiksel testleri sayar; testin, temsil edici olmayan veriyle model eğitmemek için model eğitiminden önce yapılmasını ve dağıtımdan sonra veri kaymasının izlenmesini ister.",
+            "summary": "Ders programı dağılımları karşılaştırmak için Ki-kare ve Kolmogorov-Smirnov gibi biçimsel istatistiksel testleri sayar; testin, temsil edici olmayan veriyle model eğitmemek için model eğitiminden önce yapılmasını ve dağıtımdan sonra veri sapmasının izlenmesini ister.",
             "byOption": {
-              "a": "Yanlış. Cohen'in Kappa ölçüsü etiketleyiciler arası uyum için kullanılır; ayrıca temsil edicilik testi modelin eğitiminden önce yapılmalıdır.",
-              "b": "Yanlış. Testler doğru ama zamanlama yanlıştır: temsil edicilik testi dağıtıma kadar bekletilmez, model eğitiminden önce yapılır; dağıtımdan sonraki izleme ek bir faaliyettir.",
-              "c": "Doğru. Dağılımlar Ki-kare ve Kolmogorov-Smirnov ile karşılaştırılır; test model eğitiminden önce yapılır ve dağıtımdan sonra girdi verisi veri kayması için sürekli izlenir.",
-              "d": "Yanlış. Müfredat grafiklerin (histogram, saçılım grafiği) yanında biçimsel istatistiksel testleri de ister ve dağıtımdan sonra girdi verisinin veri kayması için sürekli izlenmesini öngörür."
+              "a": "Yanlış. Cohen'in Kappa ölçüsü anotatörler arası uyum için kullanılır; ayrıca temsil yeterliliği testi modelin eğitiminden önce yapılmalıdır.",
+              "b": "Yanlış. Testler doğru ama zamanlama yanlıştır: temsil yeterliliği testi dağıtıma kadar bekletilmez, model eğitiminden önce yapılır; dağıtımdan sonraki izleme ek bir faaliyettir.",
+              "c": "Doğru. Dağılımlar Ki-kare ve Kolmogorov-Smirnov ile karşılaştırılır; test model eğitiminden önce yapılır ve dağıtımdan sonra girdi verisi veri sapması için sürekli izlenir.",
+              "d": "Yanlış. Ders programı grafiklerin (histogram, saçılım grafiği) yanında biçimsel istatistiksel testleri de ister ve dağıtımdan sonra girdi verisinin veri sapması için sürekli izlenmesini öngörür."
             }
           }
         },
@@ -759,7 +759,7 @@
     },
     {
       "id": "ctai-0061",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -791,7 +791,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir MÖ projesinin öğrenci veri setinde şu kısıtlar tanımlıdır: Not 0 ile 100 arasında (sınırlar dahil) olmalıdır; Yaş tam sayı olmalıdır. Veri setinin kayıtları (Kayıt: Not; Yaş) şöyledir: K1: 72; 19. K2: 134; 20. K3: 58; 21,5. K4: 91; \"on dokuz\". K5: 100; 22. Kısıt testi hangi kayıtların kısıtları ihlal ettiğini bildirmelidir?",
+          "stem": "Bir makine öğrenimi projesinin öğrenci veri kümesinde şu kısıtlar tanımlıdır: Not 0 ile 100 arasında (sınırlar dahil) olmalıdır; Yaş tam sayı olmalıdır. Veri kümesinin kayıtları (Kayıt: Not; Yaş) şöyledir: K1: 72; 19. K2: 134; 20. K3: 58; 21,5. K4: 91; \"on dokuz\". K5: 100; 22. Kısıt testi hangi kayıtların kısıtları ihlal ettiğini bildirmelidir?",
           "options": [
             {
               "id": "a",
@@ -854,7 +854,7 @@
     },
     {
       "id": "ctai-0062",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -886,7 +886,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir üretim hattı veri setinde her kayıt bir parti için Üretilen Birim ve Reddedilen Birim değerlerini tutar. Tanımlı kısıt şudur: bir partinin Üretilen Birim değeri, aynı partinin Reddedilen Birim değerinden büyük olmalıdır. Kayıtlar (Parti: Üretilen, Reddedilen) şöyledir: P1: 500, 12. P2: 300, 300. P3: 250, 0. P4: 400, 415. Kısıt testi hangi kısıt türünü uygular ve hangi partileri ihlal olarak bildirmelidir?",
+          "stem": "Bir üretim hattı veri kümesinde her kayıt bir parti için Üretilen Birim ve Reddedilen Birim değerlerini tutar. Tanımlı kısıt şudur: bir partinin Üretilen Birim değeri, aynı partinin Reddedilen Birim değerinden büyük olmalıdır. Kayıtlar (Parti: Üretilen, Reddedilen) şöyledir: P1: 500, 12. P2: 300, 300. P3: 250, 0. P4: 400, 415. Kısıt testi hangi kısıt türünü uygular ve hangi partileri ihlal olarak bildirmelidir?",
           "options": [
             {
               "id": "a",
@@ -902,16 +902,16 @@
             },
             {
               "id": "d",
-              "text": "İki nitelik arasında Korelasyon kısıtı; yalnızca P4"
+              "text": "İki öznitelik arasında Korelasyon kısıtı; yalnızca P4"
             }
           ],
           "rationale": {
-            "summary": "Kısıt, bir niteliğin değerinin ikinci bir niteliğin değerinden büyük olmasını sınar; bu bir karşılaştırma kısıtı olan Büyüktür kısıtıdır. 'Büyük' kesin eşitsizliktir: P2'de iki değer eşittir (300, 300) ve P4'te üretilen reddedilenden azdır (400, 415); ikisi de ihlaldir.",
+            "summary": "Kısıt, bir özniteliğin değerinin ikinci bir özniteliğin değerinden büyük olmasını sınar; bu bir karşılaştırma kısıtı olan Büyüktür kısıtıdır. 'Büyük' kesin eşitsizliktir: P2'de iki değer eşittir (300, 300) ve P4'te üretilen reddedilenden azdır (400, 415); ikisi de ihlaldir.",
             "byOption": {
-              "a": "Doğru. Kısıt iki nitelik değerini karşılaştırır (Büyüktür); P2'de değerler eşit olduğu için kesin 'büyük' sağlanmaz, P4'te üretilen reddedilenden küçüktür.",
+              "a": "Doğru. Kısıt iki öznitelik değerini karşılaştırır (Büyüktür); P2'de değerler eşit olduğu için kesin 'büyük' sağlanmaz, P4'te üretilen reddedilenden küçüktür.",
               "b": "Yanlış. Kısıt türü doğrudur, ancak P2 atlanmıştır: Üretilen Birim Reddedilen Birim'den büyük olmalıdır ve 300, 300'den büyük değildir.",
-              "c": "Yanlış. Toplam kısıtı, bir niteliğin birçok kayıttaki değerlerinin toplamını belirli bir değerle karşılaştırır; burada kayıt içindeki iki nitelik karşılaştırılmaktadır.",
-              "d": "Yanlış. Korelasyon kısıtı iki niteliğin değerlerinin birlikte değişip değişmediğini sınar (örneğin yüksek notla A harf notu); iki değerin büyüklüğünü karşılaştırmaz ve P2'yi de kaçırır."
+              "c": "Yanlış. Toplam kısıtı, bir özniteliğin birçok kayıttaki değerlerinin toplamını belirli bir değerle karşılaştırır; burada kayıt içindeki iki öznitelik karşılaştırılmaktadır.",
+              "d": "Yanlış. Korelasyon kısıtı iki özniteliğin değerlerinin birlikte değişip değişmediğini sınar (örneğin yüksek notla A harf notu); iki değerin büyüklüğünü karşılaştırmaz ve P2'yi de kaçırır."
             }
           }
         },
@@ -949,7 +949,7 @@
     },
     {
       "id": "ctai-0063",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -981,7 +981,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Denetimli öğrenme için hazırlanan bir görüntü veri setinde iki etiketleyici aynı görüntüleri birbirinden bağımsız etiketledi ve yüzde uyum düşük çıktı. Müfredata göre düşük etiketleyiciler arası uyum (IAA) neye işaret edebilir ve ne yapılmalıdır?",
+          "stem": "Denetimli öğrenme için hazırlanan bir görüntü veri kümesinde iki anotatör aynı görüntüleri birbirinden bağımsız etiketledi ve yüzde uyum düşük çıktı. Ders programına göre düşük anotatörler arası uyum (IAA) neye işaret edebilir ve ne yapılmalıdır?",
           "options": [
             {
               "id": "a",
@@ -997,16 +997,16 @@
             },
             {
               "id": "d",
-              "text": "Veri setinde çok sayıda yinelenen kayıt vardır; bunların tümü yineleme kısıtı kontrolüyle silinmelidir"
+              "text": "Veri kümesinde çok sayıda yinelenen kayıt vardır; bunların tümü yineleme kısıtı kontrolüyle silinmelidir"
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre bağımsız etiketleme sonuçları sırt sırta test benzeri biçimde karşılaştırılır; uyuşmazlıklar araştırılması ve çözülmesi gereken hatalara işaret eder ve düşük IAA, etiketleme yönergelerinde hata, belirsiz veri veya zayıf etiketlemeyi gösterebilir.",
+            "summary": "Ders programına göre bağımsız etiketleme sonuçları arka arkaya test benzeri biçimde karşılaştırılır; uyuşmazlıklar araştırılması ve çözülmesi gereken hatalara işaret eder ve düşük IAA, etiketleme yönergelerinde hata, belirsiz veri veya zayıf etiketlemeyi gösterebilir.",
             "byOption": {
-              "a": "Yanlış. Aşırı uyum bir model davranışıdır; iki etiketleyicinin birbirinden bağımsız verdiği etiketlerin uyuşmaması modeli değil etiket kalitesini ilgilendirir.",
+              "a": "Yanlış. Aşırı uyum bir model davranışıdır; iki anotatörün birbirinden bağımsız verdiği etiketlerin uyuşmaması modeli değil etiket kalitesini ilgilendirir.",
               "b": "Doğru. Düşük IAA etiketleme yönergelerinde hata, belirsiz veri veya zayıf etiketlemeye işaret edebilir; uyuşmazlıklar araştırılıp çözülmesi gereken hatalardır.",
-              "c": "Yanlış. Temsil edicilik sorunu, eğitim verisinin gerçek dünya verisiyle karşılaştırılmasıyla bulunur ve daha fazla veriyle yeniden eğitim etiket uyuşmazlığını gidermez; iki etiketleyicinin uyuşmaması etiket kalitesini ilgilendirir.",
-              "d": "Yanlış. Yinelenen kayıtlar veri seti kısıt testindeki yineleme kısıtıyla bulunur; etiketleyiciler arasındaki uyuşmazlık kayıtların tekrar ettiğini göstermez."
+              "c": "Yanlış. Temsil yeterliliği sorunu, eğitim verisinin gerçek dünya verisiyle karşılaştırılmasıyla bulunur ve daha fazla veriyle yeniden eğitim etiket uyuşmazlığını gidermez; iki anotatörün uyuşmaması etiket kalitesini ilgilendirir.",
+              "d": "Yanlış. Yinelenen kayıtlar veri kümesi kısıt testindeki yineleme kısıtıyla bulunur; anotatörler arasındaki uyuşmazlık kayıtların tekrar ettiğini göstermez."
             }
           }
         },
@@ -1044,7 +1044,7 @@
     },
     {
       "id": "ctai-0064",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1076,19 +1076,19 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir ekip bir sınıflandırıcıyı eğitirken bazı eğitim veri noktalarının kaybının (loss) yüksek olduğunu görüyor; yani modelin bu noktalar için tahminleri gerçek etiketlerinden belirgin biçimde ayrışıyor. Müfredata göre etiket doğruluğu testi açısından bu nasıl yorumlanır?",
+          "stem": "Bir ekip bir sınıflandırıcıyı eğitirken bazı eğitim veri noktalarının kaybının (loss) yüksek olduğunu görüyor; yani modelin bu noktalar için tahminleri gerçek etiketlerinden belirgin biçimde ayrışıyor. Ders programına göre etiket doğruluğu testi açısından bu nasıl yorumlanır?",
           "options": [
             {
               "id": "a",
-              "text": "Model yetersiz uyum gösteriyor olabilir; bu noktalardaki kayıp düşene kadar modelin kapasitesi artırılmalıdır"
+              "text": "Modelde eksik öğrenme olabilir; bu noktalardaki kayıp düşene kadar modelin kapasitesi artırılmalıdır"
             },
             {
               "id": "b",
-              "text": "Bu noktalar büyük olasılıkla kopya kayıtlardır ve yineleme kısıtıyla veri setinden silinmelidir"
+              "text": "Bu noktalar büyük olasılıkla kopya kayıtlardır ve yineleme kısıtıyla veri kümesinden silinmelidir"
             },
             {
               "id": "c",
-              "text": "Eğitim ve operasyonel veri hatlarının farklı davrandığını gösterir; iki hat sırt sırta testle karşılaştırılmalıdır"
+              "text": "Eğitim ve operasyonel veri hatlarının farklı davrandığını gösterir; iki hat arka arkaya testle karşılaştırılmalıdır"
             },
             {
               "id": "d",
@@ -1096,11 +1096,11 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre eğitim sırasında yüksek kayıp gösteren veri noktaları, modelin atanan etiketi öğrenmekte zorlandığını ve olası bir hata olduğunu gösterir; yanlış etiketlemeye işaret edebilir ve incelenmelidir (model kaybı çözümlemesi).",
+            "summary": "Ders programına göre eğitim sırasında yüksek kayıp gösteren veri noktaları, modelin atanan etiketi öğrenmekte zorlandığını ve olası bir hata olduğunu gösterir; yanlış etiketlemeye işaret edebilir ve incelenmelidir (model kaybı çözümlemesi).",
             "byOption": {
-              "a": "Yanlış. Bu seçenek yüksek kaybı model kapasitesi sorunu olarak yorumlar; etiket doğruluğu testinde müfredat tek tek noktalardaki yüksek kaybı, modelin atanan etiketi öğrenmekte zorlandığının, yani olası yanlış etiketlemenin işareti sayar; modeli büyütme gerekçesi saymaz.",
-              "b": "Yanlış. Yinelenen kayıtlar veri seti kısıt testinin yineleme kısıtıyla bulunur; yüksek kayıp, noktaların kopya olduğunu değil etiket sorununu düşündürür.",
-              "c": "Yanlış. Sırt sırta test iki hattın tutarlılığını doğrular; tek tek veri noktalarının yüksek kaybı hat farkını değil olası etiket hatasını düşündürür.",
+              "a": "Yanlış. Bu seçenek yüksek kaybı model kapasitesi sorunu olarak yorumlar; etiket doğruluğu testinde ders programı tek tek noktalardaki yüksek kaybı, modelin atanan etiketi öğrenmekte zorlandığının, yani olası yanlış etiketlemenin işareti sayar; modeli büyütme gerekçesi saymaz.",
+              "b": "Yanlış. Yinelenen kayıtlar veri kümesi kısıt testinin yineleme kısıtıyla bulunur; yüksek kayıp, noktaların kopya olduğunu değil etiket sorununu düşündürür.",
+              "c": "Yanlış. Arka arkaya test iki hattın tutarlılığını doğrular; tek tek veri noktalarının yüksek kaybı hat farkını değil olası etiket hatasını düşündürür.",
               "d": "Doğru. Yüksek kayıp, modelin atanan etiketi öğrenmekte zorlandığını gösterir ve olası yanlış etiketlemeye ve incelenmesi gereken bir hataya işaret eder."
             }
           }
@@ -1139,7 +1139,7 @@
     },
     {
       "id": "ctai-0113",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1171,7 +1171,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, bir saldırganın istenmeyen e-posta filtresi modelinin eğitim verisine manipüle edilmiş kayıtlar sızdırmış olabileceğini öğreniyor. Müfredattaki girdi verisi riskleri tablosuna göre zehirlenmiş eğitim verisi riski için olası risk azaltma olarak hangi test yaklaşımı listelenmiştir?",
+          "stem": "Bir ekip, bir saldırganın istenmeyen e-posta filtresi modelinin eğitim verisine manipüle edilmiş kayıtlar sızdırmış olabileceğini öğreniyor. Ders programındaki girdi verisi riskleri tablosuna göre zehirlenmiş eğitim verisi riski için olası risk azaltma olarak hangi test yaklaşımı listelenmiştir?",
           "options": [
             {
               "id": "a",
@@ -1179,24 +1179,24 @@
             },
             {
               "id": "b",
-              "text": "Veri seti kısıt testi"
+              "text": "Veri kümesi kısıt testi"
             },
             {
               "id": "c",
-              "text": "Öznitelik testi"
+              "text": "Özellik testi"
             },
             {
               "id": "d",
-              "text": "Veri temsil ediciliği testi"
+              "text": "Veri temsil yeterliliği testi"
             }
           ],
           "rationale": {
-            "summary": "Tablo, zehirlenmiş eğitim verisi riskini birden fazla olası risk azaltmayla eşleştirir: A/B testi, veri kaynağı izlenebilirliği testi, keşifsel veri analizi (EDA) ve kırmızı takım çalışması kapsamındaki saldırılar. Seçeneklerden yalnızca keşifsel veri analizi bu listededir; diğer üç yaklaşım tabloda başka risklerle eşleştirilmiştir.",
+            "summary": "Tablo, zehirlenmiş eğitim verisi riskini birden fazla olası risk azaltmayla eşleştirir: A/B testi, veri kökeni testi, keşifsel veri analizi (EDA) ve kırmızı takım çalışması kapsamındaki saldırılar. Seçeneklerden yalnızca keşifsel veri analizi bu listededir; diğer üç yaklaşım tabloda başka risklerle eşleştirilmiştir.",
             "byOption": {
-              "a": "Doğru. Keşifsel veri analizi (EDA), tabloda zehirlenmiş eğitim verisi için listelenen olası risk azaltmalardan biridir; aynı satırda A/B testi, veri kaynağı izlenebilirliği testi ve kırmızı takım çalışması kapsamındaki saldırılar da yer alır.",
-              "b": "Yanlış. Veri seti kısıt testi, tabloda kendi içinde tutarsız veri setleri, aralık dışı veriler ve yanlış veri türleriyle eşleştirilmiştir; verinin önceden tanımlı kurallara uyup uymadığını sınar ve zehirlenmiş veri için listelenmemiştir.",
-              "c": "Yanlış. Öznitelik testi, tabloda en uygun olmayan öznitelik seçimi riskiyle eşleştirilmiştir; modelin hangi öznitelikleri kullandığıyla ilgilidir, kayıtların manipüle edilip edilmediğiyle değil.",
-              "d": "Yanlış. Veri temsil ediciliği testi, tabloda dengesiz, çarpık veya eksik veri ve tüm kullanım durumlarını ya da değer aralığını kapsamayan veri gibi risklerle eşleştirilmiştir; zehirlenmiş veri için listelenmemiştir."
+              "a": "Doğru. Keşifsel veri analizi (EDA), tabloda zehirlenmiş eğitim verisi için listelenen olası risk azaltmalardan biridir; aynı satırda A/B testi, veri kökeni testi ve kırmızı takım çalışması kapsamındaki saldırılar da yer alır.",
+              "b": "Yanlış. Veri kümesi kısıt testi, tabloda kendi içinde tutarsız veri kümeleri, aralık dışı veriler ve yanlış veri türleriyle eşleştirilmiştir; verinin önceden tanımlı kurallara uyup uymadığını sınar ve zehirlenmiş veri için listelenmemiştir.",
+              "c": "Yanlış. Özellik testi, tabloda en uygun olmayan özellik seçimi riskiyle eşleştirilmiştir; modelin hangi özellikleri kullandığıyla ilgilidir, kayıtların manipüle edilip edilmediğiyle değil.",
+              "d": "Yanlış. Veri temsil yeterliliği testi, tabloda dengesiz, çarpık veya eksik veri ve tüm kullanım durumlarını ya da değer aralığını kapsamayan veri gibi risklerle eşleştirilmiştir; zehirlenmiş veri için listelenmemiştir."
             }
           }
         },
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "ctai-0114",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1266,19 +1266,19 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir işe alım sisteminin MÖ modeli için veri seti dokümantasyonunun gözden geçirilmesi ve eğitim verisinin keşifsel veri analizi, yaş grupları arasında hiçbir dengesizlik göstermiyor. Ancak bilinen, yanlılık içermeyen ve temsil edici bir veri setiyle yapılan dinamik test, 55 yaş üstü adaylar için istatistiksel olarak anlamlı biçimde daha düşük başarı oranları gösteriyor. Neden, model gerçekleştiriminin skorlarından birine uyguladığı sabit bir eşik değerine dayandırılıyor. Müfredata göre bu sonucu EN İYİ hangi ifade açıklar?",
+          "stem": "Bir işe alım sisteminin makine öğrenimi modeli için veri kümesi dokümantasyonunun gözden geçirilmesi ve eğitim verisinin keşifsel veri analizi, yaş grupları arasında hiçbir dengesizlik göstermiyor. Ancak bilinen, önyargı içermeyen ve temsil edici bir veri kümesiyle yapılan dinamik test, 55 yaş üstü adaylar için istatistiksel olarak anlamlı biçimde daha düşük başarı oranları gösteriyor. Neden, model gerçekleştiriminin skorlarından birine uyguladığı sabit bir eşik değerine dayandırılıyor. Ders programına göre bu sonucu EN İYİ hangi ifade açıklar?",
           "options": [
             {
               "id": "a",
-              "text": "Bu algoritmik yanlılıktır; algoritmadaki ya da modeldeki bir hata, eğitim verisi hatasız görünse bile adil olmayan farklar yaratabilir"
+              "text": "Bu algoritmik önyargıdır; algoritmadaki ya da modeldeki bir hata, eğitim verisi hatasız görünse bile adil olmayan farklar yaratabilir"
             },
             {
               "id": "b",
-              "text": "Bu veri yanlılığıdır; adil olmayan çıktılar her zaman eğitim verisindeki tarihsel çarpıklıklardan doğar, yani keşifsel analiz bunları kaçırmıştır"
+              "text": "Bu veri önyargısıdır; adil olmayan çıktılar her zaman eğitim verisindeki tarihsel çarpıklıklardan doğar, yani keşifsel analiz bunları kaçırmıştır"
             },
             {
               "id": "c",
-              "text": "Bu, müfredat anlamında yanlılık değildir; çünkü yaş, hassas bir nitelik değil, modelin skorlamada kullandığı sıradan bir girdidir"
+              "text": "Bu, ders programı anlamında önyargı değildir; çünkü yaş, hassas bir özellik değil, modelin skorlamada kullandığı sıradan bir girdidir"
             },
             {
               "id": "d",
@@ -1286,12 +1286,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredat yanlılığın iki ana kaynağını ayırır: eğitim verisindeki hatalardan doğan veri yanlılığı ve algoritma, model veya geliştirme çerçevesindeki hatalardan doğan algoritmik yanlılık; kredi onay sisteminde kredi skorları için karar eşiği kullanan bir algoritma, müfredatın algoritmik yanlılık örneğidir. Bilinen, yanlılık içermeyen bir veri setiyle yapılan dinamik test, model çıktılarındaki yanlılığı, eğitim verisinden mi yoksa model geliştirmeden mi geldiğine bakmaksızın ortaya çıkarır. Burada veri temiz görünmekte, neden ise modelin eşiğindedir.",
+            "summary": "Ders programı önyargının iki ana kaynağını ayırır: eğitim verisindeki hatalardan doğan veri önyargısı ve algoritma, model veya geliştirme çerçevesindeki hatalardan doğan algoritmik önyargı; kredi onay sisteminde kredi skorları için karar eşiği kullanan bir algoritma, ders programının algoritmik önyargı örneğidir. Bilinen, önyargı içermeyen bir veri kümesiyle yapılan dinamik test, model çıktılarındaki önyargıyı, eğitim verisinden mi yoksa model geliştirmeden mi geldiğine bakmaksızın ortaya çıkarır. Burada veri temiz görünmekte, neden ise modelin eşiğindedir.",
             "byOption": {
-              "a": "Doğru. Algoritma, model veya geliştirme çerçevesindeki hatalar, eğitim verisi hatasız olsa bile sistematik adil olmayan farklar getirebilir; müfredat bunu algoritmik yanlılık olarak adlandırır ve karar eşiğini örnek verir.",
-              "b": "Yanlış. Bu, yanlılığı yalnızca veri yanlılığı olarak görmektir. Müfredat eğitim verisindeki hataların yanında algoritma, model veya çerçevedeki hataları da yanlılık kaynağı sayar; burada neden verilerde değil, modelin eşiğindedir.",
-              "c": "Yanlış. Müfredat yaşı cinsiyet ve ırkla birlikte hassas nitelik örneği olarak sayar; yaşa dayalı rastgele olmayan, adil olmayan farklar tam da yanlılık tanımına girer.",
-              "d": "Yanlış. Bu, eğitim verisine yönelik gözden geçirmeleri model testinin üstünde tutmaktır. Gözden geçirmeler ve keşifsel analiz eğitim verisine bakar; dinamik test ise model çıktılarındaki yanlılığı, model geliştirme sırasında girmiş olsa bile yakalar."
+              "a": "Doğru. Algoritma, model veya geliştirme çerçevesindeki hatalar, eğitim verisi hatasız olsa bile sistematik adil olmayan farklar getirebilir; ders programı bunu algoritmik önyargı olarak adlandırır ve karar eşiğini örnek verir.",
+              "b": "Yanlış. Bu, önyargıyı yalnızca veri önyargısı olarak görmektir. Ders programı eğitim verisindeki hataların yanında algoritma, model veya çerçevedeki hataları da önyargı kaynağı sayar; burada neden verilerde değil, modelin eşiğindedir.",
+              "c": "Yanlış. Ders programı yaşı cinsiyet ve ırkla birlikte hassas özellik örneği olarak sayar; yaşa dayalı rastgele olmayan, adil olmayan farklar tam da önyargı tanımına girer.",
+              "d": "Yanlış. Bu, eğitim verisine yönelik gözden geçirmeleri model testinin üstünde tutmaktır. Gözden geçirmeler ve keşifsel analiz eğitim verisine bakar; dinamik test ise model çıktılarındaki önyargıyı, model geliştirme sırasında girmiş olsa bile yakalar."
             }
           }
         },
@@ -1329,7 +1329,7 @@
     },
     {
       "id": "ctai-0115",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1361,7 +1361,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Aynı veri hattının iki bileşeninden veri alım bileşeni olay zaman damgalarını yerel saatle yazıyor; başka bir ekibin geliştirdiği dönüştürme bileşeni ise aldığı her zaman damgasının UTC olduğunu varsayıyor. Müfredata göre bu tür bir hatayı tespit etmeye yönelik test etkinliği hangisidir?",
+          "stem": "Aynı veri hattının iki bileşeninden veri alım bileşeni olay zaman damgalarını yerel saatle yazıyor; başka bir ekibin geliştirdiği dönüştürme bileşeni ise aldığı her zaman damgasının UTC olduğunu varsayıyor. Ders programına göre bu tür bir hatayı tespit etmeye yönelik test etkinliği hangisidir?",
           "options": [
             {
               "id": "a",
@@ -1381,12 +1381,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre bileşen entegrasyon testi, verinin iç arayüzler boyunca sorunsuz akışını ve verinin hat içinde ilerlerken doğru yorumlanmasını doğrular; uyumsuz arayüzlerden veya bileşenler arasındaki yanlış varsayımlardan doğan hataları tespit eder. Zaman damgasının saat dilimine ilişkin farklı varsayımlar tam olarak böyle bir hatadır ve her bileşen tek başına doğru çalıştığı için bileşen testinde görünmez.",
+            "summary": "Ders programına göre bileşen entegrasyon testi, verinin iç arayüzler boyunca sorunsuz akışını ve verinin hat içinde ilerlerken doğru yorumlanmasını doğrular; uyumsuz arayüzlerden veya bileşenler arasındaki yanlış varsayımlardan doğan hataları tespit eder. Zaman damgasının saat dilimine ilişkin farklı varsayımlar tam olarak böyle bir hatadır ve her bileşen tek başına doğru çalıştığı için bileşen testinde görünmez.",
             "byOption": {
               "a": "Yanlış. Bileşen testi veri alım bileşenlerini, dönüştürme betiklerini ve sensör arayüzlerini tek tek sınar; dönüştürme mantığını, veri geçerlilik denetimi kurallarını ve hata işlemeyi doğrular. Her bileşen tek başına doğru davranabilir; hata ikisinin arasındaki varsayımdadır.",
               "b": "Doğru. Bileşen entegrasyon testi verinin iç arayüzler boyunca doğru yorumlanmasını doğrular ve uyumsuz arayüzlerden ya da bileşenler arasındaki yanlış varsayımlardan doğan hataları tespit eder.",
-              "c": "Yanlış. Sistem entegrasyon testi veri hattının veri kaynakları, depolama platformları, izleme araçları ve MÖ modelleri gibi aşağı akış tüketicileri olan harici sistemlerle etkileşimini doğrular; burada iki bileşen de aynı hattın içindedir.",
-              "d": "Yanlış. Yapılandırma yönetimi gözden geçirmesi eğitim, test ve üretim boyunca doğru hat kodu sürümlerinin, yapılandırmaların ve veri setlerinin kullanıldığını doğrular; iki bileşenin birbirine ilişkin varsayımlarını sınamaz."
+              "c": "Yanlış. Sistem entegrasyon testi veri hattının veri kaynakları, depolama platformları, izleme araçları ve makine öğrenimi modelleri gibi aşağı akış tüketicileri olan harici sistemlerle etkileşimini doğrular; burada iki bileşen de aynı hattın içindedir.",
+              "d": "Yanlış. Yapılandırma yönetimi gözden geçirmesi eğitim, test ve üretim boyunca doğru hat kodu sürümlerinin, yapılandırmaların ve veri kümelerinin kullanıldığını doğrular; iki bileşenin birbirine ilişkin varsayımlarını sınamaz."
             }
           }
         },
@@ -1424,7 +1424,7 @@
     },
     {
       "id": "ctai-0116",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1456,32 +1456,32 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir bitki hastalığı sınıflandırıcısı için yapılan veri temsil ediciliği testinde ekip, keşifsel veri analizini (EDA) yalnızca eğitim veri setine uyguluyor. Histogramlar boşluk ya da olağandışı yoğunlaşma olmadan düzgün görünüyor ve ekip verinin temsil edici olduğu sonucuna varıyor. Müfredata göre bu sonucun neden erken olduğunu EN İYİ hangi ifade açıklar?",
+          "stem": "Bir bitki hastalığı sınıflandırıcısı için yapılan veri temsil yeterliliği testinde ekip, keşifsel veri analizini (EDA) yalnızca eğitim veri kümesine uyguluyor. Histogramlar boşluk ya da olağandışı yoğunlaşma olmadan düzgün görünüyor ve ekip verinin temsil edici olduğu sonucuna varıyor. Ders programına göre bu sonucun neden erken olduğunu EN İYİ hangi ifade açıklar?",
           "options": [
             {
               "id": "a",
-              "text": "Temsil edicilik karşılaştırmayla ölçülür; EDA, beklenen işletim verisini temsil eden referans veri setine de uygulanmalıdır"
+              "text": "Temsil yeterliliği karşılaştırmayla ölçülür; EDA, beklenen operasyonel veriyi temsil eden referans veri kümesine de uygulanmalıdır"
             },
             {
               "id": "b",
-              "text": "EDA'nın veri temsil ediciliği testinde yeri yoktur; bu test yalnızca ki-kare gibi biçimsel istatistiksel testlere dayanır"
+              "text": "EDA'nın veri temsil yeterliliği testinde yeri yoktur; bu test yalnızca ki-kare gibi biçimsel istatistiksel testlere dayanır"
             },
             {
               "id": "c",
-              "text": "Temsil edicilik esas olarak veri hacmine bağlıdır; bu yüzden bir sonuca varmadan önce eğitim veri seti büyütülmelidir"
+              "text": "Temsil yeterliliği esas olarak veri hacmine bağlıdır; bu yüzden bir sonuca varmadan önce eğitim veri kümesi büyütülmelidir"
             },
             {
               "id": "d",
-              "text": "Temsil edicilik ancak dağıtımdan sonra, işletim girdi verisi veri kaymasına karşı bir süre izlendikten sonra sonuca bağlanabilir"
+              "text": "Temsil yeterliliği ancak dağıtımdan sonra, operasyonel girdi verisi veri sapmasına karşı bir süre izlendikten sonra sonuca bağlanabilir"
             }
           ],
           "rationale": {
-            "summary": "Veri temsil ediciliği testi, veri setlerinin özelliklerinin modelin işletimde karşılaşacağı gerçek dünya verisine ne kadar yakın olduğunu belirler. Bu yüzden ikinci adımda EDA hem değerlendirilen eğitim veya test veri setlerine hem de beklenen işletim verisini temsil eden referans veri setine uygulanır. Yalnızca eğitim verisine bakmak, verinin kendi içinde düzgün olduğunu gösterir; gerçek dünyaya ne kadar benzediğini göstermez.",
+            "summary": "Veri temsil yeterliliği testi, veri kümelerinin özelliklerinin modelin çalışırken karşılaşacağı gerçek dünya verisine ne kadar yakın olduğunu belirler. Bu yüzden ikinci adımda EDA hem değerlendirilen eğitim veya test veri kümelerine hem de beklenen operasyonel veriyi temsil eden referans veri kümesine uygulanır. Yalnızca eğitim verisine bakmak, verinin kendi içinde düzgün olduğunu gösterir; gerçek dünyaya ne kadar benzediğini göstermez.",
             "byOption": {
-              "a": "Doğru. Müfredat EDA'nın hem değerlendirilen eğitim veya test veri setlerine hem de beklenen işletim verisini temsil eden referans veri setine uygulanmasını ister; temsil edicilik bu iki veri setinin karşılaştırılmasıyla anlaşılır.",
-              "b": "Yanlış. Müfredat ikinci adımda dağılımları histogram ve saçılım grafikleriyle görselleştiren EDA'yı açıkça sayar; ki-kare ve Kolmogorov-Smirnov gibi biçimsel testler bunun yerine değil, üçüncü adımda ayrıca uygulanır.",
-              "c": "Yanlış. Bu, temsil ediciliği veri setinin boyutuyla ölçmektir. Ölçüt, verinin gerçek işletim verisinin dağılımına ne kadar yakın olduğu ve onu ne kadar kapsadığıdır; büyük ama çarpık bir veri seti de temsil edici olmayabilir.",
-              "d": "Yanlış. Müfredat temsil edicilik testinin, temsil edici olmayan veriyle model kurulmasını önlemek için model eğitiminden önce yapılmasını ister; dağıtımdan sonraki izleme, eğitim dağılımından kaymayı yakalamak için ek bir etkinliktir."
+              "a": "Doğru. Ders programı EDA'nın hem değerlendirilen eğitim veya test veri kümelerine hem de beklenen operasyonel veriyi temsil eden referans veri kümesine uygulanmasını ister; temsil yeterliliği bu iki veri kümesinin karşılaştırılmasıyla anlaşılır.",
+              "b": "Yanlış. Ders programı ikinci adımda dağılımları histogram ve saçılım grafikleriyle görselleştiren EDA'yı açıkça sayar; ki-kare ve Kolmogorov-Smirnov gibi biçimsel testler bunun yerine değil, üçüncü adımda ayrıca uygulanır.",
+              "c": "Yanlış. Bu, temsil yeterliliğini veri kümesinin boyutuyla ölçmektir. Ölçüt, verinin gerçek operasyonel verinin dağılımına ne kadar yakın olduğu ve onu ne kadar kapsadığıdır; büyük ama çarpık bir veri kümesi de temsil edici olmayabilir.",
+              "d": "Yanlış. Ders programı temsil yeterliliği testinin, temsil edici olmayan veriyle model kurulmasını önlemek için model eğitiminden önce yapılmasını ister; dağıtımdan sonraki izleme, eğitim dağılımından sapmayı yakalamak için ek bir etkinliktir."
             }
           }
         },
@@ -1519,7 +1519,7 @@
     },
     {
       "id": "ctai-0117",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1553,7 +1553,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir teslimat süresi tahmin modelinin veri setinde şu kısıtlar tanımlıdır. C1 (Eksik): Hiçbir siparişte Mesafe değeri eksik olmamalıdır. C2 (Sayı): Puan değerlerinin sayısı en az 5 olmalıdır. C3 (Toplam): Tüm siparişlerdeki Paket değerlerinin toplamı 16'yı aşmamalıdır. C4 (Yineleme): İki siparişin Mesafe, Paket ve Puan değerlerinin tümü aynı olamaz (izin verilen sayı: sıfır). Kayıtlar (Sipariş: Mesafe km; Paket; Puan) şöyledir: S1: 12; 3; 4. S2: 9; 5; (boş). S3: 8; 2; 5. S4: 15; 4; 3. S5: 8; 2; 5. Kısıt testi hangi kısıtların ihlal edildiğini bildirmelidir?",
+          "stem": "Bir teslimat süresi tahmin modelinin veri kümesinde şu kısıtlar tanımlıdır. C1 (Eksik): Hiçbir siparişte Mesafe değeri eksik olmamalıdır. C2 (Sayı): Puan değerlerinin sayısı en az 5 olmalıdır. C3 (Toplam): Tüm siparişlerdeki Paket değerlerinin toplamı 16'yı aşmamalıdır. C4 (Yineleme): İki siparişin Mesafe, Paket ve Puan değerlerinin tümü aynı olamaz (izin verilen sayı: sıfır). Kayıtlar (Sipariş: Mesafe km; Paket; Puan) şöyledir: S1: 12; 3; 4. S2: 9; 5; (boş). S3: 8; 2; 5. S4: 15; 4; 3. S5: 8; 2; 5. Kısıt testi hangi kısıtların ihlal edildiğini bildirmelidir?",
           "options": [
             {
               "id": "a",
@@ -1578,7 +1578,7 @@
               "a": "Doğru. S2'nin boş Puanı sayılmadığından yalnızca 4 Puan değeri vardır ve C2 ihlal edilir; S3 ile S5 birbirinin aynısıdır ve C4 ihlal edilir. C1 (her siparişte Mesafe var) ve C3 (toplam tam 16) sağlanır.",
               "b": "Yanlış. Bu, C2'yi değerleri değil kayıtları sayarak uygulamaktır. Beş kayıt vardır, ancak Sayı kısıtı boş olmayan değerleri sayar; S2'nin boş Puanı sayılmaz ve 4 değer en az 5 koşulunu karşılamaz.",
               "c": "Yanlış. Bu, C3'ü \"16'dan az olmalı\" diye okumaktır. Paket toplamı 3 + 5 + 2 + 4 + 2 = 16'dır; 16'yı aşmamak 16'ya eşit olmaya izin verir, bu yüzden Toplam kısıtı sağlanır.",
-              "d": "Yanlış. Bu, S2'deki boş Puan hücresini C1'in ihlali saymaktır. C1 yalnızca Mesafe niteliği için tanımlıdır ve beş siparişin hepsinde Mesafe değeri vardır; boş Puan değerini yakalayan kısıt C2'dir."
+              "d": "Yanlış. Bu, S2'deki boş Puan hücresini C1'in ihlali saymaktır. C1 yalnızca Mesafe özniteliği için tanımlıdır ve beş siparişin hepsinde Mesafe değeri vardır; boş Puan değerini yakalayan kısıt C2'dir."
             }
           }
         },
@@ -1616,7 +1616,7 @@
     },
     {
       "id": "ctai-0118",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 5,
       "section": "5.1",
@@ -1648,7 +1648,7 @@
       },
       "i18n": {
         "tr": {
-          "stem": "Bir yaya tespit modeli için yol sahnesi görüntülerini etiketleyen bir ekip, uzman gözden geçirmesini ve çoklu etiketlemeyi görüntülerin yalnızca küçük bir bölümü için karşılayabiliyor. Müfredatta anlatılan risk bazlı önceliklendirmeye göre bu ek kontrol için hangi görüntüler seçilmelidir?",
+          "stem": "Bir yaya tespit modeli için yol sahnesi görüntülerini etiketleyen bir ekip, uzman gözden geçirmesini ve çoklu etiketlemeyi görüntülerin yalnızca küçük bir bölümü için karşılayabiliyor. Ders programında anlatılan risk bazlı önceliklendirmeye göre bu ek kontrol için hangi görüntüler seçilmelidir?",
           "options": [
             {
               "id": "a",
@@ -1660,7 +1660,7 @@
             },
             {
               "id": "c",
-              "text": "Tamamen rastgele seçilmiş bir görüntü örneklemi, böylece seçim tüm veri setinin etiket dağılımını aynen korur"
+              "text": "Tamamen rastgele seçilmiş bir görüntü örneklemi, böylece seçim tüm veri kümesinin etiket dağılımını aynen korur"
             },
             {
               "id": "d",
@@ -1668,12 +1668,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredata göre uzman gözden geçirmeleri ve çoklu etiketleme, gözden geçirme ve çoklu etiketleme için örnekleri belirleyen risk bazlı bir yaklaşımla odaklanabilir. Önceliklendirme iki şeye dayanır: yanlış etiketlenme olasılığı (hangi sınıfa ait olduğu belirsiz ya da sınıflar arasındaki sınıra yakın veri noktaları) ve uygulamanın başarısını veya emniyetini en çok etkileme olasılığı olan veri.",
+            "summary": "Ders programına göre uzman gözden geçirmeleri ve çoklu etiketleme, gözden geçirme ve çoklu etiketleme için örnekleri belirleyen risk bazlı bir yaklaşımla odaklanabilir. Önceliklendirme iki şeye dayanır: yanlış etiketlenme olasılığı (hangi sınıfa ait olduğu belirsiz ya da sınıflar arasındaki sınıra yakın veri noktaları) ve uygulamanın başarısını veya emniyetini en çok etkileme olasılığı olan veri.",
             "byOption": {
-              "a": "Doğru. Bu, müfredattaki iki önceliklendirme ölçütünü birleştirir: sınıf sınırına yakın belirsiz veri noktalarının yanlış etiketlenme olasılığı yüksektir, yayaları içeren hatalı etiketler ise emniyeti en çok etkileyecek verilerdir.",
-              "b": "Yanlış. Bu, model güven skoru analizini tersine çevirmektir. Müfredata göre eğitilmiş modelin düşük güvenle tahmin ettiği veri noktaları yanlış etiketlenmiş, belirsiz veya eğitim dağılımının dışında olabilir; yüksek güven bir risk işareti değildir.",
+              "a": "Doğru. Bu, ders programındaki iki önceliklendirme ölçütünü birleştirir: sınıf sınırına yakın belirsiz veri noktalarının yanlış etiketlenme olasılığı yüksektir, yayaları içeren hatalı etiketler ise emniyeti en çok etkileyecek verilerdir.",
+              "b": "Yanlış. Bu, model güven skoru analizini tersine çevirmektir. Ders programına göre eğitilmiş modelin düşük güvenle tahmin ettiği veri noktaları yanlış etiketlenmiş, belirsiz veya eğitim dağılımının dışında olabilir; yüksek güven bir risk işareti değildir.",
               "c": "Yanlış. Bu, riski hesaba katmayan bir örneklemedir. Her görüntüyü eşit riskli sayar; risk bazlı önceliklendirme ise kontrolü yanlış etiketlenme olasılığı ve etkisi yüksek olan veri noktalarına yoğunlaştırır.",
-              "d": "Yanlış. Bu, yanlış etiketlenme olasılığı en düşük görüntüleri seçmektir. Müfredat belirsiz veri noktalarını önceliklendirir; uzman gözden geçirmelerinin yönergeleri erken aşamada netleştirmedeki değeri, kontrol bütçesinin en net görüntülere harcanmasını gerektirmez."
+              "d": "Yanlış. Bu, yanlış etiketlenme olasılığı en düşük görüntüleri seçmektir. Ders programı belirsiz veri noktalarını önceliklendirir; uzman gözden geçirmelerinin yönergeleri erken aşamada netleştirmedeki değeri, kontrol bütçesinin en net görüntülere harcanmasını gerektirmez."
             }
           }
         },

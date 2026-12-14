@@ -314,7 +314,7 @@ Built in F3-02. One due card at a time, the most overdue first.
 
 ### 3.9 Glossary `/sozluk`
 
-For CTFL, all 97 keyword pairs the two official syllabi publish in their own per-chapter keyword lists, aligned positionally rather than translated (`terms.json`, `source.method`). For CT-AI v2.0, 156 terms: the v2.0 keyword lists plus the terms the content needed, with Turkish from the TTB v1.0 syllabus where it exists and editorial otherwise — each term records its `trSource`. For CT-AI v1.0, 119 terms from its own keyword lists, with Turkish from TTB's official v1.0 translation except where `terms.json` records an override.
+For CTFL, all 97 keyword pairs the two official syllabi publish in their own per-chapter keyword lists, aligned positionally rather than translated (`terms.json`, `source.method`). For CT-AI v2.0, 156 terms: the v2.0 keyword lists plus the terms the content needed, with Turkish from TTB's v2.0 syllabus (`trSource: ttb-ct-ai-v2.0`, since 14.12.2026) and from the CTFL v4.0.1 syllabus for 9 general testing terms — each term records its `trSource`. For CT-AI v1.0, 119 terms from its own keyword lists, with Turkish from TTB's official v1.0 translation except where `terms.json` records an override.
 
 - One search box over **both** languages at once. "regression" and "regresyon" find the same row, so a candidate who knows only one side can still get to the other.
 - Turkish-aware lowercasing: `"I".toLowerCase()` is `"i"` by default but `"ı"` in Turkish, and the terms are full of dotted and dotless i.
@@ -361,7 +361,7 @@ Built in F3-08 and F3-12. The one mitigation for R-08: progress lives only in th
 F4-07, the gap the market research found: nobody explains, in Turkish, what happens between deciding to sit the exam and holding the certificate. One page, linked from the footer on every width.
 
 - **Only what TTB or ISTQB states**, read on one date (docs/03 §9) and shown with that date in the intro. Each section ends with links to the pages it rests on, in the interface language where TTB has one. The intro carries the reading date and the sale price repeats it, because the shop's price changes.
-- **Sections:** registration and payment · the online proctored exam (equipment, ID, what is forbidden) · the paper · result and certificate · retake, postpone, cancel · CT-AI (TTB still examines v1.0 until 21 October 2027; this site teaches both v1.0 and v2.0, so a candidate sitting before that day picks v1.0) · what could not be confirmed, with the address to ask instead of a guess.
+- **Sections:** registration and payment · the online proctored exam (equipment, ID, what is forbidden) · the paper · result and certificate · retake, postpone, cancel · CT-AI (TTB still examines v1.0 until 21 April 2027; this site teaches both v1.0 and v2.0, so a candidate sitting before that day picks v1.0) · what could not be confirmed, with the address to ask instead of a guess.
 - **Where ISTQB and TTB differ** (retake limit, extra time), the page states TTB's rule, because it is the one a candidate in Turkey meets, and quotes ISTQB beside it.
 - **The CT-AI version gap is also said where it is chosen** (F4-09): a notice under the home screen's certification picker and above the study, practice and exam setup screens, linking here. It reads `meta.ttbPaper` and has two forms: on v2.0 it says TTB still examines the earlier v1.0, on v1.0 it says TTB examines it only until `replacedOn`. Both stop showing on that day.
 

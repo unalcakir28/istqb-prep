@@ -24,7 +24,7 @@ data/
 ├── certifications.json              # Exam parameters for all ISTQB certifications (seed)
 │
 ├── ct-ai-v2.0/                      # Second certification (F4-01) — the same layout as ctfl-v4.0.1/
-├── ct-ai-v1.0/                      # CT-AI v1.0, TTB's paper until 21.10.2027 (F4-11) — the same layout
+├── ct-ai-v1.0/                      # CT-AI v1.0, TTB's paper until 21.04.2027 (F4-11) — the same layout
 └── ctfl-v4.0.1/
     ├── meta.json                    # This certification's exam mechanics + source links
     ├── syllabus.json                # Chapters and sub-sections (TR/EN titles)
@@ -55,7 +55,7 @@ data/
         └── mock-001.json            # Question ID list + order
 ```
 
-> `terms.json` also sits at the certification root: the Turkish terminology mapping, aligned from the official keyword lists. It is the single source of truth for CI checks #13 and #21. CT-AI's also carries `contentTerms` (F4-10): renderings its content uses for terms the syllabus body names but the keyword lists do not, all `editorial`. Check #13 guards them like `terms`; none carries `trForbidden` yet, so #21 has nothing to check for them. They are not counted in `termCount` and `/sozluk` does not list them.
+> `terms.json` also sits at the certification root: the Turkish terminology mapping, aligned from the official keyword lists. It is the single source of truth for CI checks #13 and #21. CT-AI's also carries `contentTerms` (F4-10): renderings its content uses for terms the syllabus body names but the keyword lists do not, each with its own `trSource` (CT-AI v2.0's seven all come from its TTB v2.0 syllabus since 14.12.2026; v1.0's mix TTB, CTFL and editorial renderings). Check #13 guards them like `terms`, and #21 checks the `trForbidden` lists some of them carry. They are not counted in `termCount` and `/sozluk` does not list them.
 
 ### Chunking rule
 - **Question chunk:** chapter-based, **at most 40 questions** per chunk (≈ 50–60 KB uncompressed).
@@ -135,7 +135,7 @@ Source: [`03-istqb-reference.md §3`](03-istqb-reference.md)
 >
 > `sources` holds URLs only, because `/kaynaklar` renders every entry as a link; the schema rejects anything else. `glossaryUsedIn` is the ISTQB Glossary's own `used_in` value for this syllabus, the filter `yarn fetch:glossary` applies (§3.10).
 >
-> `ttbPaper` is optional and set only while the version TTB examines changes on a known day. CT-AI v2.0 carries `{ "syllabusVersion": "1.0", "replacedOn": "2027-10-21", "source": … }`: TTB still examines the earlier v1.0, and `replacedOn` is the first TTB exam day on v2.0. CT-AI v1.0 carries the same with `"replacedBy": "2.0"`: TTB examines this version until `replacedOn`, then `replacedBy` (`03-istqb-reference.md` §8). The home and setup screens show a notice until that day and drop it on their own (F4-09); remove the field when the content is next touched after it.
+> `ttbPaper` is optional and set only while the version TTB examines changes on a known day. CT-AI v2.0 carries `{ "syllabusVersion": "1.0", "replacedOn": "2027-04-21", "source": … }`: TTB still examines the earlier v1.0, and `replacedOn` is the first TTB exam day on v2.0. CT-AI v1.0 carries the same with `"replacedBy": "2.0"`: TTB examines this version until `replacedOn`, then `replacedBy` (`03-istqb-reference.md` §8). The home and setup screens show a notice until that day and drop it on their own (F4-09); remove the field when the content is next touched after it.
 
 ### 3.3 `syllabus.json` — chapters
 

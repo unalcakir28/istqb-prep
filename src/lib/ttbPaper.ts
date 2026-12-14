@@ -14,7 +14,7 @@ import type { CertMeta } from "@/types/content";
 
 export type TtbPaperKind = "older" | "retiring";
 
-/** "2027-10-21" as the start of that day, local time — the candidate's exam day. */
+/** "2027-04-21" as the start of that day, local time — the candidate's exam day. */
 function parseDay(iso: string): Date | null {
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
   if (!match) return null;

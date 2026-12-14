@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": "ctai-0017",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.1",
@@ -34,7 +34,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Kullanıcı kontrol edilebilirliği"
+              "text": "Kullanıcı denetlenebilirliği"
             },
             {
               "id": "b",
@@ -46,16 +46,16 @@
             },
             {
               "id": "d",
-              "text": "Toplumsal ve etik risk azaltma"
+              "text": "Toplumsal ve etik risklerin azaltılması"
             }
           ],
           "rationale": {
-            "summary": "Dağıtıldıktan sonra işletim ortamındaki değişikliklere kendiliğinden uyum, ISO/IEC 25059'un fonksiyonel uygunluğun yeni alt özelliği olarak eklediği fonksiyonel uyarlanabilirliktir. Diğer seçenekler insan müdahalesini veya etik riskleri anlatır.",
+            "summary": "Dağıtıldıktan sonra operasyonel ortamdaki değişikliklere kendiliğinden uyum, ISO/IEC 25059'un işlevsel uygunluğun yeni alt özelliği olarak eklediği fonksiyonel uyarlanabilirliktir. Diğer seçenekler insan müdahalesini veya etik riskleri anlatır.",
             "byOption": {
-              "a": "Yanlış. Kullanıcı kontrol edilebilirliği, bir insanın veya başka bir dış ajanın sistemin işleyişine zamanında müdahale edebilmesidir (etkileşim yeteneğinin alt özelliği). Senaryoda müdahale eden kimse yoktur; sistem kendiliğinden uyum sağlamaktadır.",
-              "b": "Doğru. Fonksiyonel uyarlanabilirlik, yapay zekâ tabanlı sistemin dağıtıldıktan sonra işletim ortamındaki değişikliklere kendiliğinden uyum sağlama yeteneğidir; senaryodaki davranış tam olarak budur.",
+              "a": "Yanlış. Kullanıcı denetlenebilirliği, bir insanın veya başka bir dış ajanın sistemin işleyişine zamanında müdahale edebilmesidir (etkileşim yeteneğinin alt özelliği). Senaryoda müdahale eden kimse yoktur; sistem kendiliğinden uyum sağlamaktadır.",
+              "b": "Doğru. Fonksiyonel uyarlanabilirlik, yapay zeka tabanlı sistemin dağıtıldıktan sonra operasyonel ortamdaki değişikliklere kendiliğinden uyum sağlama yeteneğidir; senaryodaki davranış tam olarak budur.",
               "c": "Yanlış. Müdahale edilebilirlik, bir operatörün zarar veya tehlikeyi önlemek için sistemin işleyişine zamanında müdahale edebilme derecesidir (güvenlik özelliğinin alt özelliği). Senaryo bir müdahaleyi değil, sistemin kendi uyumunu anlatır.",
-              "d": "Yanlış. Bu, kullanım kalitesine ait bir özelliktir ve hesap verebilirlik, adillik, ayrımcılık yapmama, gizlilik gibi pek çok alanı kapsar. Senaryodaki değişen koşullara kendiliğinden uyum bu özelliğin tanımı değildir."
+              "d": "Yanlış. Bu, kullanım kalitesine ait bir özelliktir ve hesap verebilirlik, adalet, ayrımcılık yapmama, gizlilik gibi pek çok alanı kapsar. Senaryodaki değişen koşullara kendiliğinden uyum bu özelliğin tanımı değildir."
             }
           }
         },
@@ -99,7 +99,7 @@
     },
     {
       "id": "ctai-0018",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.1",
@@ -128,7 +128,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Yapay zekâ fonksiyonel doğruluğu"
+              "text": "Yapay zekanın fonksiyonel doğruluğu"
             },
             {
               "id": "b",
@@ -136,7 +136,7 @@
             },
             {
               "id": "c",
-              "text": "Yapay zekâ sağlamlığı"
+              "text": "Yapay zekanın sağlamlığı"
             },
             {
               "id": "d",
@@ -144,11 +144,11 @@
             }
           ],
           "rationale": {
-            "summary": "Geçersiz veya karşıt girdilere rağmen yapay zekâ fonksiyonel doğruluk düzeyini koruma yeteneği, güvenilirliğin yeni alt özelliği olan yapay zekâ sağlamlığıdır. Fonksiyonel doğruluk bu düzeyin kendisini, diğerleri ise bilgi iletimini ve müdahaleyi ifade eder.",
+            "summary": "Geçersiz veya çekişmeli girdilere rağmen yapay zekanın fonksiyonel doğruluk düzeyini koruma yeteneği, güvenilirliğin yeni alt özelliği olan yapay zekanın sağlamlığıdır. Fonksiyonel doğruluk bu düzeyin kendisini, diğerleri ise bilgi iletimini ve müdahaleyi ifade eder.",
             "byOption": {
-              "a": "Yanlış. Bu özellik, doğru ve yanlış çıktıları birlikte ele alır ve yanlış sonuçlar için kabul edilebilir eşikler tanımlar. Senaryoda ise doğruluk düzeyinin geçersiz veya manipüle edilmiş girdilere rağmen korunması vurgulanır; bu, doğruluğun kendisi değil yapay zekâ sağlamlığıdır.",
-              "b": "Yanlış. Şeffaflık, yapay zekâ tabanlı sistem hakkında uygun bilginin paydaşlara iletilme derecesidir. Senaryo bilgi iletiminden değil, bozucu girdiler karşısındaki davranıştan söz eder.",
-              "c": "Doğru. Yapay zekâ sağlamlığı, sistemin yapay zekâ fonksiyonel doğruluk düzeyini geçersiz veya karşıt veriler gibi koşullardan bağımsız olarak koruma yeteneğidir; senaryo tam olarak bunu anlatır.",
+              "a": "Yanlış. Bu özellik, doğru ve yanlış çıktıları birlikte ele alır ve yanlış sonuçlar için kabul edilebilir eşikler tanımlar. Senaryoda ise doğruluk düzeyinin geçersiz veya manipüle edilmiş girdilere rağmen korunması vurgulanır; bu, doğruluğun kendisi değil yapay zekanın sağlamlığıdır.",
+              "b": "Yanlış. Şeffaflık, yapay zeka tabanlı sistem hakkında uygun bilginin paydaşlara iletilme derecesidir. Senaryo bilgi iletiminden değil, bozucu girdiler karşısındaki davranıştan söz eder.",
+              "c": "Doğru. Yapay zekanın sağlamlığı, sistemin fonksiyonel doğruluk düzeyini geçersiz veya çekişmeli veriler gibi koşullardan bağımsız olarak koruma yeteneğidir; senaryo tam olarak bunu anlatır.",
               "d": "Yanlış. Müdahale edilebilirlik, operatörün zarar veya tehlikeyi önlemek için sistemin işleyişine zamanında müdahale edebilmesidir. Senaryoda bir operatör müdahalesi yoktur."
             }
           }
@@ -193,7 +193,7 @@
     },
     {
       "id": "ctai-0019",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.1",
@@ -218,7 +218,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Emniyetle ilgili bir yapay zekâ tabanlı sistem, dağıtımdan önce titiz biçimde test edilmiş ve sahada yeni verilerden öğrenmeye devam etmektedir. Bu sürekli öğrenme, dağıtım öncesi testlere dayanarak emniyet bütünlüğünü göstermeyi EN doğrudan nasıl zayıflatır?",
+          "stem": "Emniyetle ilgili bir yapay zeka tabanlı sistem, dağıtımdan önce titiz biçimde test edilmiş ve sahada yeni verilerden öğrenmeye devam etmektedir. Bu sürekli öğrenme, dağıtım öncesi testlere dayanarak emniyet bütünlüğünü göstermeyi EN doğrudan nasıl zayıflatır?",
           "options": [
             {
               "id": "a",
@@ -238,10 +238,10 @@
             }
           ],
           "rationale": {
-            "summary": "Kendi kendine öğrenen sistemin davranışı ilk test edilen davranıştan kademeli olarak uzaklaşır; bu yüzden dağıtım öncesi testler emniyet bütünlüğünü artık tam göstermez. Diğer seçenekler deterministik olmama, spesifikasyon ve düzenleme zorluklarını anlatır.",
+            "summary": "Kendi kendine öğrenen sistemin davranışı ilk test edilen davranıştan kademeli olarak uzaklaşır; bu yüzden dağıtım öncesi testler emniyet bütünlüğünü artık tam göstermez. Diğer seçenekler belirsizlik, şartname ve düzenleme zorluklarını anlatır.",
             "byOption": {
-              "a": "Yanlış. Bu, deterministik olmama zorluğunu anlatır; sürekli öğrenme olmayan sistemlerde de görülür. Senaryodaki sorun, sistemin dağıtımdan sonra değişmesidir.",
-              "b": "Yanlış. Bu, spesifikasyon zorluğunu anlatır. Senaryodaki sorun gereksinimlerin nasıl ifade edildiği değil, test edilen davranışın zamanla değişmesidir.",
+              "a": "Yanlış. Bu, belirsizlik zorluğunu anlatır; sürekli öğrenme olmayan sistemlerde de görülür. Senaryodaki sorun, sistemin dağıtımdan sonra değişmesidir.",
+              "b": "Yanlış. Bu, şartname zorluğunu anlatır. Senaryodaki sorun gereksinimlerin nasıl ifade edildiği değil, test edilen davranışın zamanla değişmesidir.",
               "c": "Yanlış. Bu, gelişen düzenlemeler zorluğunu anlatır. Senaryodaki sorun mevzuat değil, sistemin kendi davranışının evrimidir.",
               "d": "Doğru. Kendi kendine öğrenen sistemlerde, dağıtım öncesi titiz test emniyet bütünlüğünü göstermek için kullanılır; ancak davranış ilk test edilenden uzaklaştıkça bu zayıflar."
             }
@@ -287,7 +287,7 @@
     },
     {
       "id": "ctai-0020",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.1",
@@ -313,15 +313,15 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Emniyetle ilgili sistemlerde yapay zekâ kullanımına ilişkin özel hususlar söz konusu olduğunda aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+          "stem": "Emniyetle ilgili sistemlerde yapay zeka kullanımına ilişkin özel hususlar söz konusu olduğunda aşağıdaki ifadelerden hangisi DOĞRUDUR?",
           "options": [
             {
               "id": "a",
-              "text": "Olgun fonksiyonel emniyet standartları yapay zekâ kullanımını zaten ele alır; bu nedenle bir yapay zekâ bileşenine olağan biçimde uygulanabilir."
+              "text": "Olgun fonksiyonel emniyet standartları yapay zeka kullanımını zaten ele alır; bu nedenle bir yapay zeka bileşenine olağan biçimde uygulanabilir."
             },
             {
               "id": "b",
-              "text": "LIME gibi açıklanabilir yapay zekâ teknikleri sistemin akıl yürütmesine içgörü sağlar; ancak yaygın olarak bulunmaz ve performansı bozabilir."
+              "text": "LIME gibi açıklanabilir yapay zeka teknikleri sistemin akıl yürütmesine içgörü sağlar; ancak yaygın olarak bulunmaz ve performansı bozabilir."
             },
             {
               "id": "c",
@@ -329,16 +329,16 @@
             },
             {
               "id": "d",
-              "text": "AB Yapay Zekâ Yasası, havacılık, tıbbi cihaz veya otomotivdeki emniyet bileşeni yapay zekâ sistemlerini düşük riskli sayar ve hafif gereksinimler getirir."
+              "text": "AB Yapay Zeka Yasası, havacılık, tıbbi cihaz veya otomotivdeki emniyet bileşeni yapay zeka sistemlerini düşük riskli sayar ve hafif gereksinimler getirir."
             }
           ],
           "rationale": {
-            "summary": "Emniyetle ilgili sistemlerde kararların nasıl ve neden verildiğini anlamak gerekir. LIME gibi teknikler içgörü sağlar, fakat yaygın değildir ve performansı bozabilir. Diğer ifadeler standartların kapsamını, deterministik olmamayı ve yasanın risk sınıflandırmasını yanlış aktarır.",
+            "summary": "Emniyetle ilgili sistemlerde kararların nasıl ve neden verildiğini anlamak gerekir. LIME gibi teknikler içgörü sağlar, fakat yaygın değildir ve performansı bozabilir. Diğer ifadeler standartların kapsamını, belirsizliği ve yasanın risk sınıflandırmasını yanlış aktarır.",
             "byOption": {
-              "a": "Yanlış. Bu, gelişen düzenlemeler zorluğunu yanlış aktarır: yapay zekâ kullanımı olgun fonksiyonel emniyet standartlarına şu an dahil değildir ve bazı standartlar yapay zekâ kullanımını yasaklar bile.",
-              "b": "Doğru. Müfredat tam olarak bunu söyler: açıklanabilirlik emniyet için gereklidir, ama bu teknikler yaygın değildir ve performansı olumsuz etkileyebilir.",
-              "c": "Yanlış. Bu, deterministik olmama zorluğunu yanlış aktarır: titizlikle test edilmiş modeller bile rastgele sayı üretimi veya girdi değerlerindeki küçük değişimler yüzünden beklenmeyen davranış gösterebilir.",
-              "d": "Yanlış. Bu, gelişen düzenlemeler zorluğunu yanlış aktarır: AB Yapay Zekâ Yasası bu sistemleri yüksek riskli olarak sınıflandırır ve geliştirme ile testlerine katı gereksinimler getirir."
+              "a": "Yanlış. Bu, gelişen düzenlemeler zorluğunu yanlış aktarır: yapay zeka kullanımı olgun fonksiyonel emniyet standartlarına şu an dahil değildir ve bazı standartlar yapay zeka kullanımını yasaklar bile.",
+              "b": "Doğru. Ders programı tam olarak bunu söyler: açıklanabilirlik emniyet için gereklidir, ama bu teknikler yaygın değildir ve performansı olumsuz etkileyebilir.",
+              "c": "Yanlış. Bu, belirsizlik zorluğunu yanlış aktarır: titizlikle test edilmiş modeller bile rastgele sayı üretimi veya girdi değerlerindeki küçük değişimler yüzünden beklenmeyen davranış gösterebilir.",
+              "d": "Yanlış. Bu, gelişen düzenlemeler zorluğunu yanlış aktarır: AB Yapay Zeka Yasası bu sistemleri yüksek riskli olarak sınıflandırır ve geliştirme ile testlerine katı gereksinimler getirir."
             }
           }
         },
@@ -382,7 +382,7 @@
     },
     {
       "id": "ctai-0021",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.2",
@@ -407,7 +407,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir yapay zekâ tabanlı sistemin yapay zekâ sağlamlığına ilişkin bir kabul kriteri örneği aşağıdakilerden hangisidir?",
+          "stem": "Bir yapay zeka tabanlı sistem için, yapay zekanın sağlamlığına ilişkin bir kabul kriteri örneği aşağıdakilerden hangisidir?",
           "options": [
             {
               "id": "a",
@@ -427,11 +427,11 @@
             }
           ],
           "rationale": {
-            "summary": "Dış bir aksaklık altında bile belirtilen yanıt düzeyinin korunmasını isteyen kriter yapay zekâ sağlamlığına aittir. Diğer kriterler başka özellikleri, yani şeffaflığı, kullanıcı kontrol edilebilirliğini ve fonksiyonel uyarlanabilirliği sınar.",
+            "summary": "Dış bir aksaklık altında bile belirtilen yanıt düzeyinin korunmasını isteyen kriter yapay zekanın sağlamlığına aittir. Diğer kriterler başka özellikleri, yani şeffaflığı, kullanıcı denetlenebilirliğini ve fonksiyonel uyarlanabilirliği sınar.",
             "byOption": {
-              "a": "Doğru. Kriter, sistemin dış bir aksaklık altında bile belirtilen düzeyde davranmaya devam etmesini sınar; bu, yapay zekâ sağlamlığına ait bir kabul kriteri örneğidir.",
+              "a": "Doğru. Kriter, sistemin dış bir aksaklık altında bile belirtilen düzeyde davranmaya devam etmesini sınar; bu, yapay zekanın sağlamlığına ait bir kabul kriteri örneğidir.",
               "b": "Yanlış. Bu, modelle ilgili bilginin paydaşlara iletilmesini hedefleyen bir şeffaflık kriteridir.",
-              "c": "Yanlış. Bu, bir insanın sistemin işleyişine zamanında müdahale edebilmesini hedefleyen bir kullanıcı kontrol edilebilirliği kriteridir.",
+              "c": "Yanlış. Bu, bir insanın sistemin işleyişine zamanında müdahale edebilmesini hedefleyen bir kullanıcı denetlenebilirliği kriteridir.",
               "d": "Yanlış. Bu, sistemin kullanıcı davranışındaki değişikliğe uyum sağlamasını hedefleyen bir fonksiyonel uyarlanabilirlik kriteridir."
             }
           }
@@ -476,7 +476,7 @@
     },
     {
       "id": "ctai-0022",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.2",
@@ -501,7 +501,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir görüntü tanıma sisteminin yapay zekâ fonksiyonel doğruluğu için, yapay zekâ tabanlı sistemlerin kabul kriterlerinde tipik olan eşik tabanlı biçime EN uygun kabul kriteri hangisidir?",
+          "stem": "Bir görüntü tanıma sisteminde yapay zekanın fonksiyonel doğruluğu için, yapay zeka tabanlı sistemlerin kabul kriterlerinde tipik olan eşik tabanlı biçime EN uygun kabul kriteri hangisidir?",
           "options": [
             {
               "id": "a",
@@ -513,20 +513,20 @@
             },
             {
               "id": "c",
-              "text": "Sistem, test veri setindeki görüntüler üzerinde ölçüldüğünde en az %95 doğruluk elde etmelidir."
+              "text": "Sistem, test veri kümesindeki görüntüler üzerinde ölçüldüğünde en az %95 doğruluk elde etmelidir."
             },
             {
               "id": "d",
-              "text": "Regresyon test paketindeki tüm test senaryoları hiçbir arıza ortaya çıkarmadan geçmelidir."
+              "text": "Regresyon test grubundaki tüm test senaryoları hiçbir arıza ortaya çıkarmadan geçmelidir."
             }
           ],
           "rationale": {
-            "summary": "Yapay zekâ tabanlı sistemlerde kabul kriterleri çoğunlukla ikili değil, istatistiksel, olasılıksal veya eşik tabanlıdır; ISO/IEC 25059 de yanlış sonuçlar için kabul edilebilir eşikler tanımlar. Bu nedenle en az belirli bir doğruluk yüzdesi istemek uygundur.",
+            "summary": "Yapay zeka tabanlı sistemlerde kabul kriterleri çoğunlukla ikili değil, istatistiksel, olasılıksal veya eşik tabanlıdır; ISO/IEC 25059 de yanlış sonuçlar için kabul edilebilir eşikler tanımlar. Bu nedenle en az belirli bir doğruluk yüzdesi istemek uygundur.",
             "byOption": {
               "a": "Yanlış. Olasılıksal makine öğrenimi mükemmel doğruluğu garanti edemez ve belirli bir yanlış çıktı oranı beklenir; ikili (var/yok) bir kriter bu gerçeği yansıtmaz.",
               "b": "Yanlış. Bu, değişen ortama uyumu hedefleyen bir fonksiyonel uyarlanabilirlik kriteri biçimidir; doğruluk eşiği içermez.",
-              "c": "Doğru. Doğruluk için sayısal bir eşik belirlemek, yapay zekâ fonksiyonel doğruluğunun kabul edilebilir yanlış sonuç eşikleriyle değerlendirilmesine ve kabul kriterlerinin eşik tabanlı olmasına uyar.",
-              "d": "Yanlış. Bu, ikili bir geçti/kaldı kriteridir; yapay zekâ tabanlı sistemlerin istatistiksel doğasına uygun bir eşik tanımlamaz."
+              "c": "Doğru. Doğruluk için sayısal bir eşik belirlemek, yapay zekanın fonksiyonel doğruluğunun kabul edilebilir yanlış sonuç eşikleriyle değerlendirilmesine ve kabul kriterlerinin eşik tabanlı olmasına uyar.",
+              "d": "Yanlış. Bu, ikili bir geçti/kaldı kriteridir; yapay zeka tabanlı sistemlerin istatistiksel doğasına uygun bir eşik tanımlamaz."
             }
           }
         },
@@ -570,7 +570,7 @@
     },
     {
       "id": "ctai-0095",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.1",
@@ -596,7 +596,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir banka, yapay zekâ tabanlı bir kredi puanlama sistemi dağıtmıştır. Sistemin aşağıdaki davranışlarından hangisi ISO/IEC 25059'a göre EN İYİ şeffaflık kapsamında sınıflandırılır?",
+          "stem": "Bir banka, yapay zeka tabanlı bir kredi puanlama sistemi dağıtmıştır. Sistemin aşağıdaki davranışlarından hangisi ISO/IEC 25059'a göre EN İYİ şeffaflık kapsamında sınıflandırılır?",
           "options": [
             {
               "id": "a",
@@ -616,12 +616,12 @@
             }
           ],
           "rationale": {
-            "summary": "Şeffaflık, yapay zekâ tabanlı sistem hakkındaki uygun bilginin paydaşlara iletilme derecesidir; etkileşim yeteneğinin (ürün kalitesi) ve memnuniyetin (kullanım kalitesi) alt özelliğidir. Kredi uzmanlarına eğitim verisinin kaynaklarını ve puanların sınırlarını bildirmek bu türden bir bilgidir. Diğer davranışlar zamanında insan müdahalesi, geçersiz girdilere rağmen doğruluğu korumak ve kendiliğinden uyum sağlamaktır.",
+            "summary": "Şeffaflık, yapay zeka tabanlı sistem hakkındaki uygun bilginin paydaşlara iletilme derecesidir; etkileşim yeteneğinin (ürün kalitesi) ve memnuniyetin (kullanım kalitesi) alt özelliğidir. Kredi uzmanlarına eğitim verisinin kaynaklarını ve puanların sınırlarını bildirmek bu türden bir bilgidir. Diğer davranışlar zamanında insan müdahalesi, geçersiz girdilere rağmen doğruluğu korumak ve kendiliğinden uyum sağlamaktır.",
             "byOption": {
-              "a": "Yanlış. Bu, sistemin işleyişine zamanında insan müdahalesini anlatır; bu da kullanıcı kontrol edilebilirliğidir (etkileşim yeteneğinin alt özelliği). Kontrolü kredi uzmanı alır; sistem hakkında herhangi bir bilgi iletilmez; bir zarar ya da tehlike önlenmediği için müdahale edilebilirlik de değildir.",
+              "a": "Yanlış. Bu, sistemin işleyişine zamanında insan müdahalesini anlatır; bu da kullanıcı denetlenebilirliğidir (etkileşim yeteneğinin alt özelliği). Kontrolü kredi uzmanı alır; sistem hakkında herhangi bir bilgi iletilmez; bir zarar ya da tehlike önlenmediği için müdahale edilebilirlik de değildir.",
               "b": "Doğru. Sistem hakkındaki uygun bilgiyi, burada eğitim verisinin kaynağını ve çıktılarının sınırlarını, paydaşlara iletmek ISO/IEC 25059'un şeffaflık dediği özelliktir.",
-              "c": "Yanlış. Geçersiz veri girdilerine rağmen yapay zekâ fonksiyonel doğruluğu düzeyini korumak yapay zekâ sağlamlığıdır ve güvenilirliğin alt özelliğidir. Sistemin ne kadar iyi davrandığıyla ilgilidir, paydaşlara ne ilettiğiyle değil.",
-              "d": "Yanlış. Dağıtımdan sonra işletim ortamındaki değişikliklere kendiliğinden uyum sağlamak fonksiyonel uyarlanabilirliktir ve fonksiyonel uygunluğun alt özelliğidir. Sistem kendi davranışını değiştirir; kimseyi bilgilendirmez."
+              "c": "Yanlış. Geçersiz veri girdilerine rağmen fonksiyonel doğruluk düzeyini korumak yapay zekanın sağlamlığıdır ve güvenilirliğin alt özelliğidir. Sistemin ne kadar iyi davrandığıyla ilgilidir, paydaşlara ne ilettiğiyle değil.",
+              "d": "Yanlış. Dağıtımdan sonra operasyonel ortamdaki değişikliklere kendiliğinden uyum sağlamak fonksiyonel uyarlanabilirliktir ve işlevsel uygunluğun alt özelliğidir. Sistem kendi davranışını değiştirir; kimseyi bilgilendirmez."
             }
           }
         },
@@ -665,7 +665,7 @@
     },
     {
       "id": "ctai-0096",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.1",
@@ -691,7 +691,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Emniyetle ilgili, yapay zekâ tabanlı bir asistan tesis operatörlerinin sorularını yanıtlamakta ve dağıtımdan sonra bu etkileşimlerden öğrenmeye devam etmektedir. Asistanın emniyeti tehlikeye atabilecek şeyler öğrenmesini veya kararlar vermesini önlemeye hangi önlem yardımcı olabilir?",
+          "stem": "Emniyetle ilgili, yapay zeka tabanlı bir asistan tesis operatörlerinin sorularını yanıtlamakta ve dağıtımdan sonra bu etkileşimlerden öğrenmeye devam etmektedir. Asistanın emniyeti tehlikeye atabilecek şeyler öğrenmesini veya kararlar vermesini önlemeye hangi önlem yardımcı olabilir?",
           "options": [
             {
               "id": "a",
@@ -699,24 +699,24 @@
             },
             {
               "id": "b",
-              "text": "Her kararı, verildikten sonra açıklamak için LIME gibi bir açıklanabilir yapay zekâ tekniği uygulamak."
+              "text": "Her kararı, verildikten sonra açıklamak için LIME gibi bir açıklanabilir yapay zeka tekniği uygulamak."
             },
             {
               "id": "c",
-              "text": "Asistan canlıya alınmadan hemen önce dağıtım öncesi emniyet test paketinin tamamını bir kez daha koşmak."
+              "text": "Asistan canlıya alınmadan hemen önce dağıtım öncesi emniyet test grubunun tamamını bir kez daha koşmak."
             },
             {
               "id": "d",
-              "text": "Asistana gelen istemleri süzen, içerik denetimi bileşeni gibi bir emniyet koruyucusunu devreye almak."
+              "text": "Asistana gelen istemleri süzen, içerik denetimi bileşeni gibi bir emniyet önlemini sisteme eklemek."
             }
           ],
           "rationale": {
-            "summary": "Kendi kendine öğrenen sistemlerde müfredat, yeni sorunlu davranışların ortaya çıkmasını önlemek için iki yol sayar: modelin nasıl öğrendiğini ve hangi verileri kullandığını yönetmek ya da modelin emniyeti tehlikeye atabilecek şeyler öğrenmesini veya kararlar vermesini önlemeye yardımcı olan emniyet koruyucuları uygulamak; istemleri süzen bir içerik denetimi bileşeni buna örnektir. Diğer önlemler deterministik olmama, açıklanabilirlik veya dağıtım öncesi kanıtla ilgilidir.",
+            "summary": "Kendi kendine öğrenen sistemlerde ders programı, yeni sorunlu davranışların ortaya çıkmasını önlemek için iki yol sayar: modelin nasıl öğrendiğini ve hangi verileri kullandığını yönetmek ya da modelin emniyeti tehlikeye atabilecek şeyler öğrenmesini veya kararlar vermesini önlemeye yardımcı olan emniyet önlemleri uygulamak; istemleri süzen bir içerik denetimi bileşeni buna örnektir. Diğer önlemler belirsizlik, açıklanabilirlik veya dağıtım öncesi kanıtla ilgilidir.",
             "byOption": {
-              "a": "Yanlış. Rastgele sayı üretimi deterministik olmamanın nedenlerinden biridir; onu kontrol altına almak tek tek çalıştırmaların tekrarlanabilirliğini hedefler. Asistanın dağıtımdan sonra yeni istemlerden ne öğrendiğine bir etkisi yoktur.",
-              "b": "Yanlış. LIME gibi açıklanabilir yapay zekâ teknikleri sistemin akıl yürütmesine ilişkin içgörü sağlar; ayrıca yaygın olarak bulunmaz ve performansı düşürebilir. Bir kararı verildikten sonra açıklamak emniyetsiz bir kararı önlemez.",
+              "a": "Yanlış. Rastgele sayı üretimi belirsizliğin nedenlerinden biridir; onu kontrol altına almak tek tek çalıştırmaların tekrarlanabilirliğini hedefler. Asistanın dağıtımdan sonra yeni istemlerden ne öğrendiğine bir etkisi yoktur.",
+              "b": "Yanlış. LIME gibi açıklanabilir yapay zeka teknikleri sistemin akıl yürütmesine ilişkin içgörü sağlar; ayrıca yaygın olarak bulunmaz ve performansı düşürebilir. Bir kararı verildikten sonra açıklamak emniyetsiz bir kararı önlemez.",
               "c": "Yanlış. Dağıtım öncesi test, kendi kendine öğrenmenin zayıflattığı kanıtın ta kendisidir; öğrenme sürdükçe davranış test edilen davranıştan uzaklaşır. Canlıya almadan önce bir kez daha koşmak bunu değiştirmez.",
-              "d": "Doğru. İstemleri süzen bir içerik denetimi bileşeni gibi emniyet koruyucuları (safety guards), müfredatın kendi kendine öğrenen bir modelin emniyeti tehlikeye atabilecek şeyler öğrenmesini veya kararlar vermesini önlemeye yardımcı olarak verdiği önlemdir."
+              "d": "Doğru. İstemleri süzen bir içerik denetimi bileşeni gibi emniyet önlemleri (safety guards), ders programının kendi kendine öğrenen bir modelin emniyeti tehlikeye atabilecek şeyler öğrenmesini veya kararlar vermesini önlemeye yardımcı olarak verdiği önlemdir."
             }
           }
         },
@@ -760,7 +760,7 @@
     },
     {
       "id": "ctai-0097",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 2,
       "section": "2.2",
@@ -785,15 +785,15 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Yapay zekâ tabanlı sistemler için kabul kriterleri, ISO/IEC 25059 kalite özelliklerinin yanı sıra emniyet için de tanımlanır. Aşağıdakilerden hangisi emniyete ilişkin bir kabul kriterinin EN İYİ örneğidir?",
+          "stem": "Yapay zeka tabanlı sistemler için kabul kriterleri, ISO/IEC 25059 kalite özelliklerinin yanı sıra emniyet için de tanımlanır. Aşağıdakilerden hangisi emniyete ilişkin bir kabul kriterinin EN İYİ örneğidir?",
           "options": [
             {
               "id": "a",
-              "text": "Yapay zekâ tabanlı bir tren denetleyicisinin, belirlenen sınırları %5'ten fazla aşan fren sinyalleri 0,2 saniye içinde düzenlenir."
+              "text": "Yapay zeka tabanlı bir tren denetleyicisinin, belirlenen sınırları %5'ten fazla aşan fren sinyalleri 0,2 saniye içinde düzenlenir."
             },
             {
               "id": "b",
-              "text": "Yapay zekâ tabanlı bir reaktör kontrol sistemindeki MÖ modelinin olgun bir fonksiyonel emniyet standardına uyumu belgelendirilir."
+              "text": "Yapay zeka tabanlı bir reaktör kontrol sistemindeki makine öğrenimi modelinin olgun bir fonksiyonel emniyet standardına uyumu belgelendirilir."
             },
             {
               "id": "c",
@@ -805,12 +805,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredattaki örnek emniyet kriterleri arasında belirlenen emniyet sınırlarını aşan kontrol sinyallerinin belirli bir süre içinde ele alınması, yapay zekâ dışı bileşenlerin bir fonksiyonel emniyet standardına uyumu ve girdi-çıktı ilişkilerinin bir açıklanabilirlik aracıyla eşlenmesi yer alır. Sınırı aşan fren sinyallerinin 0,2 saniye içinde düzenlenmesi ilk türdendir. Diğer kriterler yapay zekâyı olgun emniyet standartlarının kapsamındaymış gibi ele alır ya da toplumsal ve etik risk azaltmaya ve fonksiyonel uyarlanabilirliğe aittir.",
+            "summary": "Ders programındaki örnek emniyet kriterleri arasında belirlenen emniyet sınırlarını aşan kontrol sinyallerinin belirli bir süre içinde ele alınması, yapay zeka dışı bileşenlerin bir fonksiyonel emniyet standardına uyumu ve girdi-çıktı ilişkilerinin bir açıklanabilirlik aracıyla eşlenmesi yer alır. Sınırı aşan fren sinyallerinin 0,2 saniye içinde düzenlenmesi ilk türdendir. Diğer kriterler yapay zekayı olgun emniyet standartlarının kapsamındaymış gibi ele alır ya da toplumsal ve etik risklerin azaltılmasına ve fonksiyonel uyarlanabilirliğe aittir.",
             "byOption": {
-              "a": "Doğru. Zarar verebilecek bir sistemde belirlenen sınırları aşan kontrol sinyallerinin tespit edilip düzenlenmesi için ölçülebilir bir süre sınırı koymak, müfredatın verdiği türden bir emniyet kriteridir.",
-              "b": "Yanlış. Yapay zekâ kullanımı olgun fonksiyonel emniyet standartlarına dahil değildir ve bu standartların bazıları kullanımını yasaklar. Bu nedenle müfredattaki örnek uyum kriteri MÖ modelinin kendisini değil, yapay zekâ dışı bileşenleri ele alır.",
-              "c": "Yanlış. Sistemin zararlı içerik üretmeyi reddettiğini gösteren bir kırmızı takım çalışması değerlendirmesinde asgari bir puan, kullanım kalitesine ait toplumsal ve etik risk azaltma için örnek bir kriterdir.",
-              "d": "Yanlış. Tanımlı bir kullanıcı davranışı değişikliğinden sonra sistemin çıktısını ayarlaması, işletim ortamındaki değişikliklere kendiliğinden uyum sağlama yeteneği olan fonksiyonel uyarlanabilirlik için örnek bir kriterdir."
+              "a": "Doğru. Zarar verebilecek bir sistemde belirlenen sınırları aşan kontrol sinyallerinin tespit edilip düzenlenmesi için ölçülebilir bir süre sınırı koymak, ders programının verdiği türden bir emniyet kriteridir.",
+              "b": "Yanlış. Yapay zeka kullanımı olgun fonksiyonel emniyet standartlarına dahil değildir ve bu standartların bazıları kullanımını yasaklar. Bu nedenle ders programındaki örnek uyum kriteri makine öğrenimi modelinin kendisini değil, yapay zeka dışı bileşenleri ele alır.",
+              "c": "Yanlış. Sistemin zararlı içerik üretmeyi reddettiğini gösteren bir kırmızı takım çalışması değerlendirmesinde asgari bir puan, kullanım kalitesine ait toplumsal ve etik risklerin azaltılması için örnek bir kriterdir.",
+              "d": "Yanlış. Tanımlı bir kullanıcı davranışı değişikliğinden sonra sistemin çıktısını ayarlaması, operasyonel ortamdaki değişikliklere kendiliğinden uyum sağlama yeteneği olan fonksiyonel uyarlanabilirlik için örnek bir kriterdir."
             }
           }
         },

@@ -5,7 +5,7 @@
   "questions": [
     {
       "id": "ctai-0001",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -50,11 +50,11 @@
             }
           ],
           "rationale": {
-            "summary": "Geleneksel sistemlerde adım adım talimatları geliştiriciler açıkça tanımlar; bu da davranışı deterministik ve öngörülebilir kılar. Çoğu yapay zekâ tabanlı sistem ise, özellikle MÖ tabanlı olanlar, verideki örüntüleri çıkarır ve yeni girdilere uygular. Çeldiriciler bu rolleri tersine çevirir ya da farkı ortadan kaldırır.",
+            "summary": "Geleneksel sistemlerde adım adım talimatları geliştiriciler açıkça tanımlar; bu da davranışı deterministik ve öngörülebilir kılar. Çoğu yapay zeka tabanlı sistem ise, özellikle makine öğrenimi tabanlı olanlar, verideki örüntüleri çıkarır ve yeni girdilere uygular. Çeldiriciler bu rolleri tersine çevirir ya da farkı ortadan kaldırır.",
             "byOption": {
-              "a": "Yanlış. Bu yalnızca geleneksel yaklaşımı anlatır. MÖ tabanlı bir sınıflandırıcı önceden tanımlı kuralları izlemez; yeni girdilere nasıl yanıt vereceğini verideki örüntüleri analiz ederek belirler.",
-              "b": "Yanlış. Roller tersine çevrilmiş. Buyurgan programlar geliştiriciler tarafından açık talimatlarla yazılır; veriden öğrenen, MÖ tabanlı sınıflandırıcıdır.",
-              "c": "Doğru. Müfredatın çizdiği temel fark budur: görüntü sınıflandırıcısı açıkça kodlanmış kurallara değil bir veri setinden öğrenmeye dayanır; geleneksel programın davranışını ise geliştiricilerin yazdığı adım adım talimatlar belirler.",
+              "a": "Yanlış. Bu yalnızca geleneksel yaklaşımı anlatır. Makine öğrenimi tabanlı bir sınıflandırıcı önceden tanımlı kuralları izlemez; yeni girdilere nasıl yanıt vereceğini verideki örüntüleri analiz ederek belirler.",
+              "b": "Yanlış. Roller tersine çevrilmiş. Buyurgan programlar geliştiriciler tarafından açık talimatlarla yazılır; veriden öğrenen, makine öğrenimi tabanlı sınıflandırıcıdır.",
+              "c": "Doğru. Ders programının çizdiği temel fark budur: görüntü sınıflandırıcısı açıkça kodlanmış kurallara değil bir veri kümesinden öğrenmeye dayanır; geleneksel programın davranışını ise geliştiricilerin yazdığı adım adım talimatlar belirler.",
               "d": "Yanlış. Geleneksel program hiç veriyle eğitilmez; davranışı buyurgan bir dildeki açık talimatlarla tanımlanır. Fark, davranışın nasıl ortaya çıktığındadır, kullanılan dilde değil."
             }
           }
@@ -99,7 +99,7 @@
     },
     {
       "id": "ctai-0002",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -125,7 +125,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Geleneksel bir sistemle karşılaştırıldığında, kendi kendine öğrenen bir yapay zekâ tabanlı sistem yeni verilerle karşılaştıkça performansını iyileştirmeyi sürdürebilir. Müfredat bu uyarlanabilirliğin hangi sonucunu belirtir?",
+          "stem": "Geleneksel bir sistemle karşılaştırıldığında, kendi kendine öğrenen bir yapay zeka tabanlı sistem yeni verilerle karşılaştıkça performansını iyileştirmeyi sürdürebilir. Ders programı bu uyarlanabilirliğin hangi sonucunu belirtir?",
           "options": [
             {
               "id": "a",
@@ -145,12 +145,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredat, manuel güncelleme gerektiren statik geleneksel sistemleri kendi kendine öğrenebilen yapay zekâ tabanlı sistemlerle karşılaştırır. Uyarlanabilirliğin, sistemin temel gereksinimlerle uyumunu korumak için sürekli izleme gerektirdiğini ekler.",
+            "summary": "Ders programı, manuel güncelleme gerektiren statik geleneksel sistemleri kendi kendine öğrenebilen yapay zeka tabanlı sistemlerle karşılaştırır. Uyarlanabilirliğin, sistemin temel gereksinimlerle uyumunu korumak için sürekli izleme gerektirdiğini ekler.",
             "byOption": {
-              "a": "Doğru. Müfredat, uyarlanabilirliğin dinamik ortamlarda güçlü olduğunu ama temel gereksinimlerle süregelen uyumu sürdürmek için sürekli izleme de gerektirdiğini belirtir.",
-              "b": "Yanlış. Bu, müfredatın tersidir: sistem öğrendikçe değişmeye devam ettiği için temel gereksinimlerle uyumu sürekli izlenmelidir.",
-              "c": "Yanlış. Yeni bilgiyi içermek için manuel güncelleme gerekmesi, statik geleneksel sistemleri anlatır. Kendi kendine öğrenen bir yapay zekâ tabanlı sistem yeni verilerle karşılaştıkça kendiliğinden gelişebilir.",
-              "d": "Yanlış. Sınırlı açıklanabilirlik, özellikle milyarlarca parametreli derin öğrenme modellerinde, yapay zekâ tabanlı sistemlerin ayrı bir temel zorluğudur; kendi kendine öğrenme onları daha yorumlanabilir yapmaz."
+              "a": "Doğru. Ders programı, uyarlanabilirliğin dinamik ortamlarda güçlü olduğunu ama temel gereksinimlerle süregelen uyumu sürdürmek için sürekli izleme de gerektirdiğini belirtir.",
+              "b": "Yanlış. Bu, ders programının tersidir: sistem öğrendikçe değişmeye devam ettiği için temel gereksinimlerle uyumu sürekli izlenmelidir.",
+              "c": "Yanlış. Yeni bilgiyi içermek için manuel güncelleme gerekmesi, statik geleneksel sistemleri anlatır. Kendi kendine öğrenen bir yapay zeka tabanlı sistem yeni verilerle karşılaştıkça kendiliğinden gelişebilir.",
+              "d": "Yanlış. Sınırlı açıklanabilirlik, özellikle milyarlarca parametreli derin öğrenme modellerinde, yapay zeka tabanlı sistemlerin ayrı bir temel zorluğudur; kendi kendine öğrenme onları daha yorumlanabilir yapmaz."
             }
           }
         },
@@ -194,7 +194,7 @@
     },
     {
       "id": "ctai-0003",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -220,32 +220,32 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir yapay zekâ tabanlı sistem yüzleri çok iyi tanıyor, ancak açıkça yeniden eğitilmedikçe bir cümleyi çeviremiyor. Bu sistem hangi yapay zekâ türünü temsil eder?",
+          "stem": "Bir yapay zeka tabanlı sistem yüzleri çok iyi tanıyor, ancak açıkça yeniden eğitilmedikçe bir cümleyi çeviremiyor. Bu sistem hangi yapay zeka türünü temsil eder?",
           "options": [
             {
               "id": "a",
-              "text": "Genel yapay zekâ; çünkü çoğu insanın başaramayacağı bir düzeyde tek bir zihinsel görevi yerine getirir."
+              "text": "Genel yapay zeka; çünkü çoğu insanın başaramayacağı bir düzeyde tek bir zihinsel görevi yerine getirir."
             },
             {
               "id": "b",
-              "text": "Dar yapay zekâ; çünkü sınırlı bir alanda çalışır ve öğrendiği işlevlerin ötesine genelleme yapamaz."
+              "text": "Dar yapay zeka; çünkü sınırlı bir alanda çalışır ve öğrendiği işlevlerin ötesine genelleme yapamaz."
             },
             {
               "id": "c",
-              "text": "Süper yapay zekâ; çünkü yüz tanıma görevinde insan yeteneğini zaten aşmıştır."
+              "text": "Süper yapay zeka; çünkü yüz tanıma görevinde insan yeteneğini zaten aşmıştır."
             },
             {
               "id": "d",
-              "text": "Güçlü yapay zekâ; çünkü görevinde insan performansına ulaşmış, kullanımda bir sistemdir."
+              "text": "Güçlü yapay zeka; çünkü görevinde insan performansına ulaşmış, kullanımda bir sistemdir."
             }
           ],
           "rationale": {
-            "summary": "Dar yapay zekâ, sınırlı bir alanda belirli görevleri yerine getirir ve öğrendiği işlevlerin ötesine genelleme yapamaz; bugün kullanılan tüm yapay zekâ sistemleri dar yapay zekâdır. Genel ve süper yapay zekâ varsayımsaldır.",
+            "summary": "Dar yapay zeka, sınırlı bir alanda belirli görevleri yerine getirir ve öğrendiği işlevlerin ötesine genelleme yapamaz; bugün kullanılan tüm yapay zeka sistemleri dar yapay zekadır. Genel ve süper yapay zeka varsayımsaldır.",
             "byOption": {
-              "a": "Yanlış. Genel yapay zekâ, her yeni görev için yeniden eğitilmeye gerek kalmadan geniş bir görev yelpazesinde bilgiyi anlayabilen, öğrenebilen ve uygulayabilen sistemdir. Tek bir görevde başarılı olmak sistemi genel yapmaz.",
-              "b": "Doğru. Dar yapay zekâ belirli görevler için tasarlanmıştır. Müfredat tam olarak bu örneği kullanır: yüz tanıma sistemi, açıkça yeniden eğitilmedikçe dil çevirisi yapamaz.",
-              "c": "Yanlış. Süper yapay zekâ varsayımsaldır ve genel olarak insan zekâsını aşacak bir sistemi anlatır. Tek bir dar görevde çok iyi olmak bunu sağlamaz.",
-              "d": "Yanlış. Güçlü yapay zekâ, genel yapay zekânın diğer adıdır ve bugün hiçbir yapay zekâ tabanlı sistem buna sahip değildir. Kullanımdaki, göreve özgü bir sistem dar (zayıf) yapay zekâdır."
+              "a": "Yanlış. Genel yapay zeka, her yeni görev için yeniden eğitilmeye gerek kalmadan geniş bir görev yelpazesinde bilgiyi anlayabilen, öğrenebilen ve uygulayabilen sistemdir. Tek bir görevde başarılı olmak sistemi genel yapmaz.",
+              "b": "Doğru. Dar yapay zeka belirli görevler için tasarlanmıştır. Ders programı tam olarak bu örneği kullanır: yüz tanıma sistemi, açıkça yeniden eğitilmedikçe dil çevirisi yapamaz.",
+              "c": "Yanlış. Süper yapay zeka varsayımsaldır ve genel olarak insan zekasını aşacak bir sistemi anlatır. Tek bir dar görevde çok iyi olmak bunu sağlamaz.",
+              "d": "Yanlış. Güçlü yapay zeka, genel yapay zekanın diğer adıdır ve bugün hiçbir yapay zeka tabanlı sistem buna sahip değildir. Kullanımdaki, göreve özgü bir sistem dar (zayıf) yapay zekadır."
             }
           }
         },
@@ -289,7 +289,7 @@
     },
     {
       "id": "ctai-0004",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -315,7 +315,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Aşağıdaki tanımlardan hangisi süper yapay zekâya uyar?",
+          "stem": "Aşağıdaki tanımlardan hangisi süper yapay zekaya uyar?",
           "options": [
             {
               "id": "a",
@@ -323,7 +323,7 @@
             },
             {
               "id": "b",
-              "text": "Yüksek düzeyde özerk, büyük ölçekli, üretken yapay zekâ modellerine dayanan; ancak göreve özgü kalan ve genel yapay zekânın çok yönlülüğüne ulaşmamış bir sistem."
+              "text": "Yüksek düzeyde özerk, büyük ölçekli, üretken yapay zeka modellerine dayanan; ancak göreve özgü kalan ve genel yapay zekanın çok yönlülüğüne ulaşmamış bir sistem."
             },
             {
               "id": "c",
@@ -331,16 +331,16 @@
             },
             {
               "id": "d",
-              "text": "İnsan müdahalesi ya da kontrolü olmadan kendini sürekli geliştiren ve hem insan zekâsını hem genel yapay zekâyı aşan bir sistem."
+              "text": "İnsan müdahalesi ya da kontrolü olmadan kendini sürekli geliştiren ve hem insan zekasını hem genel yapay zekayı aşan bir sistem."
             }
           ],
           "rationale": {
-            "summary": "Süper yapay zekâ, sistemin insan müdahalesi ya da kontrolü olmadan kendini sürekli geliştirdiği ve insan zekâsını ve genel yapay zekâyı aşacağı yapay zekâ biçimidir. Çeldiriciler genel yapay zekâyı, öncü (frontier) yapay zekâyı ve yanlış bir İnternet erişimi koşulunu anlatır.",
+            "summary": "Süper yapay zeka, sistemin insan müdahalesi ya da kontrolü olmadan kendini sürekli geliştirdiği ve insan zekasını ve genel yapay zekayı aşacağı yapay zeka biçimidir. Çeldiriciler genel yapay zekayı, öncü (frontier) yapay zekayı ve yanlış bir İnternet erişimi koşulunu anlatır.",
             "byOption": {
-              "a": "Yanlış. Bu, geniş bir görev yelpazesinde bilgiyi uygulayacak olan genel yapay zekâyı (güçlü yapay zekâ) anlatır. Süper yapay zekâ, kendini geliştirerek ve insan zekâsını aşarak bunun ötesine geçer.",
-              "b": "Yanlış. Bu, müfredatın dar yapay zekânın bir alt kümesi saydığı öncü (frontier) yapay zekâyı anlatır; süper yapay zekânın bir biçimi değildir.",
-              "c": "Yanlış. Müfredat, süper yapay zekânın mümkün olması için İnternet erişiminin kesin olarak gerekmediğini, ancak yeteneklerini önemli ölçüde genişletebileceğini belirtir.",
-              "d": "Doğru. Bu, müfredattaki süper yapay zekâ (yapay süper zekâ) tanımıdır; genel yapay zekâdan buna geçişin varsayımsal anı genellikle teknolojik tekillik olarak adlandırılır."
+              "a": "Yanlış. Bu, geniş bir görev yelpazesinde bilgiyi uygulayacak olan genel yapay zekayı (güçlü yapay zeka) anlatır. Süper yapay zeka, kendini geliştirerek ve insan zekasını aşarak bunun ötesine geçer.",
+              "b": "Yanlış. Bu, ders programının dar yapay zekanın bir alt kümesi saydığı öncü (frontier) yapay zekayı anlatır; süper yapay zekanın bir biçimi değildir.",
+              "c": "Yanlış. Ders programı, süper yapay zekanın mümkün olması için İnternet erişiminin kesin olarak gerekmediğini, ancak yeteneklerini önemli ölçüde genişletebileceğini belirtir.",
+              "d": "Doğru. Bu, ders programındaki süper yapay zeka (yapay süper zeka) tanımıdır; genel yapay zekadan buna geçişin varsayımsal anı genellikle teknolojik tekillik olarak adlandırılır."
             }
           }
         },
@@ -384,7 +384,7 @@
     },
     {
       "id": "ctai-0005",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -410,7 +410,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir şehrin elinde, üzerinde etiket bulunmayan, binlerce trafik sensörünün okumaları var. Şehir, benzer trafik davranışı gösteren yol kesimlerinin gruplarını keşfedecek bir MÖ yaklaşımı istiyor. EN uygun yaklaşım hangisidir?",
+          "stem": "Bir şehrin elinde, üzerinde etiket bulunmayan, binlerce trafik sensörünün okumaları var. Şehir, benzer trafik davranışı gösteren yol kesimlerinin gruplarını keşfedecek bir makine öğrenimi yaklaşımı istiyor. EN uygun yaklaşım hangisidir?",
           "options": [
             {
               "id": "a",
@@ -422,7 +422,7 @@
             },
             {
               "id": "c",
-              "text": "Akıllı bir ajanın ortamıyla deneme-yanılma etkileşimleriyle gelişmesine dayanan takviyeli öğrenme."
+              "text": "Akıllı bir ajanın ortamıyla deneme-yanılma etkileşimleriyle gelişmesine dayanan pekiştirmeli öğrenme."
             },
             {
               "id": "d",
@@ -430,12 +430,12 @@
             }
           ],
           "rationale": {
-            "summary": "Denetimsiz öğrenme, etiketsiz verideki örüntüleri, örneğin kümeleme ile ortaya çıkarır. Denetimli öğrenme etiketli veri gerektirir, takviyeli öğrenme bir ortamla etkileşimden öğrenir, kural tabanlı akıl yürütme ise bir MÖ yaklaşımı değildir.",
+            "summary": "Denetimsiz öğrenme, etiketsiz verideki örüntüleri, örneğin kümeleme ile ortaya çıkarır. Denetimli öğrenme etiketli veri gerektirir, pekiştirmeli öğrenme bir ortamla etkileşimden öğrenir, kural tabanlı akıl yürütme ise bir makine öğrenimi yaklaşımı değildir.",
             "byOption": {
               "a": "Doğru. Denetimsiz öğrenme, etiketsiz verideki örüntüleri kümeleme gibi tekniklerle ortaya çıkarır; benzer yol kesimlerini gruplamak tam olarak bunu gerektirir.",
               "b": "Yanlış. Denetimli öğrenme, tahmin ve sınıflandırma gibi görevler için etiketli veri kullanır. Buradaki okumaların etiketi yoktur ve amaç bilinen bir etiketi tahmin etmek değil, grupları keşfetmektir.",
-              "c": "Yanlış. Takviyeli öğrenme, en uygun davranışları bir ortamla etkileşimden öğrenir; şehrin elinde durağan bir okuma kümesi vardır ve bir ortamda eylemde bulunan bir ajan yoktur.",
-              "d": "Yanlış. Müfredat, kural tabanlı akıl yürütme sistemlerini (uzman sistemler) yapılandırılmış karar desteği için yapay zekânın diğer özelleşmiş teknolojileri arasında sayar. Gruplar önceden kurallara yazılırsa veriden keşfedilmiş olmaz; dolayısıyla bu bir MÖ yaklaşımı değildir."
+              "c": "Yanlış. Pekiştirmeli öğrenme, en uygun davranışları bir ortamla etkileşimden öğrenir; şehrin elinde durağan bir okuma kümesi vardır ve bir ortamda eylemde bulunan bir ajan yoktur.",
+              "d": "Yanlış. Ders programı, kural tabanlı akıl yürütme sistemlerini (uzman sistemler) yapılandırılmış karar desteği için yapay zekanın diğer özelleşmiş teknolojileri arasında sayar. Gruplar önceden kurallara yazılırsa veriden keşfedilmiş olmaz; dolayısıyla bu bir makine öğrenimi yaklaşımı değildir."
             }
           }
         },
@@ -479,7 +479,7 @@
     },
     {
       "id": "ctai-0006",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -508,7 +508,7 @@
           "options": [
             {
               "id": "a",
-              "text": "Veriden öğrenmediği için MÖ'nün parçası olmayan, ayrı bir yapay zekâ dalıdır."
+              "text": "Veriden öğrenmediği için makine öğreniminin parçası olmayan, ayrı bir yapay zeka dalıdır."
             },
             {
               "id": "b",
@@ -516,7 +516,7 @@
             },
             {
               "id": "c",
-              "text": "Karmaşık problemleri çözmek için derin sinir ağları kullanan MÖ yöntemlerinin bir alt kümesidir."
+              "text": "Karmaşık problemleri çözmek için derin sinir ağları kullanan makine öğrenimi yöntemlerinin bir alt kümesidir."
             },
             {
               "id": "d",
@@ -524,12 +524,12 @@
             }
           ],
           "rationale": {
-            "summary": "Derin öğrenme, karmaşık problemleri çözmek için derin sinir ağları kullanan MÖ yöntemlerinin bir alt kümesidir; CNN, RNN ve dönüştürücüler (transformer) gibi mimarileri vardır. Çeldiriciler onu MÖ'nün dışına yerleştirir ya da başka teknolojilerin özelliklerini ona yükler.",
+            "summary": "Derin öğrenme, karmaşık problemleri çözmek için derin sinir ağları kullanan makine öğrenimi yöntemlerinin bir alt kümesidir; CNN, RNN ve transformatörler gibi mimarileri vardır. Çeldiriciler onu makine öğreniminin dışına yerleştirir ya da başka teknolojilerin özelliklerini ona yükler.",
             "byOption": {
-              "a": "Yanlış. DL veriden öğrenir ve müfredat onu MÖ'nün dışında bir dal olarak değil, MÖ yöntemlerinin bir alt kümesi olarak sınıflandırır.",
-              "b": "Yanlış. Kural tabanlı akıl yürütme sistemleri ya da uzman sistemler farklı, özelleşmiş bir yapay zekâ teknolojisidir; DL değildir.",
-              "c": "Doğru. Müfredattaki tanım budur: DL, derin sinir ağlarına dayanan MÖ yöntemlerinin bir alt kümesidir.",
-              "d": "Yanlış. Derin ağlar tek bir MÖ yaklaşımıyla sınırlı değildir ve etiketli veri kullanılmasını engelleyen bir şey yoktur; DL'yi tanımlayan, derin sinir ağlarının kullanılmasıdır."
+              "a": "Yanlış. DL veriden öğrenir ve ders programı onu makine öğreniminin dışında bir dal olarak değil, makine öğrenimi yöntemlerinin bir alt kümesi olarak sınıflandırır.",
+              "b": "Yanlış. Kural tabanlı akıl yürütme sistemleri ya da uzman sistemler farklı, özelleşmiş bir yapay zeka teknolojisidir; DL değildir.",
+              "c": "Doğru. Ders programındaki tanım budur: DL, derin sinir ağlarına dayanan makine öğrenimi yöntemlerinin bir alt kümesidir.",
+              "d": "Yanlış. Derin ağlar tek bir makine öğrenimi yaklaşımıyla sınırlı değildir ve etiketli veri kullanılmasını engelleyen bir şey yoktur; DL'yi tanımlayan, derin sinir ağlarının kullanılmasıdır."
             }
           }
         },
@@ -573,7 +573,7 @@
     },
     {
       "id": "ctai-0007",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -599,7 +599,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Hangi üretken yapay zekâ teknolojisi, birbiriyle yarışan iki sinir ağı kullanarak son derece gerçekçi sentetik veri üretir?",
+          "stem": "Hangi üretken yapay zeka teknolojisi, birbiriyle yarışan iki sinir ağı kullanarak son derece gerçekçi sentetik veri üretir?",
           "options": [
             {
               "id": "a",
@@ -607,7 +607,7 @@
             },
             {
               "id": "b",
-              "text": "Dönüştürücü (transformer) tabanlı büyük dil modeli (LLM)"
+              "text": "Transformatör tabanlı büyük dil modeli (LLM)"
             },
             {
               "id": "c",
@@ -619,11 +619,11 @@
             }
           ],
           "rationale": {
-            "summary": "Üretken karşıt ağlar (GAN), son derece gerçekçi sentetik veri üretmek için birbiriyle yarışan iki sinir ağı kullanır. Difüzyon modelleri ve dönüştürücüler diğer ana üretken yapay zekâ teknolojileridir ve farklı çalışır.",
+            "summary": "Üretken karşıt ağlar (GAN), son derece gerçekçi sentetik veri üretmek için birbiriyle yarışan iki sinir ağı kullanır. Difüzyon modelleri ve transformatörler diğer ana üretken yapay zeka teknolojileridir ve farklı çalışır.",
             "byOption": {
-              "a": "Yanlış. Bu gerçek bir üretken yapay zekâ teknolojisidir, ancak yüksek kaliteli çıktıyı gürültü ekleyip sonra gidererek üretir; yarışan iki ağla değil.",
-              "b": "Yanlış. Büyük dil modellerinin temelini oluşturan dönüştürücü modeller, tutarlı metin üretmek için öz-dikkat mekanizmalarına dayanır; yarışan bir ağ çiftine değil.",
-              "c": "Yanlış. RNN, ardışık veriler için bir derin öğrenme mimarisidir. Müfredat onu ana üretken yapay zekâ teknolojileri arasında saymaz ve yarışan bir ağ çifti içermez.",
+              "a": "Yanlış. Bu gerçek bir üretken yapay zeka teknolojisidir, ancak yüksek kaliteli çıktıyı gürültü ekleyip sonra gidererek üretir; yarışan iki ağla değil.",
+              "b": "Yanlış. Büyük dil modellerinin temelini oluşturan transformatör modeller, tutarlı metin üretmek için öz-dikkat mekanizmalarına dayanır; yarışan bir ağ çiftine değil.",
+              "c": "Yanlış. RNN, ardışık veriler için bir derin öğrenme mimarisidir. Ders programı onu ana üretken yapay zeka teknolojileri arasında saymaz ve yarışan bir ağ çifti içermez.",
               "d": "Doğru. GAN'lar son derece gerçekçi sentetik veri üretmek için birbiriyle yarışan iki sinir ağı kullanır."
             }
           }
@@ -668,7 +668,7 @@
     },
     {
       "id": "ctai-0008",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -694,15 +694,15 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Üretken yapay zekânın ortaya çıkardığı toplumsal, etik ve çevresel kaygılara ilişkin aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+          "stem": "Üretken yapay zekanın ortaya çıkardığı toplumsal, etik ve çevresel kaygılara ilişkin aşağıdaki ifadelerden hangisi DOĞRUDUR?",
           "options": [
             {
               "id": "a",
-              "text": "Üretken yapay zekâ yalnızca var olan içeriği analiz ettiği için deepfake ya da ikna edici sahte içerik üretmek için kullanılamaz."
+              "text": "Üretken yapay zeka yalnızca var olan içeriği analiz ettiği için deepfake ya da ikna edici sahte içerik üretmek için kullanılamaz."
             },
             {
               "id": "b",
-              "text": "Büyük üretken yapay zekâ modelleri önemli hesaplama kaynağı ister; bu da yüksek enerji tüketimi ve büyük karbon ayak izi doğurur."
+              "text": "Büyük üretken yapay zeka modelleri önemli hesaplama kaynağı ister; bu da yüksek enerji tüketimi ve büyük karbon ayak izi doğurur."
             },
             {
               "id": "c",
@@ -714,12 +714,12 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredat; kötüye kullanımı (deepfake, yanlış bilgi, dolandırıcılık), özellikle beyaz yakalı mesleklerde istihdam etkisini ve sürdürülebilirliği anar; çünkü büyük modellerin eğitilmesi ve çalıştırılması önemli ölçüde hesaplama kaynağı ve enerji tüketir.",
+            "summary": "Ders programı; kötüye kullanımı (deepfake, yanlış bilgi, dolandırıcılık), özellikle beyaz yakalı mesleklerde istihdam etkisini ve sürdürülebilirliği anar; çünkü büyük modellerin eğitilmesi ve çalıştırılması önemli ölçüde hesaplama kaynağı ve enerji tüketir.",
             "byOption": {
-              "a": "Yanlış. Üretken yapay zekâ yeni içerik üretir ve müfredat deepfake, yanlış bilgi ve sahte içerik gibi kötüye kullanımı büyük bir kaygı olarak anar.",
-              "b": "Doğru. Sürdürülebilirlik müfredatın andığı kaygılardan biridir ve daha verimli model tasarımları ile daha yeşil altyapı çağrılarına yol açmıştır.",
-              "c": "Yanlış. Müfredata göre etki, üretken yapay zekâ yazma, tasarım, kodlama ve hukuki ya da tıbbi dokümantasyon gibi işleri otomatikleştirdiği için özellikle beyaz yakalı mesleklerde belirgindir.",
-              "d": "Yanlış. Müfredata göre sentetik içeriğin kolay üretilmesi gizlilik, güvenlik ve manipülasyonla ilgili riskleri artırır."
+              "a": "Yanlış. Üretken yapay zeka yeni içerik üretir ve ders programı deepfake, yanlış bilgi ve sahte içerik gibi kötüye kullanımı büyük bir kaygı olarak anar.",
+              "b": "Doğru. Sürdürülebilirlik ders programının andığı kaygılardan biridir ve daha verimli model tasarımları ile daha yeşil altyapı çağrılarına yol açmıştır.",
+              "c": "Yanlış. Ders programına göre etki, üretken yapay zeka yazma, tasarım, kodlama ve hukuki ya da tıbbi dokümantasyon gibi işleri otomatikleştirdiği için özellikle beyaz yakalı mesleklerde belirgindir.",
+              "d": "Yanlış. Ders programına göre sentetik içeriğin kolay üretilmesi gizlilik, güvenlik ve manipülasyonla ilgili riskleri artırır."
             }
           }
         },
@@ -763,7 +763,7 @@
     },
     {
       "id": "ctai-0009",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -789,7 +789,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "MÖ modellerini eğitirken ve çalıştırırken GPU'lar neden genel amaçlı CPU'lardan tipik olarak daha iyi performans gösterir?",
+          "stem": "Makine öğrenimi modellerini eğitirken ve çalıştırırken GPU'lar neden genel amaçlı CPU'lardan tipik olarak daha iyi performans gösterir?",
           "options": [
             {
               "id": "a",
@@ -801,7 +801,7 @@
             },
             {
               "id": "c",
-              "text": "GPU'lar, MÖ uygulamalarının tipik olarak ihtiyaç duyduğu ve CPU'larda bulunmayan karmaşık, yüksek duyarlıklı işlemleri destekler."
+              "text": "GPU'lar, makine öğrenimi uygulamalarının tipik olarak ihtiyaç duyduğu ve CPU'larda bulunmayan karmaşık, yüksek hassasiyetli işlemleri destekler."
             },
             {
               "id": "d",
@@ -809,12 +809,12 @@
             }
           ],
           "rationale": {
-            "summary": "GPU'lar, matris çarpımı gibi MÖ iş yüklerine uygun, büyük ölçüde paralel ve görece basit işlem için tasarlanmış binlerce çekirdeğe sahiptir. CPU'lar ise MÖ'nün tipik olarak ihtiyaç duymadığı karmaşık, yüksek duyarlıklı işlemleri yalnızca birkaç çekirdekte sunar.",
+            "summary": "GPU'lar, matris çarpımı gibi makine öğrenimi iş yüklerine uygun, büyük ölçüde paralel ve görece basit işlem için tasarlanmış binlerce çekirdeğe sahiptir. CPU'lar ise makine öğreniminin tipik olarak ihtiyaç duymadığı karmaşık, yüksek hassasiyetli işlemleri yalnızca birkaç çekirdekte sunar.",
             "byOption": {
-              "a": "Doğru. MÖ, örneğin matris çarpımı için büyük ölçüde paralel işlemden yararlanır. GPU'lar bunu binlerce çekirdekle sağlar; CPU'larda ise yalnızca birkaç çekirdek bulunur.",
-              "b": "Yanlış. Müfredat tersini söyler: CPU'lar genellikle daha yüksek saat hızında çalışır, yine de MÖ'de GPU'lar onlardan daha iyi performans gösterir.",
-              "c": "Yanlış. Karmaşık, yüksek duyarlıklı işlemleri sunan genel amaçlı CPU'lardır ve MÖ uygulamaları tipik olarak bunlara ihtiyaç duymaz.",
-              "d": "Yanlış. Yalnızca birkaç çekirdek sunan tipik olarak CPU'dur. GPU'larda binlerce çekirdek vardır ve MÖ bunları eşzamanlı kullanmaktan yararlanır."
+              "a": "Doğru. Makine öğrenimi, örneğin matris çarpımı için büyük ölçüde paralel işlemden yararlanır. GPU'lar bunu binlerce çekirdekle sağlar; CPU'larda ise yalnızca birkaç çekirdek bulunur.",
+              "b": "Yanlış. Ders programı tersini söyler: CPU'lar genellikle daha yüksek saat hızında çalışır, yine de makine öğreniminde GPU'lar onlardan daha iyi performans gösterir.",
+              "c": "Yanlış. Karmaşık, yüksek hassasiyetli işlemleri sunan genel amaçlı CPU'lardır ve makine öğrenimi uygulamaları tipik olarak bunlara ihtiyaç duymaz.",
+              "d": "Yanlış. Yalnızca birkaç çekirdek sunan tipik olarak CPU'dur. GPU'larda binlerce çekirdek vardır ve makine öğrenimi bunları eşzamanlı kullanmaktan yararlanır."
             }
           }
         },
@@ -858,7 +858,7 @@
     },
     {
       "id": "ctai-0010",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -883,7 +883,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir donanım tasarımcısı MÖ için, örneğin 32 bit yerine 4 bit kullanan, düşük duyarlıklı aritmetik (nicemleme) kullanıyor. Müfredat bu yaklaşımla hangi faydayı ilişkilendirir?",
+          "stem": "Bir donanım tasarımcısı makine öğrenimi için, örneğin 32 bit yerine 4 bit kullanan, düşük hassasiyetli aritmetik (kuantizasyon) kullanıyor. Ders programı bu yaklaşımla hangi faydayı ilişkilendirir?",
           "options": [
             {
               "id": "a",
@@ -903,12 +903,12 @@
             }
           ],
           "rationale": {
-            "summary": "Nicemleme hesaplamada daha az bit kullanır; bu da daha hızlı işlem, daha düşük güç tüketimi, daha küçük ve daha uygun maliyetli çipler ve azalmış bant genişliği gereksinimi sağlar.",
+            "summary": "Kuantizasyon hesaplamada daha az bit kullanır; bu da daha hızlı işlem, daha düşük güç tüketimi, daha küçük ve daha uygun maliyetli yongalar ve azalmış bant genişliği gereksinimi sağlar.",
             "byOption": {
-              "a": "Yanlış. Bu, düşük duyarlığı yüksek doğrulukla karıştırır. Daha az bit kullanmak sayısal duyarlığı bilerek düşürür; müfredat nicemlemeyi, MÖ'nün tipik olarak yüksek duyarlığa ihtiyaç duymaması nedeniyle hız ve verimlilik kazanma yolu olarak sunar.",
-              "b": "Yanlış. Müfredat düşük duyarlıklı aritmetiği daha hızlı işlem, daha düşük güç tüketimi, daha küçük ve daha uygun maliyetli çipler ve azalmış bant genişliğiyle ilişkilendirir; eğitimin cihazlara taşınmasıyla değil. Müfredatın kendi örneğinde bir konuşma tanıma modeli düşük seviyeli bir akıllı telefonda çalışabilir, ama eğitilmesi için bulut bilişim gerekebilir.",
-              "c": "Doğru. Bunlar müfredatın düşük duyarlıklı aritmetik için saydığı faydalardır; ayrıca daha küçük ve daha uygun maliyetli çipler de sağlar.",
-              "d": "Yanlış. Nicemleme paralelliğin yerini almaz. Müfredat, büyük ölçüde paralel işlemeyi ve düşük duyarlıklı aritmetiği MÖ'nün yararlandığı ayrı özellikler olarak sayar."
+              "a": "Yanlış. Bu, düşük hassasiyeti yüksek doğrulukla karıştırır. Daha az bit kullanmak sayısal hassasiyeti bilerek düşürür; ders programı kuantizasyonu, makine öğreniminin tipik olarak yüksek hassasiyete ihtiyaç duymaması nedeniyle hız ve verimlilik kazanma yolu olarak sunar.",
+              "b": "Yanlış. Ders programı düşük hassasiyetli aritmetiği daha hızlı işlem, daha düşük güç tüketimi, daha küçük ve daha uygun maliyetli yongalar ve azalmış bant genişliğiyle ilişkilendirir; eğitimin cihazlara taşınmasıyla değil. Ders programının kendi örneğinde bir konuşma tanıma modeli düşük seviyeli bir akıllı telefonda çalışabilir, ama eğitilmesi için bulut bilişim gerekebilir.",
+              "c": "Doğru. Bunlar ders programının düşük hassasiyetli aritmetik için saydığı faydalardır; ayrıca daha küçük ve daha uygun maliyetli yongalar da sağlar.",
+              "d": "Yanlış. Kuantizasyon paralelliğin yerini almaz. Ders programı, büyük ölçüde paralel işlemeyi ve düşük hassasiyetli aritmetiği makine öğreniminin yararlandığı ayrı yetenekler olarak sayar."
             }
           }
         },
@@ -952,7 +952,7 @@
     },
     {
       "id": "ctai-0011",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -978,15 +978,15 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Kurum içinde yapay zekâ uzmanı bulunmayan bir kuruluşun, piyasaya hızla bir yapay zekâ yeteneği sunması gerekiyor. Müfredat bu durumda daha hızlı dağıtım ve daha kısa pazara çıkış süresiyle hangi seçeneği ilişkilendirir?",
+          "stem": "Kurum içinde yapay zeka uzmanı bulunmayan bir kuruluşun, piyasaya hızla bir yapay zeka yeteneği sunması gerekiyor. Ders programı bu durumda daha hızlı dağıtım ve daha kısa pazara çıkış süresiyle hangi seçeneği ilişkilendirir?",
           "options": [
             {
               "id": "a",
-              "text": "Kurum içi ya da dışarıdan sağlanan uzmanlardan oluşan bir ekiple özel, özelleştirilmiş bir yapay zekâ tabanlı sistem geliştirmek."
+              "text": "Kurum içi ya da dışarıdan sağlanan uzmanlardan oluşan bir ekiple özel, özelleştirilmiş bir yapay zeka tabanlı sistem geliştirmek."
             },
             {
               "id": "b",
-              "text": "Önceden eğitilmiş model ya da hizmet olarak yapay zekâ (AIaaS) biçiminde üçüncü taraf bir yapay zekâ tabanlı sistem edinmek."
+              "text": "Önceden eğitilmiş model ya da hizmet olarak yapay zeka (AIaaS) biçiminde üçüncü taraf bir yapay zeka tabanlı sistem edinmek."
             },
             {
               "id": "c",
@@ -998,12 +998,12 @@
             }
           ],
           "rationale": {
-            "summary": "Üçüncü taraf yapay zekâ tabanlı sistemler genellikle önceden eğitilmiş model ya da hizmet olarak yapay zekâ (AIaaS) biçiminde gelir; bu da daha hızlı dağıtımı ve daha kısa pazara çıkış süresini sağlar. Özel sistemler daha iyi uyarlanabilir ama genellikle uzmanlaşmış beceri gerektirir.",
+            "summary": "Üçüncü taraf yapay zeka tabanlı sistemler genellikle önceden eğitilmiş model ya da hizmet olarak yapay zeka (AIaaS) biçiminde gelir; bu da daha hızlı dağıtımı ve daha kısa pazara çıkış süresini sağlar. Özel sistemler daha iyi uyarlanabilir ama genellikle uzmanlaşmış beceri gerektirir.",
             "byOption": {
               "a": "Yanlış. Özel sistemler belirli gereksinimlere daha iyi uyarlanabilir, ancak geliştirilmeleri büyük olasılıkla kurum içi uzmanlar ya da dışarıdan sağlanan ekipler aracılığıyla uzmanlaşmış beceri gerektirir. Uzmanları dışarıdan sağlamak da özel bir sistem geliştirmek demektir; dağıtıma hazır bir sistem edinmek değildir.",
               "b": "Doğru. Üçüncü taraf sistemler genellikle önceden eğitilmiş model ya da AIaaS olarak gelir; bu, daha hızlı dağıtımı ve daha kısa pazara çıkış süresini sağlar. Özel bir sistem geliştirmek ise büyük olasılıkla uzmanlaşmış beceri gerektirir.",
-              "c": "Yanlış. Bu, büyük ölçekli bir modelin yerel olarak geliştirilmesidir; bunun için yüksek performanslı şirket içi sunucu kümeleri, enerji, soğutma ve donanım maliyetleriyle birlikte gerekli hale gelir. Bu bir geliştirme yoludur; müfredatın daha hızlı dağıtımla ilişkilendirdiği seçenek değildir.",
-              "d": "Yanlış. Küçük modelleri kişisel bilgisayarlarda geliştirmek, müfredata göre doğrudan kontrol ve gizlilik sağlayan yerel geliştirmedir; ölçeklemeden önce yerelde prototip geliştirmek ise hibrit bir yaklaşımdır. İkisi de hazır bir sistem edinmenin değil, sistem oluşturmanın yollarıdır."
+              "c": "Yanlış. Bu, büyük ölçekli bir modelin yerel olarak geliştirilmesidir; bunun için yüksek performanslı şirket içi sunucu kümeleri, enerji, soğutma ve donanım maliyetleriyle birlikte gerekli hale gelir. Bu bir geliştirme yoludur; ders programının daha hızlı dağıtımla ilişkilendirdiği seçenek değildir.",
+              "d": "Yanlış. Küçük modelleri kişisel bilgisayarlarda geliştirmek, ders programına göre doğrudan kontrol ve gizlilik sağlayan yerel geliştirmedir; ölçeklemeden önce yerelde prototip geliştirmek ise hibrit bir yaklaşımdır. İkisi de hazır bir sistem edinmenin değil, sistem oluşturmanın yollarıdır."
             }
           }
         },
@@ -1047,7 +1047,7 @@
     },
     {
       "id": "ctai-0012",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1073,7 +1073,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Yapay zekâ modellerinin geliştirilmesi ve barındırılması açısından genel (public) ve özel (private) bulutları doğru karşılaştıran ifade hangisidir?",
+          "stem": "Yapay zeka modellerinin geliştirilmesi ve barındırılması açısından genel (public) ve özel (private) bulutları doğru karşılaştıran ifade hangisidir?",
           "options": [
             {
               "id": "a",
@@ -1089,16 +1089,16 @@
             },
             {
               "id": "d",
-              "text": "Hiçbiri yapay zekâ modellerini barındıramaz; barındırma yalnızca yerel ya da şirket içi kurulumlarda mümkündür."
+              "text": "Hiçbiri yapay zeka modellerini barındıramaz; barındırma yalnızca yerel ya da şirket içi kurulumlarda mümkündür."
             }
           ],
           "rationale": {
             "summary": "Genel bulutlar önceden yapılandırılmış ortamlar ve kullandıkça öde fiyatlandırması sunar; bu da ilk donanım yatırımını sınırlar. Özel bulutlar gelişmiş güvenlik ve gizlilik sunabilir, ancak bu kontrol daha yüksek bir peşin altyapı yatırımı gerektirir.",
             "byOption": {
               "a": "Yanlış. Özellikler yer değiştirmiş. Kullandıkça öde fiyatlandırması genel bulutlara, gelişmiş güvenlik ve gizlilik ile daha yüksek peşin maliyet ise özel bulutlara aittir.",
-              "b": "Yanlış. Müfredat bunların maliyet profillerini ayırır; model boyutu da bütçe, güvenlik ve veri gizliliği, dağıtım ihtiyaçları ve düzenlemeler gibi birkaç faktörden yalnızca biridir.",
-              "c": "Doğru. Bu, müfredatla iki yönden de uyuşur: genel bulut önceden yapılandırılmış ortamlar, kullandıkça öde fiyatlandırması ve kolay ölçeklenme demektir; özel bulutun kontrolü ise daha büyük bir peşin altyapı yatırımıyla gelir.",
-              "d": "Yanlış. Müfredat, yapay zekâ modellerinin yerel kurulumlardan genel ya da özel bulut tabanlı platformlara uzanan çeşitli ortamlarda barındırılabildiğini söyler."
+              "b": "Yanlış. Ders programı bunların maliyet profillerini ayırır; model boyutu da bütçe, güvenlik ve veri gizliliği, dağıtım ihtiyaçları ve düzenlemeler gibi birkaç faktörden yalnızca biridir.",
+              "c": "Doğru. Bu, ders programıyla iki yönden de uyuşur: genel bulut önceden yapılandırılmış ortamlar, kullandıkça öde fiyatlandırması ve kolay ölçeklenme demektir; özel bulutun kontrolü ise daha büyük bir peşin altyapı yatırımıyla gelir.",
+              "d": "Yanlış. Ders programı, yapay zeka modellerinin yerel kurulumlardan genel ya da özel bulut tabanlı platformlara uzanan çeşitli ortamlarda barındırılabildiğini söyler."
             }
           }
         },
@@ -1142,7 +1142,7 @@
     },
     {
       "id": "ctai-0013",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1167,7 +1167,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir ekibin MÖ geliştirme çerçevesi, eğitilmiş bir sınıflandırma modelinin görülmemiş veri üzerindeki doğruluk, hassasiyet ve hatırlama değerlerini ölçmek için araçlar sunuyor. Bu, çerçevenin hangi tipik işlevselliğidir?",
+          "stem": "Bir ekibin makine öğrenimi geliştirme çerçevesi, eğitilmiş bir sınıflandırma modelinin görülmemiş veri üzerindeki doğruluk, kesinlik ve geri çağırma değerlerini ölçmek için araçlar sunuyor. Bu, çerçevenin hangi tipik işlevselliğidir?",
           "options": [
             {
               "id": "a",
@@ -1187,12 +1187,12 @@
             }
           ],
           "rationale": {
-            "summary": "Değerlendirme işlevselliği, eğitilmiş modelin görülmemiş veri üzerinde ne kadar iyi performans gösterdiğini değerlendirmeye yarayan araçlar sunar; örneğin sınıflandırma için doğruluk, hassasiyet ve hatırlama ya da MÖ regresyonu için hata oranları.",
+            "summary": "Değerlendirme işlevselliği, eğitilmiş modelin görülmemiş veri üzerinde ne kadar iyi performans gösterdiğini değerlendirmeye yarayan araçlar sunar; örneğin sınıflandırma için doğruluk, kesinlik ve geri çağırma ya da makine öğrenimi regresyonu için hata oranları.",
             "byOption": {
               "a": "Yanlış. Veri işleme, veriyi yükleyerek, ön işleyerek ve yöneterek hazırlar; eğitilmiş modelin performansını değerlendirmez.",
               "b": "Yanlış. Eğitim ve optimizasyon, istenen görevdeki performansı iyileştirmek için parametreleri ayarlar; görülmemiş veri üzerindeki performansın ölçülmesi değildir.",
               "c": "Yanlış. Dağıtım, eğitilmiş modeli gerçek dünyada kullanılabilir kılar; modelin ne kadar iyi performans gösterdiğini ölçmez.",
-              "d": "Doğru. Müfredat, görülmemiş veri üzerinde doğruluk, hassasiyet ve hatırlama ölçmeyi Değerlendirme işlevselliği olarak sayar."
+              "d": "Doğru. Ders programı, görülmemiş veri üzerinde doğruluk, kesinlik ve geri çağırma ölçmeyi Değerlendirme işlevselliği olarak sayar."
             }
           }
         },
@@ -1236,7 +1236,7 @@
     },
     {
       "id": "ctai-0014",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1261,7 +1261,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir MÖ geliştirme çerçevesi alt düzey bir API sunuyor. Üst düzey bir API'ye kıyasla bu, onu kullanan geliştiriciler için ne anlama gelir?",
+          "stem": "Bir makine öğrenimi geliştirme çerçevesi alt düzey bir API sunuyor. Üst düzey bir API'ye kıyasla bu, onu kullanan geliştiriciler için ne anlama gelir?",
           "options": [
             {
               "id": "a",
@@ -1283,10 +1283,10 @@
           "rationale": {
             "summary": "Alt düzey API geliştiricilere model kurma üzerinde daha fazla kontrol verir ama daha fazla kodlama uzmanlığı gerektirir; üst düzey API model oluşturmayı basitleştirir ama daha az özelleştirme seçeneği sunar.",
             "byOption": {
-              "a": "Doğru. Müfredat alt düzey bir API'yi böyle tanımlar.",
+              "a": "Doğru. Ders programı alt düzey bir API'yi böyle tanımlar.",
               "b": "Yanlış. Bu, özelleştirmeyi basitlikle takas eden üst düzey API'yi anlatır.",
-              "c": "Yanlış. Bu, alt düzey API'nin faydasını tutup bedelini düşürür. Müfredat model kurma üzerindeki ek kontrolü daha az değil, daha fazla kodlama uzmanlığıyla birlikte anar.",
-              "d": "Yanlış. Bu, iki avantajı birden ileri sürer. Müfredatta basitleşen model oluşturma üst düzey API'den gelir ve bedeli daha fazla değil, daha az özelleştirme seçeneğidir."
+              "c": "Yanlış. Bu, alt düzey API'nin faydasını tutup bedelini düşürür. Ders programı model kurma üzerindeki ek kontrolü daha az değil, daha fazla kodlama uzmanlığıyla birlikte anar.",
+              "d": "Yanlış. Bu, iki avantajı birden ileri sürer. Ders programında basitleşen model oluşturma üst düzey API'den gelir ve bedeli daha fazla değil, daha az özelleştirme seçeneğidir."
             }
           }
         },
@@ -1330,7 +1330,7 @@
     },
     {
       "id": "ctai-0015",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1355,11 +1355,11 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Aşağıdaki ifadelerden hangisi AB Yapay Zekâ Yasası'nın (EU AI Act) yaklaşımını anlatır?",
+          "stem": "Aşağıdaki ifadelerden hangisi AB Yapay Zeka Yasası'nın (EU AI Act) yaklaşımını anlatır?",
           "options": [
             {
               "id": "a",
-              "text": "Riski ne olursa olsun her yapay zekâ tabanlı sisteme tek ve aynı gereksinim kümesini uygular."
+              "text": "Riski ne olursa olsun her yapay zeka tabanlı sisteme tek ve aynı gereksinim kümesini uygular."
             },
             {
               "id": "b",
@@ -1371,16 +1371,16 @@
             },
             {
               "id": "d",
-              "text": "ISO ve IEEE tarafından yayımlanan, yapay zekâ tabanlı sistemlerin nasıl test edileceğini belirleyen teknik bir standarttır."
+              "text": "ISO ve IEEE tarafından yayımlanan, yapay zeka tabanlı sistemlerin nasıl test edileceğini belirleyen teknik bir standarttır."
             }
           ],
           "rationale": {
-            "summary": "AB Yapay Zekâ Yasası risk bazlı bir yaklaşım benimser: yapay zekâ tabanlı sistemler asgari riskten kabul edilemez riske kadar kategorilere ayrılır ve yüksek riskli sistemler titiz test, veri yönetişimi ve insan gözetimini kapsayan sıkı gereksinimlerle karşılaşır.",
+            "summary": "AB Yapay Zeka Yasası risk bazlı bir yaklaşım benimser: yapay zeka tabanlı sistemler asgari riskten kabul edilemez riske kadar kategorilere ayrılır ve yüksek riskli sistemler titiz test, veri yönetişimi ve insan gözetimini kapsayan sıkı gereksinimlerle karşılaşır.",
             "byOption": {
               "a": "Yanlış. Yasa risk bazlıdır: gereksinimler asgari riskten kabul edilemez riske kadar kategoriye göre uyarlanır.",
-              "b": "Doğru. Müfredatın anlattığı risk bazlı yaklaşım budur; gereksinimler risk kategorisine göre uyarlanır.",
-              "c": "Yanlış. Bu, OECD Yapay Zekâ İlkeleri gibi bağlayıcı olmayan düzenleme (soft law) araçlarını anlatır. AB Yapay Zekâ Yasası, uymamanın önemli mali cezalar doğurduğu bir düzenlemedir.",
-              "d": "Yanlış. Teknik spesifikasyonlar ve test rehberliği, örneğin ISO/IEC TR 29119-11, ISO ve IEEE gibi standart kuruluşlarından gelir. AB Yapay Zekâ Yasası bir düzenleyici çerçevedir."
+              "b": "Doğru. Ders programının anlattığı risk bazlı yaklaşım budur; gereksinimler risk kategorisine göre uyarlanır.",
+              "c": "Yanlış. Bu, OECD Yapay Zeka İlkeleri gibi yumuşak hukuk (soft law) araçlarını anlatır. AB Yapay Zeka Yasası, uymamanın önemli mali cezalar doğurduğu bir düzenlemedir.",
+              "d": "Yanlış. Teknik şartnameler ve test rehberliği, örneğin ISO/IEC TR 29119-11, ISO ve IEEE gibi standart kuruluşlarından gelir. AB Yapay Zeka Yasası bir düzenleyici çerçevedir."
             }
           }
         },
@@ -1424,7 +1424,7 @@
     },
     {
       "id": "ctai-0016",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1450,11 +1450,11 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "ISO/IEC TR 29119-11 gibi teknik standartlar yapay zekâ yönetişiminde hangi rolü oynar?",
+          "stem": "ISO/IEC TR 29119-11 gibi teknik standartlar yapay zeka yönetişiminde hangi rolü oynar?",
           "options": [
             {
               "id": "a",
-              "text": "Üst düzey beklentileri somut spesifikasyonlara ve en iyi uygulamalara dönüştürerek politika ile uygulama arasında köprü kurarlar."
+              "text": "Üst düzey beklentileri somut şartnamelere ve en iyi uygulamalara dönüştürerek politika ile uygulama arasında köprü kurarlar."
             },
             {
               "id": "b",
@@ -1462,20 +1462,20 @@
             },
             {
               "id": "c",
-              "text": "Bir standarda uymak yapay zekâ tabanlı sistemin adil ve emniyetli olmasını garanti ettiği için düzenlemeleri gereksiz kılar."
+              "text": "Bir standarda uymak yapay zeka tabanlı sistemin adil ve emniyetli olmasını garanti ettiği için düzenlemeleri gereksiz kılar."
             },
             {
               "id": "d",
-              "text": "Yayımlandıktan sonra sabittirler; bu yüzden sertifikalı bir yapay zekâ tabanlı sistemin onlara karşı yeniden değerlendirilmesi gerekmez."
+              "text": "Yayımlandıktan sonra sabittirler; bu yüzden sertifikalı bir yapay zeka tabanlı sistemin onlara karşı yeniden değerlendirilmesi gerekmez."
             }
           ],
           "rationale": {
-            "summary": "ISO ve IEEE gibi kuruluşların teknik standartları üst düzey beklentileri somut spesifikasyonlara ve en iyi uygulamalara dönüştürür; politika ile uygulama arasında köprü kurar. ISO/IEC TR 29119-11, yapay zekâ tabanlı sistemlerin testi için rehberlik sunar ve bu, düzenlemelere uyumun gösterilmesine yardımcı olur.",
+            "summary": "ISO ve IEEE gibi kuruluşların teknik standartları üst düzey beklentileri somut şartnamelere ve en iyi uygulamalara dönüştürür; politika ile uygulama arasında köprü kurar. ISO/IEC TR 29119-11, yapay zeka tabanlı sistemlerin testi için rehberlik sunar ve bu, düzenlemelere uyumun gösterilmesine yardımcı olur.",
             "byOption": {
-              "a": "Doğru. Müfredat teknik standartları politika ile uygulama arasında köprü olarak tanımlar ve ISO/IEC TR 29119-11'deki test rehberliğini düzenlemelere uyumu göstermenin kritik bir unsuru olarak adlandırır.",
-              "b": "Yanlış. Küresel ciroya bağlı önemli mali cezalar, bir düzenleme olan AB Yapay Zekâ Yasası'na atfedilir. Teknik standartlar spesifikasyon ve uygulama sağlar, yasal ceza değil.",
-              "c": "Yanlış. Standartlar düzenlemeyi destekler; onun yerine geçmez. Müfredat, ideal olarak düzenlemelere ve standartlara birlikte uyumun yapay zekâ tabanlı sistemlerin emniyetli ve adil olmasını güvence altına alması gerektiğini söyler. \"İdeal olarak\" \"her zaman\" demek değildir ve bir standarda uymak düzenlemeyi gereksiz kılmaz.",
-              "d": "Yanlış. Müfredat, yapay zekânın dinamik doğası nedeniyle düzenlemelerin ve standartların geçerliliklerini korumak için düzenli olarak gözden geçirilip güncellenmesi gerektiğini vurgular."
+              "a": "Doğru. Ders programı teknik standartları politika ile uygulama arasında köprü olarak tanımlar ve ISO/IEC TR 29119-11'deki test rehberliğini düzenlemelere uyumu göstermenin kritik bir unsuru olarak adlandırır.",
+              "b": "Yanlış. Küresel ciroya bağlı önemli mali cezalar, bir düzenleme olan AB Yapay Zeka Yasası'na atfedilir. Teknik standartlar şartname ve uygulama sağlar, yasal ceza değil.",
+              "c": "Yanlış. Standartlar düzenlemeyi destekler; onun yerine geçmez. Ders programı, ideal olarak düzenlemelere ve standartlara birlikte uyumun yapay zeka tabanlı sistemlerin emniyetli ve adil olmasını güvence altına alması gerektiğini söyler. \"İdeal olarak\" \"her zaman\" demek değildir ve bir standarda uymak düzenlemeyi gereksiz kılmaz.",
+              "d": "Yanlış. Ders programı, yapay zekanın dinamik doğası nedeniyle düzenlemelerin ve standartların geçerliliklerini korumak için düzenli olarak gözden geçirilip güncellenmesi gerektiğini vurgular."
             }
           }
         },
@@ -1519,7 +1519,7 @@
     },
     {
       "id": "ctai-0087",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1544,7 +1544,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir hastane, kural tabanlı triyaj programını bir derin öğrenme modeliyle değiştiriyor. Klinisyenler artık bir hastaya neden belirli bir öncelik verildiğini izleyemiyor. Yapay zekâ tabanlı sistemlerin aşağıdaki özelliklerinden hangisi bu durumu EN İYİ açıklar?",
+          "stem": "Bir hastane, kural tabanlı triyaj programını bir derin öğrenme modeliyle değiştiriyor. Klinisyenler artık bir hastaya neden belirli bir öncelik verildiğini izleyemiyor. Yapay zeka tabanlı sistemlerin aşağıdaki özelliklerinden hangisi bu durumu EN İYİ açıklar?",
           "options": [
             {
               "id": "a",
@@ -1564,12 +1564,12 @@
             }
           ],
           "rationale": {
-            "summary": "Geleneksel programlar açık ve deterministik talimatları izler; bu yüzden bir girdinin nasıl bir çıktı ürettiğini görmek kolaydır. Derin öğrenme modelleri milyarlarca parametre içerebilir ve bu kara kutu doğası kararlarını yorumlamayı zorlaştırır; müfredat bu kaygıyı sağlık gibi kritik alanlar için özellikle vurgular.",
+            "summary": "Geleneksel programlar açık ve deterministik talimatları izler; bu yüzden bir girdinin nasıl bir çıktı ürettiğini görmek kolaydır. Derin öğrenme modelleri milyarlarca parametre içerebilir ve bu kara kutu doğası kararlarını yorumlamayı zorlaştırır; ders programı bu kaygıyı sağlık gibi kritik alanlar için özellikle vurgular.",
             "byOption": {
-              "a": "Doğru. Müfredat açıklanabilirliği temel bir zorluk olarak adlandırır: derin öğrenme modelleri milyarlarca parametre içerebilir ve bu kara kutu doğası, bir kararın gerekçesinin önemli olduğu sağlık gibi kritik alanlarda kaygı yaratır.",
-              "b": "Yanlış. Statik olmak ve elle güncelleme gerektirmek, müfredatın geleneksel sistemler için yaptığı tanımdır. Yapay zekâ tabanlı sistemlerde uyarlanabilirlik kendi kendine öğrenebilmek anlamına gelir ve bir kararın neden izlenemediğini açıklamaz.",
+              "a": "Doğru. Ders programı açıklanabilirliği temel bir zorluk olarak adlandırır: derin öğrenme modelleri milyarlarca parametre içerebilir ve bu kara kutu doğası, bir kararın gerekçesinin önemli olduğu sağlık gibi kritik alanlarda kaygı yaratır.",
+              "b": "Yanlış. Statik olmak ve elle güncelleme gerektirmek, ders programının geleneksel sistemler için yaptığı tanımdır. Yapay zeka tabanlı sistemlerde uyarlanabilirlik kendi kendine öğrenebilmek anlamına gelir ve bir kararın neden izlenemediğini açıklamaz.",
               "c": "Yanlış. Adım adım açık talimatlar ve deterministik yaklaşım, yerine konan geleneksel programı anlatır. Bu yaklaşım davranışı öngörülebilir ve şeffaf kılar; klinisyenlerin yaşadığının tam tersidir.",
-              "d": "Yanlış. Sınırlı bir alanda çalışmak dar yapay zekâyı anlatır. Bu, bir sistemin yeteneklerinin ne kadar genelleşebildiğiyle ilgilidir, kararlarının yorumlanıp yorumlanamayacağıyla değil."
+              "d": "Yanlış. Sınırlı bir alanda çalışmak dar yapay zekayı anlatır. Bu, bir sistemin yeteneklerinin ne kadar genelleşebildiğiyle ilgilidir, kararlarının yorumlanıp yorumlanamayacağıyla değil."
             }
           }
         },
@@ -1613,7 +1613,7 @@
     },
     {
       "id": "ctai-0088",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1639,32 +1639,32 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Müfredatın dar yapay zekâ, genel yapay zekâ ve süper yapay zekâ anlatımında \"teknolojik tekillik\" terimi neyi ifade eder?",
+          "stem": "Ders programının dar yapay zeka, genel yapay zeka ve süper yapay zeka anlatımında \"teknolojik tekillik\" terimi neyi ifade eder?",
           "options": [
             {
               "id": "a",
-              "text": "Yapay zekâ tabanlı sistemlerin, gerçekleşirse, dar yapay zekâdan genel yapay zekâya geçeceği nokta."
+              "text": "Yapay zeka tabanlı sistemlerin, gerçekleşirse, dar yapay zekadan genel yapay zekaya geçeceği nokta."
             },
             {
               "id": "b",
-              "text": "Öncü yapay zekâ sistemlerinin kullanımdaki ürünlerde yüksek düzeyde özerk kararlar almaya başladığı nokta."
+              "text": "Öncü yapay zeka sistemlerinin kullanımdaki ürünlerde yüksek düzeyde özerk kararlar almaya başladığı nokta."
             },
             {
               "id": "c",
-              "text": "Dar yapay zekâ tabanlı bir sistemin kendi görevinde insan performansına ilk kez ulaştığı nokta."
+              "text": "Dar yapay zeka tabanlı bir sistemin kendi görevinde insan performansına ilk kez ulaştığı nokta."
             },
             {
               "id": "d",
-              "text": "Yapay zekâ tabanlı sistemlerin, gerçekleşirse, genel yapay zekâdan süper yapay zekâya geçeceği nokta."
+              "text": "Yapay zeka tabanlı sistemlerin, gerçekleşirse, genel yapay zekadan süper yapay zekaya geçeceği nokta."
             }
           ],
           "rationale": {
-            "summary": "Dar yapay zekâ belirli görevleri yerine getirir; genel yapay zekâ insanın yapabildiği zihinsel görevlerin çoğunu yapabilirdi; süper yapay zekâ ise insan müdahalesi olmadan kendini sürekli geliştirip insan zekâsını aşardı. Gerçekleşirse, genel yapay zekâdan süper yapay zekâya geçiş anı genellikle teknolojik tekillik olarak adlandırılır.",
+            "summary": "Dar yapay zeka belirli görevleri yerine getirir; genel yapay zeka insanın yapabildiği zihinsel görevlerin çoğunu yapabilirdi; süper yapay zeka ise insan müdahalesi olmadan kendini sürekli geliştirip insan zekasını aşardı. Gerçekleşirse, genel yapay zekadan süper yapay zekaya geçiş anı genellikle teknolojik tekillik olarak adlandırılır.",
             "byOption": {
-              "a": "Yanlış. Dar yapay zekâdan genel yapay zekâya geçmek, insanın yapabildiği zihinsel görevlerin çoğunu yeniden eğitime gerek kalmadan yapabilmek anlamına gelirdi. Tekillik bundan sonraki adımdır: genel yapay zekâdan süper yapay zekâya geçiş.",
-              "b": "Yanlış. Yüksek düzeyde özerk karar verme öncü yapay zekâyı anlatır; öncü yapay zekâ dar yapay zekânın bir alt kümesidir ve genel yapay zekânın çok yönlülüğüne bile ulaşmamıştır, süper yapay zekâya hiç ulaşmamıştır.",
-              "c": "Yanlış. Tek bir özel görevde çok başarılı olmak, dar yapay zekânın sınırlı bir alanda zaten yaptığı şeydir. Bunda ne genel ne de süper yapay zekâ söz konusudur; dolayısıyla bu tekillik değildir.",
-              "d": "Doğru. Müfredat, gerçekleşmesi hâlinde yapay zekâ tabanlı sistemlerin genel yapay zekâdan süper yapay zekâya geçtiği noktayı teknolojik tekillik olarak adlandırır."
+              "a": "Yanlış. Dar yapay zekadan genel yapay zekaya geçmek, insanın yapabildiği zihinsel görevlerin çoğunu yeniden eğitime gerek kalmadan yapabilmek anlamına gelirdi. Tekillik bundan sonraki adımdır: genel yapay zekadan süper yapay zekaya geçiş.",
+              "b": "Yanlış. Yüksek düzeyde özerk karar verme öncü yapay zekayı anlatır; öncü yapay zeka dar yapay zekanın bir alt kümesidir ve genel yapay zekanın çok yönlülüğüne bile ulaşmamıştır, süper yapay zekaya hiç ulaşmamıştır.",
+              "c": "Yanlış. Tek bir özel görevde çok başarılı olmak, dar yapay zekanın sınırlı bir alanda zaten yaptığı şeydir. Bunda ne genel ne de süper yapay zeka söz konusudur; dolayısıyla bu tekillik değildir.",
+              "d": "Doğru. Ders programı, gerçekleşmesi hâlinde yapay zeka tabanlı sistemlerin genel yapay zekadan süper yapay zekaya geçtiği noktayı teknolojik tekillik olarak adlandırır."
             }
           }
         },
@@ -1708,7 +1708,7 @@
     },
     {
       "id": "ctai-0089",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1733,7 +1733,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir lojistik şirketi, bir yol haritası verildiğinde 30 teslimat adresini dolaşması gereken bir kamyonet için en kısa güzergâhı bulan bir yapay zekâ bileşenine ihtiyaç duyuyor. Müfredat bu tür bir problemle EN İYİ hangi yapay zekâ teknolojisini ilişkilendirir?",
+          "stem": "Bir lojistik şirketi, bir yol haritası verildiğinde 30 teslimat adresini dolaşması gereken bir kamyonet için en kısa güzergâhı bulan bir yapay zeka bileşenine ihtiyaç duyuyor. Ders programı bu tür bir problemle EN İYİ hangi yapay zeka teknolojisini ilişkilendirir?",
           "options": [
             {
               "id": "a",
@@ -1753,10 +1753,10 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredat, her biri belirli görevlere uygun çeşitli yapay zekâ teknolojileri sayar: navigasyon gibi optimizasyon problemleri için arama algoritmaları, belirsizlik altında akıl yürütme için bulanık mantık, dil analizi için doğal dil işleme ve görüntü tanıma ile nesne tespiti için CNN gibi derin öğrenme mimarileri.",
+            "summary": "Ders programı, her biri belirli görevlere uygun çeşitli yapay zeka teknolojileri sayar: navigasyon gibi optimizasyon problemleri için arama algoritmaları, belirsizlik altında akıl yürütme için bulanık mantık, dil analizi için doğal dil işleme ve görüntü tanıma ile nesne tespiti için CNN gibi derin öğrenme mimarileri.",
             "byOption": {
-              "a": "Yanlış. Müfredat bulanık mantığı belirsizlik altında akıl yürütme için sayar; güzergâh bulmak gibi optimizasyon problemlerini çözmek için değil.",
-              "b": "Doğru. Müfredat arama algoritmalarını navigasyon gibi optimizasyon problemlerini çözmek ve stratejik karar verme için sayar. En kısa teslimat güzergâhını bulmak bu türden bir optimizasyon problemidir.",
+              "a": "Yanlış. Ders programı bulanık mantığı belirsizlik altında akıl yürütme için sayar; güzergâh bulmak gibi optimizasyon problemlerini çözmek için değil.",
+              "b": "Doğru. Ders programı arama algoritmalarını navigasyon gibi optimizasyon problemlerini çözmek ve stratejik karar verme için sayar. En kısa teslimat güzergâhını bulmak bu türden bir optimizasyon problemidir.",
               "c": "Yanlış. Doğal dil işleme, duygu analizi ve makine çevirisi gibi görevlerle dil analizi için kullanılır. Buradaki görev dil üzerinde değil, bir yol haritası üzerinde çalışır.",
               "d": "Yanlış. CNN, görüntü tanıma ve nesne tespitinde son derece etkili bir derin öğrenme mimarisidir; en uygun güzergâhı bulmak için kullanılmaz."
             }
@@ -1802,7 +1802,7 @@
     },
     {
       "id": "ctai-0090",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1828,32 +1828,32 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Üretken yapay zekâ sistemlerinin nasıl oluşturulduğuna ve kullanıldığına ilişkin aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+          "stem": "Üretken yapay zeka sistemlerinin nasıl oluşturulduğuna ve kullanıldığına ilişkin aşağıdaki ifadelerden hangisi DOĞRUDUR?",
           "options": [
             {
               "id": "a",
-              "text": "Pratik üretken yapay zekâ araçlarının çoğu, hiçbir önceden eğitilmiş model kullanılmadan her uygulama için sıfırdan eğitilir."
+              "text": "Pratik üretken yapay zeka araçlarının çoğu, hiçbir önceden eğitilmiş model kullanılmadan her uygulama için sıfırdan eğitilir."
             },
             {
               "id": "b",
-              "text": "Pratik üretken yapay zekâ araçlarının çoğu, daha sonra belirli uygulamalar için ince ayar yapılan temel modellere dayanır."
+              "text": "Pratik üretken yapay zeka araçlarının çoğu, daha sonra belirli uygulamalar için ince ayar yapılan temel modellere dayanır."
             },
             {
               "id": "c",
-              "text": "Üretken yapay zekâ sistemleri yalnızca yeni içerik üretir; hiçbiri ayrıca sınıflandırma ya da tahmin görevlerini desteklemez."
+              "text": "Üretken yapay zeka sistemleri yalnızca yeni içerik üretir; hiçbiri ayrıca sınıflandırma ya da tahmin görevlerini desteklemez."
             },
             {
               "id": "d",
-              "text": "Üretken yapay zekâ, çok kipli modellerden uzaklaşıp tek bir içerik türünü işleyen sistemlere doğru ilerliyor."
+              "text": "Üretken yapay zeka, çok modlu modellerden uzaklaşıp tek bir içerik türünü işleyen sistemlere doğru ilerliyor."
             }
           ],
           "rationale": {
-            "summary": "Üretken yapay zekâ sistemleri yeni içerik üretmede uzmanlaşmıştır ve birçoğu sınıflandırma ile tahmini de destekler. Günümüzdeki pratik üretken yapay zekâ araçlarının çoğu, belirli uygulamalar için ince ayar yapılan temel modellere dayanır; alan da metin, görüntü ve ses arasında çalışan çok kipli modellere doğru ilerlemektedir.",
+            "summary": "Üretken yapay zeka sistemleri yeni içerik üretmede uzmanlaşmıştır ve birçoğu sınıflandırma ile tahmini de destekler. Günümüzdeki pratik üretken yapay zeka araçlarının çoğu, belirli uygulamalar için ince ayar yapılan temel modellere dayanır; alan da metin, görüntü ve ses arasında çalışan çok modlu modellere doğru ilerlemektedir.",
             "byOption": {
-              "a": "Yanlış. Bu, müfredatın anlattığının tersidir. Pratik üretken yapay zekâ araçlarının çoğu her uygulama için yeni bir model eğitmek yerine bir temel modeli alır ve ona ince ayar yapar.",
-              "b": "Doğru. Müfredat, günümüzdeki pratik üretken yapay zekâ araçlarının çoğunun, daha sonra belirli uygulamalar için ince ayar yapılan temel modellere dayandığını belirtir.",
-              "c": "Yanlış. Üretken yapay zekâ yeni içerik üretmede uzmanlaşmıştır, ancak müfredat birçok üretken yapay zekâ sisteminin sınıflandırma ve tahmini de desteklediğini belirtir.",
-              "d": "Yanlış. Müfredat alanın metin, görüntü ve ses genelinde içerik işleyip üreten çok kipli modellere doğru ilerlediğini söyler; bu modellerden uzaklaştığını değil."
+              "a": "Yanlış. Bu, ders programının anlattığının tersidir. Pratik üretken yapay zeka araçlarının çoğu her uygulama için yeni bir model eğitmek yerine bir temel modeli alır ve ona ince ayar yapar.",
+              "b": "Doğru. Ders programı, günümüzdeki pratik üretken yapay zeka araçlarının çoğunun, daha sonra belirli uygulamalar için ince ayar yapılan temel modellere dayandığını belirtir.",
+              "c": "Yanlış. Üretken yapay zeka yeni içerik üretmede uzmanlaşmıştır, ancak ders programı birçok üretken yapay zeka sisteminin sınıflandırma ve tahmini de desteklediğini belirtir.",
+              "d": "Yanlış. Ders programı alanın metin, görüntü ve ses genelinde içerik işleyip üreten çok modlu modellere doğru ilerlediğini söyler; bu modellerden uzaklaştığını değil."
             }
           }
         },
@@ -1897,7 +1897,7 @@
     },
     {
       "id": "ctai-0091",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -1923,15 +1923,15 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir üretici, pille çalışan güvenlik kameralarının her birinin eğitilmiş bir nesne tespiti modelini cihazın kendisi üzerinde çalıştırmasını istiyor. Müfredatın bu tür bir kullanım için anlattığı düzene hangi donanım düzeni uyar?",
+          "stem": "Bir üretici, pille çalışan güvenlik kameralarının her birinin eğitilmiş bir nesne tespiti modelini cihazın kendisi üzerinde çalıştırmasını istiyor. Ders programının bu tür bir kullanım için anlattığı düzene hangi donanım düzeni uyar?",
           "options": [
             {
               "id": "a",
-              "text": "Her kamerada çıkarım için ASIC gibi yapay zekâya özel donanım kullanmak, modelin eğitimini ise bulutta yapmak."
+              "text": "Her kamerada çıkarım için ASIC gibi yapay zekaya özel donanım kullanmak, modelin eğitimini ise bulutta yapmak."
             },
             {
               "id": "b",
-              "text": "Her kamerada genel amaçlı bir CPU kullanmak, çünkü MÖ çıkarımı genellikle onun yüksek duyarlıklı işlemlerine ihtiyaç duyar."
+              "text": "Her kamerada genel amaçlı bir CPU kullanmak, çünkü makine öğrenimi çıkarımı genellikle onun yüksek hassasiyetli işlemlerine ihtiyaç duyar."
             },
             {
               "id": "c",
@@ -1939,16 +1939,16 @@
             },
             {
               "id": "d",
-              "text": "Modeli her kameranın kendi çipinde eğitmek, çünkü yapay zekâya özel donanım buluttaki eğitimin yerini alır."
+              "text": "Modeli her kameranın kendi yongasında eğitmek, çünkü yapay zekaya özel donanım buluttaki eğitimin yerini alır."
             }
           ],
           "rationale": {
-            "summary": "Eğitim ve çıkarım farklı donanımlarda çalışabilir. Birden çok çekirdeği, özelleşmiş veri yönetimi ve bellek içi işleme yeteneği olan ASIC ve tümleşik sistem çipleri (SoC) gibi yapay zekâya özel donanım en çok uç bilişime uygundur; MÖ modelinin eğitimi ise bulutta özel donanımla yapılır.",
+            "summary": "Eğitim ve çıkarım farklı donanımlarda çalışabilir. Birden çok çekirdeği, özelleşmiş veri yönetimi ve bellek içi işleme yeteneği olan ASIC ve tek çipli sistemler (SoC) gibi yapay zekaya özel donanım en çok uç bilişime uygundur; makine öğrenimi modelinin eğitimi ise bulutta özel donanımla yapılır.",
             "byOption": {
-              "a": "Doğru. Müfredat, ASIC ve tümleşik sistem çipleri (SoC) gibi yapay zekâya özel donanımın en çok uç bilişime uygun olduğunu, MÖ modelinin eğitiminin ise bulutta özel donanımla yapıldığını söyler.",
-              "b": "Yanlış. CPU'lar MÖ uygulamalarının tipik olarak ihtiyaç duymadığı karmaşık, yüksek duyarlıklı işlemler sunar ve yalnızca birkaç çekirdeğe sahiptir; bu yüzden mimarileri MÖ modellerini çalıştırmada daha az verimlidir.",
-              "c": "Yanlış. Müfredat, eğitim ve çıkarım için farklı türde donanımlar kullanılabileceğini belirtir; örneğin bir konuşma tanıma modeli düşük seviyeli bir akıllı telefonda çalışabilir, ancak eğitimi için bulut bilişimin gücü gerekebilir.",
-              "d": "Yanlış. Bu, müfredatın anlattığı iş bölümünü tersine çevirir: yapay zekâya özel donanım uç bilişime uygundur, modelin eğitimi ise bulutta özel donanımla yapılır."
+              "a": "Doğru. Ders programı, ASIC ve tek çipli sistemler (SoC) gibi yapay zekaya özel donanımın en çok uç bilişime uygun olduğunu, makine öğrenimi modelinin eğitiminin ise bulutta özel donanımla yapıldığını söyler.",
+              "b": "Yanlış. CPU'lar makine öğrenimi uygulamalarının tipik olarak ihtiyaç duymadığı karmaşık, yüksek hassasiyetli işlemler sunar ve yalnızca birkaç çekirdeğe sahiptir; bu yüzden mimarileri makine öğrenimi modellerini çalıştırmada daha az verimlidir.",
+              "c": "Yanlış. Ders programı, eğitim ve çıkarım için farklı türde donanımlar kullanılabileceğini belirtir; örneğin bir konuşma tanıma modeli düşük seviyeli bir akıllı telefonda çalışabilir, ancak eğitimi için bulut bilişimin gücü gerekebilir.",
+              "d": "Yanlış. Bu, ders programının anlattığı iş bölümünü tersine çevirir: yapay zekaya özel donanım uç bilişime uygundur, modelin eğitimi ise bulutta özel donanımla yapılır."
             }
           }
         },
@@ -1992,7 +1992,7 @@
     },
     {
       "id": "ctai-0092",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -2018,7 +2018,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir sigorta şirketi kendi MÖ modelini geliştiriyor. Geliştiriciler ilk prototipi dizüstü bilgisayarlarında oluşturuyor, özel müşteri verisinin hazırlanması şirketin kendi sunucularında kalıyor ve yoğun hesaplama gerektiren eğitim kiralanan bulut kaynaklarında yürütülüyor. Müfredat bu yaklaşımı nasıl sınıflandırır?",
+          "stem": "Bir sigorta şirketi kendi makine öğrenimi modelini geliştiriyor. Geliştiriciler ilk prototipi dizüstü bilgisayarlarında oluşturuyor, özel müşteri verisinin hazırlanması şirketin kendi sunucularında kalıyor ve yoğun hesaplama gerektiren eğitim kiralanan bulut kaynaklarında yürütülüyor. Ders programı bu yaklaşımı nasıl sınıflandırır?",
           "options": [
             {
               "id": "a",
@@ -2034,16 +2034,16 @@
             },
             {
               "id": "d",
-              "text": "Hizmet olarak yapay zekâ (AIaaS), çünkü şirket bulut kaynaklarına bir sağlayıcıdan hizmet olarak erişir."
+              "text": "Hizmet olarak yapay zeka (AIaaS), çünkü şirket bulut kaynaklarına bir sağlayıcıdan hizmet olarak erişir."
             }
           ],
           "rationale": {
             "summary": "Geliştirme seçenekleri, doğrudan kontrol ve gizlilik sağlayan yerel geliştirmeden genel ve özel bulutta geliştirmeye kadar uzanır. Birçok kuruluş bunları hibrit bir yaklaşımla birleştirir: buluta ölçeklemeden önce prototipi yerelde geliştirmek, özel verinin hazırlanması gibi hassas işleri şirket içinde tutmak ve yoğun hesaplama gerektiren görevler için bulut kaynaklarını kullanmak.",
             "byOption": {
               "a": "Yanlış. Yerel geliştirme kodlamanın ve eğitimin yerelde yapılması demektir; doğrudan kontrol ve gizlilik sağlar. Burada eğitim bulutta yürütüldüğü için yaklaşımın bütünü yerel değildir.",
-              "b": "Doğru. Müfredat hibrit yaklaşımları, buluta ölçeklemeden önce prototiplerin yerelde geliştirilmesi, özel verinin hazırlanması gibi hassas bileşenlerin şirket içinde tutulması ve yoğun hesaplama gerektiren görevler için bulut kaynaklarının kullanılması olarak anlatır.",
+              "b": "Doğru. Ders programı hibrit yaklaşımları, buluta ölçeklemeden önce prototiplerin yerelde geliştirilmesi, özel verinin hazırlanması gibi hassas bileşenlerin şirket içinde tutulması ve yoğun hesaplama gerektiren görevler için bulut kaynaklarının kullanılması olarak anlatır.",
               "c": "Yanlış. Bulutta geliştirme, geliştirme işinin kendisinin bulutta yapılması demektir. Burada yalnızca eğitim bulutta yürütülür; prototipleme ve veri hazırlama yerelde ve şirket içinde kalır, bu yüzden yaklaşımın bütünü bulutta geliştirme değildir.",
-              "d": "Yanlış. AIaaS, üçüncü taraf yapay zekâ tabanlı sistemlerin önceden eğitilmiş modellerin yanı sıra tipik olarak edinildiği bir biçimdir. Sigorta şirketi kendi modelini geliştirdiği için hizmet olarak yapay zekâ edinmiyor."
+              "d": "Yanlış. AIaaS, üçüncü taraf yapay zeka tabanlı sistemlerin önceden eğitilmiş modellerin yanı sıra tipik olarak edinildiği bir biçimdir. Sigorta şirketi kendi modelini geliştirdiği için hizmet olarak yapay zeka edinmiyor."
             }
           }
         },
@@ -2087,7 +2087,7 @@
     },
     {
       "id": "ctai-0093",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -2112,7 +2112,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir ekip, bir dil çevirisi ürünü için MÖ geliştirme çerçevesi seçiyor. Eğitilmiş modelin düşük güçlü cep telefonlarında çalışması gerekiyor. Bu iki gereksinim, müfredattaki çerçeve seçim etkenlerinden hangi etken çiftine karşılık gelir?",
+          "stem": "Bir ekip, bir dil çevirisi ürünü için makine öğrenimi geliştirme çerçevesi seçiyor. Eğitilmiş modelin düşük güçlü cep telefonlarında çalışması gerekiyor. Bu iki gereksinim, ders programındaki çerçeve seçim etkenlerinden hangi etken çiftine karşılık gelir?",
           "options": [
             {
               "id": "a",
@@ -2132,7 +2132,7 @@
             }
           ],
           "rationale": {
-            "summary": "Müfredat, MÖ geliştirme çerçevesi seçiminde şu etkenleri sayar: uygulama alanı, hızlı prototipleme için kullanıcı dostu arayüz ihtiyacı, karmaşık modeller için yapılandırılabilirlik, kullanıcıların uzmanlığı, kaynak kısıtlı ortamlar için dağıtım hususları, topluluk desteğinin düzeyi ve ekosistem olgunluğu. Ürünün alanı uygulama alanına, hedef cihazları ise dağıtım hususlarına işaret eder.",
+            "summary": "Ders programı, makine öğrenimi geliştirme çerçevesi seçiminde şu etkenleri sayar: uygulama alanı, hızlı prototipleme için kullanıcı dostu arayüz ihtiyacı, karmaşık modeller için yapılandırılabilirlik, kullanıcıların uzmanlığı, kaynak kısıtlı ortamlar için dağıtım hususları, topluluk desteğinin düzeyi ve ekosistem olgunluğu. Ürünün alanı uygulama alanına, hedef cihazları ise dağıtım hususlarına işaret eder.",
             "byOption": {
               "a": "Doğru. Bir çeviri ürünü uygulama alanına işaret eder, çünkü bazı çerçeveler dil çevirisi gibi alanlarda uzmanlaşmıştır. Düşük güçlü telefonlarda çalışmak bir dağıtım hususudur, çünkü bazı çerçeveler kaynak kısıtlı ortamlara daha uygundur.",
               "b": "Yanlış. Kullanıcı uzmanlığı ve topluluk desteği gerçek seçim etkenleridir, ancak çerçeveyi kullanan kişilerle ve onlara sunulan yardımla ilgilidir; ürünün alanıyla ya da hedef cihazlarıyla değil.",
@@ -2181,7 +2181,7 @@
     },
     {
       "id": "ctai-0094",
-      "revision": 1,
+      "revision": 2,
       "syllabusVersion": "2.0",
       "chapter": 1,
       "section": "1.1",
@@ -2206,7 +2206,7 @@
       "media": null,
       "i18n": {
         "tr": {
-          "stem": "Bir test yöneticisi, AB'de ve AB dışındaki birkaç ülkede satılacak yapay zekâ tabanlı bir sistem için uyumluluk testini planlıyor. Düzenleyici ortama ilişkin aşağıdaki ifadelerden hangisi test planını şekillendirmelidir?",
+          "stem": "Bir test yöneticisi, AB'de ve AB dışındaki birkaç ülkede satılacak yapay zeka tabanlı bir sistem için uyumluluk testini planlıyor. Düzenleyici ortama ilişkin aşağıdaki ifadelerden hangisi test planını şekillendirmelidir?",
           "options": [
             {
               "id": "a",
@@ -2214,24 +2214,24 @@
             },
             {
               "id": "b",
-              "text": "AB dışındaki ülkelerin çoğu AB Yapay Zekâ Yasası'ndan daha katı kurallar benimsedi ve sektöre özgü kurallar geri çekiliyor."
+              "text": "AB dışındaki ülkelerin çoğu AB Yapay Zeka Yasası'ndan daha katı kurallar benimsedi ve sektöre özgü kurallar geri çekiliyor."
             },
             {
               "id": "c",
-              "text": "Küresel yapay zekâ düzenlemesi zaten uyumlaştırılmıştır; bu yüzden bir ülkede uyumlu olan sistem diğer her ülkede de uyumludur."
+              "text": "Küresel yapay zeka düzenlemesi zaten uyumlaştırılmıştır; bu yüzden bir ülkede uyumlu olan sistem diğer her ülkede de uyumludur."
             },
             {
               "id": "d",
-              "text": "OECD Yapay Zekâ İlkeleri bağlayıcı uluslararası hukuktur; bu yüzden ulusal ve sektöre özgü yapay zekâ kurallarına artık gerek yoktur."
+              "text": "OECD Yapay Zeka İlkeleri bağlayıcı uluslararası hukuktur; bu yüzden ulusal ve sektöre özgü yapay zeka kurallarına artık gerek yoktur."
             }
           ],
           "rationale": {
-            "summary": "Düzenlemeler yargı alanına ve sektöre göre farklılık gösterir. AB Yapay Zekâ Yasası risk bazlı bir yaklaşım benimser; AB dışındaki birçok ülke ise inovasyonu teşvik etmek için daha hafif düzenlemeleri tercih eder. Sağlık ve finans gibi alanlarda sektöre özgü düzenlemeler ortaya çıkmaktadır; OECD Yapay Zekâ İlkeleri gibi bağlayıcı olmayan düzenlemeler ise hükümetlere ve kuruluşlara bağlayıcı olmadan yol gösterir.",
+            "summary": "Düzenlemeler yargı alanına ve sektöre göre farklılık gösterir. AB Yapay Zeka Yasası risk bazlı bir yaklaşım benimser; AB dışındaki birçok ülke ise inovasyonu teşvik etmek için daha hafif düzenlemeleri tercih eder. Sağlık ve finans gibi alanlarda sektöre özgü düzenlemeler ortaya çıkmaktadır; OECD Yapay Zeka İlkeleri gibi yumuşak hukuk araçları ise hükümetlere ve kuruluşlara bağlayıcı olmadan yol gösterir.",
             "byOption": {
-              "a": "Doğru. Müfredat AB Yapay Zekâ Yasası'nı, AB dışındaki birçok ülkenin inovasyonu teşvik etmek için benimsediği daha serbest ve hafif yaklaşımla karşılaştırır; sağlık ve finans gibi alanlarda sektöre özgü düzenlemelerin ortaya çıktığını da belirtir. Bir uyumluluk test planı her pazarda aynı kuralların geçerli olduğunu varsayamaz.",
-              "b": "Yanlış. Bu, müfredatı tersine çevirir: AB dışındaki birçok ülke AB'den daha serbest bir yaklaşım benimsemektedir ve sektöre özgü düzenlemeler geri çekilmiyor, ortaya çıkıyor.",
-              "c": "Yanlış. Müfredat, yapay zekâ yönetişiminde dünya çapında uyumlu bir yaklaşımı zaten ulaşılmış bir durum olarak değil; hükümetler, sektör, akademi ve sivil toplum arasında sürekli diyalog gerektiren bir hedef olarak ele alır. Rejimler hâlâ farklıdır: AB Yapay Zekâ Yasası risk bazlıdır, AB dışındaki birçok ülke ise daha hafif düzenlemeleri tercih eder.",
-              "d": "Yanlış. OECD Yapay Zekâ İlkeleri, hükümetlere ve kuruluşlara pusula işlevi gören etkili bir bağlayıcı olmayan düzenleme aracıdır. Bağlayıcı hukuk değildir ve ulusal ya da sektöre özgü kuralların yerini almaz."
+              "a": "Doğru. Ders programı AB Yapay Zeka Yasası'nı, AB dışındaki birçok ülkenin inovasyonu teşvik etmek için benimsediği daha serbest ve hafif yaklaşımla karşılaştırır; sağlık ve finans gibi alanlarda sektöre özgü düzenlemelerin ortaya çıktığını da belirtir. Bir uyumluluk test planı her pazarda aynı kuralların geçerli olduğunu varsayamaz.",
+              "b": "Yanlış. Bu, ders programını tersine çevirir: AB dışındaki birçok ülke AB'den daha serbest bir yaklaşım benimsemektedir ve sektöre özgü düzenlemeler geri çekilmiyor, ortaya çıkıyor.",
+              "c": "Yanlış. Ders programı, yapay zeka yönetişiminde dünya çapında uyumlu bir yaklaşımı zaten ulaşılmış bir durum olarak değil; hükümetler, sektör, akademi ve sivil toplum arasında sürekli diyalog gerektiren bir hedef olarak ele alır. Rejimler hâlâ farklıdır: AB Yapay Zeka Yasası risk bazlıdır, AB dışındaki birçok ülke ise daha hafif düzenlemeleri tercih eder.",
+              "d": "Yanlış. OECD Yapay Zeka İlkeleri, hükümetlere ve kuruluşlara pusula işlevi gören etkili bir yumuşak hukuk aracıdır. Bağlayıcı hukuk değildir ve ulusal ya da sektöre özgü kuralların yerini almaz."
             }
           }
         },

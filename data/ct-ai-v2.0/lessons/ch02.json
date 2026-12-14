@@ -7,29 +7,29 @@
       "objective": "AI-2.1.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§2.1.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Yapay zekâya özgü kalite özellikleri (ISO/IEC 25059)",
+          "title": "Yapay zekaya özgü kalite özellikleri (ISO/IEC 25059)",
           "paragraphs": [
-            "ISO/IEC 25059, ISO/IEC 25010 kalite modelini yapay zekâya özgü hususlar için genişletir ve yapay zekâ tabanlı sistemleri iki bakış açısından değerlendirir: ürün kalitesi ve kullanımda kalite. Test açısından bu özellikler test hedeflerinin nasıl tanımlandığını, kabul kriterlerinin nasıl biçimlendirildiğini ve test sonuçlarının nasıl yorumlandığını doğrudan etkiler. Hedef, her özelliği hem adıyla hem de ait olduğu üst özellikle birlikte ayırt etmektir.",
-            "Yapay zekâ fonksiyonel doğruluğu (ürün kalitesi): olasılıksal MÖ mükemmel doğruluğu garanti edemez; bu yüzden hem doğru hem yanlış çıktılar dikkate alınır ve yanlış sonuçlar için kabul edilebilir eşikler tanımlanır. Fonksiyonel uyarlanabilirlik (fonksiyonel uygunluğun yeni alt özelliği): sistemin dağıtıldıktan sonra işletim ortamındaki değişikliklere kendiliğinden uyum sağlama yeteneği. Kullanıcı kontrol edilebilirliği (etkileşim yeteneğinin yeni alt özelliği): bir insanın ya da başka bir dış ajanın sistemin işleyişine zamanında müdahale edebilmesi. Şeffaflık (hem ürün kalitesi hem kullanımda kalite; etkileşim yeteneğinin ve memnuniyetin alt özelliği): sistem hakkında uygun bilginin paydaşlara iletilme derecesi.",
-            "Yapay zekâ sağlamlığı (güvenilirliğin alt özelliği): yanlı, karşıt ya da geçersiz girdi, dış müdahale, olumsuz çevre koşulları ve operatör kötüye kullanımı gibi durumlarda bile yapay zekâ fonksiyonel doğruluğu düzeyini koruma yeteneği. Müdahale edilebilirlik (güvenliğin alt özelliği): bir operatörün zarar ya da tehlikeyi önlemek için sistemin işleyişine zamanında müdahale edebilme derecesi. Toplumsal ve etik risk azaltma (kullanımda kalite; risklerden bağımsızlığın alt özelliği): hesap verebilirlik, adillik ve ayrımcılık yapmama, gizlilik, emniyet ve güvenlik, insan kontrolü, çevresel sürdürülebilirlik gibi alanlarda riskin azaltılması."
+            "ISO/IEC 25059, ISO/IEC 25010 kalite modelini yapay zekaya özgü hususlar için genişletir ve yapay zeka tabanlı sistemleri iki bakış açısından değerlendirir: ürün kalitesi ve kullanımda kalite. Test açısından bu özellikler test hedeflerinin nasıl tanımlandığını, kabul kriterlerinin nasıl biçimlendirildiğini ve test sonuçlarının nasıl yorumlandığını doğrudan etkiler. Hedef, her özelliği hem adıyla hem de ait olduğu üst özellikle birlikte ayırt etmektir.",
+            "Yapay zekanın fonksiyonel doğruluğu (ürün kalitesi): olasılıksal makine öğrenimi mükemmel doğruluğu garanti edemez; bu yüzden hem doğru hem yanlış çıktılar dikkate alınır ve yanlış sonuçlar için kabul edilebilir eşikler tanımlanır. Fonksiyonel uyarlanabilirlik (işlevsel uygunluğun yeni alt özelliği): sistemin dağıtıldıktan sonra operasyonel ortamdaki değişikliklere kendiliğinden uyum sağlama yeteneği. Kullanıcı denetlenebilirliği (etkileşim yeteneğinin yeni alt özelliği): bir insanın ya da başka bir dış ajanın sistemin işleyişine zamanında müdahale edebilmesi. Şeffaflık (hem ürün kalitesi hem kullanımda kalite; etkileşim yeteneğinin ve memnuniyetin alt özelliği): sistem hakkında uygun bilginin paydaşlara iletilme derecesi.",
+            "Yapay zekanın sağlamlığı (güvenilirliğin alt özelliği): önyargılı, çekişmeli ya da geçersiz girdi, dış müdahale, olumsuz çevre koşulları ve operatör kötüye kullanımı gibi durumlarda bile fonksiyonel doğruluk düzeyini koruma yeteneği. Müdahale edilebilirlik (güvenliğin alt özelliği): bir operatörün zarar ya da tehlikeyi önlemek için sistemin işleyişine zamanında müdahale edebilme derecesi. Toplumsal ve etik risklerin azaltılması (kullanımda kalite; risklerden bağımsızlığın alt özelliği): hesap verebilirlik, adalet ve ayrımcılık yapmama, gizlilik, emniyet ve güvenlik, insan kontrolü, çevresel sürdürülebilirlik gibi alanlarda riskin azaltılması."
           ],
           "keyPoints": [
-            "ISO/IEC 25059, ISO/IEC 25010'u yapay zekâya özgü özelliklerle genişletir; ürün kalitesi ve kullanımda kalite olmak üzere iki bakış açısı vardır.",
-            "Yapay zekâ fonksiyonel doğruluğu doğru ve yanlış çıktıları birlikte ele alır ve yanlış sonuçlar için kabul edilebilir eşikler tanımlar.",
-            "Fonksiyonel uyarlanabilirlik, sistemin dağıtıldıktan sonra işletim ortamındaki değişikliklere kendiliğinden uyum sağlama yeteneğidir.",
-            "Kullanıcı kontrol edilebilirliği etkileşim yeteneğinin, müdahale edilebilirlik güvenliğin alt özelliğidir; ikisi de zamanında müdahaleyle ilgilidir.",
-            "Yapay zekâ sağlamlığı güvenilirliğin alt özelliğidir ve zorlu koşullarda fonksiyonel doğruluğun korunmasını ifade eder.",
-            "Şeffaflık hem ürün kalitesinde hem kullanımda kalitede yer alır; toplumsal ve etik risk azaltma kullanımda kalite özelliğidir."
+            "ISO/IEC 25059, ISO/IEC 25010'u yapay zekaya özgü özelliklerle genişletir; ürün kalitesi ve kullanımda kalite olmak üzere iki bakış açısı vardır.",
+            "Yapay zekanın fonksiyonel doğruluğu doğru ve yanlış çıktıları birlikte ele alır ve yanlış sonuçlar için kabul edilebilir eşikler tanımlar.",
+            "Fonksiyonel uyarlanabilirlik, sistemin dağıtıldıktan sonra operasyonel ortamdaki değişikliklere kendiliğinden uyum sağlama yeteneğidir.",
+            "Kullanıcı denetlenebilirliği etkileşim yeteneğinin, müdahale edilebilirlik güvenliğin alt özelliğidir; ikisi de zamanında müdahaleyle ilgilidir.",
+            "Yapay zekanın sağlamlığı güvenilirliğin alt özelliğidir ve zorlu koşullarda fonksiyonel doğruluğun korunmasını ifade eder.",
+            "Şeffaflık hem ürün kalitesinde hem kullanımda kalitede yer alır; toplumsal ve etik risklerin azaltılması kullanımda kalite özelliğidir."
           ],
           "commonMistakes": [
-            "Yapay zekâ fonksiyonel doğruluğunun yüzde yüz doğruluk demek olduğu sanılır; oysa olasılıksal MÖ'de belirli bir yanlış çıktı oranı beklenir ve özellik, kabul edilebilir yanlış sonuç eşiklerini tanımlamayı içerir.",
-            "Yapay zekâ sağlamlığının normal koşullardaki doğrulukla aynı şey olduğu sanılır; oysa sağlamlık, geçersiz ya da karşıt girdi, dış müdahale gibi koşullarda bu doğruluğun korunmasıdır.",
-            "Kullanıcı kontrol edilebilirliği ile müdahale edilebilirliğin aynı olduğu sanılır; oysa ikisi de zamanında müdahaleyi anlatır, ama biri etkileşim yeteneğinin (insan ya da dış ajan), diğeri güvenliğin (zarar ya da tehlikeyi önlemek isteyen operatör) alt özelliğidir."
+            "Yapay zekanın fonksiyonel doğruluğunun yüzde yüz doğruluk demek olduğu sanılır; oysa olasılıksal makine öğreniminde belirli bir yanlış çıktı oranı beklenir ve özellik, kabul edilebilir yanlış sonuç eşiklerini tanımlamayı içerir.",
+            "Yapay zekanın sağlamlığının normal koşullardaki doğrulukla aynı şey olduğu sanılır; oysa sağlamlık, geçersiz ya da çekişmeli girdi, dış müdahale gibi koşullarda bu doğruluğun korunmasıdır.",
+            "Kullanıcı denetlenebilirliği ile müdahale edilebilirliğin aynı olduğu sanılır; oysa ikisi de zamanında müdahaleyi anlatır, ama biri etkileşim yeteneğinin (insan ya da dış ajan), diğeri güvenliğin (zarar ya da tehlikeyi önlemek isteyen operatör) alt özelliğidir."
           ]
         },
         "en": {
@@ -65,28 +65,28 @@
       "objective": "AI-2.1.2",
       "syllabusVersion": "2.0",
       "syllabusRef": "§2.1.2",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Yapay zekâ ve emniyet",
+          "title": "Yapay zeka ve emniyet",
           "paragraphs": [
-            "Emniyetle ilgili sistemler insanlara, mal varlığına ya da çevreye zarar verme potansiyeli taşır. Yapay zekâ olmayan bu tür sistemleri geliştirmek ve test etmek çok emek ister ama mümkündür; yapay zekâ tabanlı sistemlerde birkaç ek zorluk vardır.",
-            "Spesifikasyonlar: geleneksel sistemlerde gereksinimler tüm sistem için tanımlanıp koda dönüştürülebilecek düzeye kadar inceltilir; birçok yapay zekâ tabanlı sistemde ise belirsiz hedeflerle başlanır ve gereksinimler örtük olarak eğitim verisinin içindeki örüntülerle verilir, bu da gereksinimden gerçekleştirmeye izlenebilirliği yetersiz bırakabilir. Deterministik olmama: rastgele sayı üretimi ya da girdi değerlerindeki küçük değişiklikler nedeniyle titizlikle test edilmiş modeller bile beklenmedik davranış gösterebilir. Kendi kendine öğrenme: dağıtım öncesi titiz test, emniyet bütünlüğünü göstermek için kullanılır; ancak sistemin davranışı ilk test edilen davranıştan kademeli olarak uzaklaştıkça bu zayıflar. Modelin nasıl ve hangi veriyle öğrendiğini yönetmek bazen yardımcı olabilir; alternatif olarak emniyet koruyucuları (ör. istemleri filtreleyen içerik denetim bileşeni) uygulanabilir.",
-            "Açıklanabilirlik ve şeffaflık: emniyetle ilgili sistemlerde kararın nasıl ve neden verildiğini anlamak şarttır, oysa karar süreçleri çoğunlukla şeffaf değildir; LIME gibi açıklanabilir yapay zekâ teknikleri içgörü sağlayabilir ama yaygın olarak bulunmaz ve sistem performansını düşürebilir. Gelişen düzenlemeler: yapay zekâ olgun fonksiyonel emniyet standartlarının kapsamında değildir, bazı standartlar kullanımını yasaklar bile; AB Yapay Zekâ Yasası emniyet bileşeni olarak kullanılan sistemleri (havacılık, tıbbi cihaz, otomotiv) yüksek riskli sayar."
+            "Emniyetle ilgili sistemler insanlara, mal varlığına ya da çevreye zarar verme potansiyeli taşır. Yapay zeka olmayan bu tür sistemleri geliştirmek ve test etmek çok emek ister ama mümkündür; yapay zeka tabanlı sistemlerde birkaç ek zorluk vardır.",
+            "Şartnameler: geleneksel sistemlerde gereksinimler tüm sistem için tanımlanıp koda dönüştürülebilecek düzeye kadar inceltilir; birçok yapay zeka tabanlı sistemde ise belirsiz hedeflerle başlanır ve gereksinimler örtük olarak eğitim verisinin içindeki örüntülerle verilir, bu da gereksinimden gerçekleştirmeye izlenebilirliği yetersiz bırakabilir. Belirsizlik: rastgele sayı üretimi ya da girdi değerlerindeki küçük değişiklikler nedeniyle titizlikle test edilmiş modeller bile beklenmedik davranış gösterebilir. Kendi kendine öğrenme: dağıtım öncesi titiz test, emniyet bütünlüğünü göstermek için kullanılır; ancak sistemin davranışı ilk test edilen davranıştan kademeli olarak uzaklaştıkça bu zayıflar. Modelin nasıl ve hangi veriyle öğrendiğini yönetmek bazen yardımcı olabilir; alternatif olarak emniyet önlemleri (ör. istemleri filtreleyen içerik denetim bileşeni) uygulanabilir.",
+            "Açıklanabilirlik ve şeffaflık: emniyetle ilgili sistemlerde kararın nasıl ve neden verildiğini anlamak şarttır, oysa karar süreçleri çoğunlukla şeffaf değildir; LIME gibi açıklanabilir yapay zeka teknikleri içgörü sağlayabilir ama yaygın olarak bulunmaz ve sistem performansını düşürebilir. Gelişen düzenlemeler: yapay zeka olgun fonksiyonel emniyet standartlarının kapsamında değildir, bazı standartlar kullanımını yasaklar bile; AB Yapay Zeka Yasası emniyet bileşeni olarak kullanılan sistemleri (havacılık, tıbbi cihaz, otomotiv) yüksek riskli sayar."
           ],
           "keyPoints": [
             "Emniyetle ilgili sistemler insanlara, mal varlığına ya da çevreye zarar verme potansiyeli taşır.",
-            "Yapay zekâ tabanlı sistemlerde gereksinimler çoğunlukla eğitim verisi aracılığıyla örtük verilir; bu, gereksinimden gerçekleştirmeye izlenebilirliği zayıflatabilir.",
-            "Deterministik olmama, titizlikle test edilmiş modellerde bile beklenmedik davranış olasılığı doğurur.",
-            "Kendi kendine öğrenen sistemde davranış, dağıtım öncesi test edilen davranıştan uzaklaşabilir; emniyet koruyucuları bunu sınırlamaya yardım edebilir.",
-            "Açıklanabilir yapay zekâ teknikleri (ör. LIME) yaygın olarak bulunmaz ve performansı düşürebilir.",
-            "Yapay zekâ olgun fonksiyonel emniyet standartlarında yer almaz, bazıları kullanımını yasaklar; AB Yapay Zekâ Yasası emniyet bileşenlerini yüksek riskli sayar."
+            "Yapay zeka tabanlı sistemlerde gereksinimler çoğunlukla eğitim verisi aracılığıyla örtük verilir; bu, gereksinimden gerçekleştirmeye izlenebilirliği zayıflatabilir.",
+            "Belirsizlik, titizlikle test edilmiş modellerde bile beklenmedik davranış olasılığı doğurur.",
+            "Kendi kendine öğrenen sistemde davranış, dağıtım öncesi test edilen davranıştan uzaklaşabilir; emniyet önlemleri bunu sınırlamaya yardım edebilir.",
+            "Açıklanabilir yapay zeka teknikleri (ör. LIME) yaygın olarak bulunmaz ve performansı düşürebilir.",
+            "Yapay zeka olgun fonksiyonel emniyet standartlarında yer almaz, bazıları kullanımını yasaklar; AB Yapay Zeka Yasası emniyet bileşenlerini yüksek riskli sayar."
           ],
           "commonMistakes": [
             "Dağıtım öncesi titiz testin kendi kendine öğrenen sistemin emniyetini kalıcı biçimde kanıtladığı sanılır; oysa öğrenme sürdükçe davranış test edilen davranıştan uzaklaşır ve kanıt zayıflar.",
-            "Yapay zekâ tabanlı sistemlerin mevcut fonksiyonel emniyet standartlarıyla zaten kapsandığı sanılır; oysa olgun standartlar yapay zekâyı kapsamaz, bazıları kullanımını yasaklar bile.",
+            "Yapay zeka tabanlı sistemlerin mevcut fonksiyonel emniyet standartlarıyla zaten kapsandığı sanılır; oysa olgun standartlar yapay zekayı kapsamaz, bazıları kullanımını yasaklar bile.",
             "Açıklanabilirlik tekniklerinin emniyet sorununu bedelsiz çözdüğü sanılır; oysa bu teknikler yaygın değildir ve sistem performansını düşürebilir."
           ]
         },
@@ -123,29 +123,29 @@
       "objective": "AI-2.2.1",
       "syllabusVersion": "2.0",
       "syllabusRef": "§2.2.1",
-      "revision": 1,
+      "revision": 2,
       "status": "published",
       "origin": "original",
       "i18n": {
         "tr": {
-          "title": "Yapay zekâ tabanlı sistemler için kabul kriterleri",
+          "title": "Yapay zeka tabanlı sistemler için kabul kriterleri",
           "paragraphs": [
-            "Yapay zekâ tabanlı sistemlerde kabul kriterleri çoğunlukla ikili (geçti/kaldı) değil istatistiksel, olasılıksal ya da eşik tabanlıdır. Kriterler hem fonksiyonel hem fonksiyonel olmayan kalite özelliklerini kapsamalıdır. Bu kartın odağı, ISO/IEC 25059'daki yapay zekâya özgü özelliklere ve emniyete bağlı kriterlerdir (bkz. AI-2.1.1 ve AI-2.1.2).",
-            "Müfredattaki örneklerin çoğu ölçülebilir bir eşik içerir ve her biri tek bir özelliğe bağlıdır. Yapay zekâ fonksiyonel doğruluğu için bir görüntü tanıma sisteminde yüzde 95 doğruluk ya da bir hata tahmin sisteminde yüzde 90 hatırlama gibi bir metrik eşiği. Fonksiyonel uyarlanabilirlik için sistemin belirli bir değişikliğe ya sınırlı sürede ya da kullanıcı davranışındaki belirli bir değişiklikten sonra çıktısını ayarlayarak uyum sağlaması. Kullanıcı kontrol edilebilirliği için bir gözetmenin sistemin kontrolünü belirli bir sürede devralabilmesi ya da performans düştüğünde elle müdahale olanağı sunulması. Şeffaflık için model sürümünü ve belgelerini gösteren bir uç nokta gibi yeterli bilginin sağlanması. Yapay zekâ sağlamlığı için bir bağımlılık kesilse bile yanıt süresinin sınırda kalması ya da çökmek yerine düşük işlevli çalışma moduna geçilmesi.",
-            "Müdahale edilebilirlik için tehlikeli bir olayda operatörün sistemi belirli bir sürede durdurabilmesi ya da kritik bir eylemi veto edebilmesi. Toplumsal ve etik risk azaltma için seçilen bir adillik metriğine göre gruplar arasında ayrımcılık yapılmaması ya da zararlı içerik üretmeyi reddetmeyi gösteren bir kırmızı takım çalışması değerlendirmesinden belirli bir skorun alınması. Emniyet için yapay zekâ dışı bileşenlerin ilgili emniyet standardına uyması, sınır aşımlarının belirli sürede ele alınması ve bir açıklanabilirlik aracıyla girdi-çıktı ilişkilerinin belirli bir doğrulukla eşlenebilmesi."
+            "Yapay zeka tabanlı sistemlerde kabul kriterleri çoğunlukla ikili (geçti/kaldı) değil istatistiksel, olasılıksal ya da eşik tabanlıdır. Kriterler hem fonksiyonel hem fonksiyonel olmayan kalite özelliklerini kapsamalıdır. Bu kartın odağı, ISO/IEC 25059'daki yapay zekaya özgü özelliklere ve emniyete bağlı kriterlerdir (bkz. AI-2.1.1 ve AI-2.1.2).",
+            "Ders programındaki örneklerin çoğu ölçülebilir bir eşik içerir ve her biri tek bir özelliğe bağlıdır. Yapay zekanın fonksiyonel doğruluğu için bir görüntü tanıma sisteminde yüzde 95 doğruluk ya da bir hata tahmin sisteminde yüzde 90 geri çağırma gibi bir metrik eşiği. Fonksiyonel uyarlanabilirlik için sistemin belirli bir değişikliğe ya sınırlı sürede ya da kullanıcı davranışındaki belirli bir değişiklikten sonra çıktısını ayarlayarak uyum sağlaması. Kullanıcı denetlenebilirliği için bir gözetmenin sistemin kontrolünü belirli bir sürede devralabilmesi ya da performans düştüğünde elle müdahale olanağı sunulması. Şeffaflık için model sürümünü ve belgelerini gösteren bir uç nokta gibi yeterli bilginin sağlanması. Yapay zekanın sağlamlığı için bir bağımlılık kesilse bile yanıt süresinin sınırda kalması ya da çökmek yerine düşük işlevli çalışma moduna geçilmesi.",
+            "Müdahale edilebilirlik için tehlikeli bir olayda operatörün sistemi belirli bir sürede durdurabilmesi ya da kritik bir eylemi veto edebilmesi. Toplumsal ve etik risklerin azaltılması için seçilen bir adalet metriğine göre gruplar arasında ayrımcılık yapılmaması ya da zararlı içerik üretmeyi reddetmeyi gösteren bir kırmızı takım çalışması değerlendirmesinden belirli bir skorun alınması. Emniyet için yapay zeka dışı bileşenlerin ilgili emniyet standardına uyması, sınır aşımlarının belirli sürede ele alınması ve bir açıklanabilirlik aracıyla girdi-çıktı ilişkilerinin belirli bir doğrulukla eşlenebilmesi."
           ],
           "keyPoints": [
-            "Yapay zekâ tabanlı sistemlerde kabul kriterleri çoğunlukla istatistiksel, olasılıksal ya da eşik tabanlıdır, ikili değildir.",
-            "Yapay zekâ fonksiyonel doğruluğu için kriter, doğruluk ya da hatırlama gibi bir metrik eşiğidir.",
-            "Fonksiyonel uyarlanabilirlik, kullanıcı kontrol edilebilirliği ve müdahale edilebilirlik kriterleri çoğu örnekte bir süre sınırı içerir.",
+            "Yapay zeka tabanlı sistemlerde kabul kriterleri çoğunlukla istatistiksel, olasılıksal ya da eşik tabanlıdır, ikili değildir.",
+            "Yapay zekanın fonksiyonel doğruluğu için kriter, doğruluk ya da geri çağırma gibi bir metrik eşiğidir.",
+            "Fonksiyonel uyarlanabilirlik, kullanıcı denetlenebilirliği ve müdahale edilebilirlik kriterleri çoğu örnekte bir süre sınırı içerir.",
             "Şeffaflık kriteri, model ve verisi hakkında yeterli bilginin sağlanmasını ister.",
-            "Yapay zekâ sağlamlığı kriteri, bozulan koşullarda davranışın (yanıt süresi, düşük işlevli bir moda geçiş) korunmasını ister.",
-            "Toplumsal ve etik risk azaltma ile emniyet için de ölçülebilir kriterler tanımlanır."
+            "Yapay zekanın sağlamlığı kriteri, bozulan koşullarda davranışın (yanıt süresi, düşük işlevli bir moda geçiş) korunmasını ister.",
+            "Toplumsal ve etik risklerin azaltılması ile emniyet için de ölçülebilir kriterler tanımlanır."
           ],
           "commonMistakes": [
-            "Yapay zekâ için kabul kriterinin 'hiç yanlış çıktı vermez' gibi mutlak olabileceği sanılır; oysa olasılıksal sistemler için kriter, kabul edilebilir bir eşik ya da istatistiksel hedef olarak yazılır.",
+            "Yapay zeka için kabul kriterinin 'hiç yanlış çıktı vermez' gibi mutlak olabileceği sanılır; oysa olasılıksal sistemler için kriter, kabul edilebilir bir eşik ya da istatistiksel hedef olarak yazılır.",
             "Kriterlerin yalnızca doğruluk metriklerinden oluştuğu sanılır; oysa her ISO/IEC 25059 özelliği ve emniyet için ayrı kriter tanımlanır, örneğin süre sınırı, bilgi sağlama ya da standarda uyum.",
-            "Fonksiyonel uyarlanabilirlik ile kullanıcı kontrol edilebilirliği kriterlerinin aynı olduğu sanılır; oysa ilki sistemin kendi uyum sağlamasını, ikincisi bir insanın sistemi devralabilmesini ölçer."
+            "Fonksiyonel uyarlanabilirlik ile kullanıcı denetlenebilirliği kriterlerinin aynı olduğu sanılır; oysa ilki sistemin kendi uyum sağlamasını, ikincisi bir insanın sistemi devralabilmesini ölçer."
           ]
         },
         "en": {
